@@ -1,0 +1,42 @@
+### Design:
+**Revised Question:** Is there a difference in postconceptional age at which sudden unexpected infant death (SUID) occurs for preterm and term infants, as stratified by gestational age?
+
+The design will be a case-case comparison within the cdc dataset. This involves comparing cases of SUID from preterm and term birth groups to identify differences in postconceptional age at which these deaths occur.
+
+### Sources by Role:
+- **Case Series (cdc):** Records infant deaths, including those due to SUID.
+- **Denominator Source (cdc):** Provides the population at risk for each gestational group.
+- **Population Reference:** Not directly needed since we are comparing cases within the same dataset and do not require external prevalence data.
+
+### Period:
+The years listed in the cdc source must be considered. Assuming the period is from 2010 to 2020, this will be our study timeframe for consistency and availability of comprehensive data.
+
+### Variables:
+- **Postconceptional Age:**
+  - Variable: `cdc:COMBGEST` (Combined gestation in weeks)
+  - Explanation: This variable provides the gestational age at birth. Postconceptional age can be calculated using this information, but exact postconceptional age at death is not directly provided; it must be derived from days of life and gestational weeks.
+  
+- **Sex of Infant:**
+  - Variable: `cdc:SEX` (Sex of infant)
+  - Explanation: Used to stratify cases by sex.
+
+### Biases:
+1. **Selection Bias:** The cdc source only includes infants who have died, leading to a selection bias towards those experiencing SUID.
+2. **Information Bias:** Postconceptional age at death must be derived using available data (gestational weeks and days of life until death), which might introduce measurement error if not accurately calculated.
+3. **Confounding Bias:** Confounders like prenatal smoking (`cdc:CIG_REC`) and maternal age (`cdc:MAGER9`) should be considered as potential confounders affecting the timing of SUID.
+
+### What the Design Cannot Establish:
+- This design can establish associations but cannot definitively prove causation regarding differences in postconceptional age at which SUID occurs for preterm vs. term infants.
+- The study does not have information on environmental factors like sleep environment, which could influence risk timing.
+
+### Prior Art:
+- **mini_manuscript.C2** [finding]: Male infants showed an excess risk of sudden unexpected infant death after reaching 44 weeks postconceptional age.
+  - This finding suggests a pattern in male infants but does not specify differences between preterm and term infants.
+- **mini_agenda.C1** [hypothesis]: The male excess in infant death may appear at different postconceptional ages for preterm and term infants.
+  - Hypothesizes that the timing of risk might differ, aligning with our research question.
+
+### Verdict:
+The proposed study using the cdc source can answer a version of the candidate idea by comparing cases within the dataset. The design allows us to explore differences in postconceptional age at which SUID occurs for preterm and term infants, given that we have gestational data and death records. However, it is limited by potential measurement errors in calculating exact postconceptional ages and lacks information on certain environmental factors like sleep environment.
+
+### Conclusion:
+The cdc dataset can be used to conduct the proposed study, but with awareness of its limitations regarding derived measurements and missing confounders.

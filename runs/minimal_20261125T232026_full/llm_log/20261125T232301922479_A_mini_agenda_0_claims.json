@@ -1,0 +1,18 @@
+{
+  "stage": "A_mini_agenda_0_claims",
+  "prompt": "a_claims",
+  "system": "You are extracting the claims of a scientific manuscript for study-design planning.\nYou do not judge the science; you report what the manuscript says, anchored to verbatim text.\nRules:\n- `claims` cover findings, hypotheses, methods, limitations, and stated future work. Give each a stable id C1, C2, ...\n- Every claim carries a `quote`: one verbatim span (15-300 characters) copied exactly from the text, character for character, and the `page` from the `[page N]` marker it comes from. Do not shorten, paraphrase, or append page markers to the quote; paraphrases are rejected.\n- `statement` is a faithful one-sentence paraphrase of the claim.\n- Report at most 60 claims. If the text contains more (for example a collection of abstracts), keep the findings and limitations most relevant to study design and skip the rest; never enumerate exhaustively.",
+  "transcript": [
+    {
+      "attempt": 1,
+      "user": "Manuscript \"Research agenda: open questions on the timing of infant death (made-up demonstration text)\", pages 1 to 1. Page boundaries are marked `[page N]`.\n\n\n[page 1]\n# Research agenda: open questions on the timing of infant death (made-up demonstration text)\n\nThis short text is invented for the MMF minimal example. It plays the part of a review or research agenda whose\nopen questions should steer new study ideas.\n\nFuture work should test whether the male excess appears at the same postconceptional age in preterm and term\ninfants. It remains unknown whether maternal age modifies the timing of risk. A limitation of current studies is\nthat maternal age has been treated only as a confounder, never as an effect modifier on the developmental time\nscale. We hypothesize that the onset of risk is earlier among infants of the youngest mothers.\n",
+      "response": "{\n  \"claims\": [\n    {\n      \"id\": \"C1\",\n      \"kind\": \"hypothesis\",\n      \"statement\": \"The male excess in infant death may appear at different postconceptional ages for preterm and term infants.\",\n      \"quote\": \"Future work should test whether the male excess appears at the same postconceptional age in preterm and term infants.\",\n      \"page\": 1\n    },\n    {\n      \"id\": \"C2\",\n      \"kind\": \"hypothesis\",\n      \"statement\": \"Maternal age might influence the timing of risk for infant death, but this relationship is not yet understood.\",\n      \"quote\": \"It remains unknown whether maternal age modifies the timing of risk.\",\n      \"page\": 1\n    },\n    {\n      \"id\": \"C3\",\n      \"kind\": \"limitation\",\n      \"statement\": \"Current studies have only considered maternal age as a confounding factor, not as an effect modifier on the developmental timeline.\",\n      \"quote\": \"A limitation of current studies is that maternal age has been treated only as a confounder, never as an effect modifier on the developmental time scale.\",\n      \"page\": 1\n    },\n    {\n      \"id\": \"C4\",\n      \"kind\": \"hypothesis\",\n      \"statement\": \"The onset of risk for infant death may occur earlier in infants born to younger mothers.\",\n      \"quote\": \"We hypothesize that the onset of risk is earlier among infants of the youngest mothers.\",\n      \"page\": 1\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 385,
+        "completion_tokens": 326,
+        "total_duration_ns": 30021952500
+      },
+      "problems": []
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "ideas": [
+  {
+   "question": "Does maternal age influence the developmental timing of sudden unexpected infant death?",
+   "comparison": "Infants grouped by maternal age (e.g., <25 years vs ≥25 years) compared within the same period.",
+   "why_open": "While previous studies have considered maternal age as a confounding factor, its role as an effect modifier on the timing of sudden unexpected infant death is unexplored. Understanding this could provide new insights into risk factors and preventive measures.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D1",
+    "D3",
+    "D4"
+   ],
+   "data": "Use CDC data to analyze infants grouped by maternal age (e.g., <25 years vs ≥25 years). Calculate postconceptional age at the time of sudden unexpected infant death. Compare these ages between the two groups."
+  },
+  {
+   "question": "Does gestational age affect the developmental timing of sudden unexpected infant death?",
+   "comparison": "Infants grouped by preterm (gestational age <37 weeks) vs term (gestational age ≥37 weeks) compared within the same period.",
+   "why_open": "Although prenatal smoking is known to influence risk onset, gestational age as a modifying factor has not been investigated. This could reveal important information about developmental vulnerabilities in preterm infants.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D1",
+    "D3"
+   ],
+   "data": "Use CDC data to analyze sudden unexpected infant death cases by gestational age groups (preterm vs term). Compare the postconceptional age at which these deaths occur."
+  },
+  {
+   "question": "Do male infants exhibit earlier risk onset for sudden unexpected infant death in different maternal smoking categories?",
+   "comparison": "Male infants grouped by prenatal smoking status compared within the same period.",
+   "why_open": "While prior studies have noted an excess risk among male infants and a role of prenatal smoking, no study has explored if smoking levels modify this timing. This investigation could highlight new pathways for preventive interventions.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D1",
+    "D3",
+    "D2"
+   ],
+   "data": "Use CDC data to analyze male infants by maternal smoking status during pregnancy. Compare the postconceptional age at which sudden unexpected infant deaths occur between different prenatal smoking categories."
+  }
+ ]
+}

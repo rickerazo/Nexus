@@ -1,0 +1,47 @@
+{
+  "strategies": [
+    {
+      "id": "S1",
+      "gap_id": "G2",
+      "research_question": "Does the proportion of sudden unexpected infant deaths (SUID) differ among maternal age groups in the CDC case series?",
+      "outcome": {
+        "variable": {
+          "source_id": "cdc",
+          "name": "UCOD"
+        },
+        "definition": "ICD-10 codes R95, R99, and W75 indicate SUID.",
+        "subtypes": []
+      },
+      "exposures": [
+        {
+          "source_id": "cdc",
+          "name": "MAGER9"
+        }
+      ],
+      "covariates": [
+        {
+          "source_id": "cdc",
+          "name": "CIG_REC"
+        },
+        {
+          "source_id": "cdc",
+          "name": "SEX"
+        },
+        {
+          "source_id": "cdc",
+          "name": "COMBGEST"
+        }
+      ],
+      "interactions": [],
+      "stratification": [],
+      "offset": null,
+      "denominator_source": null,
+      "time_scale": null,
+      "derived": [],
+      "design": "case_crossover",
+      "model_class": "logistic_regression",
+      "rationale": "This case-case comparison design will compare cases of SUID across different maternal age groups while controlling for other covariates like smoking during pregnancy, sex, and gestational age. The study cannot establish causation or estimate population incidence rates due to the lack of a denominator source.",
+      "expected_direction": "The logistic regression model is expected to show differences in odds ratios between maternal age groups, indicating varying proportions of SUID cases among different maternal ages."
+    }
+  ]
+}

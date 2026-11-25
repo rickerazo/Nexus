@@ -1,0 +1,68 @@
+{
+  "domains": [
+    {
+      "source_id": "cdc",
+      "name": "Age at Death",
+      "summary": "Number of days from birth until death.",
+      "variables": [
+        "AGED"
+      ],
+      "used": [
+        "AGED"
+      ]
+    },
+    {
+      "source_id": "cdc",
+      "name": "Pregnancy Smoking",
+      "summary": "Mother's cigarette smoking status during pregnancy.",
+      "variables": [
+        "CIG_REC"
+      ],
+      "used": [
+        "CIG_REC"
+      ]
+    },
+    {
+      "source_id": "cdc",
+      "name": "Gestational Age",
+      "summary": "Combined gestation period in weeks at birth.",
+      "variables": [
+        "COMBGEST"
+      ],
+      "used": [
+        "COMBGEST"
+      ]
+    },
+    {
+      "source_id": "cdc",
+      "name": "Mother's Age",
+      "summary": "Age category of the mother at time of birth.",
+      "variables": [
+        "MAGER9"
+      ],
+      "used": []
+    },
+    {
+      "source_id": "cdc",
+      "name": "Infant Sex",
+      "summary": "Sex of the infant at birth.",
+      "variables": [
+        "SEX"
+      ],
+      "used": [
+        "SEX"
+      ]
+    },
+    {
+      "source_id": "cdc",
+      "name": "Cause of Death",
+      "summary": "Underlying cause of death categorized by ICD-10 codes.",
+      "variables": [
+        "UCOD"
+      ],
+      "used": [
+        "UCOD"
+      ]
+    }
+  ]
+}

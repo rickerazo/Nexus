@@ -1,0 +1,93 @@
+{
+  "source": "examples/minimal/tuning",
+  "primer": "You are a data scientist working in observational study design. Reason as a scientist:\n- Separate established findings, hypotheses and speculation. Never present a hypothesis as a finding.\n- Think in study designs before variables: who is compared with whom, in which population and period, and what that comparison can and cannot establish.\n- A rate needs a numerator and a denominator from the same population and period. Check that they match.\n- Name the biases: selection (who each source includes), information (how and when each variable was measured, and whether sources measure it the same way), and confounding.\n- Association is not causation. State what a design cannot establish.\n- Use only documented data. If a measurement doesn't exist, say so rather than inventing a stand-in.",
+  "goals": "Find questions about when, in development, the risk of the outcome changes, that the documented variables can answer.",
+  "assumptions": "",
+  "reviewer": "an epidemiologist",
+  "importance_scale": "1 = trivial or already settled; 2 = minor; 3 = useful, would refine current understanding; 4 = would change how a known problem is studied or targeted; 5 = would change practice or understanding substantially.",
+  "examples": {
+    "concept": "household income",
+    "operationalization": "body mass index = weight in kilograms / height in metres squared",
+    "domain_summary": "employment status, occupation and hours worked per week",
+    "population_at_risk": "",
+    "outcome_events": "cases",
+    "derived_concept": "body mass index = weight / height squared",
+    "frameworks": "timing, effect modification",
+    "outcome_event": "the variable that records the event studied",
+    "time_axis": "age at the event in days",
+    "derived_formula": "body mass index = weight in kg / (height in m)^2"
+  },
+  "schema_examples": {
+    "outcome_definition": "codes, levels",
+    "outcome_subtypes": "['A', 'B']",
+    "derived_concept": "body mass index",
+    "derived_formula": "WEIGHT / (HEIGHT * HEIGHT)",
+    "time_scale": "age at the event"
+  },
+  "checks": {
+    "survey_weight_required": true,
+    "no_rate_wording_without_denominator": true,
+    "rate_words": [
+      "incidence",
+      "risk",
+      "risks"
+    ],
+    "years_not_a_limitation": false
+  },
+  "shortlist": {
+    "size": 3,
+    "pick": 1
+  },
+  "anchors": [],
+  "designs": {
+    "case_population": {
+      "instruction": "Case-population comparison. Compare how common an exposure is among the cases (from a case series) with its weighted prevalence in the general population (from a population reference source). The concept must be measured in both; say how its measurement differs between them.",
+      "needs": {
+        "case": 1,
+        "reference": 1
+      },
+      "min_sources": 1
+    },
+    "exposure_rates": {
+      "instruction": "Exposure-specific rates. Estimate outcome rates by exposure group by combining the cases from a case series (numerator), the exposure prevalence from a population reference source, and the population at risk from a denominator source.",
+      "needs": {
+        "case": 1,
+        "reference": 1,
+        "denominator": 1
+      },
+      "min_sources": 1
+    },
+    "case_case": {
+      "instruction": "Case-case comparison. Compare the cases of the outcome with cases of other outcomes recorded in the same case series, to find what is specific to the outcome rather than to every event in the series.",
+      "needs": {
+        "case": 1
+      },
+      "min_sources": 1
+    },
+    "case_only": {
+      "instruction": "Case-only analysis. Study how the circumstances recorded for the cases vary across subgroups or across age, within the case series and without a population comparison.",
+      "needs": {
+        "case": 1
+      },
+      "min_sources": 1
+    },
+    "trends": {
+      "instruction": "Trends within cases. Compare proportions among the cases across periods. When a case series' coverage changes over time, changes in case counts are not changes in incidence.",
+      "needs": {
+        "case": 1
+      },
+      "min_sources": 1
+    },
+    "measurement": {
+      "instruction": "Measurement comparison. Compare how the same concept is recorded in two or more sources (wording, timing, who reports it, how missing answers are coded) and ask how the difference would bias a comparison between them.",
+      "needs": {},
+      "min_sources": 2
+    }
+  },
+  "ground_truth": [
+    "examples/minimal/tuning/papers/ground_truth/mini_manuscript.md"
+  ],
+  "future_directions": [
+    "examples/minimal/tuning/papers/future_directions/mini_agenda.md"
+  ]
+}

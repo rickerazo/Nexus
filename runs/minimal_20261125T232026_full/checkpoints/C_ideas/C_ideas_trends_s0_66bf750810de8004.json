@@ -1,0 +1,60 @@
+{
+ "ideas": [
+  {
+   "question": "How does maternal age influence the developmental timing of sudden unexpected infant death?",
+   "comparison": "Infants grouped by maternal age categories at different periods.",
+   "why_open": "This question explores whether maternal age affects when the risk of sudden unexpected infant death peaks. If confirmed, it could lead to targeted interventions for younger mothers based on the timing of increased risks.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D4",
+    "D3",
+    "D5",
+    "D2",
+    "D1"
+   ],
+   "data": "Use maternal age (D4), gestational age (D3) and infant sex (D5) as stratifiers. Use prenatal smoking status (D2) and age at death (D1) for comparison."
+  },
+  {
+   "question": "Does the male excess in sudden unexpected infant death risk appear earlier among infants of younger mothers?",
+   "comparison": "Infants grouped by maternal age and preterm/term status, comparing postconceptional age at onset of risk.",
+   "why_open": "This question seeks to understand if there are interactions between maternal age and infant sex on the timing of sudden unexpected infant death. If so, it could guide more personalized prevention strategies for high-risk groups.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D4",
+    "D3",
+    "D5",
+    "D2"
+   ],
+   "data": "Use maternal age (D4), gestational age (D3) and infant sex (D5) to stratify the data. Use prenatal smoking status (D2) to adjust for confounding."
+  },
+  {
+   "question": "How does the risk of sudden unexpected infant death change with respect to postconceptional age among infants born preterm versus those born at term?",
+   "comparison": "Infants grouped by gestational age and sex, compared across different periods.",
+   "why_open": "This question aims to determine if there are differences in developmental timing based on whether an infant was born preterm or full-term. Such knowledge could refine current prevention efforts focusing on specific high-risk groups.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D3",
+    "D5"
+   ],
+   "data": "Use gestational age (D3) and infant sex (D5) to stratify the analysis of postconceptional age at death onset."
+  }
+ ]
+}

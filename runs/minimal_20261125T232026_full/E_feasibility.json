@@ -1,0 +1,125 @@
+{
+  "reports": [
+    {
+      "strategy_id": "S1",
+      "resolutions": [
+        {
+          "ref": {
+            "source_id": "cdc",
+            "name": "UCOD"
+          },
+          "resolved": true,
+          "variable": {
+            "name": "UCOD",
+            "label": "Underlying cause of death ICD-10 ICDF R95=SIDS R99=UNSPECIFIED W75=ACCIDENTAL SUFFOCATION",
+            "type": "unknown",
+            "levels": [
+              "R95 = SIDS",
+              "R99 = UNSPECIFIED",
+              "W75 = ACCIDENTAL SUFFOCATION"
+            ],
+            "years": [],
+            "page": 1,
+            "notes": "Format: ICDF (not explicitly stated, inferred from documentation format). Type: categorical"
+          },
+          "note": ""
+        },
+        {
+          "ref": {
+            "source_id": "cdc",
+            "name": "MAGER9"
+          },
+          "resolved": true,
+          "variable": {
+            "name": "MAGER9",
+            "label": "Mother's age recode 9",
+            "type": "unknown",
+            "levels": [
+              "1=UNDER 15",
+              "2=15-19",
+              "3=20-24"
+            ],
+            "years": [],
+            "page": 1,
+            "notes": "format=AGE9F"
+          },
+          "note": ""
+        },
+        {
+          "ref": {
+            "source_id": "cdc",
+            "name": "CIG_REC"
+          },
+          "resolved": true,
+          "variable": {
+            "name": "CIG_REC",
+            "label": "Cigarette smoking during pregnancy",
+            "type": "unknown",
+            "levels": [
+              ".B=DK/BLANK",
+              "1=NO",
+              "2=YES"
+            ],
+            "years": [],
+            "page": 1,
+            "notes": "format=NYF"
+          },
+          "note": ""
+        },
+        {
+          "ref": {
+            "source_id": "cdc",
+            "name": "SEX"
+          },
+          "resolved": true,
+          "variable": {
+            "name": "SEX",
+            "label": "Sex of infant",
+            "type": "unknown",
+            "levels": [
+              "1=MALE",
+              "2=FEMALE"
+            ],
+            "years": [],
+            "page": 1,
+            "notes": "format=SEXF"
+          },
+          "note": ""
+        },
+        {
+          "ref": {
+            "source_id": "cdc",
+            "name": "COMBGEST"
+          },
+          "resolved": true,
+          "variable": {
+            "name": "COMBGEST",
+            "label": "Combined gestation in weeks GESTF 17-47=WEEKS",
+            "type": "unknown",
+            "levels": [
+              "99=UNKNOWN"
+            ],
+            "years": [],
+            "page": 1,
+            "notes": "Format: GESTF (not explicitly stated, inferred from documentation format). Type: ordinal"
+          },
+          "note": ""
+        }
+      ],
+      "blockers": [],
+      "unconfirmed_blockers": [],
+      "caveats": [
+        "The variable UCOD is documented as having levels 'R95 = SIDS', 'R99 = UNSPECIFIED', and 'W75 = ACCIDENTAL SUFFOCATION'. However, the definition provided in the strategy includes only ICD-10 codes R95, R99, and W75 without specifying that they all indicate SUID. This could lead to definitional mismatches if some cases are not clearly categorized as SUID.",
+        "The variable MAGER9 is documented with levels '1=UNDER 15', '2=15-19', '3=20-24'. The strategy does not account for maternal age groups above 24 years, which could introduce missingness and bias if these older age groups are relevant.",
+        "The variable CIG_REC is documented with levels '.B=DK/BLANK', '1=NO', '2=YES'. Cases where the response is 'DK/BLANK' (don't know/blanks) may be misclassified as non-smokers, leading to potential measurement issues and missingness.",
+        "The variable COMBGEST is documented with a level '99=UNKNOWN'. This could introduce likely missingness if many cases have unknown gestational age."
+      ],
+      "cross_source_notes": [],
+      "not_assessed": [
+        "statistical power",
+        "causal validity / confounding adequacy",
+        "actual missingness rates (documentation only; no row-level data read)"
+      ]
+    }
+  ]
+}

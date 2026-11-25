@@ -1,0 +1,18 @@
+{
+  "stage": "C_inventory_cdc_0",
+  "prompt": "c_inventory",
+  "system": "You summarize one block of variables from a data dictionary into topic domains, so that a researcher can see at a glance what the data measure.\nRules:\n- Split the block into 1 to 8 domains. Each domain is a contiguous run of variables in the order given; do not reorder or skip.\n- `start` is the exact name of a domain's first variable, copied from the list. The first domain starts at the block's first variable. A domain runs until the next domain's start.\n- `name`: 2 to 6 words naming the topic.\n- `summary`: one sentence naming concretely what the domain's variables record (for example \"employment status, occupation and hours worked per week\"), not why they might matter.\n- Describe only what the labels and levels say. Do not judge relevance or suggest analyses.",
+  "transcript": [
+    {
+      "attempt": 1,
+      "user": "Source: cdc (Mini codebook (made up))\nPopulation: one record per live birth, linked to infant deaths\n\nVariables (name: label [levels]), in document order:\nAGED: Age at death in days NUMF 0-364=DAYS [0-364 = DAYS]\nCIG_REC: Cigarette smoking during pregnancy [.B=DK/BLANK; 1=NO; 2=YES]\nCOMBGEST: Combined gestation in weeks GESTF 17-47=WEEKS [99=UNKNOWN]\nMAGER9: Mother's age recode 9 [1=UNDER 15; 2=15-19; 3=20-24]\nSEX: Sex of infant [1=MALE; 2=FEMALE]\nUCOD: Underlying cause of death ICD-10 ICDF R95=SIDS R99=UNSPECIFIED W75=ACCIDENTAL SUFFOCATION [R95 = SIDS; R99 = UNSPECIFIED; W75 = ACCIDENTAL SUFFOCATION]",
+      "response": "{\n  \"domains\": [\n    {\n      \"start\": \"AGED\",\n      \"name\": \"Age at Death\",\n      \"summary\": \"Number of days from birth until death.\"\n    },\n    {\n      \"start\": \"CIG_REC\",\n      \"name\": \"Pregnancy Smoking\",\n      \"summary\": \"Mother's cigarette smoking status during pregnancy.\"\n    },\n    {\n      \"start\": \"COMBGEST\",\n      \"name\": \"Gestational Age\",\n      \"summary\": \"Combined gestation period in weeks at birth.\"\n    },\n    {\n      \"start\": \"MAGER9\",\n      \"name\": \"Mother's Age\",\n      \"summary\": \"Age category of the mother at time of birth.\"\n    },\n    {\n      \"start\": \"SEX\",\n      \"name\": \"Infant Sex\",\n      \"summary\": \"Sex of the infant at birth.\"\n    },\n    {\n      \"start\": \"UCOD\",\n      \"name\": \"Cause of Death\",\n      \"summary\": \"Underlying cause of death categorized by ICD-10 codes.\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 419,
+        "completion_tokens": 225,
+        "total_duration_ns": 22173834750
+      },
+      "problems": []
+    }
+  ]
+}

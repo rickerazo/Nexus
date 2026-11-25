@@ -1,0 +1,218 @@
+{
+  "embed_model": "mxbai-embed-large",
+  "embed_digest": "468836162de7f81e041c43663fedbbba921dcea9b9fefea135685a39b2d83dd8",
+  "top_k": 10,
+  "miss_threshold": 0.65,
+  "records": [
+    {
+      "concept": "outcome",
+      "role": "outcome",
+      "source_id": "cdc",
+      "llm_variables": [
+        "UCOD"
+      ],
+      "verdict": "agree",
+      "outside": [],
+      "top": [
+        {
+          "name": "UCOD",
+          "label": "Underlying cause of death ICD-10 ICDF R95=SIDS R99=UNSPECIFIED W75=ACCIDENTAL SUFFOCATION",
+          "score": 0.7537
+        },
+        {
+          "name": "CIG_REC",
+          "label": "Cigarette smoking during pregnancy",
+          "score": 0.5325
+        },
+        {
+          "name": "AGED",
+          "label": "Age at death in days NUMF 0-364=DAYS",
+          "score": 0.5128
+        },
+        {
+          "name": "COMBGEST",
+          "label": "Combined gestation in weeks GESTF 17-47=WEEKS",
+          "score": 0.467
+        },
+        {
+          "name": "MAGER9",
+          "label": "Mother's age recode 9",
+          "score": 0.4624
+        },
+        {
+          "name": "SEX",
+          "label": "Sex of infant",
+          "score": 0.423
+        }
+      ]
+    },
+    {
+      "concept": "age at outcome",
+      "role": "covariate",
+      "source_id": "cdc",
+      "llm_variables": [
+        "AGED"
+      ],
+      "verdict": "agree",
+      "outside": [],
+      "top": [
+        {
+          "name": "AGED",
+          "label": "Age at death in days NUMF 0-364=DAYS",
+          "score": 0.7082
+        },
+        {
+          "name": "MAGER9",
+          "label": "Mother's age recode 9",
+          "score": 0.5746
+        },
+        {
+          "name": "UCOD",
+          "label": "Underlying cause of death ICD-10 ICDF R95=SIDS R99=UNSPECIFIED W75=ACCIDENTAL SUFFOCATION",
+          "score": 0.573
+        },
+        {
+          "name": "CIG_REC",
+          "label": "Cigarette smoking during pregnancy",
+          "score": 0.534
+        },
+        {
+          "name": "COMBGEST",
+          "label": "Combined gestation in weeks GESTF 17-47=WEEKS",
+          "score": 0.5274
+        },
+        {
+          "name": "SEX",
+          "label": "Sex of infant",
+          "score": 0.5045
+        }
+      ]
+    },
+    {
+      "concept": "postconceptional age",
+      "role": "stratifier",
+      "source_id": "cdc",
+      "llm_variables": [
+        "COMBGEST"
+      ],
+      "verdict": "agree",
+      "outside": [],
+      "top": [
+        {
+          "name": "MAGER9",
+          "label": "Mother's age recode 9",
+          "score": 0.6337
+        },
+        {
+          "name": "COMBGEST",
+          "label": "Combined gestation in weeks GESTF 17-47=WEEKS",
+          "score": 0.6193
+        },
+        {
+          "name": "SEX",
+          "label": "Sex of infant",
+          "score": 0.5879
+        },
+        {
+          "name": "CIG_REC",
+          "label": "Cigarette smoking during pregnancy",
+          "score": 0.5754
+        },
+        {
+          "name": "AGED",
+          "label": "Age at death in days NUMF 0-364=DAYS",
+          "score": 0.554
+        },
+        {
+          "name": "UCOD",
+          "label": "Underlying cause of death ICD-10 ICDF R95=SIDS R99=UNSPECIFIED W75=ACCIDENTAL SUFFOCATION",
+          "score": 0.5083
+        }
+      ]
+    },
+    {
+      "concept": "sex",
+      "role": "stratifier",
+      "source_id": "cdc",
+      "llm_variables": [
+        "SEX"
+      ],
+      "verdict": "agree",
+      "outside": [],
+      "top": [
+        {
+          "name": "SEX",
+          "label": "Sex of infant",
+          "score": 0.6635
+        },
+        {
+          "name": "COMBGEST",
+          "label": "Combined gestation in weeks GESTF 17-47=WEEKS",
+          "score": 0.6155
+        },
+        {
+          "name": "CIG_REC",
+          "label": "Cigarette smoking during pregnancy",
+          "score": 0.5968
+        },
+        {
+          "name": "MAGER9",
+          "label": "Mother's age recode 9",
+          "score": 0.5424
+        },
+        {
+          "name": "AGED",
+          "label": "Age at death in days NUMF 0-364=DAYS",
+          "score": 0.4904
+        },
+        {
+          "name": "UCOD",
+          "label": "Underlying cause of death ICD-10 ICDF R95=SIDS R99=UNSPECIFIED W75=ACCIDENTAL SUFFOCATION",
+          "score": 0.4719
+        }
+      ]
+    },
+    {
+      "concept": "prenatal smoking",
+      "role": "exposure",
+      "source_id": "cdc",
+      "llm_variables": [
+        "CIG_REC"
+      ],
+      "verdict": "agree",
+      "outside": [],
+      "top": [
+        {
+          "name": "CIG_REC",
+          "label": "Cigarette smoking during pregnancy",
+          "score": 0.7382
+        },
+        {
+          "name": "COMBGEST",
+          "label": "Combined gestation in weeks GESTF 17-47=WEEKS",
+          "score": 0.499
+        },
+        {
+          "name": "UCOD",
+          "label": "Underlying cause of death ICD-10 ICDF R95=SIDS R99=UNSPECIFIED W75=ACCIDENTAL SUFFOCATION",
+          "score": 0.4688
+        },
+        {
+          "name": "SEX",
+          "label": "Sex of infant",
+          "score": 0.4607
+        },
+        {
+          "name": "MAGER9",
+          "label": "Mother's age recode 9",
+          "score": 0.4578
+        },
+        {
+          "name": "AGED",
+          "label": "Age at death in days NUMF 0-364=DAYS",
+          "score": 0.3423
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+ "groundable": true,
+ "why_not": "",
+ "statement": "The postconceptional age at which sudden unexpected infant death occurs differs between singletons and multiple births.",
+ "rationale": "This study uses a case-case comparison to explore the timing of SUID in singletons versus multiple births, leveraging the CDC dataset for both cases and denominator data.",
+ "prior_art": "mini_manuscript.C2 suggests male infants have an excess risk after 44 weeks postconceptional age, but no studies specifically compare singletons and multiples. mini_agenda.C1 hypothesizes sex differences in timing across gestational groups, leaving the birth type comparison open.",
+ "supporting_claim_ids": [
+  "mini_manuscript.C2",
+  "mini_agenda.C1"
+ ],
+ "case_sources": [
+  "cdc"
+ ],
+ "reference_sources": [],
+ "denominator_sources": [
+  "cdc"
+ ],
+ "period_start": 2000,
+ "period_end": 2020,
+ "required_concepts": [
+  "singleton/multiple birth",
+  "postconceptional age at death"
+ ],
+ "variables": [
+  "cdc:UCOD",
+  "cdc:CIG_REC",
+  "cdc:COMBGEST",
+  "cdc:MAGER9"
+ ],
+ "cannot_establish": "The design cannot establish causality or incidence rates without a clear denominator source."
+}

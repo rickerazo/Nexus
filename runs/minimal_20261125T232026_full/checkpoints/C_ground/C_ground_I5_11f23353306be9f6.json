@@ -1,0 +1,30 @@
+{
+ "groundable": true,
+ "why_not": "",
+ "statement": "The proportion of sudden unexpected infant deaths occurring at different postconceptional ages differs between preterm (gestational age <37 weeks) and term (gestational age ≥37 weeks) infants.",
+ "rationale": "This study will analyze CDC data on infant deaths by gestational age groups to explore whether there are differences in the developmental timing of SUID onset. The design is case-only, comparing proportions among cases without a control group.",
+ "prior_art": "The manuscript claims indicate that prenatal smoking influences risk onset (mini_manuscript.C3), but do not address the role of gestational age or preterm infants' vulnerabilities specifically. This gap remains open as no prior work has directly tested these hypotheses.",
+ "supporting_claim_ids": [
+  "mini_manuscript.C3"
+ ],
+ "case_sources": [
+  "cdc"
+ ],
+ "reference_sources": [],
+ "denominator_sources": [
+  "cdc"
+ ],
+ "period_start": 2015,
+ "period_end": 2020,
+ "required_concepts": [
+  "gestational age",
+  "postconceptional age at death"
+ ],
+ "variables": [
+  "cdc:COMBGEST",
+  "cdc:AGED",
+  "cdc:SEX",
+  "cdc:CIG_REC"
+ ],
+ "cannot_establish": "The design cannot estimate incidence rates or population-level risks, nor can it establish causality."
+}
