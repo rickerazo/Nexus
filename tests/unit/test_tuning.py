@@ -206,3 +206,16 @@ def test_designs_no_source_can_fill_are_skipped():
     assert "population reference source(s); the config has 0" in skipped["case_population"]
     assert "2 different sources" in skipped["measurement"]
     assert c_ideas.unfillable_designs(c_ideas.DESIGNS, ROLES) == {}
+
+
+def test_manifest_records_code_version_per_session(tmp_path: Path):
+    from mmf.pipeline import Run, code_version
+
+    commit, dirty = code_version()
+    assert isinstance(dirty, bool) and (commit == "" or len(commit) == 40)
+    cfg = _cfg(manuscripts=["m/a.md"], out_dir=str(tmp_path))
+    run = Run(cfg, run_dir=tmp_path / "r", client=FakeClient([]))
+    assert [s.git_commit for s in run.manifest.sessions] == [commit]
+    run._save_manifest()
+    again = Run(cfg, run_dir=tmp_path / "r", client=FakeClient([]))
+    assert len(again.manifest.sessions) == 1  # same code and tuning: no new session

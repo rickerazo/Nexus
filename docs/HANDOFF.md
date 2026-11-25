@@ -109,7 +109,7 @@ Phases 1 and 2 of [the 2026-11-09 plan](plans/2026-11-09-ingest-audit-and-b-cros
 - Later: export the Epic Cosmos data dictionary; review B after the batched rerun (item 5); decide when to freeze the protocol.
 
 *Development, in order (approved 2026-11-25; none of it tunes C):*
-1. **Provenance.** Record the git commit and a dirty-tree flag in the manifest, per invocation.
+1. ~~**Provenance.**~~ Done 2026-11-25: `manifest.sessions` records the git commit, a dirty-tree flag and the tuning hash each time they change.
 2. **Three D fixes (approved).** Fill D's unbound `$outcome_refs` and `$denominator_sources` (the model sees them literally today; D's output will change); make the SUID examples in the Strategy field descriptions tunable (field names unchanged, SUID wording pinned by a golden test); make D's retry messages use the tuning examples.
 3. **Close the loop on the new C.** Front matter and ticked picks in `review_C_shortlist.md` → `C_selected.json` → D and E; `c_mode: ideate | legacy` in the config so `mmf run` goes A → B → C0–C5 → D → E; D sees a gap's own variables as well as B's mapped ones; E's blockers confirmed in code (unconfirmed ones demoted to caveats).
 4. **Evaluation infrastructure.** Validators-off switch (L−); the B0 single-prompt baseline, sharing the benchmark's checks; single-paper SUID configs; C0–C5 in the offline replay test; amendments F–H written into the protocol (still draft).

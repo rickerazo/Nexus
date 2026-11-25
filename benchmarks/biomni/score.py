@@ -262,7 +262,7 @@ def main(config: str, bench: str, mmf_run: str) -> None:
     sheet = [
         "# Blinded rater sheet",
         "",
-        "Rate each question with the rubric in docs/plans/2026-11-18-biomni-benchmark.md.",
+        "Rate each question with the rubric in evaluation/rubric.md (guide: docs/RATING.md).",
         "",
     ]
     key, csv_rows = [], []

@@ -154,7 +154,8 @@ Each pathway is a second, differently built way of answering the same question. 
 
 ```
 runs/<UTC timestamp>_<config hash[:8]>/
-  manifest.json        provenance (see above)
+  manifest.json        provenance (see above); `sessions` lists the git commit, dirty flag and tuning hash of
+                       each invocation whose code or tuning differed from the one before
   config.yaml          the RunConfig actually used
   tuning.json          the tuning actually used (folder merged with the defaults)
   sources/<id>.json    DataSource per codebook; <id>.rejected.json = LLM proposals that failed reconcile;

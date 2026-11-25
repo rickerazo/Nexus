@@ -16,6 +16,7 @@ import functools
 import hashlib
 import json
 import logging
+import subprocess
 from collections.abc import Callable
 from datetime import UTC, datetime
 from pathlib import Path
@@ -58,6 +59,7 @@ from mmf.schemas import (
     StrategySet,
 )
 from mmf.schemas.ideas import DataInventory, Grounding, GroundingAnswer, IdeaBatch, IdeaPool, Shortlist
+from mmf.schemas.run import Session
 from mmf.tuning import LEGACY_CHECKS, activated
 
 log = logging.getLogger(__name__)
@@ -122,6 +124,13 @@ class Run:
         )
         self.manifest = self._load_manifest()
         self.manifest.tuning_source, self.manifest.tuning_sha256 = self.tuning.source, self.tuning.sha256()
+        commit, dirty = code_version()
+        session = Session(
+            mmf_version=__version__, git_commit=commit, git_dirty=dirty, tuning_sha256=self.manifest.tuning_sha256
+        )
+        last = self.manifest.sessions[-1] if self.manifest.sessions else None
+        if last is None or last.model_dump(exclude={"started_at"}) != session.model_dump(exclude={"started_at"}):
+            self.manifest.sessions.append(session)
         (self.run_dir / "config.yaml").write_text(yaml.safe_dump(json.loads(cfg.model_dump_json()), sort_keys=False))
         (self.run_dir / "tuning.json").write_text(self.tuning.model_dump_json(indent=2))
 
@@ -718,6 +727,25 @@ class Run:
         if not any(i.sha256 == digest for i in self.manifest.inputs):
             self.manifest.inputs.append(InputRecord(path=str(path), sha256=digest, role=role))
             self._save_manifest()
+
+
+def code_version() -> tuple[str, bool]:
+    """(commit, dirty) of the MMF source tree; ("", False) when it is not a git checkout (e.g. an installed wheel)."""
+    src = Path(__file__).resolve().parent
+
+    def git(*args: str) -> str | None:
+        try:
+            out = subprocess.run(
+                ["git", "-C", str(src), *args], capture_output=True, text=True, timeout=10, check=False
+            )
+        except (OSError, subprocess.TimeoutExpired):
+            return None
+        return out.stdout.strip() if out.returncode == 0 else None
+
+    commit = git("rev-parse", "HEAD")
+    if not commit:
+        return "", False
+    return commit, bool(git("status", "--porcelain", "--untracked-files=no", "--", str(src)))
 
 
 def approve(run_dir: Path, stage: str) -> None:
