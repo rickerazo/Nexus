@@ -116,6 +116,12 @@ class RunConfig(BaseModel):
         description="Hard cap on tokens generated per LLM call; a cut-off answer is rejected and re-prompted.",
     )
     max_retries: int = Field(default=3, description="Re-prompts after a validation failure.")
+    c_mode: Literal["ideate", "legacy"] = Field(
+        default="ideate",
+        description="How `mmf run` finds gaps. 'ideate': C0-C5 (inventory, ideas by design, dedupe, grounding, "
+        "scoring), then the investigator ticks gaps in review_C_shortlist.md and D runs on those. 'legacy': the "
+        "one-call Component C (C_gaps.json, `n_gaps` gaps).",
+    )
     n_gaps: int = 3
     b_max_vars_per_call: int = Field(
         default=600, description="Component B maps concepts against at most this many variables per LLM call."

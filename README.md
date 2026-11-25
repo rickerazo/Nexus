@@ -300,7 +300,8 @@ Instead, it:
 - [x] Project tuning folder (`mmf init`): goals, assumptions, primer, designs, examples, checks, ground-truth and future-directions papers; SUID moved to `examples/suid/` (2026-11-25)
 - [x] Public `release` branch for the methods paper: the package, tests and examples without the project history (`scripts/make_release.sh`; 2026-11-25)
 - [ ] Blinded expert rating of the 27 benchmark questions (`runs/biomni_20261118/rater_sheet.md`; guide in [docs/RATING.md](docs/RATING.md))
-- [ ] Rerun D and E on the investigator's 5 picks from the new shortlist
+- [x] `mmf run` goes A → B → C0–C5 → D → E: the gaps ticked in the shortlist are D's input; E's blockers come from code checks (2026-11-25)
+- [ ] Rerun D and E on the investigator's 5 picks from the SUID shortlist (waiting for the picks)
 - [ ] Internal validation (protocol in [docs/evaluation_protocol.md](docs/evaluation_protocol.md) is a draft and must be frozen before any scored run)
 - Pinned, only if funded: the Biomni benchmark with a large cloud model through an institutional endpoint
 
@@ -326,13 +327,13 @@ ollama pull mxbai-embed-large    # embeddings (B cross-check, C dedupe, groundin
 # 3. tests (no LLM calls)
 uv run pytest
 
-# 4. a first run on the minimal example (minutes); it stops at review checkpoints (B: schema map, C: gaps)
-uv run mmf run examples/minimal/config.yaml
-uv run mmf approve runs/<run_dir> B      # after checking/editing B_schema.json
-uv run mmf run examples/minimal/config.yaml --run-dir runs/<run_dir>
-
-# 5. the redesigned C (C0-C5) on a run whose B is approved; writes review_C_shortlist.md
-uv run mmf ideate examples/minimal/config.yaml --run-dir runs/<run_dir>
+# 4. a first run on the minimal example (minutes); it stops at two review checkpoints
+uv run mmf run examples/minimal/config.yaml                    # stops for review after B (the schema map)
+uv run mmf approve runs/<run> B                                # after checking runs/<run>/review_B.md
+uv run mmf run examples/minimal/config.yaml --run-dir runs/<run>      # C0-C5; stops at the shortlist
+#   tick the gaps you want in runs/<run>/review_C_shortlist.md:  ## [x] G2 ...
+uv run mmf approve runs/<run> C_shortlist
+uv run mmf run examples/minimal/config.yaml --run-dir runs/<run>      # D and E on your picks; writes report.md
 
 # long runs: keeps the Mac awake, logs to runs/<run_dir>.log; --auto-approve skips the
 # review stops (the report is then UNREVIEWED: review B and C afterwards and re-run)
@@ -371,7 +372,7 @@ ten-variable codebook; minutes) and [`examples/suid/`](examples/suid/) (the sudd
 of concept: two manuscripts, the lab's PubMed abstracts and seven public CDC, NFR-CRS and PRAMS codebooks; hours).
 The SUID tuning reproduces the prompts of the November 2026 runs byte for byte.
 
-`mmf run` still uses the legacy one-call Component C (`C_gaps.json`, 3 gaps), and D reads its output. The redesigned C runs only through `mmf ideate` until it is wired into `mmf run`.
+Since 2026-11-25 `mmf run` uses the redesigned C (C0–C5) and continues to D and E on the gaps ticked in `review_C_shortlist.md`. `c_mode: legacy` in the config brings back the one-call Component C (`C_gaps.json`, `review_C.md`). `mmf ideate` runs C0–C5 alone on a run whose B is approved.
 
 **LLM backends.** The default is local Ollama: nothing leaves the machine and no credential is needed. An OpenAI-compatible cloud backend (`backend: openai_compatible`) exists for institutional endpoints and for the evaluation's local-vs-cloud comparison. It refuses to run unless the run config sets `allow_cloud: true` and `MMF_API_KEY` (plus optional `MMF_API_BASE_URL`) is exported in the shell; no key file is ever loaded. This project is institute-funded: use only institutional credentials, never a personal account, and never send restricted documents to a cloud backend. See `.env.example`.
 

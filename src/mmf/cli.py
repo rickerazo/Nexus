@@ -100,7 +100,8 @@ def run(
     config: Path,
     run_dir: Annotated[Path | None, typer.Option(help="Resume/continue an existing run directory.")] = None,
 ) -> None:
-    """Execute the pipeline A→E (stops at review checkpoints)."""
+    """Execute the pipeline A→E. It stops at the review checkpoints: B (schema map), then the C shortlist (tick your
+    gaps), or C (gaps) with `c_mode: legacy`."""
     from mmf.llm.structured import StageInputError
     from mmf.pipeline import ReviewPending, Run
 
@@ -123,9 +124,10 @@ def ideate(
     config: Path,
     run_dir: Annotated[Path, typer.Option(help="Existing run directory with B approved.")],
 ) -> None:
-    """Run the redesigned C (C0-C5) on an existing run: inventory, ideas, dedupe, grounding, scoring, shortlist.
+    """Run only C0-C5 on an existing run whose B is approved: inventory, ideas, dedupe, grounding, scoring, shortlist.
 
-    Writes C_shortlist.json and review_C_shortlist.md. Not part of `mmf run`; D still reads C_gaps.json."""
+    Writes C_shortlist.json and review_C_shortlist.md. `mmf run` does the same and continues to D and E once the
+    shortlist is approved (unless the config sets `c_mode: legacy`)."""
     from mmf.pipeline import ReviewPending, Run
 
     r = Run(RunConfig.from_yaml(config), run_dir=run_dir)
@@ -138,11 +140,22 @@ def ideate(
 
 
 @app.command()
-def approve(run_dir: Path, stage: str) -> None:
-    """Mark a review checkpoint as approved (after you have checked/edited the stage JSON)."""
+def approve(
+    run_dir: Path,
+    stage: Annotated[str, typer.Argument(help="B, C, C_shortlist, or 'next' for the review that is waiting.")] = "next",
+    pick_top: Annotated[
+        int, typer.Option(help="C_shortlist only: tick the first N gaps if none is ticked (unattended runs).")
+    ] = 0,
+) -> None:
+    """Mark a review checkpoint as approved (after you have checked/edited the stage JSON, or ticked your gaps in
+    review_C_shortlist.md)."""
     from mmf.pipeline import approve as _approve
 
-    _approve(run_dir, stage)
+    try:
+        stage = _approve(run_dir, stage, pick_top)
+    except (ValueError, FileNotFoundError) as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(code=1) from None
     typer.echo(f"approved stage {stage} in {run_dir}")
 
 

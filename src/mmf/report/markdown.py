@@ -15,6 +15,7 @@ from mmf.schemas import (
     SchemaMap,
     StrategySet,
 )
+from mmf.schemas.ideas import SelectedGaps
 
 _env = Environment(
     loader=PackageLoader("mmf.report", "templates"),
@@ -42,7 +43,7 @@ def render_report(
     decs: list[ManuscriptDecomposition],
     sources: dict[str, DataSource],
     smap: SchemaMap,
-    gaps: GapSet,
+    gaps: GapSet | SelectedGaps,
     strategies: StrategySet,
     feas: FeasibilitySet,
 ) -> str:

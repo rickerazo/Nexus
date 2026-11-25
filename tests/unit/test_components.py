@@ -458,3 +458,76 @@ def test_strategy_schema_examples_come_from_the_tuning(sources):
     assert "(e.g. a derived postconceptional age)" in p
     (p,) = (p for p in strategy_validator(_gap(), sources)(_strategy(exposures=[])) if "exposure" in p)
     assert "(e.g. a derived body mass index)" in p
+
+
+# ---- D and E on gaps picked from the C shortlist (2026-11-25) -----------------------------
+
+
+def _grounded(**kw):
+    from mmf.schemas.ideas import GroundedGap
+
+    base = dict(
+        _gap().model_dump(),
+        idea_id="I1",
+        design="case_only",
+        case_sources=["cdc"],
+        reference_sources=[],
+        denominator_sources=[],
+        period_start=2015,
+        period_end=2015,
+        cannot_establish="causality",
+        reasoning="LONG REASONING TURN",
+    )
+    base.update(kw)
+    return GroundedGap(**base)
+
+
+def test_d_offers_a_grounded_gaps_own_variables_and_requires_a_case_source_outcome(sources):
+    from mmf.components.d_strategy import generate_strategies
+
+    class Capture(_SystemCapture):
+        def complete_json(self, system, user, json_schema, *, seed, temperature):
+            self.users = [*getattr(self, "users", []), user]
+            return super().complete_json(system, user, json_schema, seed=seed, temperature=temperature)
+
+    # B mapped only UCOD; the gap itself needs MAGER9, which must be offered too
+    smap = SchemaMap(
+        mappings=[ConceptMapping(concept="sudden death", source_id="cdc", variable="UCOD", compatibility="direct")]
+    )
+    gap = _grounded(required_variables=[REF("MAGER9")])
+    client = Capture([_strategy().model_dump_json()])
+    generate_strategies(
+        [gap],
+        [_outcome_dec()],
+        sources,
+        client,
+        smap,
+        {"cdc"},
+        {"cdc"},
+        seed=0,
+        temperature=0.0,
+        max_retries=0,
+        log_dir=None,
+    )
+    (user,) = client.users
+    assert "(cdc, MAGER9)" in user and "(cdc, UCOD)" in user and "(cdc, SEX)" not in user
+    assert "LONG REASONING TURN" not in user and '"design": "case_only"' in user
+    # the outcome must come from one of the gap's case sources
+    problems = strategy_validator(gap, sources, outcome_sources={"other"})(_strategy())
+    assert any("outcome must be a variable of a case source of this gap" in p for p in problems)
+    assert strategy_validator(gap, sources, outcome_sources={"cdc"})(_strategy()) == []
+
+
+def test_e_blockers_come_from_code_and_model_blockers_are_kept_apart(sources):
+    from mmf.components.e_feasibility import assess
+
+    answer = '{"caveats": ["smoking is self-reported"], "blockers": ["UCOD cannot identify the outcome"]}'
+    out, _ = assess(
+        [_strategy()], sources, _SystemCapture([answer]), seed=0, temperature=0.0, max_retries=0, log_dir=None
+    )
+    (rep,) = out.reports
+    assert rep.feasible and rep.blockers == []
+    assert rep.unconfirmed_blockers == ["UCOD cannot identify the outcome"]
+    assert "smoking is self-reported" in rep.caveats
+    no_denominator = deterministic_report(_strategy(offset=None), sources)
+    assert not no_denominator.feasible and "needs a denominator" in no_denominator.blockers[0]

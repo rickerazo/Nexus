@@ -5,8 +5,12 @@ manuscripts, the lab's PubMed abstracts and seven public data dictionaries. Docu
 patient data. Run from the repository root:
 
 ```bash
-uv run mmf run examples/suid/config.yaml        # A and B take hours on a 14B local model
-uv run mmf ideate examples/suid/config.yaml --run-dir runs/<run>
+uv run mmf run examples/suid/config.yaml        # A and B take hours on a 14B local model; stops for review after B
+uv run mmf approve runs/<run> B
+uv run mmf run examples/suid/config.yaml --run-dir runs/<run>    # C0-C5 (about 6 h); stops at the shortlist
+#   tick 5 gaps in runs/<run>/review_C_shortlist.md, then:
+uv run mmf approve runs/<run> C_shortlist
+uv run mmf run examples/suid/config.yaml --run-dir runs/<run>    # D and E on the picks; writes report.md
 ```
 
 | Path | What it is |

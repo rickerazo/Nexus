@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import re
-from collections.abc import Callable
+from collections.abc import Callable, Sequence
 from pathlib import Path
 
 from mmf.components.common import allowed_refs_text, mapped_keys
@@ -12,6 +12,7 @@ from mmf.llm.prompts import load_prompt
 from mmf.llm.structured import generate
 from mmf.schemas.dataset import DataSource, SchemaMap
 from mmf.schemas.gap import KnowledgeGap
+from mmf.schemas.ideas import GroundedGap
 from mmf.schemas.manuscript import ManuscriptDecomposition, VariableRole
 from mmf.schemas.run import LLMCallRecord
 from mmf.schemas.strategy import DERIVED, Strategy, StrategySet, strategy_model
@@ -47,11 +48,13 @@ def strategy_validator(
     outcome_refs: set[str] | None = None,
     denominator_sources: set[str] | None = None,
     examples: SchemaExamples | None = None,
+    outcome_sources: set[str] | None = None,
 ) -> Callable[[Strategy], list[str]]:
     """`outcome_refs`: keys of variables mapped from outcome-role concepts (Component B). If given and
     non-empty, the strategy's outcome must be one of them. `denominator_sources`: sources the run config marks
     as the population at risk; a rate model may use one of them instead of an offset variable. `examples`: the
-    tuning's wording for the retry messages (the active tuning if None)."""
+    tuning's wording for the retry messages (the active tuning if None). `outcome_sources`: for a gap grounded
+    by C3, its case sources; the outcome must be a variable of one of them."""
     denoms = denominator_sources or set()
     ex = examples or active().schema_examples
 
@@ -90,6 +93,11 @@ def strategy_validator(
             problems.append(
                 f"outcome {name} appears in stratification or an interaction; that is allowed only to analyse outcome "
                 "subtypes, listed in outcome.subtypes (2+ codes or levels)"
+            )
+        if outcome_sources and s.outcome.variable.source_id not in outcome_sources:
+            problems.append(
+                f"the outcome must be a variable of a case source of this gap ({sorted(outcome_sources)}): outcome "
+                "events come only from case sources"
             )
         if outcome_refs and out_key not in outcome_refs:
             problems.append(f"outcome must be a variable mapped from an outcome concept: one of {sorted(outcome_refs)}")
@@ -182,7 +190,7 @@ def outcome_variable_keys(
 
 
 def generate_strategies(
-    gaps: list[KnowledgeGap],
+    gaps: Sequence[KnowledgeGap],
     decomps: list[ManuscriptDecomposition],
     sources: dict[str, DataSource],
     client: LLMClient,
@@ -207,13 +215,16 @@ def generate_strategies(
     records = []
     for i, gap in enumerate(gaps, start=1):
         cited = "\n".join(f"- {cid}: {claims[cid].statement}" for cid in gap.supporting_claim_ids if cid in claims)
+        # A gap grounded by C3 names its own variables (often outside B's map) and its case sources.
+        grounded = isinstance(gap, GroundedGap)
+        own = {r.key() for r in gap.required_variables} if grounded else set()
+        only = ((mapped_keys(schema_map) if schema_map else set()) | own) or None
         user = prompt.render(
-            gap=gap.model_dump_json(indent=1),
+            gap=gap.model_dump_json(indent=1, exclude={"reasoning", "salvaged"}),
             claims=cited,
-            allowed_refs=allowed_refs_text(
-                sources, with_labels=True, only=(mapped_keys(schema_map) if schema_map else None) or None
-            ),
+            allowed_refs=allowed_refs_text(sources, with_labels=True, only=only),
         )
+        case_ids = set(gap.case_sources) if isinstance(gap, GroundedGap) else set()
         obj, rec = generate(
             client,
             prompt,
@@ -222,7 +233,15 @@ def generate_strategies(
             stage=f"D_strategy_{gap.id}",
             seed=seed,
             temperature=temperature,
-            validators=[strategy_validator(gap, sources, outcome_refs, denominator_sources)],
+            validators=[
+                strategy_validator(
+                    gap,
+                    sources,
+                    None if case_ids else outcome_refs,
+                    denominator_sources,
+                    outcome_sources=case_ids or None,
+                )
+            ],
             max_retries=max_retries,
             log_dir=log_dir,
         )

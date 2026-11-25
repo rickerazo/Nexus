@@ -179,6 +179,12 @@ class GapScore(BaseModel):
     skipped_reason: str = ""
 
 
+class SelectedGaps(BaseModel):
+    """The gaps the investigator ticked in review_C_shortlist.md (C_selected.json): D's input."""
+
+    gaps: list[GroundedGap] = Field(default_factory=list)
+
+
 class Shortlist(BaseModel):
     scores: list[GapScore] = Field(default_factory=list)
     rule: str = ""

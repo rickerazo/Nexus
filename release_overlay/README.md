@@ -22,7 +22,7 @@ B ───────────────► C0 inventory: every variable 
                    C4 score: novelty (distance from the ground-truth claims), feasibility, importance (filter only)
                    C5 shortlist for review                                  ⏸ the investigator picks
 picks ───────────► D  strategy: outcome, exposures, interactions, model class, derived variables
-D ───────────────► E  feasibility: caveats and blockers from the documentation
+D ───────────────► E  feasibility: blockers from code checks, caveats from the documentation
 ```
 
 Three ideas carry the method:
@@ -57,12 +57,15 @@ uv run pytest                      # no model needed
 ## First run: the minimal example (minutes)
 
 ```bash
-uv run mmf run examples/minimal/config.yaml                    # stops for review after B
+uv run mmf run examples/minimal/config.yaml                    # stops for review after B (the schema map)
 uv run mmf approve runs/<run> B                                # after checking runs/<run>/review_B.md
-uv run mmf ideate examples/minimal/config.yaml --run-dir runs/<run>   # writes runs/<run>/review_C_shortlist.md
+uv run mmf run examples/minimal/config.yaml --run-dir runs/<run>      # C0-C5; stops at the shortlist
+#   tick the gaps you want in runs/<run>/review_C_shortlist.md:  ## [x] G2 ...
+uv run mmf approve runs/<run> C_shortlist
+uv run mmf run examples/minimal/config.yaml --run-dir runs/<run>      # D and E on your picks; writes report.md
 ```
 
-`make smoke` runs the minimal example end to end and approves the review stops for you.
+`make smoke` runs the minimal example end to end, approving the review stops and ticking the top gap for you.
 
 ## Use MMF for your own research
 
@@ -91,6 +94,7 @@ uv run mmf init my_project          # writes my_project/config.yaml and my_proje
    Every file and key is optional; whatever you leave out keeps the package default.
 4. **Check** what the model will see: `uv run mmf prompts my_project/config.yaml --out my_project/prompts`.
 5. **Run** as above with `my_project/config.yaml`. Long runs: `scripts/run_pipeline.sh my_project/config.yaml`.
+   `mmf approve runs/<run>` approves whichever review is waiting.
 
 Each prompt is hashed after your tuning is filled in, so a run directory records exactly what steered it
 (`tuning.json`, and `tuning_sha256` in `manifest.json`), and an edit re-runs only the stages it reaches. For an

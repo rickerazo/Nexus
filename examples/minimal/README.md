@@ -13,7 +13,10 @@ minutes. `make smoke` runs it end to end, approving the review stops.
 | `data/mini_codebook.txt` | The data dictionary |
 
 ```bash
-uv run mmf run examples/minimal/config.yaml
-uv run mmf approve runs/<run> B && uv run mmf run examples/minimal/config.yaml --run-dir runs/<run>
-uv run mmf ideate examples/minimal/config.yaml --run-dir runs/<run>
+uv run mmf run examples/minimal/config.yaml                    # stops for review after B (the schema map)
+uv run mmf approve runs/<run> B                                # after checking runs/<run>/review_B.md
+uv run mmf run examples/minimal/config.yaml --run-dir runs/<run>      # C0-C5; stops at the shortlist
+#   tick the gaps you want in runs/<run>/review_C_shortlist.md:  ## [x] G2 ...
+uv run mmf approve runs/<run> C_shortlist
+uv run mmf run examples/minimal/config.yaml --run-dir runs/<run>      # D and E on your picks; writes report.md
 ```

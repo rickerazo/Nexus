@@ -410,3 +410,47 @@ def test_review_states_pick_and_switched_off_checks():
         checks=Checks(survey_weight_required=False),
     )
     assert "Pick 3 by ticking" in text and "Checks switched off in the tuning: survey weight" in text
+
+
+# ---- picks: the investigator's ticks become D's input (2026-11-25) -------------------------
+
+REVIEW = """---
+stage: C_shortlist
+approved: false
+---
+# C shortlist for review
+
+## [ ] G3 (case_only, from I3) first
+- x
+## [ ] G1 (case_only, from I1) second
+## [ ] G7 (trends, from I9) third
+
+## Not shortlisted
+- G4 (case_only) other
+"""
+
+
+def test_picks_are_read_and_approval_needs_a_tick():
+    assert c_narrow.read_picks(REVIEW) == [] and not c_narrow.shortlist_approved(REVIEW)
+    with pytest.raises(ValueError, match="no gap is ticked"):
+        c_narrow.approve_shortlist(REVIEW)
+    ticked = REVIEW.replace("## [ ] G1", "## [x] G1").replace("## [ ] G7", "## [X] G7")
+    assert c_narrow.read_picks(ticked) == ["G1", "G7"]
+    assert not c_narrow.shortlist_approved(ticked)  # ticking alone does not approve
+    done = c_narrow.approve_shortlist(ticked)
+    assert c_narrow.shortlist_approved(done) and c_narrow.read_picks(done) == ["G1", "G7"]
+    top = c_narrow.approve_shortlist(REVIEW, pick_top=2)  # unattended: the first two, which are the best two
+    assert c_narrow.read_picks(top) == ["G3", "G1"] and c_narrow.shortlist_approved(top)
+    assert c_narrow.read_picks(c_narrow.approve_shortlist(ticked, pick_top=3)) == ["G1", "G7"]  # ticks win
+    # a file written before the front matter existed (the November 2026 SUID shortlist)
+    old = ticked.split("---\n", 2)[2]
+    assert not c_narrow.shortlist_approved(old)
+    assert c_narrow.shortlist_approved(c_narrow.approve_shortlist(old))
+
+
+def test_review_file_starts_unapproved_and_names_the_next_step():
+    from mmf.schemas.ideas import DedupedPool, Grounding, Shortlist
+
+    text = c_narrow.review_markdown(IdeaPool(), DedupedPool(threshold=0.9), Grounding(), Shortlist(rule="r"))
+    assert text.startswith("---\nstage: C_shortlist\napproved: false\n---\n# C shortlist for review")
+    assert "mmf approve <run_dir> C_shortlist" in text

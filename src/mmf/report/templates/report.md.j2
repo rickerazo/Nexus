@@ -47,6 +47,14 @@ Claims ({{ d.claims | length }}):
 - Supporting claims: {{ g.supporting_claim_ids | join(', ') }}
 - Required variables: {% for r in g.required_variables %}`{{ r.source_id }}:{{ r.name }}`{{ ', ' if not loop.last }}{% endfor %}
 
+{% if g.design is defined %}
+- Design: {{ g.design }} (from idea {{ g.idea_id }}); period {{ g.period_start }}-{{ g.period_end }}
+- Sources by role: case series: {{ g.case_sources | join(', ') or '—' }}; population reference: {{ g.reference_sources | join(', ') or '—' }}; denominator: {{ g.denominator_sources | join(', ') or '—' }}
+- Cannot establish: {{ g.cannot_establish }}
+{% if g.years_to_acquire %}- Years to acquire (not held yet): {{ g.years_to_acquire | join('; ') }}
+{% endif %}
+{% endif %}
+
 {% endfor %}
 
 ## D. Strategies and E. feasibility
@@ -81,6 +89,10 @@ Variable resolution:
 {% endfor %}
 {% if f.blockers %}Blockers:
 {% for b in f.blockers %}- {{ b }}
+
+{% endfor %}{% endif %}
+{% if f.unconfirmed_blockers %}Blockers stated by the model that no code check confirms (review them; they do not change the verdict):
+{% for b in f.unconfirmed_blockers %}- {{ b }}
 
 {% endfor %}{% endif %}
 {% if f.caveats %}Caveats:

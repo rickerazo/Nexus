@@ -671,6 +671,42 @@ def shortlist(
 # ---- C5: review -----------------------------------------------------------------------
 
 
+SHORTLIST_STAGE = "C_shortlist"
+_HEADING = re.compile(r"^## \[( |x|X)\] (G\d+) ", re.MULTILINE)
+_FRONT = re.compile(r"\A---\n(.*?)\n---\n", re.DOTALL)
+
+
+def read_picks(text: str) -> list[str]:
+    """Ids of the gaps ticked in a shortlist review file, in file order."""
+    return [m.group(2) for m in _HEADING.finditer(text) if m.group(1) != " "]
+
+
+def shortlist_approved(text: str) -> bool:
+    m = _FRONT.match(text)
+    return bool(m and re.search(r"^approved:\s*true\s*$", m.group(1), re.MULTILINE))
+
+
+def approve_shortlist(text: str, pick_top: int = 0) -> str:
+    """Mark a shortlist review as approved. At least one gap must be ticked; `pick_top` ticks the first n gaps
+    (the file lists them best first) when none is ticked, for unattended runs. A file from before the front matter
+    existed gets one."""
+    if not read_picks(text) and pick_top > 0:
+        left = [pick_top]
+
+        def tick(m: re.Match[str]) -> str:
+            if left[0] <= 0:
+                return m.group(0)
+            left[0] -= 1
+            return f"## [x] {m.group(2)} "
+
+        text = _HEADING.sub(tick, text)
+    if not read_picks(text):
+        raise ValueError("no gap is ticked: tick at least one heading (`## [x] G...`) before approving")
+    if _FRONT.match(text):
+        return re.sub(r"^approved:\s*false\s*$", "approved: true", text, count=1, flags=re.MULTILINE)
+    return f"---\nstage: {SHORTLIST_STAGE}\napproved: true\n---\n" + text
+
+
 def off_checks_lines(checks: Checks) -> list[str]:
     off = [
         name
@@ -695,6 +731,10 @@ def review_markdown(
     ideas = {c.id: c for c in pool.candidates}
     short = sorted((s for s in sl.scores if s.shortlisted), key=lambda s: -s.score)
     lines = [
+        "---",
+        f"stage: {SHORTLIST_STAGE}",
+        "approved: false",
+        "---",
         "# C shortlist for review",
         "",
         f"{len(pool.candidates)} ideas → {len(deduped.groups)} after deduplication (cosine ≥ {deduped.threshold}) → "
@@ -704,7 +744,8 @@ def review_markdown(
         f"Selection rule: {sl.rule}",
         "",
         *(off_checks_lines(checks) if checks is not None else []),
-        f"Pick {pick} by ticking the boxes below.",
+        f"Pick {pick} by ticking the boxes below (`## [x] G...`), then approve: `mmf approve <run_dir> "
+        f"{SHORTLIST_STAGE}`. D and E run on the gaps you ticked.",
         "",
     ]
     for s in short:

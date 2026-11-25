@@ -14,6 +14,7 @@ from mmf.schemas.feasibility import FeasibilityReport, FeasibilitySet
 from mmf.schemas.run import LLMCallRecord
 from mmf.schemas.strategy import Strategy
 from mmf.validate.grounding import resolve_refs
+from mmf.validate.vocab import ModelClass
 
 PROMPTS = ("e_caveats",)
 
@@ -21,6 +22,13 @@ PROMPTS = ("e_caveats",)
 def prompt_hashes() -> list[str]:
     """sha256 of every prompt this component uses; part of the stage cache key."""
     return [load_prompt(name).sha256 for name in PROMPTS]
+
+
+# Part of E's stage key. 2 (2026-11-25): blockers come from code checks only; a blocker the model states is kept
+# as an unconfirmed blocker for the reviewer, because the model's blockers changed between runs on identical
+# documentation (SUID report v1 vs v2).
+E_LOGIC_VERSION = "2"
+RATE_MODELS = {ModelClass.POISSON_REGRESSION, ModelClass.NEGATIVE_BINOMIAL}
 
 
 class _Caveats(BaseModel):
@@ -40,7 +48,20 @@ def deterministic_report(s: Strategy, sources: dict[str, DataSource]) -> Feasibi
     years = [set(r.variable.years) for r in res if r.resolved and r.variable and r.variable.years]
     if len(years) > 1 and not set.intersection(*years):
         blockers.append("No common year/phase across the documented availability of the required variables.")
-    return FeasibilityReport(strategy_id=s.id, resolutions=res, blockers=blockers, cross_source_notes=notes)
+    if s.model_class in RATE_MODELS and s.offset is None and not s.denominator_source:
+        blockers.append(
+            f"{s.model_class.value} needs a denominator: neither an offset nor a denominator source is set."
+        )
+    caveats = []
+    out = next((r for r in res if r.ref.key() == s.outcome.variable.key()), None)
+    if out and out.variable and not out.variable.levels:
+        caveats.append(
+            f"Code check: the outcome variable {out.ref.source_id}:{out.ref.name} has no documented levels, so its "
+            "definition cannot be checked against the documentation."
+        )
+    return FeasibilityReport(
+        strategy_id=s.id, resolutions=res, blockers=blockers, caveats=caveats, cross_source_notes=notes
+    )
 
 
 def assess(
@@ -77,7 +98,7 @@ def assess(
                 log_dir=log_dir,
             )
             rep.caveats.extend(cav.caveats)
-            rep.blockers.extend(cav.blockers)
+            rep.unconfirmed_blockers.extend(cav.blockers)
             records.append(rec)
         out.reports.append(rep)
     return out, records

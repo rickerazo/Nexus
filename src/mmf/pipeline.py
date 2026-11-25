@@ -57,7 +57,15 @@ from mmf.schemas import (
     SchemaMap,
     StrategySet,
 )
-from mmf.schemas.ideas import DataInventory, Grounding, GroundingAnswer, IdeaBatch, IdeaPool, Shortlist
+from mmf.schemas.ideas import (
+    DataInventory,
+    Grounding,
+    GroundingAnswer,
+    IdeaBatch,
+    IdeaPool,
+    SelectedGaps,
+    Shortlist,
+)
 from mmf.schemas.run import Session
 from mmf.tuning import LEGACY_CHECKS, activated
 
@@ -614,6 +622,7 @@ class Run:
             str(cfg.c_shortlist_max_similarity),
         )
         sl = self._cached("C_shortlist", skey, Shortlist, "C_shortlist.json")
+        fresh = False
         if sl is None:
             ratings, recs = c_narrow.rate_importance(
                 grounding.gaps,
@@ -640,13 +649,43 @@ class Run:
                 max_similarity=cfg.c_shortlist_max_similarity,
             )
             self._store("C_shortlist", skey, sl, "C_shortlist.json")
+            fresh = True
         out = self.run_dir / "review_C_shortlist.md"
-        out.write_text(
-            c_narrow.review_markdown(
-                pool, deduped, grounding, sl, pick=self.tuning.shortlist.pick, checks=self.tuning.checks
+        # Written only when the shortlist is new: the file holds the investigator's ticks and approval.
+        if fresh or not out.exists():
+            if out.exists() and (c_narrow.read_picks(out.read_text()) or c_narrow.shortlist_approved(out.read_text())):
+                self._warn("C_shortlist was regenerated; its earlier picks and approval were cleared")
+            out.write_text(
+                c_narrow.review_markdown(
+                    pool, deduped, grounding, sl, pick=self.tuning.shortlist.pick, checks=self.tuning.checks
+                )
             )
-        )
         return out
+
+    def stage_c_select(self) -> SelectedGaps:
+        """The gaps the investigator ticked in review_C_shortlist.md, once approved: C_selected.json, D's input.
+        Stops for review until at least one gap is ticked and the file is approved."""
+        path = self.run_dir / "review_C_shortlist.md"
+        grounding = Grounding.model_validate_json((self.run_dir / "C_grounding.json").read_text())
+        sl = Shortlist.model_validate_json((self.run_dir / "C_shortlist.json").read_text())
+        if not any(s.shortlisted for s in sl.scores):
+            raise StageInputError(
+                c_narrow.SHORTLIST_STAGE,
+                ["no gap was shortlisted (none grounded, or all rated below the minimum importance)", f"see {path}"],
+            )
+        text = path.read_text()
+        picks = c_narrow.read_picks(text)
+        if not picks or not c_narrow.shortlist_approved(text):
+            raise ReviewPending(c_narrow.SHORTLIST_STAGE, path)
+        by_id = {g.id: g for g in grounding.gaps}
+        unknown = [p for p in picks if p not in by_id]
+        if unknown:
+            raise StageInputError(c_narrow.SHORTLIST_STAGE, [f"ticked gaps {unknown} are not in C_grounding.json"])
+        if len(picks) != self.tuning.shortlist.pick:
+            self._warn(f"C_shortlist: {len(picks)} gap(s) ticked; the tuning asks for {self.tuning.shortlist.pick}")
+        selected = SelectedGaps(gaps=[by_id[p] for p in dict.fromkeys(picks)])
+        (self.run_dir / "C_selected.json").write_text(selected.model_dump_json(indent=2))
+        return selected
 
     def ideate(self) -> Path:
         """C0-C5 on an existing run whose B is approved: inventory, ideas, dedupe, grounding, scoring, and the
@@ -662,7 +701,7 @@ class Run:
     @_tuned
     def stage_d(
         self,
-        gaps: GapSet,
+        gaps: GapSet | SelectedGaps,
         decs: list[ManuscriptDecomposition],
         sources: dict[str, DataSource],
         smap: SchemaMap,
@@ -698,6 +737,7 @@ class Run:
             *(s.model_dump_json() for s in sources.values()),
             *e_feasibility.prompt_hashes(),
             self.cfg.model,
+            e_feasibility.E_LOGIC_VERSION,
         )
         cached = self._cached("E", key, FeasibilitySet, "E_feasibility.json")
         if cached is None:
@@ -719,7 +759,14 @@ class Run:
         decs = self.stage_a()
         fd_decs = self.stage_a_directions()
         smap = self.stage_b(decs, sources)
-        gaps = self.stage_c(decs, smap, sources)
+        gaps: GapSet | SelectedGaps
+        if self.cfg.c_mode == "legacy":
+            gaps = self.stage_c(decs, smap, sources)
+        else:
+            inv = self.stage_c_inventory(sources, smap)
+            pool = self.stage_c_ideas(decs, sources, smap, inv, fd_decs)
+            self.stage_c_narrow(decs, sources, inv, pool, fd_decs)
+            gaps = self.stage_c_select()
         strategies = self.stage_d(gaps, decs, sources, smap, fd_decs)
         feas = self.stage_e(strategies, sources)
         report = render_report(self.manifest, decs, sources, smap, gaps, strategies, feas)
@@ -751,10 +798,33 @@ def code_version() -> tuple[str, bool]:
     return commit, bool(git("status", "--porcelain", "--untracked-files=no", "--", str(src)))
 
 
-def approve(run_dir: Path, stage: str) -> None:
+def pending_review(run_dir: Path) -> str | None:
+    """The stage whose review file is waiting for approval (the most recently written one), or None."""
+    waiting = []
+    for p in run_dir.glob("review_*.md"):
+        text = p.read_text()
+        stage = p.stem[len("review_") :]
+        done = c_narrow.shortlist_approved(text) if stage == c_narrow.SHORTLIST_STAGE else "approved: false" not in text
+        if not done:
+            waiting.append((p.stat().st_mtime, stage))
+    return max(waiting)[1] if waiting else None
+
+
+def approve(run_dir: Path, stage: str, pick_top: int = 0) -> str:
+    """Approve a review checkpoint; `stage` 'next' means the one that is waiting. For the C shortlist at least one
+    gap must be ticked (`pick_top` ticks the first n when none is, for unattended runs). Returns the stage."""
+    if stage == "next":
+        found = pending_review(run_dir)
+        if found is None:
+            raise ValueError(f"no review is waiting for approval in {run_dir}")
+        stage = found
     p = run_dir / f"review_{stage}.md"
     text = p.read_text()
-    p.write_text(text.replace("approved: false", "approved: true", 1))
+    if stage == c_narrow.SHORTLIST_STAGE:
+        p.write_text(c_narrow.approve_shortlist(text, pick_top))
+    else:
+        p.write_text(text.replace("approved: false", "approved: true", 1))
+    return stage
 
 
 def manifest_for_paths(paths: list[Path]) -> dict[str, str]:

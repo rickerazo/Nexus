@@ -9,7 +9,7 @@ This document is the contract between components. Code that disagrees with it is
 3. **Documentation in, never data.** MMF reads codebooks, user guides and manuscripts. It never reads row-level CDC or NCFRP data.
 4. **Local by default, cloud by explicit consent.** Credentials come only from `MMF_*` environment variables (no key files), a cloud backend needs `allow_cloud: true` per run, and only institutional credentials are acceptable for this institute-funded project.
 5. **Provenance for every byte of output.** `RunManifest` records input hashes, config hash, backend, model and model digest, prompt hashes, seed, temperature, and every LLM call (attempts, success, raw log file).
-6. **Humans gate the science.** Stages B (schema map) and C (gaps) stop for review. The investigator edits the JSON and approves before D runs. The redesigned C (`mmf ideate`) ends at a shortlist from which the investigator picks 5 gaps.
+6. **Humans gate the science.** The run stops for review after B (the schema map: the investigator edits the JSON and approves) and after C (the shortlist: the investigator ticks the gaps to pursue and approves). D and E run only on what was approved.
 7. **Reproducibility is measured.** Seeds and temperatures are fixed per stage and logged, but identical outputs are not assumed (C1 samples at 0.9). Internal validation (README, Phase 2; protocol in `evaluation_protocol.md`) measures run-to-run agreement.
 
 ## Data flow
@@ -37,7 +37,7 @@ Codebook sources live in `data/codebooks/` and `data/documentation/`. `ingest/pd
 
 ### Redesigned Component C (C0–C5, `mmf ideate`)
 
-`mmf ideate CONFIG --run-dir DIR` runs on a run whose B is approved (`Run.ideate`, `pipeline.py`). It is not yet part of `mmf run`: `mmf run` still calls the legacy `c_gaps`, and D still reads `C_gaps.json`. Modules: `components/c_ideas.py` (C0, C1), `components/c_narrow.py` (C2–C5), `components/roles.py` (source roles). Schemas: `schemas/ideas.py`.
+`mmf run` runs C0–C5 after B is approved and stops at the shortlist; once gaps are ticked and approved, `Run.stage_c_select` writes `C_selected.json` and D and E run on it. `mmf ideate CONFIG --run-dir DIR` runs C0–C5 alone (`Run.ideate`). `c_mode: legacy` in the config makes `mmf run` call the one-call `c_gaps` instead (`C_gaps.json`, `review_C.md`). Modules: `components/c_ideas.py` (C0, C1), `components/c_narrow.py` (C2–C5), `components/roles.py` (source roles). Schemas: `schemas/ideas.py`.
 
 ```
 DataSource + B ─► C0 c_ideas.build_inventory ──► DataInventory   C_inventory.json   (every variable grouped into topic domains;
@@ -54,7 +54,9 @@ C4 ────────────► C5 c_narrow.review_markdown ──►
 - **Designs (C1).** From the tuning folder's `designs.yaml` (package defaults, also `c_ideas.DESIGNS`): `case_population`, `exposure_rates`, `case_case`, `case_only`, `trends`, `measurement`. Each states the roles it needs (case series, population reference, denominator). Each idea names its sources by role.
 - **Grounding (C3).** The JSON turn's source, variable and design enums are narrowed per call. Code checks roles, design needs, variables and cited claims, and, as the tuning's `checks` say, survey weights and rate wording without a denominator. On the final attempt a bookkeeping salvage (`fix_bookkeeping`) drops stray variables and idle sources, adds missing survey weights and fixes cited-claim lists; every fix is recorded in `salvaged`. Years outside a source's `period` never reject an idea: they are recorded as `years_to_acquire`. With the check `years_not_a_limitation`, a not-groundable verdict that rests on years is also sent back. A model verdict of not groundable goes to `dropped` with its reason.
 - **Scoring (C4).** Novelty = 1 − max cosine to any claim extracted from a ground-truth paper. Feasibility = share of required variables with documented levels or type. Importance (1–5) is a model rating, calibrated by the tuning's importance anchors and goals, that only filters (`c_min_importance`, default 3). Score = novelty × feasibility. The shortlist (tuning `shortlist.size`, else `c_shortlist`, default 10) skips gaps too similar to one already chosen (`c_shortlist_max_similarity`).
-- **Review (C5).** `review_C_shortlist.md` lists the funnel counts, the selection rule and the 10 gaps with checkboxes. Nothing downstream reads it yet; the investigator's 5 picks become D's input in a later step.
+- **Review (C5).** `review_C_shortlist.md` lists the funnel counts, the selection rule and the shortlisted gaps with checkboxes, under front matter `approved: false`. The investigator ticks gaps (`## [x] G..`) and runs `mmf approve RUN C_shortlist`, which refuses if nothing is ticked (`--pick-top N` ticks the first N for unattended runs). The file is rewritten only when the shortlist itself is regenerated, so ticks survive re-runs.
+- **Hand-off to D.** `C_selected.json` (`SelectedGaps`) holds the ticked `GroundedGap`s under their own ids. For such a gap D is offered the gap's own variables as well as B's mapped ones (gaps built on NEW domains use variables B never mapped), and the outcome must be a variable of one of the gap's case sources.
+- **E.** Blockers come from code only (an unresolved variable, no common year, a rate model without a denominator). A blocker the model states is kept under `unconfirmed_blockers` for the reviewer and does not change the verdict: the model's blockers flipped between two runs on identical documentation (SUID report v1 vs v2).
 - **Checkpoints.** Every accepted call is saved under `checkpoints/C_inventory/`, `C_ideas/`, `C_ground/` and `C_importance/`, so an interrupted run resumes. Stage caches use `C_inventory`, `C_ideas`, `C_ground` and `C_shortlist` keys, which include the prompt hashes and logic versions (`C1_LOGIC_VERSION`, `C3_LOGIC_VERSION`).
 - **SUID run (2026-11-19).** 85 ideas → 78 grounded, 2 not groundable, 5 failed → 10 shortlisted.
 
@@ -162,9 +164,10 @@ runs/<UTC timestamp>_<config hash[:8]>/
                        <id>.audit.json = ingestion audit (anchors, identifier census)
   A_<paper>.json       one per ground-truth and future-directions paper
   B_schema.json  B_check.json  review_B.md
-  C_gaps.json    review_C.md                     (legacy C, `mmf run`)
+  C_gaps.json    review_C.md                     (`c_mode: legacy` only)
   C_inventory.json  C_ideas.json  C_ideas.md  C_domain_matches.json
-  C_dedupe.json  C_grounding.json  C_shortlist.json  review_C_shortlist.md   (C0–C5, `mmf ideate`)
+  C_dedupe.json  C_grounding.json  C_shortlist.json  review_C_shortlist.md   (C0–C5)
+  C_selected.json                                 the gaps ticked in the shortlist: D's input
   D_strategies.json
   E_feasibility.json
   report.md
@@ -178,7 +181,7 @@ Stage caching: `manifest.stage_hashes[stage]` is the sha256 of the stage's input
 
 `review_B.md` / `review_C.md` are rendered with front matter `approved: false`. The pipeline exits with code 2 and prints the resume command. The investigator inspects, optionally edits the stage JSON, then sets `approved: true` (or `mmf approve <run_dir> B`) and re-runs. The approved JSON, not the markdown, feeds downstream stages.
 
-`mmf ideate` stops at `review_C_shortlist.md`, which has no front matter: the investigator ticks 5 of the 10 gaps. Wiring those picks into D is an open step.
+The C shortlist is reviewed in `review_C_shortlist.md` by ticking gaps; see *Review (C5)* above. `mmf approve RUN` (no stage) approves whichever review is waiting.
 
 ## Failure modes that stop a run
 
