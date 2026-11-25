@@ -1,6 +1,6 @@
 # Handoff: project state and next steps
 
-*Last updated 2026-11-19 (Thursday). Update this file whenever the state below changes.*
+*Last updated 2026-11-25 (Wednesday). Update this file whenever the state below changes.*
 
 This is the entry point for anyone picking up Nexus/MMF: where the project stands, what is running, what to do next, and the decisions that are easy to get wrong. For *why* the code is built the way it is, read [architecture.md](architecture.md); for the scientific framing, [specific_aims.md](specific_aims.md).
 
@@ -10,7 +10,8 @@ This is the entry point for anyone picking up Nexus/MMF: where the project stand
 
 | Area | State |
 |---|---|
-| Pipeline (Components A–E, CLI, report) | Implemented and tested: 89 tests (2026-11-19), lint, strict mypy, CI on every push. Redesigned C runs with `mmf ideate`. |
+| Pipeline (Components A–E, CLI, report) | Implemented and tested: 129 tests (2026-11-25), lint, strict mypy, CI on every push. Redesigned C runs with `mmf ideate`. |
+| Tuning folder | **Added 2026-11-25.** Goals, assumptions, primer, designs, prompt examples, checks, importance anchors and the papers (ground truth vs future directions) live in a per-project folder (`mmf init`; [architecture.md](architecture.md#tuning-folder-tuningpy)). SUID is now `examples/suid/` (config, tuning, papers); its tuning reproduces every November prompt byte for byte, and `runs/suid_poc_20261103_ideas` replays `ideate` and `run` from cache with zero model calls. Codebooks stay in `data/` (their paths are in the C3 key). |
 | Codebook ingestion | 7 SUID sources parsed deterministically, **6,035 variables** (parser v4, 2026-11-09; was about 5,500). An independent audit runs on every ingest (§2). |
 | Component A (manuscript decomposition) | **Fixed 2026-11-06** (commit `1407505`). Before this, every run extracted claims only; see §5. |
 | Smoke run (test fixtures, local model) | Passes end to end; recorded and replayed in CI. |
@@ -30,9 +31,9 @@ Any output from a run before 2026-11-06 (`runs/suid_poc_20261026`, `runs/smoke_2
 
 | | |
 |---|---|
-| Command | `scripts/run_pipeline.sh configs/suid.yaml runs/suid_poc_20261103 --auto-approve` |
+| Command | `scripts/run_pipeline.sh examples/suid/config.yaml runs/suid_poc_20261103 --auto-approve` |
 | Started | Fri 2026-11-06, about 14:54 PST, at commit `1407505` |
-| Inputs | 3 documents: PCA manuscript, bed-sharing manuscript, PubMed abstracts. 7 codebooks: CDC linked birth/infant death 2015, CDC natality 2015, CDC code names, NFR-CRS v5.1, PRAMS Phase 7 ARF, PRAMS Phase 8 ARF, PRAMS Phase 8 Standard Section II. See [configs/suid.yaml](../configs/suid.yaml). |
+| Inputs | 3 documents: PCA manuscript, bed-sharing manuscript, PubMed abstracts. 7 codebooks: CDC linked birth/infant death 2015, CDC natality 2015, CDC code names, NFR-CRS v5.1, PRAMS Phase 7 ARF, PRAMS Phase 8 ARF, PRAMS Phase 8 Standard Section II. See [examples/suid/config.yaml](../examples/suid/config.yaml). |
 | Expected duration | 10–15 h of model time: A about 3 h, B 28–56 calls (5–9 h), C–E about 2 h. It should finish Saturday. |
 | Machine requirements | Ollama running (`ollama serve`), Mac open and on AC power. `caffeinate` prevents idle sleep. |
 
@@ -61,7 +62,7 @@ Stage A quality on this run:
 - **Parser fixes (PRAMS ARFs).** The audit's identifier census showed both ARFs missing about half their variables: suffixed or wrapped Q# cells (`4d_L11a`, `18k_ARS`+`C`) and whole sections without a Q# column (birth certificate, analytic, forced-skip `SLEEPPOS`). P7 170 → 386, P8 177 → 485. The other codebooks are unchanged. `PARSER_VERSION` = 4 and is part of the ingest key.
 - **B.** Concept names must match the names sent; case differences and "as <role>" are canonicalized and counted in warnings. The prompt now renders `"name" (role: …)`. B–E keys include prompt hashes. B also accepted an answer with **no mappings** (`SchemaMap.mappings` had a default, the same failure as A before `1407505`). B now decodes into an all-required schema and rejects empty answers.
 - **Restarts.** B was restarted three times on Monday, each time within its first call, as each fix landed. Friday's logs are kept as `runs/suid_poc_20261103.fri-failed.log` and `.driver.fri-failed.log`.
-- **Cross-check.** The B embedding cross-check (`B_check.json`) is built. B's cache key is untouched, so after B stops, `uv run mmf run configs/suid.yaml --run-dir runs/suid_poc_20261103` adds the check in minutes and rewrites `review_B.md` with a cross-check section. See [architecture.md](architecture.md#independent-pathways-checks-that-share-no-logic-with-what-they-check).
+- **Cross-check.** The B embedding cross-check (`B_check.json`) is built. B's cache key is untouched, so after B stops, `uv run mmf run examples/suid/config.yaml --run-dir runs/suid_poc_20261103` adds the check in minutes and rewrites `review_B.md` with a cross-check section. See [architecture.md](architecture.md#independent-pathways-checks-that-share-no-logic-with-what-they-check).
 
 `manifest.json` still holds 9 calls from the pre-fix Nov 3 run (no `_profile`/`_claims` suffix); ignore those. Decisions and the full fix plan: [plans/2026-11-09-ingest-audit-and-b-crosscheck.md](plans/2026-11-09-ingest-audit-and-b-crosscheck.md).
 
@@ -84,7 +85,7 @@ cat runs/suid_poc_20261103.driver.log           # ends with "DONE …" or the fa
 *Historical (2026-11-09 to 11-11). This review cycle is complete; it remains the procedure for reviewing B and the legacy C.*
 
 Phases 1 and 2 of [the 2026-11-09 plan](plans/2026-11-09-ingest-audit-and-b-crosscheck.md) are done. When the driver log says `Stopped at review B`:
-- Rerun once without approving: `uv run mmf run configs/suid.yaml --run-dir runs/suid_poc_20261103`. It adds `B_check.json` and the cross-check section to `review_B.md`.
+- Rerun once without approving: `uv run mmf run examples/suid/config.yaml --run-dir runs/suid_poc_20261103`. It adds `B_check.json` and the cross-check section to `review_B.md`.
 - Then follow the checklist below, starting at step 2 and reviewing the cross-check flags first in step 3.
 - Do not edit `B_schema.json` or `C_gaps.json` until the investigator has approved a proposed edit list.
 
@@ -129,7 +130,7 @@ Phases 1 and 2 of [the 2026-11-09 plan](plans/2026-11-09-ingest-audit-and-b-cros
     - Label and level warts: `MHTR` "…Inches 282", `RF_PHYPE` "…321", `BMI` level `282=…`, `DWgt_R` level `303=…`, `SLEEPPOS_RAW` "…SLEEPPO S".
     - B shows labels only; levels feed the embedding check.
 5b. **Recalibrate `b_check_miss_threshold`** (provisional 0.65) on the reviewed B output (`B_schema.json` vs `B_schema.pre-review.json`). About half of the 46 possible-miss flags were real.
-5c. **Deferred from the 2026-11-11 B review** (details in the 2026-11-10 plan): remove `cdc_codenames` from `configs/suid.yaml` at the next full B rerun; extract the linked file's death-date fields (`DOD_YY`, `DOD_MM`, …); validate a hand-edited `B_schema.json` against the sources on reload.
+5c. **Deferred from the 2026-11-11 B review** (details in the 2026-11-10 plan): remove `cdc_codenames` from `examples/suid/config.yaml` at the next full B rerun; extract the linked file's death-date fields (`DOD_YY`, `DOD_MM`, …); validate a hand-edited `B_schema.json` against the sources on reload.
 5d. **C fixes (2026-11-11, `02f48fc`):** C checks that supporting claims are the ones its text discusses; codebook entries carry a `population` (who the records cover) that C sees; a regenerated B or C clears its review approval. Still deferred: D–E cache keys lack the output schema; D's `outcome_refs` admits concepts A mislabelled as outcomes (PCA); `run_pipeline.sh` labels stops by loop counter.
 5e. **Before trusting the 2026-11-11 report:** (1) fix the linked file's death-record fields (`UCOD`, `AGED`: bare labels, no levels; `DOD_YY`/`DOD_MM` not extracted) and level truncation (`BMI_R` has 1 of its levels). A parser fix bumps `PARSER_VERSION`, which reruns B in full and replaces the reviewed B, so batch it with the `cdc_codenames` removal. (2) ~~`Strategy` cannot express a derived variable~~: `Strategy.derived` added 2026-11-11 so D can declare PCA (= `COMBGEST` + `AGED`/7); the first report predates it (S2 stratified by `AGED` and called it "PCA windows"). Whether D puts PCA in the right role still needs human review. (3) PCA-week incidence needs person-time by PCA week, not a birth count per stratum; `denominator_source` describes the latter. (5) E's feasibility verdicts changed between two runs on identical documentation (v1: S1, S2 blocked; v2: all feasible); its blockers come from the model, so treat them as prompts for review, not findings. (4) `scripts/run_pipeline.sh` exits 1 ("failed before review B (rc=0)") when B and C are already approved and the run succeeds.
 
@@ -164,12 +165,18 @@ Phases 1 and 2 of [the 2026-11-09 plan](plans/2026-11-09-ingest-audit-and-b-cros
 
 ## 5. Recent changes worth knowing
 
+- **Tuning folder (2026-11-25).**
+  - `configs/suid.yaml` is now `examples/suid/config.yaml`, and its `c_reference_ideas` are `examples/suid/tuning/importance_anchors.md`. The manuscripts and PubMed abstracts are in `examples/suid/tuning/papers/ground_truth/` (order fixed in `tuning.yaml`, because it is part of B's key); the PubMed records and the SUID fetch script are in `examples/suid/literature/`. `configs/smoke.yaml` is replaced by `examples/minimal/`.
+  - **Package defaults are neutral** (observational study design, no SUID examples, `years_not_a_limitation: false`). A config without `tuning:` gets them, so it no longer reproduces the SUID prompts.
+  - **Moving a codebook re-runs C3**: `SourceSpec` (with its path) is in the C3 key. Keep `data/` where it is on main.
+  - **The public branch** (`release`, no history) is cut from main for the methods paper; main stays the research record.
+
 - **Component A fix (2026-11-06).**
   - **Cause:** the LLM-facing schema's list fields had defaults, so Ollama's grammar-constrained decoder let the model skip them. Every decomposition held claims only. Component B then received an empty concept list and mapped codebook labels onto themselves, and its validators passed.
   - **Fix:** two calls per chunk (study profile, then claims) with every field required. A manuscript with no variables or claims now stops the run (`StageInputError`), and B refuses an empty concept list.
   - **Rule:** never add defaults to LLM-facing models. A test enforces it.
-- **Stage B batching.** Two settings in the run config (`src/mmf/config.py`, `configs/suid.yaml`) size B's calls:
-  - `b_max_vars_per_call` (default 600, set to 600 in `configs/suid.yaml`): each source's variable list is split into groups of at most this many variables (`components/common.source_groups`), one source per group, so each call fits `num_ctx`. A larger value means fewer, longer calls. It is part of B's cache key, so changing it reruns B.
+- **Stage B batching.** Two settings in the run config (`src/mmf/config.py`, `examples/suid/config.yaml`) size B's calls:
+  - `b_max_vars_per_call` (default 600, set to 600 in `examples/suid/config.yaml`): each source's variable list is split into groups of at most this many variables (`components/common.source_groups`), one source per group, so each call fits `num_ctx`. A larger value means fewer, longer calls. It is part of B's cache key, so changing it reruns B.
   - `b_max_mappings_per_call` (default 50): concepts are sent in batches of at most this many concept × source mappings, so a long concept list can't hit the output-token cap.
 - **Stage A cache key** now includes the prompt hashes, so editing a prompt reruns A. Since 2026-11-09, B–E keys do too, and the ingest key includes `PARSER_VERSION`.
 - **Independent pathways (2026-11-09).** An ingestion audit and a B embedding cross-check; see [architecture.md](architecture.md). Embeddings use local `mxbai-embed-large` (`ollama pull mxbai-embed-large`).
@@ -195,11 +202,12 @@ Phases 1 and 2 of [the 2026-11-09 plan](plans/2026-11-09-ingest-audit-and-b-cros
 | `docs/plans/` | Dated design plans and run logs (ingest audit, B split, C redesign, Biomni benchmark) |
 | `docs/reports/` | Summary reports (2026-11-19: first MMF runs and the Biomni benchmark) |
 | `docs/data_sources/` | Notes on candidate sources not yet in the pipeline (Epic Cosmos) |
-| `src/mmf/` | Package: `components/` (A–E), `ingest/`, `llm/`, `prompts/`, `schemas/`, `validate/`, `pipeline.py`, `cli.py` |
-| `configs/` | `suid.yaml` (proof of concept), `smoke.yaml` (fixtures) |
-| `data/` | Inputs: manuscripts, PubMed literature, codebooks and documentation; see `data/README.md` |
+| `src/mmf/` | Package: `components/` (A–E), `ingest/`, `llm/`, `prompts/`, `schemas/`, `validate/`, `tuning.py` and `tuning_defaults/`, `pipeline.py`, `cli.py` |
+| `examples/suid/` | SUID proof of concept: `config.yaml`, `tuning/` (primer, checks, designs, anchors, `papers/ground_truth/`), `literature/` (PubMed records and fetch script) |
+| `examples/minimal/` | Minimal example (made-up manuscript, research agenda, ten-variable codebook); `make smoke` runs it |
+| `data/` | SUID codebooks and documentation (kept here: their paths are in the C3 cache key); see `data/README.md` |
 | `benchmarks/biomni/` | MMF vs Biomni benchmark: input export, sandboxed runner, shared scorer; see its README |
-| `scripts/` | `run_pipeline.sh` (long runs), `smoke.sh`, `fetch_pubmed.py` (literature input) |
+| `scripts/` | `run_pipeline.sh` (long runs), `smoke.sh`, `fetch_pubmed.py` (any PubMed query into one abstracts paper) |
 | `evaluation/` | Rubric, rater sheet template, `analyze_eval.py` |
 | `tests/` | Unit tests and a replay integration test (recorded model responses, no model needed) |
 | `.github/` | CI workflow (`workflows/ci.yml`) |

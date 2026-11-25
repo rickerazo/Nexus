@@ -39,7 +39,7 @@ From the repo root:
 
 ```bash
 # 1. inputs (MMF venv)
-.venv/bin/python benchmarks/biomni/export_inputs.py configs/suid.yaml runs/biomni_20261118 [SOURCES_DIR]
+.venv/bin/python benchmarks/biomni/export_inputs.py examples/suid/config.yaml runs/biomni_20261118 [SOURCES_DIR]
 
 # 2. Biomni, one seed at a time, with nothing else using Ollama
 benchmarks/biomni/run.sh runs/biomni_20261118 0 --budget-min 300
@@ -47,7 +47,7 @@ benchmarks/biomni/run.sh runs/biomni_20261118 1 --budget-min 300
 benchmarks/biomni/run.sh runs/biomni_20261118 2 --budget-min 300
 
 # 3. scores and the blinded sheet (MMF venv; needs Ollama for embeddings)
-.venv/bin/python benchmarks/biomni/score.py configs/suid.yaml runs/biomni_20261118 runs/suid_poc_20261103_ideas
+.venv/bin/python benchmarks/biomni/score.py examples/suid/config.yaml runs/biomni_20261118 runs/suid_poc_20261103_ideas
 ```
 
 - `SOURCES_DIR` is where the parsed `DataSource` JSON files are read from. Default: `runs/suid_poc_20261103_ideas/sources`. Point it at the `sources/` folder of the MMF run you compare against.

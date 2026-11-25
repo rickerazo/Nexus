@@ -1,7 +1,7 @@
 # Epic Cosmos: public intelligence (stub)
 
 **Status:** this is a placeholder compiled from public pages, accessed 2026-11-10. It is **not a codebook** and is
-deliberately kept out of `codebooks:` in `configs/suid.yaml`, so Component B never maps concepts onto variable names
+deliberately kept out of `codebooks:` in `examples/suid/config.yaml`, so Component B never maps concepts onto variable names
 nobody has seen. Replace it with the real Cosmos Data Dictionary export (see "Next step") before Cosmos enters a run.
 
 ## What Cosmos is
@@ -62,7 +62,7 @@ Fields used by published infant studies:
 ## Next step
 Export the Cosmos Data Dictionary from the portal (CSV or Excel preferred) into `data/documentation/`. Then check
 how `pass1_table` parses `Table.Column` names, adding a Cosmos branch with a `PARSER_VERSION` bump if needed, and
-add an `epic_cosmos` entry to `configs/suid.yaml`. Adding a source re-runs B in full (about 4–5 h).
+add an `epic_cosmos` entry to `examples/suid/config.yaml`. Adding a source re-runs B in full (about 4–5 h).
 
 ## Sources (accessed 2026-11-10)
 - [D] Dartmouth Synergy, "Using the Cosmos Data Dictionary": https://synergy.dartmouth.edu/services/data-informatics/cosmos/additional-tips/

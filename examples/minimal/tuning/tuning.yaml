@@ -1,0 +1,5 @@
+# Minimal example: only the keys that differ from the package defaults (see src/mmf/tuning_defaults/tuning.yaml).
+reviewer: an epidemiologist
+shortlist:
+  size: 3
+  pick: 1

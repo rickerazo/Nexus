@@ -2,7 +2,7 @@
 # Run the pipeline for a config. With --auto-approve, review checkpoints B and C are approved
 # without human inspection (for unattended/evaluation runs); the review files remain in the run
 # directory and the report must be read as UNREVIEWED. Without it, the run stops at each checkpoint.
-#   scripts/run_pipeline.sh configs/suid.yaml [run_dir] [--auto-approve]
+#   scripts/run_pipeline.sh examples/suid/config.yaml [run_dir] [--auto-approve]
 set -euo pipefail
 cd "$(dirname "$0")/.."
 CFG=$1; RD=${2:-runs/$(basename "$CFG" .yaml)_$(date -u +%Y%m%dT%H%M%S)}; AUTO=${3:-}

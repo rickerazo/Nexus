@@ -11,7 +11,10 @@ import typer
 
 from mmf.config import RunConfig, Settings
 
-app = typer.Typer(help="Manuscript-to-Model Framework (Nexus).", no_args_is_help=True)
+app = typer.Typer(
+    help="Manuscript-to-Model Framework (MMF): from papers and data dictionaries to study designs.",
+    no_args_is_help=True,
+)
 
 
 @app.callback()
@@ -20,10 +23,58 @@ def _setup(verbose: Annotated[bool, typer.Option("--verbose", "-v")] = False) ->
 
 
 @app.command()
+def init(project: Path) -> None:
+    """Start a project: a tuning folder (goals, assumptions, designs, examples, checks, papers) and a config."""
+    from mmf.tuning import init_project
+
+    try:
+        init_project(project)
+    except FileExistsError as e:
+        typer.echo(str(e), err=True)
+        raise typer.Exit(code=1) from None
+    typer.echo(
+        f"Created {project}/config.yaml and {project}/tuning/.\n"
+        f"1. Put your papers in {project}/tuning/papers/ground_truth/ (established findings) and "
+        f"{project}/tuning/papers/future_directions/ (open questions to pursue).\n"
+        f"2. Edit {project}/tuning/ (start with README.md) and the codebooks and their roles in "
+        f"{project}/config.yaml.\n"
+        f"3. Check what the model will see: mmf prompts {project}/config.yaml --out {project}/prompts\n"
+        f"4. Run: mmf run {project}/config.yaml"
+    )
+
+
+@app.command()
+def prompts(
+    config: Path,
+    out: Annotated[Path, typer.Option(help="Directory for the filled-in prompts.")] = Path("prompts_preview"),
+) -> None:
+    """Write every prompt as the model will see it with this config's tuning (per-call inputs stay as $names)."""
+    from mmf.llm.prompts import PRIMER, PROMPT_DIR, fill_slots
+    from mmf.tuning import activated
+
+    cfg = RunConfig.from_yaml(config)
+    tuning = cfg.load_tuning()
+    _, fd = cfg.papers(tuning)
+    out.mkdir(parents=True, exist_ok=True)
+    with activated(tuning, bool(fd)):
+        primer = fill_slots((PROMPT_DIR / f"{PRIMER}.md").read_text(encoding="utf-8"))
+        for f in sorted(PROMPT_DIR.iterdir(), key=lambda p: p.name):
+            if not f.name.endswith(".md"):
+                continue
+            text = fill_slots(f.read_text(encoding="utf-8"))
+            if "## system" not in text and f.name != f"{PRIMER}.md":
+                text = f"## system (the scientific primer)\n{primer}\n{text}"
+            (out / f.name).write_text(text, encoding="utf-8")
+    typer.echo(
+        f"wrote the prompts filled from {tuning.source} to {out}/ ($source_roles is the role table of the config)"
+    )
+
+
+@app.command()
 def ingest(
     path: Path,
     source_id: Annotated[str, typer.Option("--id", help="Slug used as source_id.")],
-    out: Annotated[Path, typer.Option(help="Output directory.")] = Path("data/sources"),
+    out: Annotated[Path, typer.Option(help="Output directory.")] = Path("sources"),
     no_llm: Annotated[bool, typer.Option(help="Deterministic pass only.")] = False,
     model: str = "qwen2.5:14b",
     backend: str = "ollama",
@@ -96,7 +147,7 @@ def approve(run_dir: Path, stage: str) -> None:
 
 
 @app.command()
-def manifest(paths: list[Path], out: Path = Path("data/manifest.json")) -> None:
+def manifest(paths: list[Path], out: Path = Path("manifest.json")) -> None:
     """Record sha256 of input documents."""
     from mmf.pipeline import manifest_for_paths
 

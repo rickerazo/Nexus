@@ -51,12 +51,39 @@ C3 ────────────► C4 c_narrow.rate_importance + shortli
 C4 ────────────► C5 c_narrow.review_markdown ──► review_C_shortlist.md  ⏸ the investigator picks 5 of 10
 ```
 
-- **Designs (C1).** `c_ideas.DESIGNS`: `case_population`, `exposure_rates`, `case_case`, `case_only`, `trends`, `measurement`. Each states the roles it needs (case series, population reference, denominator). Each idea names its sources by role.
-- **Grounding (C3).** The JSON turn's source, variable and design enums are narrowed per call. Code checks roles, design needs, survey weights, variables and cited claims. On the final attempt a bookkeeping salvage (`fix_bookkeeping`) drops stray variables and idle sources, adds missing survey weights and fixes cited-claim lists; every fix is recorded in `salvaged`. Years outside a source's `period` never reject an idea: they are recorded as `years_to_acquire`. A model verdict of not groundable goes to `dropped` with its reason.
-- **Scoring (C4).** Novelty = 1 − max cosine to any extracted manuscript claim. Feasibility = share of required variables with documented levels or type. Importance (1–5) is a model rating that only filters (`c_min_importance`, default 3). Score = novelty × feasibility. The shortlist (`c_shortlist`, default 10) skips gaps too similar to one already chosen (`c_shortlist_max_similarity`).
+- **Designs (C1).** From the tuning folder's `designs.yaml` (package defaults, also `c_ideas.DESIGNS`): `case_population`, `exposure_rates`, `case_case`, `case_only`, `trends`, `measurement`. Each states the roles it needs (case series, population reference, denominator). Each idea names its sources by role.
+- **Grounding (C3).** The JSON turn's source, variable and design enums are narrowed per call. Code checks roles, design needs, variables and cited claims, and, as the tuning's `checks` say, survey weights and rate wording without a denominator. On the final attempt a bookkeeping salvage (`fix_bookkeeping`) drops stray variables and idle sources, adds missing survey weights and fixes cited-claim lists; every fix is recorded in `salvaged`. Years outside a source's `period` never reject an idea: they are recorded as `years_to_acquire`. With the check `years_not_a_limitation`, a not-groundable verdict that rests on years is also sent back. A model verdict of not groundable goes to `dropped` with its reason.
+- **Scoring (C4).** Novelty = 1 − max cosine to any claim extracted from a ground-truth paper. Feasibility = share of required variables with documented levels or type. Importance (1–5) is a model rating, calibrated by the tuning's importance anchors and goals, that only filters (`c_min_importance`, default 3). Score = novelty × feasibility. The shortlist (tuning `shortlist.size`, else `c_shortlist`, default 10) skips gaps too similar to one already chosen (`c_shortlist_max_similarity`).
 - **Review (C5).** `review_C_shortlist.md` lists the funnel counts, the selection rule and the 10 gaps with checkboxes. Nothing downstream reads it yet; the investigator's 5 picks become D's input in a later step.
 - **Checkpoints.** Every accepted call is saved under `checkpoints/C_inventory/`, `C_ideas/`, `C_ground/` and `C_importance/`, so an interrupted run resumes. Stage caches use `C_inventory`, `C_ideas`, `C_ground` and `C_shortlist` keys, which include the prompt hashes and logic versions (`C1_LOGIC_VERSION`, `C3_LOGIC_VERSION`).
 - **SUID run (2026-11-19).** 85 ideas → 78 grounded, 2 not groundable, 5 failed → 10 shortlisted.
+
+### Tuning folder (`tuning.py`)
+
+Everything the investigator brings besides the data dictionaries lives in one folder per project, named by
+`tuning:` in the run config (`mmf init` writes a template; `src/mmf/tuning_defaults/` holds the package defaults,
+which are neutral):
+
+| File | Holds | Reaches |
+|---|---|---|
+| `papers/ground_truth/` | established findings (`Run.ground_truth`) | A, B, C0 used marks, C1 "already studied", C3 prior art, C4 novelty, D |
+| `papers/future_directions/` | open questions to pursue (`Run.future_directions`) | A, C1 (`directions_text`), C3 (support, not prior art), C4 importance, D claim lookup |
+| `primer.md`, `goals.md`, `assumptions.md` | the stance, aims and rules | primer of C1, C3, C4; assumptions also D |
+| `designs.yaml` | the C1/C3 designs (`tuning.Design`) | C1, C3 |
+| `importance_anchors.md` | ideas judged important | C4 |
+| `tuning.yaml` | prompt examples, reviewer, importance scale, `checks`, shortlist size and pick, paper order | A, C0, C1, C3, C4, D, E |
+
+Mechanism: prompt files carry reserved slots (`$tuning_*`, `$example_*`, `$check_*`, `$opt_*`). `Run` activates its
+tuning around every stage (`tuning.activated`), and `prompts.load_prompt` fills the slots *before* hashing, so a
+prompt hash is the hash of the text the model saw. `$opt_*` slots are empty unless future-directions papers exist,
+so adding none leaves every hash unchanged. Checks not carried by prompt text (`Checks`) and the future-directions
+decompositions are appended to the C1, C3 and D keys only when they differ from the pre-tuning behaviour
+(`LEGACY_CHECKS`). The run directory records `tuning.json`, and the manifest `tuning_source` and `tuning_sha256`.
+The config's `manuscripts:` list is read as ground truth, and `c_reference_ideas` as importance anchors (not both).
+
+The SUID tuning (`examples/suid/tuning/`) reproduces every prompt of the November 2026 runs byte for byte
+(`tests/unit/test_tuning_golden.py` against `tests/fixtures/legacy_prompts/`), so those runs keep their caches. The
+source roles are not tuning: they are the method, declared per source below and checked in code.
 
 ### Source specification (`SourceSpec`, `config.py`)
 
@@ -120,7 +147,7 @@ Each pathway is a second, differently built way of answering the same question. 
 - `base.LLMClient` protocol: `complete_json(system, user, json_schema, seed, temperature)`.
 - `ollama.OllamaClient` (default): schema-constrained decoding (`format=<json schema>`), `seed`, `temperature`, `num_ctx`; captures the model digest.
 - `openai.OpenAICompatibleClient`: any OpenAI-compatible endpoint (`MMF_API_BASE_URL`), `response_format=json_schema`, `seed`; logs `system_fingerprint`. Constructed only when the run config sets `allow_cloud: true` and `MMF_API_KEY` holds an institutional credential; the manifest records `allow_cloud`. Never for restricted documents.
-- `prompts.load_prompt(name)`: reads `prompts/<name>.md` (`## system` / `## user` sections, `$placeholders`), returns its sha256.
+- `prompts.load_prompt(name)`: reads `prompts/<name>.md` (`## system` / `## user` sections, `$placeholders`), fills the tuning slots, returns the sha256 of the filled text. `load_primed_prompt` puts the scientific primer (with the source-role table) in front of a task prompt (C1, C3, C4).
 - `structured.generate(...)`: the only call site. Returns `(object, LLMCallRecord)`; raises `GenerationFailedError` after retries. Writes a full transcript JSON per call to `llm_log/`.
 
 ## Run directory
@@ -129,9 +156,10 @@ Each pathway is a second, differently built way of answering the same question. 
 runs/<UTC timestamp>_<config hash[:8]>/
   manifest.json        provenance (see above)
   config.yaml          the RunConfig actually used
+  tuning.json          the tuning actually used (folder merged with the defaults)
   sources/<id>.json    DataSource per codebook; <id>.rejected.json = LLM proposals that failed reconcile;
                        <id>.audit.json = ingestion audit (anchors, identifier census)
-  A_<manuscript>.json
+  A_<paper>.json       one per ground-truth and future-directions paper
   B_schema.json  B_check.json  review_B.md
   C_gaps.json    review_C.md                     (legacy C, `mmf run`)
   C_inventory.json  C_ideas.json  C_ideas.md  C_domain_matches.json
@@ -158,9 +186,10 @@ Stage caching: `manifest.stage_hashes[stage]` is the sha256 of the stage's input
 
 ## Extending to a new domain
 
-1. Add the dataset's documentation under `data/codebooks/` or `data/documentation/`, give it a `SourceSpec` entry with its roles, and, if its layout is new, a deterministic pass in `ingest/codebook.py` (keep the reconcile rule unchanged).
-2. Extend `validate/vocab.py` enums if the domain needs designs or model classes not listed. Do not relax validators.
-3. Prompts are domain-neutral; domain knowledge enters through the manuscripts and codebooks.
+1. `mmf init PROJECT`, then fill the tuning folder: papers, goals, assumptions, primer, designs, examples, checks (see its README).
+2. Add the dataset's documentation, give it a `SourceSpec` entry with its roles, and, if its layout is new and you set `llm_extract: false`, a deterministic pass in `ingest/codebook.py` (keep the reconcile rule unchanged). With `llm_extract: true` the LLM pass reads any layout, slowly.
+3. Extend `validate/vocab.py` enums if the domain needs designs or model classes not listed. Do not relax validators.
+4. Prompts are domain-neutral; domain knowledge enters through the papers, the codebooks and the tuning folder.
 
 ## What MMF does not do
 

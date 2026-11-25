@@ -12,7 +12,7 @@ Approved by the investigator on 2026-11-12. Reason: the draft rewards gaps that 
 - **F.** Redefine reproducibility for generate-then-narrow gap finding. Report exact repeat with fixed seeds and logged samples, plus shortlist stability across k runs at the theme level, not exact-statement match.
 - **G.** Add candidate-pool metrics: number of candidates, how much they differ, novelty-score distribution, and the fraction passing the feasibility checks.
 - **H.** Pre-specify a deterministic selection rule (top 3 by a fixed score) so that evaluation runs stay auto-approved and comparable.
-- **I.** Update *Inputs* to match `configs/suid.yaml`.
+- **I.** Update *Inputs* to match `examples/suid/config.yaml`.
 
 A–E and I are written into the sections below. F, G and H are **approved, not yet specified**; they are written in once the C redesign (gap generation then narrowing) is settled.
 
@@ -20,8 +20,8 @@ A–E and I are written into the sections below. F, G and H are **approved, not 
 Quantify whether MMF produces research questions and strategies that are grounded, reproducible, feasible, coherent, novel and important, and whether the validators (not the prompts) are what provide the guarantees.
 
 ## Inputs (fixed; amendment I)
-Taken from `configs/suid.yaml`.
-- **Manuscripts:** the SUID developmental-timing manuscript (PCA framework, `SUID_manuscript_v9_clean.docx`), the bed-sharing/exposures manuscript (`bedsharing_ms_v7.docx`), and the PubMed abstracts file (`literature/suid_literature_abstracts.md`).
+Taken from `examples/suid/config.yaml`.
+- **Manuscripts:** the SUID developmental-timing manuscript (PCA framework, `SUID_manuscript_v9_clean.docx`), the bed-sharing/exposures manuscript (`bedsharing_ms_v7.docx`), and the PubMed abstracts file (`suid_literature_abstracts.md`), all in `examples/suid/tuning/papers/ground_truth/`.
 - **Documentation:**
   - NFR-CRS codebook v5.1 (`ncfrp_v51`; case series, deaths 2004–2019);
   - CDC linked birth/infant death public-use file guide, 2015 (`cdc_linkco15`; cases and denominator);
@@ -30,7 +30,8 @@ Taken from `configs/suid.yaml`.
   - PRAMS Phase 8 ARF codebook (`prams_p8_arf`; reference, 2016–2021);
   - PRAMS Phase 8 Standard Section II codebook (`prams_p8_std2`; reference, 2016–2021);
   - CDC birth/death file variable names and labels (`cdc_codenames`; a lookup list, no role).
-- **Source roles:** the role, unit, years held, geography, linkage, weight and missing-data text for each source, as in `configs/suid.yaml`. Every condition that sees the documentation sees this text.
+- **Source roles:** the role, unit, years held, geography, linkage, weight and missing-data text for each source, as in `examples/suid/config.yaml`. Every condition that sees the documentation sees this text.
+- **Tuning:** `examples/suid/tuning/` as committed (primer, examples, checks, designs, importance anchors; no goals, no assumptions, no future-directions papers). Its sha256 is recorded in each run manifest (`tuning_sha256`). Goals, assumptions and examples steer the model, so the tuning is frozen with the protocol and reported with the results.
 - sha256 of every input recorded in `data/manifest.json` and in each run manifest.
 
 ## Conditions
@@ -45,7 +46,7 @@ Taken from `configs/suid.yaml`.
 
 Condition O runs only with institutional credentials and `allow_cloud: true`; if no institutional access exists when the protocol is frozen, O is dropped and noted here.
 
-**Settings:** seed 0, `max_retries` 3, identical prompts (hashes recorded). Temperatures are set per stage in the config (`src/mmf/config.py`, `configs/suid.yaml`): `temperature` (0.0) for JSON answers, `c_ideation_temperature` (0.9) for C1 idea generation, and `c_reason_temperature` (0.7) for the C3 reasoning turn. The values used are recorded in each run manifest. k = 5 repeats per condition for reproducibility. Review checkpoints are auto-approved in evaluation runs (no human edits) so that runs are comparable; the human-in-the-loop effect is assessed separately in Phase 5.
+**Settings:** seed 0, `max_retries` 3, identical prompts (hashes recorded). Temperatures are set per stage in the config (`src/mmf/config.py`, `examples/suid/config.yaml`): `temperature` (0.0) for JSON answers, `c_ideation_temperature` (0.9) for C1 idea generation, and `c_reason_temperature` (0.7) for the C3 reasoning turn. The values used are recorded in each run manifest. k = 5 repeats per condition for reproducibility. Review checkpoints are auto-approved in evaluation runs (no human edits) so that runs are comparable; the human-in-the-loop effect is assessed separately in Phase 5.
 
 **Selection rule (amendment H, provisional):** until H is specified, the C4 shortlist rule in `src/mmf/components/c_narrow.py` (`SELECTION_RULE`) stands in. Gaps rated below `c_min_importance` (or unrated) are dropped, the rest are ranked by novelty × feasibility, a gap too similar to one already picked (`c_shortlist_max_similarity`) is skipped, and selection stops at `c_shortlist`. The rule text is written into `C_shortlist.json`.
 

@@ -1,0 +1,25 @@
+# Minimal example: one made-up manuscript, one made-up research agenda and a ten-variable codebook. Runs every stage
+# on the local model in minutes. From the repository root:
+#   mmf run examples/minimal/config.yaml          (stops for review after B and after the legacy C)
+#   mmf approve runs/<run> B; mmf run examples/minimal/config.yaml --run-dir runs/<run>
+#   mmf ideate examples/minimal/config.yaml --run-dir runs/<run>
+tuning: examples/minimal/tuning
+codebooks:
+  - id: cdc
+    path: examples/minimal/data/mini_codebook.txt
+    title: Mini codebook (made up)
+    roles: [case, denominator]
+    population: "one record per live birth, linked to infant deaths"
+backend: ollama
+model: qwen2.5:14b
+seed: 0
+temperature: 0.0
+num_ctx: 8192
+chunk_tokens: 4000
+max_retries: 3
+n_gaps: 2
+c_ideation_seeds: [0]
+c_ideas_per_call: 3
+c_min_new_ideas: 0
+out_dir: runs
+cache_dir: .cache/documents

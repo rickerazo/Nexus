@@ -1,14 +1,15 @@
-"""Regenerate the literature documents from PubMed (NCBI E-utilities, no credentials needed).
+"""Fetch PubMed abstracts into one Markdown document that MMF can read as a paper (NCBI E-utilities, no key needed).
 
-    uv run python scripts/fetch_pubmed.py --out data/manuscripts/literature
+    uv run python scripts/fetch_pubmed.py --query 'Smith J[Author] AND asthma' --query 'asthma AND air pollution' \
+        --keyword asthma --since 2015 --title "Asthma literature" --out my_project/tuning/papers/ground_truth
 
-Writes:
-  ramirez_lavista_bibliography.md   all records (reference, not a pipeline input)
-  suid_literature_abstracts.md      SUID + respiratory-development abstracts (pipeline input, Component A)
-  suid_literature_pmids.json        PMIDs included in the abstracts document
-  records.json                      raw records as fetched (title, abstract, ids, MeSH)
-Abstract text is used as retrieved; claims extracted from it are abstract-level and must be verified
-against full texts before implementation.
+Writes into --out:
+  <name>.md          the abstracts (title, authors, journal, year, ids, abstract): put it in papers/ground_truth/
+                     (established findings) or papers/future_directions/ (open questions)
+  <name>.pmids.json  the PMIDs included
+  <name>.records.json  every record as fetched (title, abstract, ids, MeSH), including those filtered out
+Claims extracted from abstracts are abstract-level: verify them against the full texts before acting on them.
+The SUID example's own, more specific script is examples/suid/literature/fetch_suid_literature.py.
 """
 
 from __future__ import annotations
@@ -25,32 +26,10 @@ from pathlib import Path
 from typing import Any
 
 BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-QUERIES = {
-    "ramirez": 'Ramirez JM[Author] AND (Seattle[Affiliation] OR "Seattle Children"[Affiliation] OR Washington[Affiliation] '
-    "OR sudden infant death OR SIDS OR SUID OR breathing OR respiration OR preBotzinger OR apnea OR hypoxia OR brainstem)",
-    "lavista": 'Lavista Ferres J[Author] OR "Lavista Ferres JM"[Author]',
-}
-KW_SUID = ("sudden infant", "sids", "suid", "sudden unexpected", "infant death", "infant mortality")
-KW_RESP = (
-    "breathing",
-    "respirat",
-    "prebötzinger",
-    "prebotzinger",
-    "apnea",
-    "hypoxia",
-    "brainstem",
-    "arousal",
-    "serotonin",
-    "chemosensitiv",
-    "gasping",
-    "autoresuscitation",
-    "development",
-)
-KW_RESP_INFANT = ("infant", "neonat", "postnatal", "develop", "sex", "hypoxia", "arousal")
 
 
-def esearch(term: str) -> list[str]:
-    q = urllib.parse.urlencode({"db": "pubmed", "term": term, "retmax": 1000, "retmode": "json"})
+def esearch(term: str, retmax: int) -> list[str]:
+    q = urllib.parse.urlencode({"db": "pubmed", "term": term, "retmax": retmax, "retmode": "json"})
     with urllib.request.urlopen(BASE + "esearch.fcgi?" + q, timeout=60) as r:
         ids: list[str] = json.load(r)["esearchresult"]["idlist"]
     return ids
@@ -84,7 +63,7 @@ def efetch(ids: list[str]) -> list[dict[str, Any]]:
                     "mesh": [m.findtext("DescriptorName") for m in art.findall(".//MeshHeading")],
                 }
             )
-        time.sleep(0.4)
+        time.sleep(0.4)  # NCBI asks for at most 3 requests a second without a key
     return recs
 
 
@@ -93,70 +72,52 @@ def year(r: dict[str, Any]) -> int:
     return int(m.group()) if m else 0
 
 
-def tags(r: dict[str, Any]) -> tuple[bool, bool]:
-    t = (r["title"] + " " + r["abstract"]).lower()
-    return any(k in t for k in KW_SUID), any(k in t for k in KW_RESP)
-
-
 def fmt(r: dict[str, Any]) -> str:
     au = ", ".join(r["authors"][:6]) + (" et al." if len(r["authors"]) > 6 else "")
     ids = f"PMID {r['pmid']}" + (f"; PMC {r['pmc']}" if r["pmc"] else "") + (f"; doi:{r['doi']}" if r["doi"] else "")
-    s = f"### {r['title']}\n{au}. *{r['journal']}* ({year(r)}). {ids}\n"
-    if r["abstract"]:
-        s += f"\n{r['abstract']}\n"
-    return s + "\n"
+    return f"### {r['title']}\n{au}. *{r['journal']}* ({year(r)}). {ids}\n\n{r['abstract']}\n\n"
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--out", type=Path, default=Path("data/manuscripts/literature"))
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--query", action="append", required=True, help="PubMed query; repeat to combine (union).")
+    ap.add_argument(
+        "--keyword",
+        action="append",
+        default=[],
+        help="Keep only records whose title or abstract "
+        "contains one of these (case-insensitive); repeat for several. Default: keep all.",
+    )
+    ap.add_argument("--since", type=int, default=0, help="Keep only records from this year on.")
+    ap.add_argument("--max", type=int, default=1000, help="Maximum records per query.")
+    ap.add_argument("--title", default="PubMed abstracts", help="Heading of the document.")
+    ap.add_argument("--name", default="pubmed_abstracts", help="File name stem (unique among your papers).")
+    ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
-    args.out.mkdir(parents=True, exist_ok=True)
-    ids = {k: esearch(v) for k, v in QUERIES.items()}
-    allids = sorted(set().union(*ids.values()), key=int)
-    recs = efetch(allids)
-    for r in recs:
-        r["groups"] = [k for k, v in ids.items() if r["pmid"] in v]
-    (args.out / "records.json").write_text(json.dumps(recs, indent=1))
-    today = datetime.now(UTC).date().isoformat()
-    recs.sort(key=year, reverse=True)
 
-    out = [
-        f"# Publication record: Jan-Marino Ramirez lab and Juan M. Lavista Ferres (PubMed, retrieved {today})\n",
-        f"{len(recs)} records. Tags: SUID = sudden unexpected infant death related; RESP = respiratory control / brainstem development.\n",
-    ]
-    by_year: dict[int, list[dict[str, Any]]] = {}
-    for r in recs:
-        by_year.setdefault(year(r), []).append(r)
-    for y in sorted(by_year, reverse=True):
-        out.append(f"\n## {y}\n")
-        for r in by_year[y]:
-            su, re_ = tags(r)
-            tag = " ".join(t for t, on in (("[SUID]", su), ("[RESP]", re_)) if on)
-            out.append(fmt(r).replace("### ", f"### {tag} " if tag else "### ", 1))
-    (args.out / "ramirez_lavista_bibliography.md").write_text("".join(out))
-
-    suid = [r for r in recs if tags(r)[0] and r["abstract"]]
-    resp = [
+    ids = sorted(set().union(*(esearch(q, args.max) for q in args.query)), key=int)
+    recs = efetch(ids)
+    keys = [k.lower() for k in args.keyword]
+    kept = [
         r
-        for r in recs
-        if not tags(r)[0]
-        and tags(r)[1]
-        and r["abstract"]
-        and year(r) >= 2015
-        and any(k in (r["title"] + r["abstract"]).lower() for k in KW_RESP_INFANT)
+        for r in sorted(recs, key=year, reverse=True)
+        if r["abstract"]
+        and year(r) >= args.since
+        and (not keys or any(k in (r["title"] + " " + r["abstract"]).lower() for k in keys))
     ]
-    out = [
-        f"# SUID literature from the Ramirez lab and Lavista Ferres group: abstracts (PubMed, retrieved {today})\n",
-        "This document compiles abstracts only; claims extracted from it are abstract-level and should be verified against full texts before implementation. Section 1 lists SUID epidemiology and mechanism papers; Section 2 lists respiratory-control and brainstem development papers from the same groups that bear on SUID mechanisms.\n",
-        f"\n# Section 1. SUID studies ({len(suid)} papers)\n",
-        *[fmt(r) for r in suid],
-        f"\n# Section 2. Respiratory control and development studies ({len(resp)} papers)\n",
-        *[fmt(r) for r in resp],
+    today = datetime.now(UTC).date().isoformat()
+    args.out.mkdir(parents=True, exist_ok=True)
+    head = [
+        f"# {args.title} (PubMed, retrieved {today})\n\n",
+        f"{len(kept)} abstracts. Queries: {'; '.join(args.query)}."
+        + (f" Keywords: {', '.join(args.keyword)}." if args.keyword else "")
+        + (f" From {args.since} on." if args.since else "")
+        + " Abstracts only: claims extracted from them are abstract-level.\n\n",
     ]
-    (args.out / "suid_literature_abstracts.md").write_text("".join(out))
-    (args.out / "suid_literature_pmids.json").write_text(json.dumps([r["pmid"] for r in suid + resp]))
-    print(f"records {len(recs)} | SUID {len(suid)} | respiratory {len(resp)} -> {args.out}")
+    (args.out / f"{args.name}.md").write_text("".join(head + [fmt(r) for r in kept]))
+    (args.out / f"{args.name}.pmids.json").write_text(json.dumps([r["pmid"] for r in kept]))
+    (args.out / f"{args.name}.records.json").write_text(json.dumps(recs, indent=1))
+    print(f"records {len(recs)} | kept {len(kept)} -> {args.out / (args.name + '.md')}")
 
 
 if __name__ == "__main__":

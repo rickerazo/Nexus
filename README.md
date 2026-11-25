@@ -135,7 +135,10 @@ Generate many candidate questions, then narrow them to a shortlist for the inves
 - **C2 dedupe:** merge near-duplicate ideas (embedding cosine ≥ 0.93)
 - **C3 grounding:** a free-text reasoning turn, then a JSON turn checked in code against the variables and the design's role rules
 - **C4 scoring:** novelty (distance from the manuscripts' claims), feasibility, and an importance filter
-- **C5 shortlist:** 10 gaps in `review_C_shortlist.md`; the investigator picks 5
+- **C5 shortlist:** 10 gaps in `review_C_shortlist.md`; the investigator picks 5 (both set in the tuning folder)
+
+What the model is told (primer, goals, assumptions, designs, examples, checks) comes from the project's tuning
+folder, not from the code; see [Use MMF for your own research](#use-mmf-for-your-own-research).
 
 SUID run (2026-11-19): 85 ideas → 78 grounded, 2 not groundable, 5 failed → 10 shortlisted.
 
@@ -294,6 +297,7 @@ Instead, it:
 - [x] First full SUID proof-of-concept run, A–E (report v2, 2026-11-11)
 - [x] Component C redesigned (`mmf ideate`: inventory, ideas by study design, dedupe, grounding with design checks in code, scoring, shortlist; 2026-11-12 to 11-19)
 - [x] Benchmark against Biomni on the same local model (2026-11-19): see [the report](docs/reports/2026-11-19-mmf-first-runs-and-biomni-benchmark.md)
+- [x] Project tuning folder (`mmf init`): goals, assumptions, primer, designs, examples, checks, ground-truth and future-directions papers; SUID moved to `examples/suid/` (2026-11-25)
 - [ ] Blinded expert rating of the 27 benchmark questions (`runs/biomni_20261118/rater_sheet.md`)
 - [ ] Rerun D and E on the investigator's 5 picks from the new shortlist
 - [ ] Internal validation (protocol in [docs/evaluation_protocol.md](docs/evaluation_protocol.md) is a draft and must be frozen before any scored run)
@@ -321,21 +325,50 @@ ollama pull mxbai-embed-large    # embeddings (B cross-check, C dedupe, groundin
 # 3. tests (no LLM calls)
 uv run pytest
 
-# 4. parse a codebook into documented variables
-uv run mmf ingest data/codebooks/PRAMS_Phase_8_ARF_Codebook.pdf --id prams_p8_arf
-
-# 5. run the pipeline; it stops at review checkpoints (B: schema map, C: gaps)
-uv run mmf run configs/suid.yaml
+# 4. a first run on the minimal example (minutes); it stops at review checkpoints (B: schema map, C: gaps)
+uv run mmf run examples/minimal/config.yaml
 uv run mmf approve runs/<run_dir> B      # after checking/editing B_schema.json
-uv run mmf run configs/suid.yaml --run-dir runs/<run_dir>
+uv run mmf run examples/minimal/config.yaml --run-dir runs/<run_dir>
 
-# 6. the redesigned C (C0-C5) on a run whose B is approved; writes review_C_shortlist.md
-uv run mmf ideate configs/suid.yaml --run-dir runs/<run_dir>
+# 5. the redesigned C (C0-C5) on a run whose B is approved; writes review_C_shortlist.md
+uv run mmf ideate examples/minimal/config.yaml --run-dir runs/<run_dir>
 
 # long runs: keeps the Mac awake, logs to runs/<run_dir>.log; --auto-approve skips the
 # review stops (the report is then UNREVIEWED: review B and C afterwards and re-run)
-scripts/run_pipeline.sh configs/suid.yaml runs/<run_dir> [--auto-approve]
+scripts/run_pipeline.sh examples/suid/config.yaml runs/<run_dir> [--auto-approve]
 ```
+
+## Use MMF for your own research
+
+```bash
+uv run mmf init my_project          # writes my_project/config.yaml and my_project/tuning/
+```
+
+1. **Papers.** Put the papers that define what is already known in `my_project/tuning/papers/ground_truth/` (your
+   own and others' published work; novelty and prior art are measured against them). Put papers whose open
+   questions should steer new ideas (reviews, research agendas, calls for proposals) in
+   `my_project/tuning/papers/future_directions/`; they are never counted as prior art. PDF, Word, Markdown or
+   text. `scripts/fetch_pubmed.py` turns a PubMed query into one abstracts document.
+2. **Data dictionaries.** List your codebooks, user guides or data dictionaries in `my_project/config.yaml`
+   (documentation only, never row-level data), each with its role: a **case** series (outcome events), a
+   **denominator** (the population at risk) or a population **reference** (exposure prevalence, with its survey
+   weight). The roles are the method: they decide which comparisons are possible at all.
+3. **Tuning** (`my_project/tuning/`, see its `README.md`): your **goals** and **assumptions** in plain sentences,
+   the scientific **primer** the model reasons from, the **study designs** ideas are generated in, ideas you judge
+   important (**importance anchors**), the **examples** shown inside prompts, which optional **checks** run
+   (survey weights, rate wording, whether years not held count against a question), and the shortlist size.
+   Every file is optional; whatever you leave out keeps the package default.
+4. **Check** what the model will see: `uv run mmf prompts my_project/config.yaml --out my_project/prompts`.
+5. **Run** as in the quickstart, with `my_project/config.yaml`.
+
+Every prompt is hashed after the tuning is filled in, and every stage is cached on those hashes, so a run records
+exactly what steered it (`tuning.json` and `tuning_sha256` in the run directory) and an edit re-runs only the
+stages it reaches.
+
+Two worked examples: [`examples/minimal/`](examples/minimal/) (a made-up manuscript, research agenda and
+ten-variable codebook; minutes) and [`examples/suid/`](examples/suid/) (the sudden unexpected infant death proof
+of concept: two manuscripts, the lab's PubMed abstracts and seven public CDC, NFR-CRS and PRAMS codebooks; hours).
+The SUID tuning reproduces the prompts of the November 2026 runs byte for byte.
 
 `mmf run` still uses the legacy one-call Component C (`C_gaps.json`, 3 gaps), and D reads its output. The redesigned C runs only through `mmf ideate` until it is wired into `mmf run`.
 
