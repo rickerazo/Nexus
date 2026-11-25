@@ -1,0 +1,5 @@
+# Single-paper SUID run for the protocol's recovery metric (docs/evaluation_protocol.md, metric 3): only the
+# bed-sharing manuscript is given, and the question is whether MMF proposes what the other
+# manuscript went on to test. Everything else comes from config.yaml.
+extends: config.yaml
+papers_only: [bedsharing_ms_v7.docx]

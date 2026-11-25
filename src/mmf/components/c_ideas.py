@@ -21,7 +21,7 @@ from pydantic import BaseModel, Field, create_model
 from mmf.components.roles import ROLE_NAMES
 from mmf.llm.base import LLMClient
 from mmf.llm.prompts import Prompt, load_primed_prompt, load_prompt
-from mmf.llm.structured import GenerationFailedError, Salvage, generate
+from mmf.llm.structured import GenerationFailedError, Salvage, generate, validating
 from mmf.schemas.dataset import DataSource, Variable
 from mmf.schemas.ideas import (
     MAX_DOMAINS_PER_BLOCK,
@@ -568,7 +568,7 @@ def _checkpointed(
         ckpt = checkpoint_dir / f"{stage}_{key[:16]}.json"
         if ckpt.exists():
             obj = model.model_validate_json(ckpt.read_text())
-            if not validator(obj):
+            if not validating() or not validator(obj):
                 return obj, None
     obj, rec = generate(
         client,

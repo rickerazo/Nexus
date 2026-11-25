@@ -1,7 +1,7 @@
 """Replay recorded LLM transcripts so the full pipeline runs in CI without a model.
 
 A cassette directory is a copy of a run's `llm_log/`. Each file holds one stage's transcript
-(attempts in order). `ReplayClient` serves the recorded responses for a stage in order; any
+(attempts in order; JSON and free-text calls alike). `ReplayClient` serves the recorded responses in order; any
 request for a stage with no recording, or more attempts than recorded, fails loudly.
 """
 
@@ -32,9 +32,7 @@ class ReplayClient:
     def model_digest(self) -> str | None:
         return "replay"
 
-    def complete_json(
-        self, system: str, user: str, json_schema: dict[str, Any], *, seed: int, temperature: float
-    ) -> LLMResponse:
+    def _next(self) -> LLMResponse:
         # Stages are consumed in recorded order; within a stage, attempts in order.
         while self._cursor < len(self._stage_order):
             stage = self._stage_order[self._cursor]
@@ -47,5 +45,18 @@ class ReplayClient:
             self._cursor += 1
         raise RuntimeError("cassette exhausted: pipeline requested more LLM calls than were recorded")
 
+    def complete_json(
+        self,
+        system: str,
+        user: str,
+        json_schema: dict[str, Any],
+        *,
+        seed: int,
+        temperature: float,
+        history: list[dict[str, str]] | None = None,
+    ) -> LLMResponse:
+        return self._next()
+
     def complete_text(self, system: str, user: str, *, seed: int, temperature: float) -> LLMResponse:
-        raise NotImplementedError("cassettes record JSON calls only; two-turn stages (C3) are not replayed yet")
+        """The free-text reasoning turn of a two-turn stage (C3); recorded like any other call."""
+        return self._next()

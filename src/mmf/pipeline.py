@@ -43,7 +43,7 @@ from mmf.ingest.audit import audit_codebook
 from mmf.ingest.codebook import PARSER_VERSION, build_datasource
 from mmf.ingest.pdf import Document, load_document, sha256_file
 from mmf.llm.base import Embedder, LLMClient
-from mmf.llm.structured import GenerationFailedError, StageInputError, make_client
+from mmf.llm.structured import GenerationFailedError, StageInputError, make_client, validators_off
 from mmf.report.markdown import render_report, render_review
 from mmf.schemas import (
     DataSource,
@@ -81,7 +81,10 @@ def _tuned(f: Callable[Concatenate[Run, P], R]) -> Callable[Concatenate[Run, P],
     @functools.wraps(f)
     def wrapper(self: Run, *args: P.args, **kwargs: P.kwargs) -> R:
         with activated(self.tuning, bool(self.future_directions)):
-            return f(self, *args, **kwargs)
+            if self.cfg.validators:
+                return f(self, *args, **kwargs)
+            with validators_off():
+                return f(self, *args, **kwargs)
 
     return wrapper  # type: ignore[return-value]  # functools.wraps hides the ParamSpec from mypy
 
@@ -130,6 +133,11 @@ class Run:
             api_base_url=self.settings.api_base_url,
         )
         self.manifest = self._load_manifest()
+        if self.manifest.validators != cfg.validators:
+            raise ValueError(
+                f"{self.run_dir} was made with validators {'on' if self.manifest.validators else 'off'}; use a new "
+                "run directory for the other setting"
+            )
         self.manifest.tuning_source, self.manifest.tuning_sha256 = self.tuning.source, self.tuning.sha256()
         commit, dirty = code_version()
         session = Session(
@@ -155,6 +163,7 @@ class Run:
             model=self.cfg.model,
             seed=self.cfg.seed,
             temperature=self.cfg.temperature,
+            validators=self.cfg.validators,
         )
 
     def _save_manifest(self) -> None:

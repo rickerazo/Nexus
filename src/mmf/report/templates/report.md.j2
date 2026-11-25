@@ -6,6 +6,10 @@ LLM calls: {{ m.calls | length }}; total attempts: {{ m.calls | sum(attribute='a
 {% set nn = namespace(n=0) %}{% for c in m.calls %}{% set nn.n = nn.n + (c.normalized | length) %}{% endfor %}{% if nn.n %}
 Deterministic corrections to accepted model output: {{ nn.n }} (listed under `normalized` in `manifest.json`).
 {% endif %}
+{% if not m.validators %}
+> **VALIDATORS OFF (ablation run).** Every model answer was accepted on first parse: variables, claims and designs in this report are unchecked. Do not use it as a result.
+
+{% endif %}
 > MMF proposes; the investigator decides. This report does not assess statistical power or causal validity and no row-level data were read.
 
 ## Inputs

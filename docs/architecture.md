@@ -183,6 +183,13 @@ Stage caching: `manifest.stage_hashes[stage]` is the sha256 of the stage's input
 
 The C shortlist is reviewed in `review_C_shortlist.md` by ticking gaps; see *Review (C5)* above. `mmf approve RUN` (no stage) approves whichever review is waiting.
 
+## Evaluation switches
+
+- `validators: false` (config): the L− ablation. `structured.validators_off` makes `generate` accept the first answer that parses; salvage and content retries are off, and so is the B cross-check. The grammar, the ingestion audit and the empty-stage stops remain. The manifest records `validators: false`, the report carries a banner, and a run directory cannot switch setting.
+- `extends: other.yaml` and `papers_only: [file names]` (config): variants that state only what differs, e.g. the single-paper runs of the recovery metric.
+- `evaluation/baseline_b0.py`: the B0 baseline, one plain prompt with the papers, the role table and the dictionaries cut to the context window (what was cut is recorded), answered in the fields `benchmarks/biomni/score.py` scores.
+- `tests/integration/record_cassette.py`: records the cassette the default-flow replay test uses.
+
 ## Failure modes that stop a run
 
 - `GenerationFailedError`: a stage's output still failed validation after `max_retries` re-prompts. The failed call is recorded in the manifest (it counts toward grounding-rate metrics).

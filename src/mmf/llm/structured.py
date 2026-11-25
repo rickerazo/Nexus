@@ -8,7 +8,9 @@ from __future__ import annotations
 
 import json
 import logging
-from collections.abc import Callable
+from collections.abc import Callable, Iterator
+from contextlib import contextmanager
+from contextvars import ContextVar
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import TypeVar
@@ -26,6 +28,25 @@ Validator = Callable[[T], list[str]]
 # Salvage: given the last parsed output and its validator problems, return (pruned output, dropped item labels).
 Salvage = Callable[[T, list[str]], tuple[T, list[str]]]
 """Returns a list of human-readable problems; empty list means the object is accepted."""
+
+
+_VALIDATE: ContextVar[bool] = ContextVar("mmf_validate", default=True)
+
+
+@contextmanager
+def validators_off() -> Iterator[None]:
+    """The validators-off ablation (protocol condition L-): inside this block `generate` accepts the first answer
+    that parses against its JSON schema. No semantic validator, no salvage, no retry for content. The grammar and
+    the deterministic checks outside `generate` (ingestion audit, empty-stage stops) still apply."""
+    token = _VALIDATE.set(False)
+    try:
+        yield
+    finally:
+        _VALIDATE.reset(token)
+
+
+def validating() -> bool:
+    return _VALIDATE.get()
 
 
 class GenerationFailedError(RuntimeError):
@@ -68,6 +89,8 @@ def generate(
     `history` (earlier turns of the conversation, e.g. a reasoning turn) is sent before every attempt and logged.
     """
     validators = validators or []
+    if not _VALIDATE.get():
+        validators, salvage = [], None
     schema = output_model.model_json_schema()
     log_path = _log_path(log_dir, stage)
     transcript: list[dict[str, object]] = []

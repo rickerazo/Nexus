@@ -219,3 +219,113 @@ def test_manifest_records_code_version_per_session(tmp_path: Path):
     run._save_manifest()
     again = Run(cfg, run_dir=tmp_path / "r", client=FakeClient([]))
     assert len(again.manifest.sessions) == 1  # same code and tuning: no new session
+
+
+def test_validators_off_accepts_the_first_parse(tmp_path: Path):
+    from pydantic import BaseModel
+
+    from mmf.llm.prompts import Prompt
+    from mmf.llm.structured import GenerationFailedError, generate, validators_off
+
+    class Out(BaseModel):
+        n: int
+
+    prompt = Prompt(name="p", system="s", user_template="u", sha256="0")
+    never = [lambda o: ["always rejected"]]
+    with pytest.raises(GenerationFailedError):
+        generate(
+            FakeClient(['{"n": 1}']),
+            prompt,
+            "go",
+            Out,
+            stage="t",
+            seed=0,
+            temperature=0,
+            validators=never,
+            max_retries=0,
+        )
+    with validators_off():
+        obj, rec = generate(
+            FakeClient(['{"n": 1}']),
+            prompt,
+            "go",
+            Out,
+            stage="t",
+            seed=0,
+            temperature=0,
+            validators=never,
+            max_retries=0,
+        )
+    assert obj.n == 1 and rec.attempts == 1
+    cfg = _cfg(manuscripts=["m/a.md"], validators=False)
+    assert cfg.b_crosscheck is False  # the cross-check is a validator too
+    from mmf.pipeline import Run
+
+    run = Run(cfg, run_dir=tmp_path / "r", client=FakeClient([]))
+    assert run.manifest.validators is False
+    run._save_manifest()
+    with pytest.raises(ValueError, match="use a new run directory"):
+        Run(_cfg(manuscripts=["m/a.md"]), run_dir=tmp_path / "r", client=FakeClient([]))
+
+
+def test_config_extends_and_papers_only(tmp_path: Path):
+    (tmp_path / "base.yaml").write_text("manuscripts: [p/a.md, p/b.md]\nn_gaps: 7\ncodebooks:\n  - {id: s, path: x}\n")
+    (tmp_path / "one.yaml").write_text("extends: base.yaml\npapers_only: [b.md]\nn_gaps: 2\n")
+    cfg = RunConfig.from_yaml(tmp_path / "one.yaml")
+    assert cfg.n_gaps == 2 and [c.id for c in cfg.codebooks] == ["s"]
+    assert cfg.papers(cfg.load_tuning())[0] == [Path("p/b.md")]
+    (tmp_path / "bad.yaml").write_text("extends: base.yaml\npapers_only: [zzz.md]\n")
+    bad = RunConfig.from_yaml(tmp_path / "bad.yaml")
+    with pytest.raises(ValueError, match="not among the papers"):
+        bad.papers(bad.load_tuning())
+    (tmp_path / "loop.yaml").write_text("extends: loop.yaml\n")
+    with pytest.raises(ValueError, match="forms a loop"):
+        RunConfig.from_yaml(tmp_path / "loop.yaml")
+    for name in ("pca_only", "bedsharing_only"):
+        one = RunConfig.from_yaml(ROOT / "examples" / "suid" / f"config.{name}.yaml")
+        assert len(one.papers(one.load_tuning())[0]) == 1 and len(one.codebooks) == 7
+
+
+def test_b0_baseline_one_plain_prompt(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
+    import importlib.util
+    import json
+
+    spec = importlib.util.spec_from_file_location("baseline_b0", ROOT / "evaluation" / "baseline_b0.py")
+    assert spec and spec.loader
+    b0 = importlib.util.module_from_spec(spec)
+    sys_modules = __import__("sys").modules
+    sys_modules["baseline_b0"] = b0
+    spec.loader.exec_module(b0)
+    monkeypatch.chdir(ROOT)
+    cfg = RunConfig.from_yaml("examples/minimal/config.yaml").model_copy(update={"cache_dir": tmp_path / "cache"})
+    from mmf.schemas.dataset import Variable
+
+    src = DataSource(
+        id="cdc",
+        title="t",
+        document_path="p",
+        document_sha256="0",
+        variables=[Variable(name=f"V{i}", label="a label " * 5) for i in range(3000)],
+    )
+    gap = dict(
+        rank=1,
+        statement="s",
+        design="d",
+        rationale="r",
+        prior_art="p",
+        case_sources=["cdc"],
+        reference_sources=[],
+        denominator_sources=[],
+        period_start=2015,
+        period_end=2016,
+        variables=["cdc:NOT_REAL"],
+        cannot_establish="c",
+    )
+    client = FakeClient([json.dumps({"gaps": [gap]})])
+    answer = b0.run_b0(cfg, {"cdc": src}, client, tmp_path / "b0_seed0")
+    assert len(client.calls) == 1 and answer.gaps[0].variables == ["cdc:NOT_REAL"]  # nothing is checked: a baseline
+    summary = json.loads((tmp_path / "b0_seed0" / "summary.json").read_text())
+    assert summary["status"] == "finished" and summary["inputs"]["cdc"]["cut"] is True
+    assert summary["inputs"]["cdc"]["variables_shown"] < 3000
+    assert len(client.calls[0]) < cfg.num_ctx * 4
+    assert json.loads((tmp_path / "b0_seed0" / "answer.json").read_text())["gaps"][0]["rank"] == 1

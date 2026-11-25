@@ -58,6 +58,9 @@ class RunManifest(BaseModel):
     calls: list[LLMCallRecord] = Field(default_factory=list)
     tuning_source: str = Field(default="", description="The tuning folder of the run (or 'package defaults').")
     tuning_sha256: str = Field(default="", description="sha256 of the run's tuning (tuning.json in the run dir).")
+    validators: bool = Field(
+        default=True, description="False = the validators-off ablation (L-): answers were accepted on first parse."
+    )
     sessions: list[Session] = Field(
         default_factory=list, description="One entry each time the code version or the tuning of the run changed."
     )

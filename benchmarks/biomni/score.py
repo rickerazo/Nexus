@@ -3,7 +3,8 @@
 Run with the MMF venv:
   .venv/bin/python benchmarks/biomni/score.py examples/suid/config.yaml BENCH_DIR MMF_RUN_DIR
 
-Reads MMF's shortlist (C_shortlist.json + C_grounding.json in MMF_RUN_DIR) and every BENCH_DIR/biomni_seed*/answer.json.
+Reads MMF's shortlist (C_shortlist.json + C_grounding.json in MMF_RUN_DIR) and every BENCH_DIR/<arm>_seed*/answer.json
+(biomni_seed0 from run.sh, b0_seed0 from evaluation/baseline_b0.py, ...).
 Writes to BENCH_DIR: scores.csv (one row per gap), report.md (per-run summary), rater_sheet.md and rater_sheet.csv
 (blinded: random codes, one template, no arm or run) and blinding_key.csv (keep closed until rating is done).
 
@@ -101,7 +102,7 @@ def load_mmf(run_dir: Path) -> list[Gap]:
     return out
 
 
-def load_biomni(seed_dir: Path) -> tuple[list[Gap], str]:
+def load_answer(seed_dir: Path, arm: str = "biomni") -> tuple[list[Gap], str]:
     f = seed_dir / "answer.json"
     if not f.exists():
         return [], "no answer.json"
@@ -116,7 +117,7 @@ def load_biomni(seed_dir: Path) -> tuple[list[Gap], str]:
     for i, d in enumerate(x for x in items if isinstance(x, dict)):
         out.append(
             Gap(
-                arm="biomni",
+                arm=arm,
                 run=seed_dir.name,
                 rank=_int(d.get("rank")) or i + 1,
                 statement=str(d.get("statement", "")),
@@ -204,10 +205,12 @@ def main(config: str, bench: str, mmf_run: str) -> None:
     last_year = date.today().year - 1
 
     runs: list[tuple[str, str, list[Gap], str]] = [("mmf", mmf_dir.name, load_mmf(mmf_dir), "shortlist")]
-    for d in sorted(bench_dir.glob("biomni_seed*")):
-        gaps, note = load_biomni(d)
+    # every BENCH_DIR/<arm>_seed<n>/answer.json is one run of that arm (biomni_seed0, b0_seed0, ...)
+    for d in sorted(bench_dir.glob("*_seed*")):
+        arm = d.name.rsplit("_seed", 1)[0]
+        gaps, note = load_answer(d, arm)
         summ = json.loads((d / "summary.json").read_text()) if (d / "summary.json").exists() else {}
-        runs.append(("biomni", d.name, gaps, f"{note}; {summ.get('status', '')}; {summ.get('minutes', '?')} min"))
+        runs.append((arm, d.name, gaps, f"{note}; {summ.get('status', '')}; {summ.get('minutes', '?')} min"))
 
     rows: list[dict[str, Any]] = []
     report = [

@@ -1,0 +1,5 @@
+# Single-paper SUID run for the protocol's recovery metric (docs/evaluation_protocol.md, metric 3): only the
+# developmental-timing (PCA) manuscript is given, and the question is whether MMF proposes what the other
+# manuscript went on to test. Everything else comes from config.yaml.
+extends: config.yaml
+papers_only: [SUID_manuscript_v9_clean.docx]

@@ -131,6 +131,17 @@ class RunConfig(BaseModel):
         description="Component B asks for at most this many concept x source mappings per LLM call (~100 output "
         "tokens each), so a long concept list cannot hit max_output_tokens.",
     )
+    validators: bool = Field(
+        default=True,
+        description="False = the validators-off ablation (protocol condition L-): every model answer is accepted on "
+        "first parse, with no semantic validator, salvage or content retry. It also turns the B cross-check off. "
+        "The JSON grammar and the ingestion audit stay on. Never use its output as a result.",
+    )
+    papers_only: list[str] = Field(
+        default_factory=list,
+        description="If set, only the papers with these file names are used (from the tuning folder and the "
+        "config). For single-paper runs (the protocol's recovery metric).",
+    )
     b_crosscheck: bool = Field(
         default=True,
         description="Run the embedding cross-check on Component B's mappings (flags only; never changes B). "
@@ -196,10 +207,17 @@ class RunConfig(BaseModel):
     out_dir: Path = Path("runs")
     cache_dir: Path = Path(".cache/documents")
 
+    @model_validator(mode="after")
+    def _ablation(self) -> RunConfig:
+        if not self.validators:
+            self.b_crosscheck = False
+        return self
+
     @classmethod
     def from_yaml(cls, path: Path | str) -> RunConfig:
-        data = yaml.safe_load(Path(path).read_text())
-        return cls.model_validate(data)
+        """Load a config. `extends: other.yaml` (a path relative to this file) loads that config first and
+        overrides its top-level keys with this file's, so a variant states only what differs."""
+        return cls.model_validate(_load_yaml(Path(path).resolve(), frozenset()))
 
     def sha256(self) -> str:
         return hashlib.sha256(self.model_dump_json(exclude={"out_dir", "cache_dir"}).encode()).hexdigest()
@@ -219,11 +237,27 @@ class RunConfig(BaseModel):
         Each paper's file stem names its A stage, so stems must be unique."""
         gt = list(dict.fromkeys([*tuning.ground_truth, *self.ground_truth, *self.manuscripts]))
         fd = [p for p in dict.fromkeys([*tuning.future_directions, *self.future_directions]) if p not in gt]
+        if self.papers_only:
+            missing = sorted(set(self.papers_only) - {p.name for p in [*gt, *fd]})
+            if missing:
+                raise ValueError(f"papers_only names files that are not among the papers: {missing}")
+            gt = [p for p in gt if p.name in self.papers_only]
+            fd = [p for p in fd if p.name in self.papers_only]
         stems = [paper_id(p) for p in [*gt, *fd]]
         clash = sorted({s for s in stems if stems.count(s) > 1})
         if clash:
             raise ValueError(f"papers share a name and would overwrite each other's A output: {clash}")
         return gt, fd
+
+
+def _load_yaml(path: Path, seen: frozenset[Path]) -> dict[str, object]:
+    if path in seen:
+        raise ValueError(f"config {path}: `extends` forms a loop")
+    data: dict[str, object] = yaml.safe_load(path.read_text()) or {}
+    base = data.pop("extends", None)
+    if base is None:
+        return data
+    return {**_load_yaml((path.parent / str(base)).resolve(), seen | {path}), **data}
 
 
 def paper_id(path: Path) -> str:
