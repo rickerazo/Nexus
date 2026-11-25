@@ -1,0 +1,44 @@
+# MMF run configuration. Paths are relative to the directory you run `mmf` from.
+# Run: mmf run PROJECT_DIR/config.yaml   (stops for review after B and after the legacy C)
+#      mmf ideate PROJECT_DIR/config.yaml --run-dir runs/<run>   (C0-C5 shortlist, on a run whose B is approved)
+
+tuning: PROJECT_DIR/tuning   # goals, assumptions, designs, examples, checks and the papers
+
+# Data dictionaries: codebooks, user guides, data dictionaries (PDF, Word, Excel or text). Documentation only,
+# never row-level data. Each source plays one or more roles:
+#   case         a case series: outcome events come only from case sources
+#   denominator  the population at risk (its records can be counted per stratum)
+#   reference    exposure prevalence in the general population; never an outcome
+#   (no roles)   a lookup list of names and labels, not a dataset
+codebooks:
+  - id: my_cases                     # short slug, used in every variable reference (my_cases:VARNAME)
+    path: PROJECT_DIR/data/case_series_codebook.pdf
+    title: Case series codebook
+    llm_extract: true                # false = deterministic parsing only (complete for tabular codebooks)
+    roles: [case]
+    population: "who the records cover, e.g. deaths reviewed by participating teams; no births"
+    unit: "what one record is"
+    years: "the years held, in words"
+    period: [2010, 2020]             # first and last year held
+    geography: "geographic detail available, including none"
+    linkage: "what the records can be linked to, if anything"
+    missing: "how missing and don't-know answers are coded"
+  # - id: my_survey
+  #   path: PROJECT_DIR/data/survey_codebook.pdf
+  #   roles: [reference]
+  #   weight_variable: WEIGHT        # every prevalence from this source must use it
+  # - id: my_births
+  #   path: PROJECT_DIR/data/births_guide.pdf
+  #   roles: [denominator]
+
+# Local model through Ollama (default; nothing leaves the machine).
+backend: ollama
+model: qwen2.5:14b
+allow_cloud: false
+seed: 0
+temperature: 0.0
+num_ctx: 32768
+chunk_tokens: 12000
+max_retries: 3
+out_dir: runs
+cache_dir: .cache/documents

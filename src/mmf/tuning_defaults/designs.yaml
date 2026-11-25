@@ -1,0 +1,50 @@
+# Study designs for C1 (idea generation) and C3 (grounding). One C1 call per design and seed.
+#
+# Each design has:
+#   instruction: what the design compares, in plain words. Keep it generic: an example idea here would steer every
+#                run toward it and contaminate the novelty score (see docs/evaluation_protocol.md, amendments D, E).
+#   needs:       source role -> minimum number of sources in that role (roles: case, reference, denominator).
+#   min_sources: minimum number of different sources (default 1).
+#
+# The six designs below are built on the three source roles. Add, remove or reword designs to suit your field.
+# Editing this file re-runs C1 and C3.
+
+case_population:
+  instruction: >-
+    Case-population comparison. Compare how common an exposure is among the cases (from a case series) with its
+    weighted prevalence in the general population (from a population reference source). The concept must be
+    measured in both; say how its measurement differs between them.
+  needs: {case: 1, reference: 1}
+
+exposure_rates:
+  instruction: >-
+    Exposure-specific rates. Estimate outcome rates by exposure group by combining the cases from a case series
+    (numerator), the exposure prevalence from a population reference source, and the population at risk from a
+    denominator source.
+  needs: {case: 1, reference: 1, denominator: 1}
+
+case_case:
+  instruction: >-
+    Case-case comparison. Compare the cases of the outcome with cases of other outcomes recorded in the same
+    case series, to find what is specific to the outcome rather than to every event in the series.
+  needs: {case: 1}
+
+case_only:
+  instruction: >-
+    Case-only analysis. Study how the circumstances recorded for the cases vary across subgroups or across age,
+    within the case series and without a population comparison.
+  needs: {case: 1}
+
+trends:
+  instruction: >-
+    Trends within cases. Compare proportions among the cases across periods. When a case series' coverage
+    changes over time, changes in case counts are not changes in incidence.
+  needs: {case: 1}
+
+measurement:
+  instruction: >-
+    Measurement comparison. Compare how the same concept is recorded in two or more sources (wording, timing,
+    who reports it, how missing answers are coded) and ask how the difference would bias a comparison between
+    them.
+  needs: {}
+  min_sources: 2

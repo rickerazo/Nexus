@@ -1,7 +1,9 @@
 """Orchestrates A -> B -> [review] -> C -> [review] -> D -> E -> report, with provenance and caching.
 
+The run's tuning folder (`mmf.tuning`) is active while a stage runs, so every prompt is filled from it.
+
 Run directory contract:
-  manifest.json, config.yaml, sources/<id>.json, A_<manuscript>.json, B_schema.json, review_B.md,
+  manifest.json, config.yaml, tuning.json, sources/<id>.json, A_<paper>.json, B_schema.json, review_B.md,
   C_gaps.json, review_C.md, D_strategies.json, E_feasibility.json, report.md, llm_log/
 A stage is recomputed only if its inputs' hash changed (or its output file is missing).
 Review checkpoints: after B and C the pipeline writes review_<stage>.md and stops until the
@@ -10,12 +12,14 @@ front-matter line `approved: true` is set (edit the stage JSON first if needed).
 
 from __future__ import annotations
 
+import functools
 import hashlib
 import json
 import logging
+from collections.abc import Callable
 from datetime import UTC, datetime
 from pathlib import Path
-from typing import TypedDict, TypeVar
+from typing import Concatenate, ParamSpec, TypedDict, TypeVar
 
 import yaml
 from pydantic import BaseModel
@@ -33,7 +37,7 @@ from mmf.components import (
     roles,
 )
 from mmf.components.common import mapped_keys
-from mmf.config import RunConfig, Settings, SourceSpec
+from mmf.config import RunConfig, Settings, SourceSpec, paper_id
 from mmf.ingest.audit import audit_codebook
 from mmf.ingest.codebook import PARSER_VERSION, build_datasource
 from mmf.ingest.pdf import Document, load_document, sha256_file
@@ -54,9 +58,23 @@ from mmf.schemas import (
     StrategySet,
 )
 from mmf.schemas.ideas import DataInventory, Grounding, GroundingAnswer, IdeaBatch, IdeaPool, Shortlist
+from mmf.tuning import LEGACY_CHECKS, activated
 
 log = logging.getLogger(__name__)
 M = TypeVar("M", bound=BaseModel)
+P = ParamSpec("P")
+R = TypeVar("R")
+
+
+def _tuned(f: Callable[Concatenate[Run, P], R]) -> Callable[Concatenate[Run, P], R]:
+    """Run a stage with the run's tuning active, so the prompts it loads are filled from it."""
+
+    @functools.wraps(f)
+    def wrapper(self: Run, *args: P.args, **kwargs: P.kwargs) -> R:
+        with activated(self.tuning, bool(self.future_directions)):
+            return f(self, *args, **kwargs)
+
+    return wrapper  # type: ignore[return-value]  # functools.wraps hides the ParamSpec from mypy
 
 
 class LLMKwargs(TypedDict):
@@ -85,6 +103,8 @@ class Run:
         embedder: Embedder | None = None,
     ) -> None:
         self.cfg = cfg
+        self.tuning = cfg.load_tuning()
+        self.ground_truth, self.future_directions = cfg.papers(self.tuning)
         self._embedder = embedder
         self.settings = Settings()
         self.run_dir = run_dir or cfg.out_dir / f"{datetime.now(UTC):%Y%m%dT%H%M%S}_{cfg.sha256()[:8]}"
@@ -101,7 +121,9 @@ class Run:
             api_base_url=self.settings.api_base_url,
         )
         self.manifest = self._load_manifest()
+        self.manifest.tuning_source, self.manifest.tuning_sha256 = self.tuning.source, self.tuning.sha256()
         (self.run_dir / "config.yaml").write_text(yaml.safe_dump(json.loads(cfg.model_dump_json()), sort_keys=False))
+        (self.run_dir / "tuning.json").write_text(self.tuning.model_dump_json(indent=2))
 
     # ---- provenance -----------------------------------------------------------------
     def _load_manifest(self) -> RunManifest:
@@ -162,7 +184,24 @@ class Run:
             "log_dir": self.log_dir,
         }
 
+    def _tuning_key(self, fd_decs: list[ManuscriptDecomposition]) -> tuple[str, ...]:
+        """Key parts for tuning that the prompt hashes do not carry: checks other than those of runs made before
+        the tuning folder existed, and the future-directions papers. Empty for those runs, so they keep their caches."""
+        checks = self.tuning.checks
+        return ((checks.model_dump_json(),) if checks != LEGACY_CHECKS else ()) + tuple(
+            d.model_dump_json() for d in fd_decs
+        )
+
+    @property
+    def anchors(self) -> list[str]:
+        return self.tuning.anchors or self.cfg.c_reference_ideas
+
+    @property
+    def shortlist_size(self) -> int:
+        return self.tuning.shortlist.size or self.cfg.c_shortlist
+
     # ---- stages ---------------------------------------------------------------------
+    @_tuned
     def ingest_sources(self) -> dict[str, DataSource]:
         out: dict[str, DataSource] = {}
         (self.run_dir / "sources").mkdir(exist_ok=True)
@@ -219,12 +258,30 @@ class Run:
             self.manifest.warnings.append(w)
         self._save_manifest()
 
+    @_tuned
     def stage_a(self) -> list[ManuscriptDecomposition]:
+        """A on the ground-truth papers."""
+        if not self.ground_truth:
+            raise StageInputError(
+                "A",
+                [
+                    "no ground-truth paper: put at least one in the tuning folder's papers/ground_truth/ or list it "
+                    "under ground_truth in the config"
+                ],
+            )
+        return self._decompose(self.ground_truth, "manuscript")
+
+    @_tuned
+    def stage_a_directions(self) -> list[ManuscriptDecomposition]:
+        """A on the future-directions papers (none: an empty list)."""
+        return self._decompose(self.future_directions, "future_directions")
+
+    def _decompose(self, paths: list[Path], role: str) -> list[ManuscriptDecomposition]:
         out = []
-        for path in self.cfg.manuscripts:
+        for path in paths:
             doc = load_document(path, self.cfg.cache_dir)
-            self._add_input(path, doc.sha256, "manuscript")
-            mid = path.stem.replace(" ", "_")[:40]
+            self._add_input(path, doc.sha256, role)
+            mid = paper_id(path)
             key = _h(
                 doc.sha256,
                 *a_decompose.prompt_hashes(),
@@ -251,6 +308,7 @@ class Run:
             out.append(dec)
         return out
 
+    @_tuned
     def stage_b(self, decs: list[ManuscriptDecomposition], sources: dict[str, DataSource]) -> SchemaMap:
         key = _h(
             *(d.model_dump_json() for d in decs),
@@ -324,6 +382,7 @@ class Run:
             self._warn(f"B_check: {flagged} (concept, source) pair(s) where embeddings and the LLM disagree; {counts}")
         return check
 
+    @_tuned
     def stage_c(self, decs: list[ManuscriptDecomposition], smap: SchemaMap, sources: dict[str, DataSource]) -> GapSet:
         populations = {c.id: c.population for c in self.cfg.codebooks if c.id in sources and c.population}
         key = _h(
@@ -354,6 +413,7 @@ class Run:
     def populations(self, sources: dict[str, DataSource]) -> dict[str, str]:
         return {c.id: c.population for c in self.cfg.codebooks if c.id in sources and c.population}
 
+    @_tuned
     def stage_c_inventory(self, sources: dict[str, DataSource], smap: SchemaMap) -> DataInventory:
         """C0: every documented variable grouped into topic domains, marking those B mapped to manuscript concepts."""
         pops = self.populations(sources)
@@ -386,14 +446,16 @@ class Run:
         problems = roles.role_problems(self.cfg.codebooks, sources)
         if problems:
             raise StageInputError("roles", problems)
-        return roles.source_roles_text(self.cfg.codebooks, sources)
+        return roles.source_roles_text(self.cfg.codebooks, sources, self.tuning.checks)
 
+    @_tuned
     def stage_c_ideas(
         self,
         decs: list[ManuscriptDecomposition],
         sources: dict[str, DataSource],
         smap: SchemaMap,
         inv: DataInventory,
+        fd_decs: list[ManuscriptDecomposition] | None = None,
     ) -> IdeaPool:
         """C1: candidate questions from each role-based design and seed, sampled at `c_ideation_temperature`."""
         model = self.cfg.c_ideation_model or self.cfg.model
@@ -412,7 +474,7 @@ class Run:
             matches_text,
             source_roles,
             c_ideas.ideas_prompt_hash(),
-            c_ideas.designs_hash(c_ideas.DESIGNS),
+            c_ideas.designs_hash(self.tuning.designs),
             json.dumps(IdeaBatch.model_json_schema(), sort_keys=True),
             model,
             str(self.cfg.c_ideation_temperature),
@@ -420,6 +482,7 @@ class Run:
             str(self.cfg.c_ideas_per_call),
             str(self.cfg.c_min_new_ideas),
             c_ideas.C1_LOGIC_VERSION,
+            *self._tuning_key(fd_decs or []),
         )
         pool = self._cached("C_ideas", key, IdeaPool, "C_ideas.json")
         if pool is None:
@@ -433,7 +496,7 @@ class Run:
                 source_roles,
                 role_map,
                 client,
-                designs=c_ideas.DESIGNS,
+                designs=self.tuning.designs,
                 seeds=self.cfg.c_ideation_seeds,
                 n_ideas=self.cfg.c_ideas_per_call,
                 min_new=self.cfg.c_min_new_ideas,
@@ -442,6 +505,7 @@ class Run:
                 log_dir=kw["log_dir"],
                 checkpoint_dir=self.run_dir / "checkpoints" / "C_ideas",
                 salt=_h(model, str(self.cfg.num_ctx)),
+                directions=c_ideas.directions_text(fd_decs or []),
             )
             self._record(recs)
             for stage in pool.failed_calls:
@@ -461,8 +525,14 @@ class Run:
             max_output_tokens=self.cfg.max_output_tokens,
         )
 
+    @_tuned
     def stage_c_narrow(
-        self, decs: list[ManuscriptDecomposition], sources: dict[str, DataSource], inv: DataInventory, pool: IdeaPool
+        self,
+        decs: list[ManuscriptDecomposition],
+        sources: dict[str, DataSource],
+        inv: DataInventory,
+        pool: IdeaPool,
+        fd_decs: list[ManuscriptDecomposition] | None = None,
     ) -> Path:
         """C2 dedupe, C3 grounding (two-turn), C4 scoring and selection, C5 review file. Never writes C_gaps.json:
         the investigator's pick of 5 from the shortlist becomes D's input in a later step."""
@@ -484,7 +554,7 @@ class Run:
             source_roles,
             *c_narrow.prompt_hashes(),
             c_narrow.C3_LOGIC_VERSION,
-            c_ideas.designs_hash(c_ideas.DESIGNS),
+            c_ideas.designs_hash(self.tuning.designs),
             json.dumps(GroundingAnswer.model_json_schema(), sort_keys=True),
             cfg.model,
             str(cfg.seed),
@@ -492,6 +562,7 @@ class Run:
             str(cfg.c_reason_temperature),
             str(cfg.c_ground_vars_per_source),
             str(cfg.c_ground_vars_per_domain),
+            *self._tuning_key(fd_decs or []),
         )
         grounding = self._cached("C_ground", key, Grounding, "C_grounding.json")
         if grounding is None:
@@ -515,6 +586,9 @@ class Run:
                 log_dir=kw["log_dir"],
                 checkpoint_dir=self.run_dir / "checkpoints" / "C_ground",
                 salt=_h(cfg.model, str(cfg.num_ctx)),
+                designs=self.tuning.designs,
+                checks=self.tuning.checks,
+                fd_decomps=fd_decs or [],
             )
             self._record(recs)
             for stage in grounding.failed_calls:
@@ -523,8 +597,8 @@ class Run:
         skey = _h(
             key,
             grounding.model_dump_json(),
-            json.dumps(cfg.c_reference_ideas),
-            str(cfg.c_shortlist),
+            json.dumps(self.anchors),
+            str(self.shortlist_size),
             str(cfg.c_min_importance),
             str(cfg.c_shortlist_max_similarity),
         )
@@ -532,7 +606,7 @@ class Run:
         if sl is None:
             ratings, recs = c_narrow.rate_importance(
                 grounding.gaps,
-                cfg.c_reference_ideas,
+                self.anchors,
                 source_roles,
                 self.client,
                 seed=cfg.seed,
@@ -541,6 +615,7 @@ class Run:
                 log_dir=kw["log_dir"],
                 checkpoint_dir=self.run_dir / "checkpoints" / "C_importance",
                 salt=_h(cfg.model, str(cfg.num_ctx)),
+                directions=c_ideas.directions_text(fd_decs or []),
             )
             self._record(recs)
             sl = c_narrow.shortlist(
@@ -549,13 +624,17 @@ class Run:
                 decs,
                 ratings,
                 cache.vectors,
-                size=cfg.c_shortlist,
+                size=self.shortlist_size,
                 min_importance=cfg.c_min_importance,
                 max_similarity=cfg.c_shortlist_max_similarity,
             )
             self._store("C_shortlist", skey, sl, "C_shortlist.json")
         out = self.run_dir / "review_C_shortlist.md"
-        out.write_text(c_narrow.review_markdown(pool, deduped, grounding, sl))
+        out.write_text(
+            c_narrow.review_markdown(
+                pool, deduped, grounding, sl, pick=self.tuning.shortlist.pick, checks=self.tuning.checks
+            )
+        )
         return out
 
     def ideate(self) -> Path:
@@ -563,17 +642,26 @@ class Run:
         shortlist for review (review_C_shortlist.md). Not part of `run()`: D still reads C_gaps.json."""
         sources = self.ingest_sources()
         decs = self.stage_a()
+        fd_decs = self.stage_a_directions()
         smap = self.stage_b(decs, sources)
         inv = self.stage_c_inventory(sources, smap)
-        pool = self.stage_c_ideas(decs, sources, smap, inv)
-        return self.stage_c_narrow(decs, sources, inv, pool)
+        pool = self.stage_c_ideas(decs, sources, smap, inv, fd_decs)
+        return self.stage_c_narrow(decs, sources, inv, pool, fd_decs)
 
+    @_tuned
     def stage_d(
-        self, gaps: GapSet, decs: list[ManuscriptDecomposition], sources: dict[str, DataSource], smap: SchemaMap
+        self,
+        gaps: GapSet,
+        decs: list[ManuscriptDecomposition],
+        sources: dict[str, DataSource],
+        smap: SchemaMap,
+        fd_decs: list[ManuscriptDecomposition] | None = None,
     ) -> StrategySet:
+        """D on the reviewed gaps. Claims cited from future-directions papers resolve too (`fd_decs`)."""
         denoms = {c.id for c in self.cfg.codebooks if c.denominator and c.id in sources}
         key = _h(
             gaps.model_dump_json(),
+            *(d.model_dump_json() for d in fd_decs or []),
             *d_strategy.prompt_hashes(),
             self.cfg.model,
             json.dumps(sorted(denoms)),
@@ -582,12 +670,13 @@ class Run:
         cached = self._cached("D", key, StrategySet, "D_strategies.json")
         if cached is None:
             cached, recs = d_strategy.generate_strategies(
-                gaps.gaps, decs, sources, self.client, smap, denoms, **self._llm_kwargs()
+                gaps.gaps, [*decs, *(fd_decs or [])], sources, self.client, smap, denoms, **self._llm_kwargs()
             )
             self._record(recs)
             self._store("D", key, cached, "D_strategies.json")
         return cached
 
+    @_tuned
     def stage_e(self, strategies: StrategySet, sources: dict[str, DataSource]) -> FeasibilitySet:
         key = _h(
             strategies.model_dump_json(),
@@ -613,9 +702,10 @@ class Run:
     def _run(self) -> Path:
         sources = self.ingest_sources()
         decs = self.stage_a()
+        fd_decs = self.stage_a_directions()
         smap = self.stage_b(decs, sources)
         gaps = self.stage_c(decs, smap, sources)
-        strategies = self.stage_d(gaps, decs, sources, smap)
+        strategies = self.stage_d(gaps, decs, sources, smap, fd_decs)
         feas = self.stage_e(strategies, sources)
         report = render_report(self.manifest, decs, sources, smap, gaps, strategies, feas)
         (self.run_dir / "report.md").write_text(report)

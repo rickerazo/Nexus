@@ -13,8 +13,12 @@ import pytest
 
 from mmf.components import c_ideas
 from mmf.llm.prompts import _split, load_primed_prompt, load_prompt
+from mmf.tuning import LEGACY_CHECKS, load_tuning
 
-LEGACY = Path(__file__).parents[1] / "fixtures" / "legacy_prompts"
+ROOT = Path(__file__).parents[2]
+LEGACY = ROOT / "tests" / "fixtures" / "legacy_prompts"
+SUID = load_tuning(ROOT / "examples" / "suid" / "tuning")
+SLOTS = SUID.slots()
 PLAIN = [
     "a_claims",
     "a_profile",
@@ -35,7 +39,7 @@ def legacy(name: str) -> str:
 
 @pytest.mark.parametrize("name", PLAIN)
 def test_plain_prompt_matches_legacy(name: str) -> None:
-    p = load_prompt(name)
+    p = load_prompt(name, SLOTS)
     system, user = _split(legacy(name))
     assert (p.system, p.user_template) == (system, user)
     assert p.sha256 == hashlib.sha256(legacy(name).encode()).hexdigest()
@@ -43,11 +47,23 @@ def test_plain_prompt_matches_legacy(name: str) -> None:
 
 @pytest.mark.parametrize("name", PRIMED)
 def test_primed_prompt_matches_legacy(name: str) -> None:
-    p = load_primed_prompt(name, "ROLES")
+    p = load_primed_prompt(name, "ROLES", SLOTS)
     primer, task = legacy("science_primer"), legacy(name)
     assert p.sha256 == hashlib.sha256((primer + "\x00" + task).encode()).hexdigest()
     assert p.system == primer.strip().replace("$source_roles", "ROLES")
 
 
 def test_designs_match_legacy() -> None:
-    assert c_ideas.designs_hash(c_ideas.DESIGNS) == DESIGNS_SHA
+    assert c_ideas.designs_hash(SUID.designs) == DESIGNS_SHA
+    assert c_ideas.designs_hash(c_ideas.DESIGNS) == DESIGNS_SHA  # the package defaults keep the six role designs
+
+
+def test_suid_tuning_matches_the_old_config() -> None:
+    assert SUID.checks == LEGACY_CHECKS
+    assert len(SUID.anchors) == 6 and SUID.anchors[0].startswith("Case-case: does SUID")
+    assert [p.name for p in SUID.ground_truth] == [
+        "SUID_manuscript_v9_clean.docx",
+        "bedsharing_ms_v7.docx",
+        "suid_literature_abstracts.md",
+    ]
+    assert SUID.shortlist.size == 10 and SUID.shortlist.pick == 5

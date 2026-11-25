@@ -21,7 +21,7 @@ from pydantic import Field, create_model
 
 from mmf.components.b_crosscheck import QUERY_PREFIX, variable_fingerprint
 from mmf.components.c_gaps import citation_problems
-from mmf.components.c_ideas import DESIGNS, Design, _checkpointed, domain_label, variable_line
+from mmf.components.c_ideas import DESIGNS, _checkpointed, domain_label, variable_line
 from mmf.components.roles import ROLE_NAMES
 from mmf.config import SourceSpec
 from mmf.llm.base import LLMClient
@@ -45,6 +45,7 @@ from mmf.schemas.ideas import (
 )
 from mmf.schemas.manuscript import ClaimKind, ManuscriptDecomposition
 from mmf.schemas.run import LLMCallRecord
+from mmf.tuning import Checks, Design
 
 log = logging.getLogger(__name__)
 
@@ -189,9 +190,8 @@ def answer_model(
     return create_model("GroundingChoice", __base__=GroundingAnswer, **fields)
 
 
-_NO_RATE = re.compile(r"\b(incidence|risks?)\b", re.IGNORECASE)
-# A not-groundable verdict that rests on the years held. Years are a data holding, not a limitation (investigator,
-# 2026-11-18): more years of every source can be acquired.
+# A not-groundable verdict that rests on the years held. With the check `years_not_a_limitation` (SUID investigator,
+# 2026-11-18: more years of every source can be acquired), such a verdict is sent back.
 _YEARS_REASON = re.compile(
     r"\b(periods?|years?|coverage|covers?|covered|overlap\w*|time ?frames?|(19|20)\d\d)\b", re.IGNORECASE
 )
@@ -208,19 +208,22 @@ def grounding_validator(
     specs: dict[str, SourceSpec],
     claim_ids: set[str],
     max_year: int | None = None,
+    checks: Checks | None = None,
 ) -> Callable[[GroundingAnswer], list[str]]:
     """The design checks, in code: roles the design needs, variables from the listed sources only and from each
-    case and reference source, the survey weight of each reference source, a coherent period that is not in the
-    future, no incidence or risk wording without a denominator, and prior art. The years a source holds are not
-    checked: they never exclude an idea (see `years_to_acquire`). A not-groundable verdict must give a reason
-    other than years."""
+    case and reference source, a coherent period that is not in the future, and prior art; and, as the tuning's
+    `checks` say, the survey weight of each reference source and no rate wording without a denominator. The years
+    a source holds are not checked: they never exclude an idea (see `years_to_acquire`). With
+    `years_not_a_limitation`, a not-groundable verdict must give a reason other than years."""
     last_year = max_year if max_year is not None else date.today().year - 1
+    checks = checks or Checks()
+    no_rate = checks.rate_pattern()
 
     def check(a: GroundingAnswer) -> list[str]:
         if not a.groundable:
             if len(a.why_not.split()) < 8:
                 return ["why_not must say which data or design element is missing"]
-            return [YEARS_FEEDBACK] if _YEARS_REASON.search(a.why_not) else []
+            return [YEARS_FEEDBACK] if checks.years_not_a_limitation and _YEARS_REASON.search(a.why_not) else []
         problems: list[str] = []
         if not a.statement.strip():
             problems.append("statement must not be empty")
@@ -248,7 +251,7 @@ def grounding_validator(
                 problems.append(f"{sid} is listed but none of its variables is used")
         if design.min_sources > 1 and len(by_source) < design.min_sources:
             problems.append(f"this design compares sources: use variables from at least {design.min_sources} sources")
-        for sid in sorted(set(listed["reference"])):
+        for sid in sorted(set(listed["reference"])) if checks.survey_weight_required else []:
             w = specs[sid].weight_variable if sid in specs else None
             if w and w.upper() not in {n.upper() for n in by_source.get(sid, [])}:
                 problems.append(f"a prevalence from {sid} needs its survey weight: add {sid}:{w} to variables")
@@ -256,7 +259,11 @@ def grounding_validator(
             problems.append("period_start is after period_end")
         if a.period_end > last_year:
             problems.append(f"period_end {a.period_end} is in the future: no data exist after {last_year}")
-        if "denominator" not in design.needs and _NO_RATE.search(a.statement):
+        if (
+            checks.no_rate_wording_without_denominator
+            and "denominator" not in design.needs
+            and no_rate.search(a.statement)
+        ):
             problems.append(
                 "this design has no denominator source, so it cannot estimate incidence or risk: compare proportions "
                 "or odds among cases"
@@ -306,17 +313,20 @@ def years_to_acquire(a: GroundingAnswer, specs: dict[str, SourceSpec]) -> list[s
     return out
 
 
-def fix_bookkeeping(specs: dict[str, SourceSpec], claim_ids: set[str] | None = None) -> Salvage[GroundingAnswer]:
+def fix_bookkeeping(
+    specs: dict[str, SourceSpec], claim_ids: set[str] | None = None, checks: Checks | None = None
+) -> Salvage[GroundingAnswer]:
     """Final-attempt salvage for bookkeeping errors that say nothing about the idea, in this order:
     1. drop variables from sources not listed under any role;
     2. drop case or population-reference sources that contribute no variable;
-    3. add the survey weight of each remaining population reference;
+    3. add the survey weight of each remaining population reference (if the tuning requires weights);
     4. remove supporting claims the text does not discuss (supporting claims are optional);
     5. add claims that prior_art cites but supporting_claim_ids omits (a bare `C8` only if exactly one claim
        id ends in `.C8`).
     On 2026-11-17 and 2026-11-18, 12 ideas failed on these alone. The result must still pass every check (so a
     design that loses a role it needs still fails, as it should); every fix is recorded."""
     known = claim_ids or set()
+    weights = (checks or Checks()).survey_weight_required
 
     def salvage(a: GroundingAnswer, problems: list[str]) -> tuple[GroundingAnswer, list[str]]:
         if not a.groundable:
@@ -335,7 +345,7 @@ def fix_bookkeeping(specs: dict[str, SourceSpec], claim_ids: set[str] | None = N
                 setattr(out, f"{role}_sources", [sid for sid in ids if sid not in idle])
                 fixed += [f"dropped {sid} as {ROLE_NAMES[role]} (no variable used)" for sid in idle]
         have = {v.upper() for v in out.variables}
-        for sid in dict.fromkeys(out.reference_sources):
+        for sid in dict.fromkeys(out.reference_sources) if weights else []:
             w = specs[sid].weight_variable if sid in specs else None
             if w and f"{sid}:{w}".upper() not in have:
                 out.variables.append(f"{sid}:{w}")
@@ -381,17 +391,28 @@ def ground_ideas(
     log_dir: Path | None,
     checkpoint_dir: Path | None = None,
     salt: str = "",
+    designs: dict[str, Design] | None = None,
+    checks: Checks | None = None,
+    fd_decomps: list[ManuscriptDecomposition] | None = None,
 ) -> tuple[Grounding, list[LLMCallRecord]]:
-    """C3: one two-turn call per group representative. A failed call is recorded and skipped."""
+    """C3: one two-turn call per group representative. A failed call is recorded and skipped, as is an idea whose
+    design is no longer configured. `decomps` are the ground-truth papers (prior art); claims of `fd_decomps`
+    (future directions) may be cited in support (shown only if the tuning slot is active)."""
+    designs = designs if designs is not None else DESIGNS
     think = load_primed_prompt(GROUND_PROMPT, source_roles)
     answer = load_primed_prompt(ANSWER_PROMPT, source_roles)
     by_id = {c.id: c for c in pool.candidates}
     claims = claims_text(decomps)
-    claim_ids = {c.id for d in decomps for c in d.claims}
+    fd_claims = claims_text(fd_decomps or [])
+    claim_ids = {c.id for d in [*decomps, *(fd_decomps or [])] for c in d.claims}
     out, records = Grounding(), []
     for group in deduped.groups:
         idea = by_id[group.representative]
-        design = DESIGNS[idea.design]
+        if idea.design not in designs:
+            log.warning("C_ground_%s: design %r is not in the tuning's designs; skipped", idea.id, idea.design)
+            out.failed_calls.append(f"C_ground_{idea.id} (design {idea.design} not configured)")
+            continue
+        design = designs[idea.design]
         cands = candidate_variables(idea, inv, sources, specs, vectors, per_source=per_source, per_domain=per_domain)
         user = think.render(
             idea_id=idea.id,
@@ -403,6 +424,7 @@ def ground_ideas(
             data=idea.data,
             design=design.instruction,
             claims=claims,
+            fd_claims=fd_claims,
             variables=variables_text(cands),
         )
         stage = f"C_ground_{idea.id}"
@@ -427,8 +449,8 @@ def ground_ideas(
                 answer.render(needs=needs_text(design)),
                 model,
                 stage=stage,
-                validator=grounding_validator(design, roles, specs, claim_ids),
-                salvage=fix_bookkeeping(specs, claim_ids),
+                validator=grounding_validator(design, roles, specs, claim_ids, checks=checks),
+                salvage=fix_bookkeeping(specs, claim_ids, checks),
                 checkpoint_dir=checkpoint_dir,
                 salt=salt,
                 seed=seed,
@@ -544,7 +566,10 @@ def rate_importance(
     log_dir: Path | None,
     checkpoint_dir: Path | None = None,
     salt: str = "",
+    directions: str = "",
 ) -> tuple[dict[str, ImportanceRating], list[LLMCallRecord]]:
+    """C4 importance, 1-5, calibrated by the investigator's `references` (anchors) and, if the tuning slot is active,
+    what the future-directions papers ask for (`directions`)."""
     prompt = load_primed_prompt(IMPORTANCE_PROMPT, source_roles)
     refs = "\n".join(f"- {r}" for r in references) or "(none given)"
     out: dict[str, ImportanceRating] = {}
@@ -552,6 +577,7 @@ def rate_importance(
     for g in gaps:
         user = prompt.render(
             references=refs,
+            directions=directions,
             gap_id=g.id,
             design_name=g.design,
             statement=g.statement,
@@ -645,7 +671,26 @@ def shortlist(
 # ---- C5: review -----------------------------------------------------------------------
 
 
-def review_markdown(pool: IdeaPool, deduped: DedupedPool, grounding: Grounding, sl: Shortlist) -> str:
+def off_checks_lines(checks: Checks) -> list[str]:
+    off = [
+        name
+        for name, on in (
+            ("survey weight required for reference prevalences", checks.survey_weight_required),
+            ("no rate wording without a denominator source", checks.no_rate_wording_without_denominator),
+        )
+        if not on
+    ]
+    return [f"Checks switched off in the tuning: {'; '.join(off)}.", ""] if off else []
+
+
+def review_markdown(
+    pool: IdeaPool,
+    deduped: DedupedPool,
+    grounding: Grounding,
+    sl: Shortlist,
+    pick: int = 5,
+    checks: Checks | None = None,
+) -> str:
     gaps = {g.id: g for g in grounding.gaps}
     ideas = {c.id: c for c in pool.candidates}
     short = sorted((s for s in sl.scores if s.shortlisted), key=lambda s: -s.score)
@@ -658,7 +703,8 @@ def review_markdown(pool: IdeaPool, deduped: DedupedPool, grounding: Grounding, 
         "",
         f"Selection rule: {sl.rule}",
         "",
-        "Pick 5 by ticking the boxes below.",
+        *(off_checks_lines(checks) if checks is not None else []),
+        f"Pick {pick} by ticking the boxes below.",
         "",
     ]
     for s in short:

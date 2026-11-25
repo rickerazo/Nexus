@@ -46,6 +46,8 @@ class RunManifest(BaseModel):
     temperature: float
     inputs: list[InputRecord] = Field(default_factory=list)
     calls: list[LLMCallRecord] = Field(default_factory=list)
+    tuning_source: str = Field(default="", description="The tuning folder of the run (or 'package defaults').")
+    tuning_sha256: str = Field(default="", description="sha256 of the run's tuning (tuning.json in the run dir).")
     stage_hashes: dict[str, str] = Field(default_factory=dict, description="stage -> sha256 of its inputs (cache key).")
     warnings: list[str] = Field(
         default_factory=list, description="Non-fatal quality warnings (e.g. no study design extracted)."

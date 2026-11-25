@@ -5,17 +5,17 @@ repos:
       # Archived run scripts under runs/ and the legacy prototype stay as they were run.
       - id: ruff
         args: [--fix]
-        exclude: ^(data|runs|legacy)/
+        exclude: ^(data|runs|legacy|examples)/
       - id: ruff-format
-        exclude: ^(data|runs|legacy)/
+        exclude: ^(data|runs|legacy|examples)/
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v4.6.0
     hooks:
       # Inputs and run artifacts stay byte-identical: manifests and caches hash them.
       - id: end-of-file-fixer
-        exclude: ^(data|runs|legacy)/
+        exclude: ^(data|runs|legacy|examples)/
       - id: trailing-whitespace
-        exclude: ^(data|runs|legacy)/
+        exclude: ^(data|runs|legacy|examples)/
       - id: check-yaml
       # Run logs and codebooks are tracked; GitHub rejects files over 100 MB.
       - id: check-added-large-files

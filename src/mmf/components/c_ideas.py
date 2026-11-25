@@ -36,71 +36,17 @@ from mmf.schemas.ideas import (
 )
 from mmf.schemas.manuscript import ClaimKind, ManuscriptDecomposition
 from mmf.schemas.run import LLMCallRecord
+from mmf.tuning import Design, default_tuning
 
 log = logging.getLogger(__name__)
 T = TypeVar("T", bound=BaseModel)
 
 INVENTORY_PROMPT, IDEAS_PROMPT = "c_inventory", "c_ideas"
 
-# One C1 call per (design, seed). The designs come from the source roles (investigator, 2026-11-16): the leverage
-# is in combining case series, population reference and denominator sources. Generic on purpose: an example idea
-# would steer every run toward it and contaminate the novelty measure and the B0 baseline (protocol amendments D, E).
-
-
-class Design(BaseModel):
-    instruction: str
-    needs: dict[str, int]  # role -> minimum number of sources in that role
-    min_sources: int = 1
-
-
-DESIGNS: dict[str, Design] = {
-    "case_population": Design(
-        instruction=(
-            "Case-population comparison. Compare how common an exposure is among the cases (from a case series) "
-            "with its weighted prevalence in the general population (from a population reference source). The "
-            "concept must be measured in both; say how its measurement differs between them."
-        ),
-        needs={"case": 1, "reference": 1},
-    ),
-    "exposure_rates": Design(
-        instruction=(
-            "Exposure-specific rates. Estimate outcome rates by exposure group by combining the cases from a case "
-            "series (numerator), the exposure prevalence from a population reference source, and the population "
-            "at risk from a denominator source."
-        ),
-        needs={"case": 1, "reference": 1, "denominator": 1},
-    ),
-    "case_case": Design(
-        instruction=(
-            "Case-case comparison. Compare the cases of the outcome with cases of other outcomes recorded in the "
-            "same case series, to find what is specific to the outcome rather than to every event in the series."
-        ),
-        needs={"case": 1},
-    ),
-    "case_only": Design(
-        instruction=(
-            "Case-only analysis. Study how the circumstances recorded for the cases vary across subgroups or "
-            "across age, within the case series and without a population comparison."
-        ),
-        needs={"case": 1},
-    ),
-    "trends": Design(
-        instruction=(
-            "Trends within cases. Compare proportions among the cases across periods. When a case series' "
-            "coverage changes over time, changes in case counts are not changes in incidence."
-        ),
-        needs={"case": 1},
-    ),
-    "measurement": Design(
-        instruction=(
-            "Measurement comparison. Compare how the same concept is recorded in two or more sources (wording, "
-            "timing, who reports it, how missing answers are coded) and ask how the difference would bias a "
-            "comparison between them."
-        ),
-        needs={},
-        min_sources=2,
-    ),
-}
+# One C1 call per (design, seed). The designs come from the tuning folder (designs.yaml); the package defaults are
+# the six role-based designs (investigator, 2026-11-16). Generic on purpose: an example idea would steer every run
+# toward it and contaminate the novelty measure and the B0 baseline (protocol amendments D, E).
+DESIGNS: dict[str, Design] = default_tuning().designs
 
 
 def inventory_prompt_hash() -> str:
@@ -342,6 +288,18 @@ def manuscripts_text(decomps: list[ManuscriptDecomposition]) -> str:
     return "\n\n".join(parts)
 
 
+def directions_text(decomps: list[ManuscriptDecomposition]) -> str:
+    """What the future-directions papers ask for: their questions, hypotheses, limitations and future work."""
+    kinds = (ClaimKind.HYPOTHESIS, ClaimKind.LIMITATION, ClaimKind.FUTURE_WORK)
+    parts = []
+    for d in decomps:
+        lines = [f"## {d.title}"]
+        lines += [f"Question: {q}" for q in d.research_questions]
+        lines += [f"- {c.kind.value}: {c.statement}" for c in d.claims if c.kind in kinds]
+        parts.append("\n".join(lines))
+    return "\n\n".join(parts)
+
+
 def ideas_validator(
     n_ideas: int,
     design: Design,
@@ -472,9 +430,11 @@ def generate_ideas(
     log_dir: Path | None,
     checkpoint_dir: Path | None = None,
     salt: str = "",
+    directions: str = "",
 ) -> tuple[IdeaPool, list[LLMCallRecord]]:
     """One call per (design, seed), with the scientific primer and source roles as the system message. A call that
-    fails after retries is recorded and skipped: one design failing must not discard the rest of the pool."""
+    fails after retries is recorded and skipped: one design failing must not discard the rest of the pool.
+    `directions`: `directions_text` of the future-directions papers (shown only if the tuning slot is active)."""
     prompt = load_primed_prompt(IDEAS_PROMPT, source_roles).bind(n_ideas=str(n_ideas), min_new=str(min_new))
     ids = domain_ids(inv)
     label_of = {i: label for label, i in ids.items()}
@@ -491,6 +451,7 @@ def generate_ideas(
             cross_role=cross_role,
             matches=matches,
             inventory=inventory,
+            directions=directions,
         )
         for seed in seeds:
             stage = f"C_ideas_{name}_s{seed}"

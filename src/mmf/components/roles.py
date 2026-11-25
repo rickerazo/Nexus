@@ -10,6 +10,7 @@ from __future__ import annotations
 
 from mmf.config import SourceSpec
 from mmf.schemas.dataset import DataSource, SchemaMap
+from mmf.tuning import Checks
 
 ROLE_NAMES = {"case": "case series", "denominator": "denominator", "reference": "population reference"}
 ROLE_MEANING = (
@@ -28,7 +29,8 @@ def ids_with_role(specs: list[SourceSpec], sources: dict[str, DataSource], role:
     return {s.id for s in specs if s.id in sources and role in s.roles}
 
 
-def source_roles_text(specs: list[SourceSpec], sources: dict[str, DataSource]) -> str:
+def source_roles_text(specs: list[SourceSpec], sources: dict[str, DataSource], checks: Checks | None = None) -> str:
+    checks = checks or Checks()
     lines = [ROLE_MEANING, ""]
     for spec in specs:
         if spec.id not in sources:
@@ -42,10 +44,13 @@ def source_roles_text(specs: list[SourceSpec], sources: dict[str, DataSource]) -
         for label, value in (
             ("One record", spec.unit),
             ("Covers", spec.population),
-            ("Years held (more can be acquired)", spec.years),
+            ("Years held (more can be acquired)" if checks.years_not_a_limitation else "Years held", spec.years),
             ("Geography", spec.geography),
             ("Linkage", spec.linkage),
-            ("Survey weight (required for any prevalence)", spec.weight_variable),
+            (
+                "Survey weight (required for any prevalence)" if checks.survey_weight_required else "Survey weight",
+                spec.weight_variable,
+            ),
             ("Missing answers", spec.missing),
         ):
             if value:

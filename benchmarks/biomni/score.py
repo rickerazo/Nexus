@@ -1,7 +1,7 @@
 """Score MMF and Biomni gaps with the same code checks and measures, and write a blinded rater sheet.
 
 Run with the MMF venv:
-  .venv/bin/python benchmarks/biomni/score.py configs/suid.yaml BENCH_DIR MMF_RUN_DIR
+  .venv/bin/python benchmarks/biomni/score.py examples/suid/config.yaml BENCH_DIR MMF_RUN_DIR
 
 Reads MMF's shortlist (C_shortlist.json + C_grounding.json in MMF_RUN_DIR) and every BENCH_DIR/biomni_seed*/answer.json.
 Writes to BENCH_DIR: scores.csv (one row per gap), report.md (per-run summary), rater_sheet.md and rater_sheet.csv
@@ -27,11 +27,11 @@ import numpy as np
 
 from mmf.components import roles as roles_mod
 from mmf.components.b_crosscheck import VectorCache
-from mmf.components.c_narrow import _NO_RATE
 from mmf.config import RunConfig, SourceSpec
 from mmf.llm.ollama import OllamaEmbedder
 from mmf.schemas.dataset import DataSource, VariableType
 from mmf.schemas.manuscript import ManuscriptDecomposition
+from mmf.tuning import LEGACY_CHECKS
 
 TOP = 10
 ROLE_FIELDS = ("case_sources", "reference_sources", "denominator_sources")
@@ -54,6 +54,10 @@ class Gap:
     period_end: int | None = None
     variables: list[str] = field(default_factory=list)
     cannot_establish: str = ""
+
+
+# Rate words a design without a denominator source may not use; set from the config's tuning in main().
+_NO_RATE = LEGACY_CHECKS.rate_pattern()
 
 
 def _list(x: object) -> list[str]:
@@ -185,7 +189,9 @@ def checks(g: Gap, sources: dict[str, DataSource], specs: dict[str, SourceSpec],
 
 
 def main(config: str, bench: str, mmf_run: str) -> None:
+    global _NO_RATE
     cfg = RunConfig.from_yaml(config)
+    _NO_RATE = cfg.load_tuning().checks.rate_pattern()
     bench_dir, mmf_dir = Path(bench), Path(mmf_run)
     sources = {
         s.id: DataSource.model_validate_json((mmf_dir / "sources" / f"{s.id}.json").read_text()) for s in cfg.codebooks

@@ -1,0 +1,35 @@
+# SUID tuning (Ramirez lab, Seattle Children's Research Institute). These values reproduce, byte for byte, the
+# prompts of the SUID runs of November 2026 (see tests/unit/test_tuning_golden.py), so those runs keep their caches.
+
+reviewer: an epidemiologist
+
+examples:
+  concept: "maternal smoking during pregnancy"
+  operationalization: "postconceptional age = gestational age at birth + chronological age, in weeks"
+  domain_summary: "vehicle type, seat position and restraint use at the time of a crash"
+  population_at_risk: " (births)"
+  outcome_events: "deaths"
+  derived_concept: "postconceptional age = gestational age at birth + age at death"
+  frameworks: "developmental timing, effect modification"
+  outcome_event: "the death/cause-of-death variable"
+  time_axis: "age at death in days"
+  derived_formula: "postconceptional age in weeks = gestational age at birth + age at death in days / 7"
+
+checks:
+  survey_weight_required: true         # PRAMS prevalences use WTANAL
+  no_rate_wording_without_denominator: true
+  rate_words: [incidence, risk, risks]
+  # Investigator, 2026-11-18: the years held are data holdings, not a limitation; more years of every source can be
+  # acquired, so a question is never rejected for needing them.
+  years_not_a_limitation: true
+
+shortlist:
+  size: 10
+  pick: 5
+
+# The order of the papers in the November 2026 runs (it is part of B's cache key).
+papers:
+  ground_truth:
+    - SUID_manuscript_v9_clean.docx
+    - bedsharing_ms_v7.docx
+    - suid_literature_abstracts.md

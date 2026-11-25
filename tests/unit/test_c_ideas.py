@@ -10,6 +10,7 @@ from mmf.components import c_ideas
 from mmf.schemas.dataset import DataSource
 from mmf.schemas.ideas import BlockDomain, BlockDomains, Idea, IdeaBatch
 from mmf.schemas.manuscript import Claim, ManuscriptDecomposition, VariableMention
+from mmf.tuning import LEGACY_CHECKS
 
 
 def _block(sources):
@@ -311,7 +312,7 @@ def test_ideas_prompt_is_primed_with_the_source_roles():
     from mmf.llm.prompts import load_primed_prompt
 
     p = load_primed_prompt("c_ideas", "ROLES-TABLE")
-    assert p.system.startswith("You are a data scientist working in epidemiology study design.")
+    assert p.system.startswith("You are a data scientist working in observational study design.")
     assert p.system.rstrip().endswith("ROLES-TABLE") and "$" not in p.system
     assert "$design" in p.user_template
     assert load_primed_prompt("c_ideas", "other").sha256 == p.sha256  # hash covers the files, not the roles
@@ -337,7 +338,7 @@ def test_source_roles_config_and_cross_role_table(sources):
     prams = sources["cdc"].model_copy(update={"id": "prams", "title": "survey"})
     srcs = {"cdc": sources["cdc"], "prams": prams}
     assert roles.role_problems(specs, srcs) == ["prams: weight_variable 'WTANAL' is not a documented variable"]
-    text = roles.source_roles_text(specs, srcs)
+    text = roles.source_roles_text(specs, srcs, LEGACY_CHECKS)
     assert (
         "- cdc (mini). Role: case series and denominator." in text
         and "Years held (more can be acquired): 2015." in text

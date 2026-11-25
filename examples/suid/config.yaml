@@ -1,9 +1,11 @@
-# SUID proof-of-concept run (Aim 3). Documentation only: codebooks, user guides, data dictionaries.
-# No row-level data. Local model only (allow_cloud stays false).
-manuscripts:
-  - data/manuscripts/SUID_manuscript_v9_clean.docx            # developmental timing (PCA framework)
-  - data/manuscripts/bedsharing_ms_v7.docx                    # sleep environment + exposures under PCA
-  - data/manuscripts/literature/suid_literature_abstracts.md  # Ramirez lab / Lavista Ferres SUID + respiratory abstracts (PubMed)
+# SUID proof-of-concept (Aim 3). Documentation only: codebooks, user guides, data dictionaries. No row-level data.
+# Local model only (allow_cloud stays false). Run from the repository root:
+#   mmf run examples/suid/config.yaml
+# The papers (two manuscripts and the lab's PubMed abstracts) are in tuning/papers/ground_truth/.
+# The codebooks stay in data/ on the main branch: their paths are part of the C3 cache key of the November 2026
+# runs (runs/), so moving them would re-run C3.
+tuning: examples/suid/tuning
+
 codebooks:
   # Deterministic parsing only (llm_extract: false): the layouts below are parsed completely by the
   # table/NVSS/PRAMS parsers, and LLM enrichment at ~9 tok/s would take hours per codebook.
@@ -98,12 +100,4 @@ n_gaps: 3
 b_max_vars_per_call: 600
 out_dir: runs
 cache_dir: .cache/documents
-# Ideas the investigator judged important (C1 role-based pool, 2026-11-16), shown to the C4 importance rating for
-# calibration only. Ids refer to runs/suid_poc_20261103_ideas/C_ideas.roles-14b.md.
-c_reference_ideas:
-  - "Case-case: does SUID have a different postconceptional age distribution from deaths due to congenital anomalies or other causes? (I32, I39)"
-  - "Case-case: do sleep environments differ between SUID cases and accidental suffocation or other infant deaths? (I34, I36)"
-  - "Case-case: is maternal use of sleep aids or sedatives specific to SUID compared with other causes of infant death? (I43)"
-  - "Trends: is there a trend in bed sharing among SUID cases between 2008 and 2019? (I72)"
-  - "Measurement: how do infant sleeping arrangements and maternal smoking differ in recording between the case series (NCFRP) and the population reference (PRAMS), and how would that bias case-population comparisons? (I81, I82)"
-  - "Measurement: how is maternal prepregnancy BMI recorded differently on the birth certificate (linked file), in NCFRP and in PRAMS, and what does that imply for obesity comparisons? (I80, I83)"
+# The ideas the investigator judged important (C4 calibration) are in tuning/importance_anchors.md.

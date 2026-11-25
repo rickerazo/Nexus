@@ -21,6 +21,7 @@ from mmf.schemas.ideas import (
     InventoryDomain,
 )
 from mmf.schemas.manuscript import Claim, ManuscriptDecomposition
+from mmf.tuning import LEGACY_CHECKS, Checks
 
 ROLES = {"ncfrp": ["case"], "prams": ["reference"], "natl": ["denominator"]}
 SPECS = {
@@ -120,7 +121,9 @@ def test_dedupe_groups_near_duplicates_in_pool_order():
 
 
 def test_grounding_validator_enforces_the_design_checks():
-    check = c_narrow.grounding_validator(DESIGNS["case_population"], ROLES, SPECS, {"m.C1", "m.C3"})
+    check = c_narrow.grounding_validator(
+        DESIGNS["case_population"], ROLES, SPECS, {"m.C1", "m.C3"}, checks=LEGACY_CHECKS
+    )
     assert check(_answer()) == []
     problems = " | ".join(
         check(
@@ -136,7 +139,7 @@ def test_grounding_validator_enforces_the_design_checks():
     assert "coverage" not in problems  # the years held are never checked
     assert any("in the future" in x for x in check(_answer(period_end=2999)))
     # a case-only design cannot talk about risk
-    co = c_narrow.grounding_validator(DESIGNS["case_only"], ROLES, SPECS, {"m.C1"})
+    co = c_narrow.grounding_validator(DESIGNS["case_only"], ROLES, SPECS, {"m.C1"}, checks=LEGACY_CHECKS)
     p = co(_answer(statement="Does gestation modify SUID risk?", reference_sources=[], variables=["ncfrp:GEST"]))
     assert any("cannot estimate incidence or risk" in x for x in p)
     # not groundable: only the reason is checked
@@ -154,7 +157,9 @@ def test_years_not_held_are_recorded_not_rejected():
         period_start=2014,
         period_end=2023,
     )
-    check = c_narrow.grounding_validator(DESIGNS["case_population"], ROLES, SPECS, {"m.C1"}, max_year=2025)
+    check = c_narrow.grounding_validator(
+        DESIGNS["case_population"], ROLES, SPECS, {"m.C1"}, max_year=2025, checks=LEGACY_CHECKS
+    )
     assert check(a) == []
     assert c_narrow.years_to_acquire(a, SPECS) == [
         "ncfrp: 2020-2023 (held 2004-2019)",
@@ -165,7 +170,9 @@ def test_years_not_held_are_recorded_not_rejected():
 
 
 def test_bookkeeping_is_fixed_on_the_final_attempt():
-    check = c_narrow.grounding_validator(DESIGNS["case_population"], ROLES, SPECS, {"m.C1", "m.C3"})
+    check = c_narrow.grounding_validator(
+        DESIGNS["case_population"], ROLES, SPECS, {"m.C1", "m.C3"}, checks=LEGACY_CHECKS
+    )
     a = _answer(variables=["ncfrp:SMOKE", "prams:SMK"], supporting_claim_ids=["m.C1", "m.C3"])
     problems = check(a)
     assert any("survey weight" in p for p in problems) and any("m.C3 is not discussed" in p for p in problems)
@@ -345,7 +352,7 @@ def test_c3_and_c4_prompts_are_primed():
 
 def test_more_bookkeeping_is_fixed_but_design_needs_still_fail():
     claims = {"m.C1", "m.C3", "x.C3"}
-    check = c_narrow.grounding_validator(DESIGNS["case_population"], ROLES, SPECS, claims)
+    check = c_narrow.grounding_validator(DESIGNS["case_population"], ROLES, SPECS, claims, checks=LEGACY_CHECKS)
     fix = c_narrow.fix_bookkeeping(SPECS, claims)
     # a stray variable, an idle denominator is left alone (no variable needed), a cited but unlisted claim
     a = _answer(
@@ -365,3 +372,41 @@ def test_more_bookkeeping_is_fixed_but_design_needs_still_fail():
     fixed_c, notes_c = fix(c, check(c))
     assert notes_c == ["dropped ncfrp as case series (no variable used)"]
     assert any("needs at least 1 case series" in p for p in check(fixed_c))
+
+
+def test_checks_can_be_switched_off():
+    lenient = Checks(survey_weight_required=False, no_rate_wording_without_denominator=False)
+    design = DESIGNS["case_population"]
+    strict = c_narrow.grounding_validator(design, ROLES, SPECS, {"m.C1", "m.C3"}, checks=Checks())
+    loose = c_narrow.grounding_validator(design, ROLES, SPECS, {"m.C1", "m.C3"}, checks=lenient)
+    no_weight = _answer(variables=["ncfrp:SMOKE", "prams:SMK"])
+    assert any("survey weight" in p for p in strict(no_weight))
+    assert not any("survey weight" in p for p in loose(no_weight))
+    co = DESIGNS["case_only"]
+    risky = _answer(statement="Is the risk of the outcome higher among smokers?", reference_sources=[])
+    risky.variables = ["ncfrp:SMOKE"]
+    assert any("incidence or risk" in p for p in c_narrow.grounding_validator(co, ROLES, SPECS, {"m.C1"})(risky))
+    assert not any(
+        "incidence or risk" in p
+        for p in c_narrow.grounding_validator(co, ROLES, SPECS, {"m.C1"}, checks=lenient)(risky)
+    )
+    years = _answer(groundable=False, why_not="PRAMS Phase 8 does not cover 2015, so no common period exists.")
+    assert strict(years) == []  # years_not_a_limitation is off by default
+    with_years = c_narrow.grounding_validator(design, ROLES, SPECS, set(), checks=LEGACY_CHECKS)
+    assert with_years(years) == [c_narrow.YEARS_FEEDBACK]
+    fixed, notes = c_narrow.fix_bookkeeping(SPECS, set(), lenient)(no_weight, [])
+    assert "prams:WT" not in fixed.variables and not any("weight" in n for n in notes)
+
+
+def test_review_states_pick_and_switched_off_checks():
+    from mmf.schemas.ideas import DedupedPool, Grounding, Shortlist
+
+    text = c_narrow.review_markdown(
+        IdeaPool(),
+        DedupedPool(threshold=0.9),
+        Grounding(),
+        Shortlist(scores=[], rule="r"),
+        pick=3,
+        checks=Checks(survey_weight_required=False),
+    )
+    assert "Pick 3 by ticking" in text and "Checks switched off in the tuning: survey weight" in text

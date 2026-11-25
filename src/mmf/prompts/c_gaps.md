@@ -7,9 +7,9 @@ Rules:
 - `prior_art` states explicitly what the manuscripts already tested that is closest to this gap, and why the gap is still open. Gaps that merely restate a tested finding will be rejected.
 - `supporting_claim_ids` lists only claims the gap builds on, and `prior_art` or `rationale` must say how each one bears on the gap. `prior_art` may cite only claims in `supporting_claim_ids`.
 - `required_variables` use only (source_id, name) pairs from the mapping table below. Do not invent names.
-- A gap about incidence or rates needs a source that covers the population at risk (births), not only cases. Check the data source populations below: a source that records deaths only cannot supply denominators.
-- When a concept is computed from several variables (e.g. postconceptional age = gestational age at birth + age at death), list every component variable.
-- Prefer gaps that extend the manuscripts' own frameworks (e.g. developmental timing, effect modification) over generic ones.
+- A gap about incidence or rates needs a source that covers the population at risk$example_population_at_risk, not only cases. Check the data source populations below: a source that records $example_outcome_events only cannot supply denominators.
+- When a concept is computed from several variables (e.g. $example_derived_concept), list every component variable.
+- Prefer gaps that extend the manuscripts' own frameworks (e.g. $example_frameworks) over generic ones.
 
 ## user
 Manuscript decompositions (research questions, claims with ids, variables):

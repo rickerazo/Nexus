@@ -1,4 +1,9 @@
-"""Prompts are files under mmf/prompts/, versioned and hashed into the run manifest."""
+"""Prompts are files under mmf/prompts/, versioned and hashed into the run manifest.
+
+A prompt file may contain reserved tuning slots (`$tuning_*`, `$example_*`, `$check_*`, `$opt_*`). They are filled
+from the active tuning (`mmf.tuning`) when the file is loaded, before hashing, so the hash identifies the text the
+model sees. Other placeholders are filled per call with `bind` or `render`.
+"""
 
 from __future__ import annotations
 
@@ -31,9 +36,18 @@ class Prompt(BaseModel):
         )
 
 
-def load_prompt(name: str) -> Prompt:
+def fill_slots(text: str, slots: dict[str, str] | None = None) -> str:
+    """Fill the tuning slots; `None` = the active tuning (the package defaults outside a run)."""
+    if slots is None:
+        from mmf.tuning import active_slots
+
+        slots = active_slots()
+    return Template(text).safe_substitute(slots)
+
+
+def load_prompt(name: str, slots: dict[str, str] | None = None) -> Prompt:
     """Load `<name>.md`. The file has a `## system` section and a `## user` section."""
-    text = (PROMPT_DIR / f"{name}.md").read_text(encoding="utf-8")
+    text = fill_slots((PROMPT_DIR / f"{name}.md").read_text(encoding="utf-8"), slots)
     system, user = _split(text)
     return Prompt(
         name=name,
@@ -46,11 +60,11 @@ def load_prompt(name: str) -> Prompt:
 PRIMER = "science_primer"
 
 
-def load_primed_prompt(name: str, source_roles: str) -> Prompt:
+def load_primed_prompt(name: str, source_roles: str, slots: dict[str, str] | None = None) -> Prompt:
     """A two-layer prompt: the shared scientific primer as the system message (with the source-role table
     substituted) and `<name>.md`, which has only a `## user` section, as the task. The hash covers both files."""
-    primer = (PROMPT_DIR / f"{PRIMER}.md").read_text(encoding="utf-8")
-    task = (PROMPT_DIR / f"{name}.md").read_text(encoding="utf-8")
+    primer = fill_slots((PROMPT_DIR / f"{PRIMER}.md").read_text(encoding="utf-8"), slots)
+    task = fill_slots((PROMPT_DIR / f"{name}.md").read_text(encoding="utf-8"), slots)
     if any(line.strip().lower() == "## system" for line in task.splitlines()):
         raise ValueError(f"{name}.md is a primed task prompt: it must not have a '## system' section")
     _, user = _split("## system\n-\n" + task)

@@ -1,0 +1,48 @@
+# Short tuning values. Every key is optional: a key left out keeps the package default.
+# Which stage each value reaches is noted; editing a value re-runs that stage (its prompt hash changes).
+
+# E: who must report the caveats ("list caveats <reviewer> must report").
+reviewer: a domain scientist
+
+# C4: the 1-5 importance scale the model rates each gap on.
+importance_scale: >-
+  1 = trivial or already settled; 2 = minor; 3 = useful, would refine current understanding; 4 = would change how a
+  known problem is studied or targeted; 5 = would change practice or understanding substantially.
+
+# Example phrases shown inside prompts. Use examples from your own field; each one steers the model.
+# Keep the quotes: some values start with a space or are empty on purpose.
+examples:
+  concept: "household income"                                                     # A
+  operationalization: "body mass index = weight in kilograms / height in metres squared"  # A
+  domain_summary: "employment status, occupation and hours worked per week"       # C0
+  population_at_risk: ""            # legacy C: text after "the population at risk", e.g. " (births)"
+  outcome_events: "cases"           # legacy C: what a case-only source records
+  derived_concept: "body mass index = weight / height squared"                    # legacy C
+  frameworks: "timing, effect modification"                                       # legacy C
+  outcome_event: "the variable that records the event studied"                   # D
+  time_axis: "age at the event in days"                                           # D
+  derived_formula: "body mass index = weight in kg / (height in m)^2"             # D
+
+# Design checks, enforced in code at C3 and stated in the C1/C3 prompts.
+checks:
+  # A prevalence from a population reference must use the survey weight declared for that source
+  # (codebooks[].weight_variable in the config).
+  survey_weight_required: true
+  # A design without a denominator source may not use these words (it compares proportions or odds among cases).
+  no_rate_wording_without_denominator: true
+  rate_words: [incidence, risk, risks]
+  # true: the years a source holds are not a limitation because more years can be acquired; a question is never
+  # rejected for needing years not held (they are recorded as years to acquire). false: the years held are the
+  # years available.
+  years_not_a_limitation: false
+
+# C4/C5: how many gaps go on the shortlist (null = the config's c_shortlist) and how many the investigator picks.
+shortlist:
+  size: null
+  pick: 5
+
+# Optional: the order of the papers in papers/ground_truth/ and papers/future_directions/ (file names). Files not
+# listed follow in alphabetical order. The order matters only for reproducing earlier runs.
+# papers:
+#   ground_truth: [first_paper.pdf, second_paper.docx]
+#   future_directions: []

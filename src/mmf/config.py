@@ -10,6 +10,8 @@ import yaml
 from pydantic import BaseModel, Field, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from mmf.tuning import Tuning, load_tuning
+
 Backend = Literal["ollama", "openai_compatible"]
 SourceRole = Literal["case", "denominator", "reference"]
 
@@ -79,7 +81,24 @@ class SourceSpec(BaseModel):
 class RunConfig(BaseModel):
     """Everything that determines a run's outputs. Its sha256 is part of the run id."""
 
-    manuscripts: list[Path]
+    tuning: Path | None = Field(
+        default=None,
+        description="The project's tuning folder (goals, assumptions, designs, examples, checks, papers; see "
+        "`mmf init`). None = the package defaults.",
+    )
+    ground_truth: list[Path] = Field(
+        default_factory=list,
+        description="Ground-truth papers (established findings) besides those in the tuning folder's "
+        "papers/ground_truth/. Novelty and prior art are measured against them.",
+    )
+    future_directions: list[Path] = Field(
+        default_factory=list,
+        description="Papers whose open questions steer ideation (C1) and importance (C4), besides those in the "
+        "tuning folder's papers/future_directions/. Never counted as prior art.",
+    )
+    manuscripts: list[Path] = Field(
+        default_factory=list, description="Older name for `ground_truth`; read as ground-truth papers."
+    )
     codebooks: list[SourceSpec]
     backend: Backend = "ollama"
     model: str = "qwen2.5:14b"
@@ -154,7 +173,9 @@ class RunConfig(BaseModel):
     c_reason_temperature: float = Field(
         default=0.7, description="C3 reasoning turn (free text); the JSON turn uses `temperature`."
     )
-    c_shortlist: int = Field(default=10, description="C4: gaps shortlisted for the investigator, who picks 5.")
+    c_shortlist: int = Field(
+        default=10, description="C4: gaps shortlisted for the investigator (the tuning's shortlist.size overrides it)."
+    )
     c_min_importance: int = Field(default=3, description="C4: gaps rated below this importance (1-5) are filtered out.")
     c_shortlist_max_similarity: float = Field(
         default=0.85,
@@ -163,7 +184,8 @@ class RunConfig(BaseModel):
     )
     c_reference_ideas: list[str] = Field(
         default_factory=list,
-        description="Ideas the investigator judged important, shown to the C4 importance rating for calibration.",
+        description="Older place for the tuning folder's importance_anchors.md (ideas the investigator judged "
+        "important, shown to the C4 importance rating for calibration). Set one or the other, not both.",
     )
     out_dir: Path = Path("runs")
     cache_dir: Path = Path(".cache/documents")
@@ -175,3 +197,29 @@ class RunConfig(BaseModel):
 
     def sha256(self) -> str:
         return hashlib.sha256(self.model_dump_json(exclude={"out_dir", "cache_dir"}).encode()).hexdigest()
+
+    def load_tuning(self) -> Tuning:
+        """The tuning folder merged with the package defaults, checked against this config."""
+        t = load_tuning(self.tuning)
+        if t.anchors and self.c_reference_ideas:
+            raise ValueError(
+                "importance anchors are set both in the tuning folder (importance_anchors.md) and in the config "
+                "(c_reference_ideas); keep one"
+            )
+        return t
+
+    def papers(self, tuning: Tuning) -> tuple[list[Path], list[Path]]:
+        """(ground truth, future directions): the tuning folder's papers first, then the config's, without repeats.
+        Each paper's file stem names its A stage, so stems must be unique."""
+        gt = list(dict.fromkeys([*tuning.ground_truth, *self.ground_truth, *self.manuscripts]))
+        fd = [p for p in dict.fromkeys([*tuning.future_directions, *self.future_directions]) if p not in gt]
+        stems = [paper_id(p) for p in [*gt, *fd]]
+        clash = sorted({s for s in stems if stems.count(s) > 1})
+        if clash:
+            raise ValueError(f"papers share a name and would overwrite each other's A output: {clash}")
+        return gt, fd
+
+
+def paper_id(path: Path) -> str:
+    """The id of a paper's A stage and output file (A_<id>.json)."""
+    return path.stem.replace(" ", "_")[:40]

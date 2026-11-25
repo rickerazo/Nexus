@@ -4,7 +4,7 @@ Biomni gets what MMF gets before any LLM step: the manuscript texts, every docum
 (the parsed data dictionaries, as CSV), the original documents, and the investigator-supplied source roles from
 the config. It gets none of MMF's LLM outputs (claims, schema map, inventory, ideas) and none of MMF's prompts.
 
-Run with the MMF venv:  .venv/bin/python benchmarks/biomni/export_inputs.py configs/suid.yaml RUN_DIR
+Run with the MMF venv:  .venv/bin/python benchmarks/biomni/export_inputs.py examples/suid/config.yaml RUN_DIR
 """
 
 from __future__ import annotations
@@ -24,13 +24,15 @@ from mmf.schemas.dataset import DataSource
 
 def main(config: str, run_dir: str, sources_dir: str = "runs/suid_poc_20261103_ideas/sources") -> None:
     cfg = RunConfig.from_yaml(config)
+    tuning = cfg.load_tuning()
+    ground_truth, _ = cfg.papers(tuning)
     out = Path(run_dir) / "inputs"
     (out / "manuscripts").mkdir(parents=True, exist_ok=True)
     (out / "dictionaries").mkdir(exist_ok=True)
     (out / "original_documents").mkdir(exist_ok=True)
     manifest: dict[str, dict[str, str]] = {}
 
-    for p in cfg.manuscripts:
+    for p in ground_truth:
         doc = load_document(p, cfg.cache_dir)
         dest = out / "manuscripts" / f"{Path(p).stem}.txt"
         dest.write_text(doc.text)
@@ -50,7 +52,7 @@ def main(config: str, run_dir: str, sources_dir: str = "runs/suid_poc_20261103_i
         shutil.copy2(spec.path, orig)
         manifest[str(dest.relative_to(out))] = {"from": str(spec.path), "sha256": ds.document_sha256}
 
-    (out / "source_roles.md").write_text(roles.source_roles_text(cfg.codebooks, sources) + "\n")
+    (out / "source_roles.md").write_text(roles.source_roles_text(cfg.codebooks, sources, tuning.checks) + "\n")
     manifest["source_roles.md"] = {
         "from": config,
         "sha256": hashlib.sha256((out / "source_roles.md").read_bytes()).hexdigest(),
