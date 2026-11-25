@@ -15,6 +15,13 @@ examples:
   time_axis: "age at death in days"
   derived_formula: "postconceptional age in weeks = gestational age at birth + age at death in days / 7"
 
+schema_examples:
+  outcome_definition: "ICD codes, levels"
+  outcome_subtypes: "['R95', 'W75', 'R99']"
+  derived_concept: "postconceptional age"
+  derived_formula: "COMBGEST + AGED / 7"
+  time_scale: "age at death"
+
 checks:
   survey_weight_required: true         # PRAMS prevalences use WTANAL
   no_rate_wording_without_denominator: true

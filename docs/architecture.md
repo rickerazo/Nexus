@@ -71,7 +71,7 @@ which are neutral):
 | `primer.md`, `goals.md`, `assumptions.md` | the stance, aims and rules | primer of C1, C3, C4; assumptions also D |
 | `designs.yaml` | the C1/C3 designs (`tuning.Design`) | C1, C3 |
 | `importance_anchors.md` | ideas judged important | C4 |
-| `tuning.yaml` | prompt examples, reviewer, importance scale, `checks`, shortlist size and pick, paper order | A, C0, C1, C3, C4, D, E |
+| `tuning.yaml` | prompt examples, `schema_examples` (examples in D's Strategy field descriptions and retry messages; `d_strategy.llm_strategy`), reviewer, importance scale, `checks`, shortlist size and pick, paper order | A, C0, C1, C3, C4, D, E |
 
 Mechanism: prompt files carry reserved slots (`$tuning_*`, `$example_*`, `$check_*`, `$opt_*`). `Run` activates its
 tuning around every stage (`tuning.activated`), and `prompts.load_prompt` fills the slots *before* hashing, so a

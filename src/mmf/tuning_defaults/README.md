@@ -16,7 +16,7 @@ Every file and every key is optional. Whatever you leave out falls back to the p
 | `assumptions.md` | Facts and rules taken as given. | C1, C3, C4, D |
 | `designs.yaml` | The study designs ideas are generated and checked in. | C1, C3 |
 | `importance_anchors.md` | Ideas you judge important (calibration). | C4 |
-| `tuning.yaml` | Prompt examples, reviewer, importance scale, checks, shortlist size and pick, paper order. | A, C0, C1, C3, C4, D, E |
+| `tuning.yaml` | Prompt examples, strategy-schema examples, reviewer, importance scale, checks, shortlist size and pick, paper order. | A, C0, C1, C3, C4, D, E |
 
 Papers can be PDF, Word (.docx), Markdown or plain text. Files starting with `.` or `_` are ignored.
 

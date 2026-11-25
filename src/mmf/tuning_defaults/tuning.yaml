@@ -23,6 +23,14 @@ examples:
   time_axis: "age at the event in days"                                           # D
   derived_formula: "body mass index = weight in kg / (height in m)^2"             # D
 
+# Examples inside the field descriptions of D's strategy schema (the model reads them with the JSON schema).
+schema_examples:
+  outcome_definition: "codes, levels"
+  outcome_subtypes: "['A', 'B']"
+  derived_concept: "body mass index"
+  derived_formula: "WEIGHT / (HEIGHT * HEIGHT)"
+  time_scale: "age at the event"
+
 # Design checks, enforced in code at C3 and stated in the C1/C3 prompts.
 checks:
   # A prevalence from a population reference must use the survey weight declared for that source

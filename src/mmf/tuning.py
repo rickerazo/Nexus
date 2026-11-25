@@ -50,6 +50,16 @@ class Examples(BaseModel):
     derived_formula: str = Field(description="D: a quantity computed from several documented variables.")
 
 
+class SchemaExamples(BaseModel):
+    """Examples inside the field descriptions of D's Strategy schema (the model sees them with the JSON schema)."""
+
+    outcome_definition: str = Field(description="How an outcome is defined from its variable, e.g. 'codes, levels'.")
+    outcome_subtypes: str = Field(description="A list of outcome codes analysed separately, written as a list.")
+    derived_concept: str = Field(description="A quantity computed from several documented variables.")
+    derived_formula: str = Field(description="Its formula over variable names.")
+    time_scale: str = Field(description="A time axis for time-to-event models.")
+
+
 class Checks(BaseModel):
     """Optional design checks, enforced in code (C3) and stated in the prompts (C1, C3)."""
 
@@ -107,6 +117,7 @@ class Tuning(BaseModel):
     reviewer: str
     importance_scale: str
     examples: Examples
+    schema_examples: SchemaExamples
     checks: Checks = Checks()
     shortlist: ShortlistTuning = ShortlistTuning()
     anchors: list[str] = Field(default_factory=list, description="Ideas the investigator judged important (C4).")

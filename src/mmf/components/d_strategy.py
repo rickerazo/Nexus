@@ -14,7 +14,8 @@ from mmf.schemas.dataset import DataSource, SchemaMap
 from mmf.schemas.gap import KnowledgeGap
 from mmf.schemas.manuscript import ManuscriptDecomposition, VariableRole
 from mmf.schemas.run import LLMCallRecord
-from mmf.schemas.strategy import DERIVED, Strategy, StrategySet
+from mmf.schemas.strategy import DERIVED, Strategy, StrategySet, strategy_model
+from mmf.tuning import SchemaExamples, active
 from mmf.validate.grounding import unresolved_problems
 from mmf.validate.vocab import ModelClass, vocab_text
 
@@ -26,6 +27,16 @@ def prompt_hashes() -> list[str]:
     return [load_prompt(name).sha256 for name in PROMPTS]
 
 
+# Part of D's stage key. 2 (2026-11-25): the outcome variables and denominator sources are stated in the system
+# prompt (before, the model saw the literal placeholders), and outcome variables come from case sources only.
+D_LOGIC_VERSION = "2"
+
+
+def llm_strategy(examples: SchemaExamples | None = None) -> type[Strategy]:
+    """The Strategy model the LLM answers in: field-description examples from the tuning (the active one if None)."""
+    return strategy_model(**(examples or active().schema_examples).model_dump())
+
+
 RATE_MODELS = {ModelClass.POISSON_REGRESSION, ModelClass.NEGATIVE_BINOMIAL}
 TIME_MODELS = {ModelClass.COX_PROPORTIONAL_HAZARDS, ModelClass.TIME_STRATIFIED}
 
@@ -35,11 +46,14 @@ def strategy_validator(
     sources: dict[str, DataSource],
     outcome_refs: set[str] | None = None,
     denominator_sources: set[str] | None = None,
+    examples: SchemaExamples | None = None,
 ) -> Callable[[Strategy], list[str]]:
     """`outcome_refs`: keys of variables mapped from outcome-role concepts (Component B). If given and
     non-empty, the strategy's outcome must be one of them. `denominator_sources`: sources the run config marks
-    as the population at risk; a rate model may use one of them instead of an offset variable."""
+    as the population at risk; a rate model may use one of them instead of an offset variable. `examples`: the
+    tuning's wording for the retry messages (the active tuning if None)."""
     denoms = denominator_sources or set()
+    ex = examples or active().schema_examples
 
     def check(s: Strategy) -> list[str]:
         problems = unresolved_problems([r for r in s.all_refs() if r.source_id != DERIVED], sources)
@@ -49,7 +63,7 @@ def strategy_validator(
         if not s.exposures:
             problems.append(
                 "at least one exposure is required; if the question is how incidence changes along a time axis or "
-                "across subtypes, list that time-axis variable (e.g. a derived postconceptional age) as the exposure"
+                f"across subtypes, list that time-axis variable (e.g. a derived {ex.derived_concept}) as the exposure"
             )
         for term in s.interactions:
             if len(term) < 2:
@@ -63,7 +77,7 @@ def strategy_validator(
             options = f" or a denominator_source (one of {sorted(denoms)})" if denoms else ""
             problems.append(f"{s.model_class} requires an offset (denominator) variable{options}")
         if s.model_class in TIME_MODELS and s.time_scale is None:
-            problems.append(f"{s.model_class} requires a time_scale variable (the time axis, e.g. age at death)")
+            problems.append(f"{s.model_class} requires a time_scale variable (the time axis, e.g. {ex.time_scale})")
         out_key = s.outcome.variable.key()
         name = s.outcome.variable.name
         predictors = {r.key() for r in [*s.exposures, *s.covariates]}
@@ -150,13 +164,21 @@ def derived_problems(s: Strategy) -> list[str]:
     return problems
 
 
-def outcome_variable_keys(decomps: list[ManuscriptDecomposition], schema_map: SchemaMap) -> set[str]:
+def outcome_variable_keys(
+    decomps: list[ManuscriptDecomposition], schema_map: SchemaMap, case_sources: set[str] | None = None
+) -> set[str]:
+    """Variables B mapped from concepts A gave the outcome role. With `case_sources` (the sources that record
+    outcome events), only variables of those sources count: A sometimes labels a time axis or an exposure as an
+    outcome, and a mapping of it in a denominator or reference source is not an outcome. If that leaves nothing,
+    the unfiltered set is returned."""
     concepts = {v.concept.lower() for d in decomps for v in d.variables if v.role == VariableRole.OUTCOME}
-    return {
-        f"{m.source_id}:{m.variable.upper()}"
+    keys = {
+        (m.source_id, f"{m.source_id}:{m.variable.upper()}")
         for m in schema_map.mappings
         if m.variable and m.concept.lower() in concepts
     }
+    in_cases = {k for sid, k in keys if case_sources and sid in case_sources}
+    return in_cases or {k for _, k in keys}
 
 
 def generate_strategies(
@@ -166,15 +188,21 @@ def generate_strategies(
     client: LLMClient,
     schema_map: SchemaMap | None = None,
     denominator_sources: set[str] | None = None,
+    case_sources: set[str] | None = None,
     *,
     seed: int,
     temperature: float,
     max_retries: int,
     log_dir: Path | None,
 ) -> tuple[StrategySet, list[LLMCallRecord]]:
-    prompt = load_prompt("d_strategy").bind(vocab=vocab_text())
     claims = {c.id: c for d in decomps for c in d.claims}
-    outcome_refs = outcome_variable_keys(decomps, schema_map) if schema_map else set()
+    outcome_refs = outcome_variable_keys(decomps, schema_map, case_sources) if schema_map else set()
+    prompt = load_prompt("d_strategy").bind(
+        vocab=vocab_text(),
+        outcome_refs=", ".join(sorted(outcome_refs)) or "none identified; choose the event variable yourself",
+        denominator_sources=", ".join(sorted(denominator_sources or ())) or "none",
+    )
+    model = llm_strategy()
     out = StrategySet()
     records = []
     for i, gap in enumerate(gaps, start=1):
@@ -185,14 +213,12 @@ def generate_strategies(
             allowed_refs=allowed_refs_text(
                 sources, with_labels=True, only=(mapped_keys(schema_map) if schema_map else None) or None
             ),
-            vocab=vocab_text(),
-            denominator_sources=", ".join(sorted(denominator_sources or ())) or "none",
         )
         obj, rec = generate(
             client,
             prompt,
             user,
-            Strategy,
+            model,
             stage=f"D_strategy_{gap.id}",
             seed=seed,
             temperature=temperature,

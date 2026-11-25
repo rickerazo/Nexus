@@ -55,7 +55,6 @@ from mmf.schemas import (
     RunManifest,
     SchemaCheck,
     SchemaMap,
-    Strategy,
     StrategySet,
 )
 from mmf.schemas.ideas import DataInventory, Grounding, GroundingAnswer, IdeaBatch, IdeaPool, Shortlist
@@ -671,18 +670,22 @@ class Run:
     ) -> StrategySet:
         """D on the reviewed gaps. Claims cited from future-directions papers resolve too (`fd_decs`)."""
         denoms = {c.id for c in self.cfg.codebooks if c.denominator and c.id in sources}
+        cases = roles.ids_with_role(self.cfg.codebooks, sources, "case")
         key = _h(
             gaps.model_dump_json(),
             *(d.model_dump_json() for d in fd_decs or []),
             *d_strategy.prompt_hashes(),
             self.cfg.model,
             json.dumps(sorted(denoms)),
-            json.dumps(Strategy.model_json_schema(), sort_keys=True),
+            json.dumps(d_strategy.llm_strategy(self.tuning.schema_examples).model_json_schema(), sort_keys=True),
+            d_strategy.D_LOGIC_VERSION,
+            json.dumps(sorted(cases)),
+            json.dumps(sorted(d_strategy.outcome_variable_keys(decs, smap, cases))),
         )
         cached = self._cached("D", key, StrategySet, "D_strategies.json")
         if cached is None:
             cached, recs = d_strategy.generate_strategies(
-                gaps.gaps, [*decs, *(fd_decs or [])], sources, self.client, smap, denoms, **self._llm_kwargs()
+                gaps.gaps, [*decs, *(fd_decs or [])], sources, self.client, smap, denoms, cases, **self._llm_kwargs()
             )
             self._record(recs)
             self._store("D", key, cached, "D_strategies.json")

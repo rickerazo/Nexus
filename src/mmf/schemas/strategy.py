@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
-from pydantic import BaseModel, Field
+from typing import Any
+
+from pydantic import BaseModel, Field, create_model
 
 from mmf.schemas.dataset import VariableRef
 from mmf.validate.vocab import ModelClass, StudyDesign
@@ -85,6 +87,54 @@ class Strategy(BaseModel):
                 seen.add(r.key())
                 unique.append(r)
         return unique
+
+
+def strategy_model(
+    outcome_definition: str, outcome_subtypes: str, derived_concept: str, derived_formula: str, time_scale: str
+) -> type[Strategy]:
+    """The LLM-facing Strategy: the same fields as `Strategy`, with the examples in the field descriptions taken
+    from the project's tuning (`schema_examples`). With the SUID tuning its JSON schema equals `Strategy`'s."""
+
+    def described(model: type[BaseModel], name: str, text: str) -> tuple[Any, Any]:
+        return (model.model_fields[name].annotation, Field(description=text))
+
+    outcome = create_model(
+        "OutcomeSpec",
+        __base__=OutcomeSpec,
+        definition=described(
+            OutcomeSpec, "definition", f"How the outcome is defined from the variable (e.g. {outcome_definition})."
+        ),
+        subtypes=described(
+            OutcomeSpec,
+            "subtypes",
+            f"Codes or levels of the outcome variable analysed separately (e.g. {outcome_subtypes}); "
+            "empty if the outcome is analysed as one event. With 2+ subtypes the outcome variable may appear in "
+            "stratification and interactions, where it stands for the subtype.",
+        ),
+    )
+    derived = create_model(
+        "DerivedVariable",
+        __base__=DerivedVariable,
+        __doc__=f"A variable computed from documented variables of one source, e.g. {derived_concept}.",
+        formula=described(
+            DerivedVariable, "formula", f"Arithmetic over the input names only, e.g. '{derived_formula}'."
+        ),
+    )
+    return create_model(
+        "Strategy",
+        __base__=Strategy,
+        outcome=(outcome, ...),
+        time_scale=(
+            VariableRef | None,
+            Field(
+                description=f"Time axis for time-to-event or time-stratified models (e.g. {time_scale}); null if none."
+            ),
+        ),
+        derived=(
+            list[derived],
+            Field(description=f"Variables computed from several documented ones (e.g. {derived_concept}); [] if none."),
+        ),
+    )
 
 
 class StrategySet(BaseModel):

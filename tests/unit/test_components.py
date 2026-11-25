@@ -360,3 +360,101 @@ def test_missing_exposure_message_points_to_the_time_axis(sources):
     # 2026-11-11 SUID G3: a valid subtype-trajectory strategy failed four times with exposures empty
     (problem,) = (p for p in strategy_validator(_gap(), sources)(_strategy(exposures=[])) if "exposure" in p)
     assert problem.startswith("at least one exposure is required; if the question is how incidence changes")
+
+
+# ---- D with the tuning folder (2026-11-25) ----------------------------------------------
+
+
+class _SystemCapture:
+    """Fake client that records the system message too."""
+
+    backend, model = "fake", "fake-1"
+
+    def __init__(self, answers):
+        self.answers, self.systems, self.schemas = list(answers), [], []
+
+    def model_digest(self):
+        return "deadbeef"
+
+    def complete_json(self, system, user, json_schema, *, seed, temperature):
+        from mmf.llm.base import LLMResponse
+
+        self.systems.append(system)
+        self.schemas.append(json_schema)
+        return LLMResponse(text=self.answers.pop(0), model=self.model)
+
+
+def _outcome_dec():
+    from mmf.schemas.manuscript import VariableMention, VariableRole
+
+    d = _dec()
+    d.variables = [
+        VariableMention(
+            concept="sudden death", role=VariableRole.OUTCOME, operationalization="o", quote="q" * 20, page=1
+        )
+    ]
+    return d
+
+
+def test_outcome_variables_come_from_case_sources_when_roles_are_known():
+    from mmf.components.d_strategy import outcome_variable_keys
+
+    smap = SchemaMap(
+        mappings=[
+            ConceptMapping(concept="Sudden death", source_id="cdc", variable="ucod", compatibility="direct"),
+            ConceptMapping(concept="sudden death", source_id="survey", variable="DEATHQ", compatibility="proxy"),
+            ConceptMapping(concept="sex", source_id="cdc", variable="SEX", compatibility="direct"),
+        ]
+    )
+    decs = [_outcome_dec()]
+    assert outcome_variable_keys(decs, smap) == {"cdc:UCOD", "survey:DEATHQ"}
+    assert outcome_variable_keys(decs, smap, {"cdc"}) == {"cdc:UCOD"}
+    assert outcome_variable_keys(decs, smap, {"other"}) == {"cdc:UCOD", "survey:DEATHQ"}  # nothing left: unfiltered
+
+
+def test_d_states_outcome_variables_and_denominator_sources_in_the_system_prompt(sources):
+    from mmf.components.d_strategy import generate_strategies
+
+    smap = SchemaMap(
+        mappings=[ConceptMapping(concept="sudden death", source_id="cdc", variable="UCOD", compatibility="direct")]
+    )
+    client = _SystemCapture([_strategy().model_dump_json()])
+    out, _ = generate_strategies(
+        [_gap()],
+        [_outcome_dec()],
+        sources,
+        client,
+        smap,
+        {"cdc"},
+        {"cdc"},
+        seed=0,
+        temperature=0.0,
+        max_retries=0,
+        log_dir=None,
+    )
+    (system,) = client.systems
+    assert "Outcome variables mapped from the manuscripts: cdc:UCOD" in system
+    assert "Denominator sources: cdc." in system
+    assert "$" not in system
+    assert out.strategies[0].id == "S1"
+
+
+def test_strategy_schema_examples_come_from_the_tuning(sources):
+    import json
+    from pathlib import Path
+
+    from mmf.components.d_strategy import llm_strategy
+    from mmf.tuning import default_tuning, load_tuning
+
+    suid = load_tuning(Path(__file__).parents[2] / "examples" / "suid" / "tuning").schema_examples
+    # the SUID tuning gives exactly the schema D used before the tuning folder, so the model sees the same grammar
+    assert json.dumps(llm_strategy(suid).model_json_schema()) == json.dumps(Strategy.model_json_schema())
+    neutral = json.dumps(llm_strategy(default_tuning().schema_examples).model_json_schema())
+    for word in ("R95", "COMBGEST", "postconceptional", "death"):
+        assert word not in neutral
+    assert set(llm_strategy(suid).model_fields) == set(Strategy.model_fields)
+    # retry messages use the tuning's wording
+    (p,) = (p for p in strategy_validator(_gap(), sources, examples=suid)(_strategy(exposures=[])) if "exposure" in p)
+    assert "(e.g. a derived postconceptional age)" in p
+    (p,) = (p for p in strategy_validator(_gap(), sources)(_strategy(exposures=[])) if "exposure" in p)
+    assert "(e.g. a derived body mass index)" in p
