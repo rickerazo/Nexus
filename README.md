@@ -298,7 +298,8 @@ Instead, it:
 - [x] Component C redesigned (`mmf ideate`: inventory, ideas by study design, dedupe, grounding with design checks in code, scoring, shortlist; 2026-11-12 to 11-19)
 - [x] Benchmark against Biomni on the same local model (2026-11-19): see [the report](docs/reports/2026-11-19-mmf-first-runs-and-biomni-benchmark.md)
 - [x] Project tuning folder (`mmf init`): goals, assumptions, primer, designs, examples, checks, ground-truth and future-directions papers; SUID moved to `examples/suid/` (2026-11-25)
-- [ ] Blinded expert rating of the 27 benchmark questions (`runs/biomni_20261118/rater_sheet.md`)
+- [x] Public `release` branch for the methods paper: the package, tests and examples without the project history (`scripts/make_release.sh`; 2026-11-25)
+- [ ] Blinded expert rating of the 27 benchmark questions (`runs/biomni_20261118/rater_sheet.md`; guide in [docs/RATING.md](docs/RATING.md))
 - [ ] Rerun D and E on the investigator's 5 picks from the new shortlist
 - [ ] Internal validation (protocol in [docs/evaluation_protocol.md](docs/evaluation_protocol.md) is a draft and must be frozen before any scored run)
 - Pinned, only if funded: the Biomni benchmark with a large cloud model through an institutional endpoint

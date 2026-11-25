@@ -1,0 +1,30 @@
+{
+ "groundable": true,
+ "why_not": "",
+ "statement": "The proportion of sudden unexpected infant deaths (SUID) differs among maternal age groups in the CDC case series.",
+ "rationale": "This is a case-case comparison design that can identify associations but cannot establish causation or estimate population incidence rates due to the lack of a denominator source. The study will compare cases of SUID across different maternal age groups while controlling for other covariates like smoking during pregnancy, sex, and gestational age.",
+ "prior_art": "mini_manuscript.C2 highlights an excess risk in male infants after reaching 44 weeks postconceptional age, but the effect of maternal age on the developmental timeline remains unexplored. mini_agenda.C2 suggests that maternal age might influence SUID timing, but this relationship is not yet understood.",
+ "supporting_claim_ids": [
+  "mini_manuscript.C2",
+  "mini_agenda.C2"
+ ],
+ "case_sources": [
+  "cdc"
+ ],
+ "reference_sources": [],
+ "denominator_sources": [],
+ "period_start": 1983,
+ "period_end": 2022,
+ "required_concepts": [
+  "outcome",
+  "exposure"
+ ],
+ "variables": [
+  "cdc:UCOD",
+  "cdc:MAGER9",
+  "cdc:CIG_REC",
+  "cdc:SEX",
+  "cdc:COMBGEST"
+ ],
+ "cannot_establish": "Causation, population incidence rates or risk."
+}

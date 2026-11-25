@@ -1,0 +1,30 @@
+{
+ "groundable": true,
+ "why_not": "",
+ "statement": "Male infants with prenatal smoking exposure exhibit an earlier age at death compared to those without prenatal smoking exposure.",
+ "rationale": "The CDC data can be used to explore whether male infants who were exposed to maternal smoking during pregnancy experience sudden unexpected infant deaths at a younger postconceptional age than those not exposed. This is a descriptive analysis among cases and does not require a denominator source.",
+ "prior_art": "mini_manuscript.C3 suggests prenatal smoking is associated with earlier risk onset, but mini_agenda.C1 proposes exploring timing differences by maternal smoking status, which remains untested.",
+ "supporting_claim_ids": [
+  "mini_manuscript.C3",
+  "mini_agenda.C1"
+ ],
+ "case_sources": [
+  "cdc"
+ ],
+ "reference_sources": [],
+ "denominator_sources": [],
+ "period_start": 2000,
+ "period_end": 2020,
+ "required_concepts": [
+  "sex",
+  "maternal smoking status",
+  "age at death"
+ ],
+ "variables": [
+  "cdc:SEX",
+  "cdc:CIG_REC",
+  "cdc:UCOD",
+  "cdc:AGED"
+ ],
+ "cannot_establish": "incidence or risk estimates, causal relationships."
+}

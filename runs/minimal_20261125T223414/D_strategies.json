@@ -1,0 +1,110 @@
+{
+  "strategies": [
+    {
+      "id": "S1",
+      "gap_id": "G1",
+      "research_question": "Does the developmental timing of sudden unexpected infant death differ between male and female infants who were exposed to prenatal smoking?",
+      "outcome": {
+        "variable": {
+          "source_id": "cdc",
+          "name": "UCOD"
+        },
+        "definition": "[\"R95\", \"UNSPECIFIED\", \"W75\"]",
+        "subtypes": []
+      },
+      "exposures": [
+        {
+          "source_id": "cdc",
+          "name": "CIG_REC"
+        }
+      ],
+      "covariates": [
+        {
+          "source_id": "cdc",
+          "name": "SEX"
+        },
+        {
+          "source_id": "cdc",
+          "name": "COMBGEST"
+        }
+      ],
+      "interactions": [
+        [
+          {
+            "source_id": "cdc",
+            "name": "CIG_REC"
+          },
+          {
+            "source_id": "cdc",
+            "name": "SEX"
+          }
+        ]
+      ],
+      "stratification": [],
+      "offset": null,
+      "denominator_source": null,
+      "time_scale": {
+        "source_id": "cdc",
+        "name": "COMBGEST"
+      },
+      "derived": [],
+      "design": "cohort",
+      "model_class": "cox_proportional_hazards",
+      "rationale": "This study design follows a cohort of infants forward to assess the timing of sudden unexpected infant death in relation to prenatal smoking exposure and sex. The Cox proportional hazards model is chosen because it allows for the analysis of time-to-event data, enabling us to explore how the risk changes over postconceptional age. This approach does not establish causality or provide power calculations.",
+      "expected_direction": "The study aims to find whether there are differences in the timing of sudden unexpected infant death between male and female infants exposed to prenatal smoking."
+    },
+    {
+      "id": "S2",
+      "gap_id": "G2",
+      "research_question": "Does the impact of prenatal smoking on the risk of sudden unexpected infant death vary depending on the postconceptional age at which infants are exposed to smoking?",
+      "outcome": {
+        "variable": {
+          "source_id": "cdc",
+          "name": "UCOD"
+        },
+        "definition": "[\"R95\", \"W75\"]",
+        "subtypes": []
+      },
+      "exposures": [
+        {
+          "source_id": "cdc",
+          "name": "CIG_REC"
+        }
+      ],
+      "covariates": [
+        {
+          "source_id": "cdc",
+          "name": "COMBGEST"
+        },
+        {
+          "source_id": "cdc",
+          "name": "SEX"
+        }
+      ],
+      "interactions": [
+        [
+          {
+            "source_id": "cdc",
+            "name": "CIG_REC"
+          },
+          {
+            "source_id": "cdc",
+            "name": "COMBGEST"
+          }
+        ]
+      ],
+      "stratification": [],
+      "offset": null,
+      "denominator_source": null,
+      "time_scale": {
+        "source_id": "cdc",
+        "name": "AGED"
+      },
+      "derived": [],
+      "design": "cohort",
+      "model_class": "cox_proportional_hazards",
+      "rationale": "This study design follows a cohort of infants from birth to the event (sudden unexpected infant death) and assesses how prenatal smoking exposure, stratified by postconceptional age at which smoking occurred, impacts the risk over time. The Cox proportional hazards model is chosen because it allows for the analysis of time-to-event data while accounting for covariates and interaction terms.",
+      "expected_direction": "The expected direction would be that higher levels of prenatal smoking exposure earlier in pregnancy are associated with a steeper increase in the hazard rate leading up to sudden unexpected infant death compared to later exposures."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+ "ideas": [
+  {
+   "question": "Is there a difference in postconceptional age at which sudden unexpected infant death occurs for preterm and term infants?",
+   "comparison": "Cases of sudden unexpected infant death from cdc in preterm and term birth groups.",
+   "why_open": "The manuscripts have established that male infants show an excess risk after 44 weeks postconceptional age, but it is unclear whether this timing holds true for both preterm and full-term infants. Understanding these differences could help tailor preventive measures according to gestational age.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D3",
+    "D5"
+   ],
+   "data": "Use D3 (postconceptional age) and D5 (sex of the infant) to stratify cases of sudden unexpected infant death by preterm vs term gestational ages, then analyze the postconceptional age at which deaths occur in each group."
+  },
+  {
+   "question": "Does maternal age influence the timing of risk for sudden unexpected infant death?",
+   "comparison": "Cases of sudden unexpected infant death from cdc across different maternal age groups.",
+   "why_open": "Current studies have identified prenatal smoking as a modifier, but the effect of maternal age on the developmental timeline of risk remains unexplored. Investigating this could provide insights into additional risk factors and guide targeted interventions for younger or older mothers.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D3",
+    "D4"
+   ],
+   "data": "Use D3 (postconceptional age) and D4 (mother's age) to analyze the timing of sudden unexpected infant death risk across different maternal age categories."
+  },
+  {
+   "question": "Is there a difference in the rate of sudden unexpected infant death between singletons and multiple births?",
+   "comparison": "Cases of sudden unexpected infant death from cdc among singletons vs. multiple births.",
+   "why_open": "While studies have explored individual risk factors like smoking, the impact of birth type on sudden unexpected infant death timing is understudied. This could highlight new avenues for understanding and mitigating such risks in different family contexts.",
+   "case_sources": [
+    "cdc"
+   ],
+   "reference_sources": [],
+   "denominator_sources": [
+    "cdc"
+   ],
+   "domains": [
+    "D3"
+   ],
+   "data": "Use D3 (postconceptional age) to stratify cases of sudden unexpected infant death by singleton vs. multiple birth, then analyze the postconceptional age at which deaths occur in each group."
+  }
+ ]
+}

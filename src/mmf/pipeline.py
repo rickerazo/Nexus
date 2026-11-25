@@ -485,6 +485,9 @@ class Run:
             *self._tuning_key(fd_decs or []),
         )
         pool = self._cached("C_ideas", key, IdeaPool, "C_ideas.json")
+        skipped = c_ideas.unfillable_designs(self.tuning.designs, role_map)
+        for name, why in skipped.items():
+            self._warn(f"C_ideas: design {name} skipped: it {why}")
         if pool is None:
             kw = self._llm_kwargs()
             pool, recs = c_ideas.generate_ideas(
@@ -496,7 +499,7 @@ class Run:
                 source_roles,
                 role_map,
                 client,
-                designs=self.tuning.designs,
+                designs={k: v for k, v in self.tuning.designs.items() if k not in skipped},
                 seeds=self.cfg.c_ideation_seeds,
                 n_ideas=self.cfg.c_ideas_per_call,
                 min_new=self.cfg.c_min_new_ideas,

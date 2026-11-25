@@ -49,6 +49,23 @@ INVENTORY_PROMPT, IDEAS_PROMPT = "c_inventory", "c_ideas"
 DESIGNS: dict[str, Design] = default_tuning().designs
 
 
+def unfillable_designs(designs: dict[str, Design], roles: dict[str, list[str]]) -> dict[str, str]:
+    """Designs no idea could satisfy with the configured sources (design -> reason): a role it needs that too few
+    sources have, or fewer role-bearing sources than it compares. C1 skips them instead of spending retries."""
+    out = {}
+    for name, d in designs.items():
+        for role, n in d.needs.items():
+            have = sum(role in rs for rs in roles.values())
+            if have < n:
+                out[name] = f"needs {n} {ROLE_NAMES[role]} source(s); the config has {have}"
+                break
+        else:
+            have = sum(bool(rs) for rs in roles.values())
+            if have < d.min_sources:
+                out[name] = f"needs {d.min_sources} different sources with a role; the config has {have}"
+    return out
+
+
 def inventory_prompt_hash() -> str:
     return load_prompt(INVENTORY_PROMPT).sha256
 

@@ -1,0 +1,138 @@
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+INFO mmf.ingest.codebook: cdc: pass1=6 pass2=6 accepted=6 rejected=0
+WARNING mmf.pipeline: ingest_cdc: 6 identifier(s) in the codebook are not extracted variables; see runs/minimal_20261125T223414/sources/cdc.audit.json
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO mmf.ingest.pdf: loaded mini_agenda.md (1 pages, 680 chars)
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.pipeline: A_mini_agenda: mini_agenda: no study design extracted
+WARNING mmf.pipeline: A_mini_agenda: mini_agenda: no model class extracted
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+Stage B awaits review: edit runs/minimal_20261125T223414/review_B.md and set 'approved: true', then re-run.
+Resume with: mmf run examples/minimal/config.yaml --run-dir runs/minimal_20261125T223414
+approved stage B in runs/minimal_20261125T223414
+INFO mmf.pipeline: ingest_cdc: cache hit
+WARNING mmf.pipeline: ingest_cdc: 6 identifier(s) in the codebook are not extracted variables; see runs/minimal_20261125T223414/sources/cdc.audit.json
+INFO mmf.pipeline: A_mini_manuscript: cache hit
+INFO mmf.pipeline: A_mini_agenda: cache hit
+WARNING mmf.pipeline: A_mini_agenda: mini_agenda: no study design extracted
+WARNING mmf.pipeline: A_mini_agenda: mini_agenda: no model class extracted
+INFO mmf.pipeline: B: cache hit
+INFO httpx: HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+INFO mmf.pipeline: B_check: cache hit
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_gaps attempt 1 rejected: ['G1: supporting claim mini_manuscript.C2 is not discussed in prior_art or rationale; cite only claims the gap builds on and say how each one bears on it']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_gaps attempt 2 rejected: ['expected exactly 2 gaps, got 1']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+Stage C awaits review: edit runs/minimal_20261125T223414/review_C.md and set 'approved: true', then re-run.
+Resume with: mmf run examples/minimal/config.yaml --run-dir runs/minimal_20261125T223414
+approved stage C in runs/minimal_20261125T223414
+INFO mmf.pipeline: ingest_cdc: cache hit
+WARNING mmf.pipeline: ingest_cdc: 6 identifier(s) in the codebook are not extracted variables; see runs/minimal_20261125T223414/sources/cdc.audit.json
+INFO mmf.pipeline: A_mini_manuscript: cache hit
+INFO mmf.pipeline: A_mini_agenda: cache hit
+WARNING mmf.pipeline: A_mini_agenda: mini_agenda: no study design extracted
+WARNING mmf.pipeline: A_mini_agenda: mini_agenda: no model class extracted
+INFO mmf.pipeline: B: cache hit
+INFO httpx: HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+INFO mmf.pipeline: B_check: cache hit
+INFO mmf.pipeline: C: cache hit
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+Report: runs/minimal_20261125T223414/report.md
+smoke OK: runs/minimal_20261125T223414/report.md
+INFO mmf.pipeline: ingest_cdc: cache hit
+WARNING mmf.pipeline: ingest_cdc: 6 identifier(s) in the codebook are not extracted variables; see runs/minimal_20261125T223414/sources/cdc.audit.json
+INFO mmf.pipeline: A_mini_manuscript: cache hit
+INFO mmf.pipeline: A_mini_agenda: cache hit
+WARNING mmf.pipeline: A_mini_agenda: mini_agenda: no study design extracted
+WARNING mmf.pipeline: A_mini_agenda: mini_agenda: no model class extracted
+INFO mmf.pipeline: B: cache hit
+INFO httpx: HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+INFO mmf.pipeline: B_check: cache hit
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: GET http://localhost:11434/api/tags "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_case_population_s0 attempt 1 rejected: ['idea 1: this design needs at least 1 population reference source(s)', 'idea 2: this design needs at least 1 population reference source(s)', 'idea 3: this design needs at least 1 population reference source(s)']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_case_population_s0 attempt 2 rejected: ['idea 1: this design needs at least 1 population reference source(s)', 'idea 2: this design needs at least 1 population reference source(s)', 'idea 3: this design needs at least 1 population reference source(s)']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_case_population_s0 attempt 3 rejected: ['idea 1: this design needs at least 1 population reference source(s)', 'idea 2: this design needs at least 1 population reference source(s)', 'idea 3: this design needs at least 1 population reference source(s)']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_case_population_s0 attempt 4 rejected: ['idea 1: this design needs at least 1 population reference source(s)', 'idea 2: this design needs at least 1 population reference source(s)', 'idea 3: this design needs at least 1 population reference source(s)']
+WARNING mmf.components.c_ideas: C_ideas_case_population_s0: no valid ideas after 4 attempts; skipped
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_exposure_rates_s0 attempt 1 rejected: ['idea 1: this design needs at least 1 population reference source(s)', 'idea 2: this design needs at least 1 population reference source(s)', 'idea 3: this design needs at least 1 population reference source(s)']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_exposure_rates_s0 attempt 2 rejected: ['idea 1: this design needs at least 1 population reference source(s)', 'idea 2: this design needs at least 1 population reference source(s)', 'idea 3: this design needs at least 1 population reference source(s)']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_exposure_rates_s0 attempt 3 rejected: ['idea 1: this design needs at least 1 population reference source(s)', 'idea 2: this design needs at least 1 population reference source(s)', 'idea 3: this design needs at least 1 population reference source(s)']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_exposure_rates_s0 attempt 4 rejected: ['idea 1: this design needs at least 1 population reference source(s)', 'idea 2: this design needs at least 1 population reference source(s)', 'idea 3: this design needs at least 1 population reference source(s)']
+WARNING mmf.components.c_ideas: C_ideas_exposure_rates_s0: no valid ideas after 4 attempts; skipped
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_measurement_s0 attempt 1 rejected: ['idea 1: this design needs at least 2 different sources', 'idea 2: this design needs at least 2 different sources', 'idea 3: this design needs at least 2 different sources']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_measurement_s0 attempt 2 rejected: ['idea 1: this design needs at least 2 different sources', 'idea 2: this design needs at least 2 different sources', 'idea 3: this design needs at least 2 different sources']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_measurement_s0 attempt 3 rejected: ['idea 1: this design needs at least 2 different sources', 'idea 2: this design needs at least 2 different sources', 'idea 3: this design needs at least 2 different sources']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ideas_measurement_s0 attempt 4 rejected: ['idea 1: this design needs at least 2 different sources', 'idea 2: this design needs at least 2 different sources', 'idea 3: this design needs at least 2 different sources']
+WARNING mmf.components.c_ideas: C_ideas_measurement_s0: no valid ideas after 4 attempts; skipped
+WARNING mmf.pipeline: C_ideas_case_population_s0: no valid ideas after retries; skipped
+WARNING mmf.pipeline: C_ideas_exposure_rates_s0: no valid ideas after retries; skipped
+WARNING mmf.pipeline: C_ideas_measurement_s0: no valid ideas after retries; skipped
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ground_I5 attempt 1 rejected: ['supporting claim mini_manuscript.C2 is not discussed in prior_art or rationale; cite only claims the gap builds on and say how each one bears on it']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ground_I8 attempt 1 rejected: ['this design has no denominator source, so it cannot estimate incidence or risk: compare proportions or odds among cases']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ground_I8 attempt 2 rejected: ['this design has no denominator source, so it cannot estimate incidence or risk: compare proportions or odds among cases']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ground_I8 attempt 3 rejected: ['this design has no denominator source, so it cannot estimate incidence or risk: compare proportions or odds among cases']
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.llm.structured: C_ground_I8 attempt 4 rejected: ['this design has no denominator source, so it cannot estimate incidence or risk: compare proportions or odds among cases']
+WARNING mmf.components.c_narrow: C_ground_I8: no valid grounding after 4 attempts; skipped
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+WARNING mmf.pipeline: C_ground_I8: no valid grounding after retries; skipped
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+INFO httpx: HTTP Request: POST http://localhost:11434/api/embed "HTTP/1.1 200 OK"
+Shortlist for review: runs/minimal_20261125T223414/review_C_shortlist.md

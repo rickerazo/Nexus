@@ -1,0 +1,66 @@
+### Design:
+**Revised Question:** Does maternal age influence the timing of risk for sudden unexpected infant death (SUID) compared to other causes of infant death recorded within the same case series?
+
+This is a case-case comparison design, where we compare cases of SUID with cases of other causes of infant death from the same source.
+
+### Sources by Role:
+- **Case Series:** CDC
+  - *Role:* To record both SUID and non-SUID outcomes.
+  - *Justification:* The CDC data records detailed information on live births linked to infant deaths, which allows us to identify both cases of SUID and other causes of death in infants.
+
+### Period:
+**Years Needed:**
+- **1983-2022** (as per the coverage of CDC)
+
+### Variables:
+1. **Outcome:**
+   - **CDC:UCOD:** Underlying cause of death ICD-10
+     - *Values:* R95 = SIDS, R99 = UNSPECIFIED, W75 = ACCIDENTAL SUFFOCATION (We will define SUID as UCOD being R95 or R99)
+   - **CDC:AGED:** Age at death in days
+
+2. **Exposure:**
+   - **CDC:MAGER9:** Mother's age recode 9
+     - *Values:* 1 = UNDER 15, 2 = 15-19, 3 = 20-24 (We will group these into broader categories such as <20 and ≥20)
+
+3. **Covariates:**
+   - **CDC:CIG_REC:** Cigarette smoking during pregnancy
+     - *Values:* .B = DK/BLANK, 1 = NO, 2 = YES
+   - **CDC:SEX:** Sex of infant (to control for sex differences)
+     - *Values:* 1 = MALE, 2 = FEMALE
+   - **CDC:COMBGEST:** Combined gestation in weeks
+     - *Values:* 17-47=WEEKS, 99=UNKNOWN
+
+### Biases:
+#### Selection Bias:
+- The CDC data records all live births and linked infant deaths. However, the representativeness of this sample may be affected by incomplete or missing linkage between birth and death records.
+
+#### Information Bias:
+- Maternal age (MAGER9) is a categorical variable that may not capture subtle differences in risk.
+- Cigarette smoking during pregnancy (CIG_REC) and sex (SEX) are recorded at different times and might have missing data, affecting the comparability of cases with non-SUID outcomes.
+
+#### Confounding Bias:
+- Smoking during pregnancy could confound the relationship between maternal age and SUID risk. Age at death (AGED) and gestational age (COMBGEST) should be controlled for in analyses to mitigate potential confounding effects.
+
+### What the Design Cannot Establish:
+- **Causation:** The case-case comparison design can only identify associations; it cannot establish causality.
+- **Population Incidence Rates:** Since this is a case-case study, we do not have a denominator source to calculate incidence rates or risk. We are comparing proportions among cases.
+
+### Prior Art:
+#### Closest Claims from Manuscripts:
+- **mini_manuscript.C2 [Finding]:** Male infants showed an excess risk of sudden unexpected infant death after reaching 44 weeks postconceptional age.
+  - *Relevance:* This finding suggests that there might be a sex-specific timing effect for SUID, which can inform the study design but does not address maternal age directly.
+
+- **mini_manuscript.C3 [Finding]:** Prenatal smoking was associated with an earlier onset of the risk for sudden unexpected infant death.
+  - *Relevance:* This finding highlights another potential modifier (smoking) that should be controlled in our analysis to isolate the effect of maternal age on SUID timing.
+
+- **mini_manuscript.C4 [Limitation]:** The study lacked information on the sleep environment, which is not available in the linked birth-death files.
+  - *Relevance:* This limitation emphasizes the need for caution when interpreting findings due to missing data on environmental factors that could influence risk.
+
+#### Claims from Future Directions Papers:
+- **mini_agenda.C2 [Hypothesis]:** Maternal age might influence the timing of risk for infant death, but this relationship is not yet understood.
+  - *Relevance:* This hypothesis directly aligns with our research question and highlights a gap in current knowledge that we aim to address.
+
+### Verdict:
+These sources can answer a version of the question by performing a case-case comparison. The design can compare cases of SUID across different maternal age groups while controlling for other covariates like smoking during pregnancy, sex, and gestational age. However, it cannot establish causation or estimate population incidence rates due to its nature as a case-case study.
+
+Potential limitations include the need to handle missing data and confounding factors appropriately in statistical analyses. Given the existing literature highlighting modifiers such as smoking and sex, our research can provide new insights into maternal age's role in SUID risk timing.

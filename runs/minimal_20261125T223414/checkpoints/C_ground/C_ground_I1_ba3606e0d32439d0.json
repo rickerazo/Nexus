@@ -1,0 +1,30 @@
+{
+ "groundable": true,
+ "why_not": "",
+ "statement": "The postconceptional age at which sudden unexpected infant death occurs differs between preterm and term infants.",
+ "rationale": "This study uses a case-case comparison within the cdc dataset to explore differences in postconceptional age at which SUID occurs for preterm vs. term infants, given gestational data and death records.",
+ "prior_art": "mini_manuscript.C2 establishes an excess risk for male infants after 44 weeks postconceptional age but does not specify differences between preterm and term infants; mini_agenda.C1 hypothesizes that the timing of risk might differ, aligning with our research question. The question remains open due to a lack of detailed data on environmental factors like sleep environment.",
+ "supporting_claim_ids": [
+  "mini_manuscript.C2",
+  "mini_agenda.C1"
+ ],
+ "case_sources": [
+  "cdc"
+ ],
+ "reference_sources": [],
+ "denominator_sources": [
+  "cdc"
+ ],
+ "period_start": 2010,
+ "period_end": 2020,
+ "required_concepts": [
+  "postconceptional age",
+  "gestational age at birth",
+  "sex of infant"
+ ],
+ "variables": [
+  "cdc:COMBGEST",
+  "cdc:SEX"
+ ],
+ "cannot_establish": "The design cannot establish causation or account for environmental factors like sleep environment, which could influence risk timing."
+}

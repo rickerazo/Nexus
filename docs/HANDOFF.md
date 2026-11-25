@@ -10,7 +10,7 @@ This is the entry point for anyone picking up Nexus/MMF: where the project stand
 
 | Area | State |
 |---|---|
-| Pipeline (Components A–E, CLI, report) | Implemented and tested: 129 tests (2026-11-25), lint, strict mypy, CI on every push. Redesigned C runs with `mmf ideate`. |
+| Pipeline (Components A–E, CLI, report) | Implemented and tested: 130 tests (2026-11-25), lint, strict mypy, CI on every push. Redesigned C runs with `mmf ideate`. |
 | Tuning folder | **Added 2026-11-25.** Goals, assumptions, primer, designs, prompt examples, checks, importance anchors and the papers (ground truth vs future directions) live in a per-project folder (`mmf init`; [architecture.md](architecture.md#tuning-folder-tuningpy)). SUID is now `examples/suid/` (config, tuning, papers); its tuning reproduces every November prompt byte for byte, and `runs/suid_poc_20261103_ideas` replays `ideate` and `run` from cache with zero model calls. Codebooks stay in `data/` (their paths are in the C3 key). |
 | Codebook ingestion | 7 SUID sources parsed deterministically, **6,035 variables** (parser v4, 2026-11-09; was about 5,500). An independent audit runs on every ingest (§2). |
 | Component A (manuscript decomposition) | **Fixed 2026-11-06** (commit `1407505`). Before this, every run extracted claims only; see §5. |
@@ -98,25 +98,27 @@ Phases 1 and 2 of [the 2026-11-09 plan](plans/2026-11-09-ingest-audit-and-b-cros
 
 ## 4. Where to go next (priority order)
 
-**Now (as of 2026-11-19).** The C redesign and the Biomni benchmark are done ([report](reports/2026-11-19-mmf-first-runs-and-biomni-benchmark.md)). Items A–D below predate them; where they conflict, this list wins.
-0. **Gate: blinded rating** of the 27 benchmark questions (investigator plus one colleague). Do no further tuning before it.
-1. **Rules that the shortlist review showed are missing.** Each is a design check in code, like the existing ones.
-   - **Off-topic questions:** a measurement comparison must include a case series, or novelty must be weighed by topic relevance. In the final shortlist, G64, G65, G66 and G68 compare PRAMS with PRAMS.
-   - **Partial case series:** case sources need a coverage attribute. A rate design may not divide a partial case series (NCFRP) by all US births (G13, G19).
-   - **Bare claim ids:** namespace claim ids by manuscript so they are never ambiguous (I24, I54, I59).
-   - **Wording:** reject statements that put cases in a reference source (G74).
-2. **Close the loop on the new C.** Wire `mmf ideate` into `mmf run`, then rerun D and E on the investigator's 5 picks. Make E's blockers code-checked so its verdicts stop flipping.
-3. **Provenance and cost before repeated runs.** Record the git commit in the manifest (A.2), and have B generate its "none" rows in code (B.6).
-4. **Evaluation infrastructure (C.8–13):**
-   - a validators-off switch;
-   - the B0 single-prompt baseline;
-   - single-manuscript configs;
-   - freeze the protocol, then run k=5 scored runs.
+**Now (as of 2026-11-25).** The tuning folder and the public `release` branch are done. Items A–D below predate the C redesign; where they conflict, this list wins.
 
-   The blinded rater-sheet export (C.9) now exists in `benchmarks/biomni/score.py` and can be reused.
-5. **Parser debts:** PRAMS P8 Standard Section II (A.3), and the linked file's death-record fields (5e).
-6. **Epic Cosmos:** add it once the real data dictionary is exported.
+*The investigator's own pending items (they gate parts of the list below):*
+- **Blinded rating of the 27 benchmark questions**, with one colleague: follow [RATING.md](RATING.md). It gates any tuning of C and freezing the protocol. Afterwards the two sheets are analysed and added to the report.
+- **Recruit the second rater** and send them only `rater_sheet.md` and `rater_sheet.csv`.
+- **Pick 5 of the 10 shortlisted gaps** by ticking boxes in `runs/suid_poc_20261103_ideas/review_C_shortlist.md` (after rating: the shortlist shows which questions are MMF's). Gates the D and E rerun.
+- **Check two guesses in `data/README.md`:** what `INFRrace_AI.txt` is, and where the NFR-CRS codebook and the CDC code-name spreadsheet came from.
+- **Push:** `git push origin main release` (never `--all`: a local backup branch holds old institutional emails).
+- Later: export the Epic Cosmos data dictionary; review B after the batched rerun (item 5); decide when to freeze the protocol.
+
+*Development, in order (approved 2026-11-25; none of it tunes C):*
+1. **Provenance.** Record the git commit and a dirty-tree flag in the manifest, per invocation.
+2. **Three D fixes (approved).** Fill D's unbound `$outcome_refs` and `$denominator_sources` (the model sees them literally today; D's output will change); make the SUID examples in the Strategy field descriptions tunable (field names unchanged, SUID wording pinned by a golden test); make D's retry messages use the tuning examples.
+3. **Close the loop on the new C.** Front matter and ticked picks in `review_C_shortlist.md` → `C_selected.json` → D and E; `c_mode: ideate | legacy` in the config so `mmf run` goes A → B → C0–C5 → D → E; D sees a gap's own variables as well as B's mapped ones; E's blockers confirmed in code (unconfirmed ones demoted to caveats).
+4. **Evaluation infrastructure.** Validators-off switch (L−); the B0 single-prompt baseline, sharing the benchmark's checks; single-paper SUID configs; C0–C5 in the offline replay test; amendments F–H written into the protocol (still draft).
+5. **Cheaper B and the parser debts, spent in one SUID rerun** in a new run directory: sparse B (the model returns only real mappings; code writes the "none" rows); parsers for PRAMS P8 Standard Section II, the linked file's death fields (`UCOD`, `AGED`, `DOD_YY`, `DOD_MM`), level truncation and the split name (`PARSER_VERSION` 5); drop `cdc_codenames`; validate a hand-edited `B_schema.json` on reload. After the parser bump the November run directories no longer replay from cache with current code.
+6. **After the rating:** the missing design rules from the shortlist review (off-topic measurement comparisons such as G64–G66 and G68; partial case series divided by all births, G13 and G19; cases placed in a reference source, G74). These tune C, so they wait.
+7. **Epic Cosmos:** add it once the real data dictionary is exported.
 - **Pinned, only if funded:** condition O and the cloud-model Biomni arm (benchmark plan, "Pinned follow-up").
+
+**The public branch.** `scripts/make_release.sh` rebuilds `release` from main (an orphan branch: package, tests, examples, evaluation, benchmark code, `docs/method.md`; no runs, legacy, handoff, plans or reports; `data/` moves to `examples/suid/data/`). Its README and method doc live in `release_overlay/`. Run it after each change on main that should reach the public branch.
 
 **A. Make the first SUID result trustworthy** (this week)
 1. ~~Complete the §3 review cycle.~~ Done 2026-11-11 (report v2).
@@ -207,12 +209,15 @@ Phases 1 and 2 of [the 2026-11-09 plan](plans/2026-11-09-ingest-audit-and-b-cros
 | `examples/minimal/` | Minimal example (made-up manuscript, research agenda, ten-variable codebook); `make smoke` runs it |
 | `data/` | SUID codebooks and documentation (kept here: their paths are in the C3 cache key); see `data/README.md` |
 | `benchmarks/biomni/` | MMF vs Biomni benchmark: input export, sandboxed runner, shared scorer; see its README |
-| `scripts/` | `run_pipeline.sh` (long runs), `smoke.sh`, `fetch_pubmed.py` (any PubMed query into one abstracts paper) |
+| `scripts/` | `run_pipeline.sh` (long runs), `smoke.sh`, `fetch_pubmed.py` (any PubMed query into one abstracts paper), `make_release.sh` (rebuilds the public `release` branch) |
+| `release_overlay/` | The public branch's README and `docs/method.md` |
+| [docs/RATING.md](RATING.md) | One-page guide for the two blinded raters |
 | `evaluation/` | Rubric, rater sheet template, `analyze_eval.py` |
 | `tests/` | Unit tests and a replay integration test (recorded model responses, no model needed) |
 | `.github/` | CI workflow (`workflows/ci.yml`) |
 | `runs/suid_poc_20261103/` | SUID proof-of-concept run: A, B (reviewed), legacy C, D, E, report v1 and v2 |
 | `runs/suid_poc_20261103_ideas/` | Redesigned C on the same A and B: `C_*.json`, `review_C_shortlist.md`, earlier variants as `*.<tag>.json` |
 | `runs/biomni_20261118/` | Biomni benchmark: inputs, three seeds, scores, `report.md`, blinded rater sheet |
+| `runs/minimal_20261125T223414/` | First live run of `examples/minimal` with the tuning folder: A–E, then `ideate` (9 ideas → 6 grounded → 3 shortlisted) |
 | `runs/smoke_*`, `runs/*.log` | Smoke runs and driver logs. Runs before 2026-11-06 are unusable (§1) |
 | `legacy/` | Read-only exploratory prototype that preceded the package; see `legacy/README.md` |

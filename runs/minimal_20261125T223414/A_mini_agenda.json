@@ -1,0 +1,79 @@
+{
+  "manuscript_id": "mini_agenda",
+  "title": "Research agenda: open questions on the timing of infant death (made-up demonstration text)",
+  "document_sha256": "04282c7ea690da2900d3e251e8387979f38726145f4f313bf303c7f6d6b5f187",
+  "research_questions": [
+    "Test whether the male excess appears at the same postconceptional age in preterm and term infants.",
+    "Determine if maternal age modifies the timing of risk."
+  ],
+  "designs": [],
+  "model_classes": [],
+  "data_sources_used": [],
+  "variables": [
+    {
+      "concept": "male excess",
+      "role": "outcome",
+      "operationalization": "Not specified in text.",
+      "quote": "Future work should test whether the male excess appears at the same postconceptional age in preterm and term infants.",
+      "page": 1
+    },
+    {
+      "concept": "postconceptional age",
+      "role": "exposure",
+      "operationalization": "Not specified in text.",
+      "quote": "Future work should test whether the male excess appears at the same postconceptional age in preterm and term infants.",
+      "page": 1
+    },
+    {
+      "concept": "preterm infants",
+      "role": "stratifier",
+      "operationalization": "Not specified in text.",
+      "quote": "Future work should test whether the male excess appears at the same postconceptional age in preterm and term infants.",
+      "page": 1
+    },
+    {
+      "concept": "term infants",
+      "role": "stratifier",
+      "operationalization": "Not specified in text.",
+      "quote": "Future work should test whether the male excess appears at the same postconceptional age in preterm and term infants.",
+      "page": 1
+    },
+    {
+      "concept": "maternal age",
+      "role": "exposure",
+      "operationalization": "Not specified in text.",
+      "quote": "It remains unknown whether maternal age modifies the timing of risk. A limitation of current studies is that maternal age has been treated only as a confounder, never as an effect modifier on the developmental time scale.",
+      "page": 1
+    }
+  ],
+  "claims": [
+    {
+      "id": "mini_agenda.C1",
+      "kind": "hypothesis",
+      "statement": "The male excess in infant death may appear at different postconceptional ages for preterm and term infants.",
+      "quote": "Future work should test whether the male excess appears at the same postconceptional age in preterm and term infants.",
+      "page": 1
+    },
+    {
+      "id": "mini_agenda.C2",
+      "kind": "hypothesis",
+      "statement": "Maternal age might influence the timing of risk for infant death, but this relationship is not yet understood.",
+      "quote": "It remains unknown whether maternal age modifies the timing of risk.",
+      "page": 1
+    },
+    {
+      "id": "mini_agenda.C3",
+      "kind": "limitation",
+      "statement": "Current studies have only considered maternal age as a confounding factor, not as an effect modifier on the developmental timeline.",
+      "quote": "A limitation of current studies is that maternal age has been treated only as a confounder, never as an effect modifier on the developmental time scale.",
+      "page": 1
+    },
+    {
+      "id": "mini_agenda.C4",
+      "kind": "hypothesis",
+      "statement": "The onset of risk for infant death may occur earlier in infants born to younger mothers.",
+      "quote": "We hypothesize that the onset of risk is earlier among infants of the youngest mothers.",
+      "page": 1
+    }
+  ]
+}

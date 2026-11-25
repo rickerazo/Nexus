@@ -1,0 +1,34 @@
+{
+ "domains": [
+  {
+   "start": "AGED",
+   "name": "Age at Death",
+   "summary": "Number of days from birth until death."
+  },
+  {
+   "start": "CIG_REC",
+   "name": "Pregnancy Smoking",
+   "summary": "Mother's cigarette smoking status during pregnancy."
+  },
+  {
+   "start": "COMBGEST",
+   "name": "Gestational Age",
+   "summary": "Combined gestation period in weeks at birth."
+  },
+  {
+   "start": "MAGER9",
+   "name": "Mother's Age",
+   "summary": "Age category of the mother at time of birth."
+  },
+  {
+   "start": "SEX",
+   "name": "Infant Sex",
+   "summary": "Sex of the infant at birth."
+  },
+  {
+   "start": "UCOD",
+   "name": "Cause of Death",
+   "summary": "Underlying cause of death categorized by ICD-10 codes."
+  }
+ ]
+}

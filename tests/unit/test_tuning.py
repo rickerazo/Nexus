@@ -197,3 +197,12 @@ def test_future_directions_reach_c1_only_when_given():
 
     assert "Test timing by maternal age." in run(True)
     assert "Test timing by maternal age." not in run(False)
+
+
+def test_designs_no_source_can_fill_are_skipped():
+    one = {"cdc": ["case", "denominator"]}
+    skipped = c_ideas.unfillable_designs(c_ideas.DESIGNS, one)
+    assert set(skipped) == {"case_population", "exposure_rates", "measurement"}
+    assert "population reference source(s); the config has 0" in skipped["case_population"]
+    assert "2 different sources" in skipped["measurement"]
+    assert c_ideas.unfillable_designs(c_ideas.DESIGNS, ROLES) == {}

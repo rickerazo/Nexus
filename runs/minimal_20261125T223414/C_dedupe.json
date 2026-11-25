@@ -1,0 +1,56 @@
+{
+ "groups": [
+  {
+   "representative": "I1",
+   "members": [
+    "I1"
+   ],
+   "max_similarity": 0.0
+  },
+  {
+   "representative": "I2",
+   "members": [
+    "I2",
+    "I4",
+    "I7"
+   ],
+   "max_similarity": 0.948
+  },
+  {
+   "representative": "I3",
+   "members": [
+    "I3"
+   ],
+   "max_similarity": 0.0
+  },
+  {
+   "representative": "I5",
+   "members": [
+    "I5"
+   ],
+   "max_similarity": 0.0
+  },
+  {
+   "representative": "I6",
+   "members": [
+    "I6"
+   ],
+   "max_similarity": 0.0
+  },
+  {
+   "representative": "I8",
+   "members": [
+    "I8"
+   ],
+   "max_similarity": 0.0
+  },
+  {
+   "representative": "I9",
+   "members": [
+    "I9"
+   ],
+   "max_similarity": 0.0
+  }
+ ],
+ "threshold": 0.93
+}

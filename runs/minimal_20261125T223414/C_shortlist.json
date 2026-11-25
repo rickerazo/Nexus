@@ -1,0 +1,83 @@
+{
+  "scores": [
+    {
+      "gap_id": "G1",
+      "idea_id": "I1",
+      "design": "case_case",
+      "novelty": 0.193,
+      "nearest_claim": "mini_manuscript.C2",
+      "feasibility": 1.0,
+      "importance": 4,
+      "importance_reason": "The gap addresses an important and unresolved question about the developmental timeline of infant death risk in relation to gestational age (preterm vs. term). This knowledge would refine our understanding of when specific risks emerge during development, potentially informing targeted interventions or preventive measures.",
+      "score": 0.193,
+      "shortlisted": false,
+      "skipped_reason": "too similar to G3"
+    },
+    {
+      "gap_id": "G2",
+      "idea_id": "I2",
+      "design": "case_case",
+      "novelty": 0.267,
+      "nearest_claim": "mini_manuscript.C1",
+      "feasibility": 1.0,
+      "importance": 4,
+      "importance_reason": "The gap addresses a critical question about how maternal age influences the developmental timeline of infant death risk, which could refine our understanding of when and why SUID occurs differently across maternal age groups. This knowledge could lead to more targeted interventions for younger mothers who might be at higher risk earlier in their infants' development.",
+      "score": 0.267,
+      "shortlisted": true,
+      "skipped_reason": ""
+    },
+    {
+      "gap_id": "G3",
+      "idea_id": "I3",
+      "design": "case_case",
+      "novelty": 0.227,
+      "nearest_claim": "mini_manuscript.C2",
+      "feasibility": 1.0,
+      "importance": 4,
+      "importance_reason": "The gap explores whether the postconceptional age at which sudden unexpected infant death (SUID) occurs differs between singletons and multiple births, using a case-case comparison design. This addresses an important open question in understanding the developmental timeline of SUID risk factors specific to birth type.",
+      "score": 0.227,
+      "shortlisted": true,
+      "skipped_reason": ""
+    },
+    {
+      "gap_id": "G4",
+      "idea_id": "I5",
+      "design": "case_only",
+      "novelty": 0.193,
+      "nearest_claim": "mini_manuscript.C2",
+      "feasibility": 1.0,
+      "importance": 4,
+      "importance_reason": "This research gap aims to explore whether the developmental timing of sudden unexpected infant deaths (SUID) differs between preterm and term infants. It addresses a specific hypothesis that has not been directly tested in prior studies, which is important for understanding the risk factors and mechanisms underlying SUID. The case-only design allows for an exploration of patterns within cases but cannot establish causality or incidence rates. This gap would refine current understanding by providing insights into how gestational age influences the timing of infant death risk, potentially leading to more targeted interventions based on developmental stages.",
+      "score": 0.193,
+      "shortlisted": false,
+      "skipped_reason": "too similar to G3"
+    },
+    {
+      "gap_id": "G5",
+      "idea_id": "I6",
+      "design": "case_only",
+      "novelty": 0.138,
+      "nearest_claim": "mini_manuscript.C3",
+      "feasibility": 1.0,
+      "importance": 4,
+      "importance_reason": "The gap explores whether male infants exposed to prenatal smoking experience sudden unexpected infant deaths at a younger postconceptional age compared to those not exposed. This question is novel and directly addresses the timing of risk onset in relation to an important exposure variable (prenatal smoking). The proposed analysis would refine current understanding by providing insights into how prenatal exposures influence the developmental timeline of risk for infant death, which could have significant implications for preventive interventions.",
+      "score": 0.138,
+      "shortlisted": false,
+      "skipped_reason": "shortlist full"
+    },
+    {
+      "gap_id": "G6",
+      "idea_id": "I9",
+      "design": "trends",
+      "novelty": 0.181,
+      "nearest_claim": "mini_manuscript.C2",
+      "feasibility": 1.0,
+      "importance": 3,
+      "importance_reason": "This gap aims to explore whether the male excess risk for sudden unexpected infant deaths (SUID) differs between preterm and term infants across different periods. The design can compare proportions within the case series but cannot estimate incidence rates or changes in risk over time due to missing denominator data and confounding factors like sleep environment. This question is novel and would refine current understanding by providing insights into how gestational age might modify the developmental timeline of SUID risk for male infants.",
+      "score": 0.181,
+      "shortlisted": true,
+      "skipped_reason": ""
+    }
+  ],
+  "rule": "Gaps rated below the minimum importance (or unrated) are filtered out. The rest are ranked by novelty x feasibility, highest first; a gap whose statement is at least the maximum similarity to one already shortlisted is skipped; selection stops at the shortlist size. (size 3, minimum importance 3, maximum similarity 0.85)"
+}
