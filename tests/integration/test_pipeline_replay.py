@@ -31,6 +31,7 @@ def test_pipeline_end_to_end_replay(tmp_path: Path) -> None:
         ],
         model="replay",
         c_mode="legacy",  # the cassette holds the one-call C
+        b_sparse=False,  # and B with every row written by the model
         n_gaps=2,
         chunk_tokens=4000,
         out_dir=tmp_path,

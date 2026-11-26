@@ -126,6 +126,11 @@ class RunConfig(BaseModel):
     b_max_vars_per_call: int = Field(
         default=600, description="Component B maps concepts against at most this many variables per LLM call."
     )
+    b_sparse: bool = Field(
+        default=True,
+        description="B asks the model only for real mappings and writes the 'none' rows in code (most of B's output "
+        "used to be 'none' rows). False = the model writes every (concept, source) row, as before 2026-11-25.",
+    )
     b_max_mappings_per_call: int = Field(
         default=50,
         description="Component B asks for at most this many concept x source mappings per LLM call (~100 output "

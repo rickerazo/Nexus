@@ -98,6 +98,10 @@ chunk_tokens: 12000
 max_retries: 3
 n_gaps: 3
 b_max_vars_per_call: 600
+# false: the model wrote every (concept, source) row in the November 2026 runs, and B's cache key depends on it.
+# Set it to true (the default) at the next full B rerun: B then writes the "none" rows in code and takes a fraction
+# of the time.
+b_sparse: false
 out_dir: runs
 cache_dir: .cache/documents
 # The ideas the investigator judged important (C4 calibration) are in tuning/importance_anchors.md.

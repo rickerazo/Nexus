@@ -338,10 +338,11 @@ class Run:
         key = _h(
             *(d.model_dump_json() for d in decs),
             *(s.model_dump_json() for s in sources.values()),
-            *b_schema_map.prompt_hashes(),
+            *b_schema_map.prompt_hashes(self.cfg.b_sparse),
             self.cfg.model,
             str(self.cfg.b_max_vars_per_call),
             str(self.cfg.b_max_mappings_per_call),
+            *(("sparse",) if self.cfg.b_sparse else ()),
         )
         cached = self._cached("B", key, SchemaMap, "B_schema.json")
         if cached is None:
@@ -352,6 +353,7 @@ class Run:
                 max_vars_per_call=self.cfg.b_max_vars_per_call,
                 max_mappings_per_call=self.cfg.b_max_mappings_per_call,
                 checkpoint_dir=self.run_dir / "checkpoints" / "B",
+                sparse=self.cfg.b_sparse,
                 salt=_h(self.cfg.model, str(self.cfg.seed), str(self.cfg.temperature), str(self.cfg.num_ctx)),
                 **self._llm_kwargs(),
             )

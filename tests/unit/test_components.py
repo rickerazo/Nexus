@@ -531,3 +531,37 @@ def test_e_blockers_come_from_code_and_model_blockers_are_kept_apart(sources):
     assert "smoking is self-reported" in rep.caveats
     no_denominator = deterministic_report(_strategy(offset=None), sources)
     assert not no_denominator.feasible and "needs a denominator" in no_denominator.blockers[0]
+
+
+def test_sparse_b_accepts_only_real_mappings_and_writes_the_none_rows_in_code(sources):
+    from mmf.components.b_schema_map import NOT_RETURNED, SchemaMapOut, fill_none_rows
+
+    batch = [Concept("sex", "covariate", "o"), Concept("income", "exposure", "o")]
+    empty = SchemaMapOut(mappings=[], source_summaries={})
+    assert map_validator(sources, batch)(empty)  # full mode: an empty answer is rejected
+    assert map_validator(sources, batch, sparse=True)(empty) == []
+    one = SchemaMapOut.model_validate(
+        {
+            "mappings": [
+                {"concept": "sex", "source_id": "cdc", "variable": "SEX", "compatibility": "direct", "rationale": "r"},
+                {"concept": "income", "source_id": "cdc", "variable": None, "compatibility": "none", "rationale": "x"},
+            ],
+            "source_summaries": {},
+        }
+    )
+    assert map_validator(sources, batch, sparse=True)(one) == []
+    assert fill_none_rows(one, sources, batch) == len(sources) * 2 - 1
+    rows = {(x.concept, x.source_id): x for x in one.mappings}
+    assert rows[("sex", "cdc")].variable == "SEX"
+    assert rows[("income", "cdc")].variable is None and rows[("income", "cdc")].rationale == NOT_RETURNED
+    assert len(rows) == len(sources) * 2  # every (concept, source) pair has a row
+    # what the model does return is still checked
+    bad = SchemaMapOut.model_validate(
+        {
+            "mappings": [
+                {"concept": "sex", "source_id": "cdc", "variable": "NOPE", "compatibility": "direct", "rationale": "r"}
+            ],
+            "source_summaries": {},
+        }
+    )
+    assert any("not a documented variable" in p for p in map_validator(sources, batch, sparse=True)(bad))

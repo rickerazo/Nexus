@@ -20,11 +20,14 @@ from mmf.schemas.manuscript import ManuscriptDecomposition
 from mmf.schemas.run import LLMCallRecord
 
 PROMPTS = ("b_schema_map",)
+SPARSE_PROMPT = "b_schema_map_sparse"
+# Rationale of the "none" rows that code writes in sparse mode.
+NOT_RETURNED = "The model returned no mapping for this concept in this source (row written in code)."
 
 
-def prompt_hashes() -> list[str]:
+def prompt_hashes(sparse: bool = False) -> list[str]:
     """sha256 of every prompt this component uses; part of the stage cache key."""
-    return [load_prompt(name).sha256 for name in PROMPTS]
+    return [load_prompt(name).sha256 for name in ((SPARSE_PROMPT,) if sparse else PROMPTS)]
 
 
 COMPAT = {"direct", "proxy", "derived", "none"}
@@ -90,11 +93,14 @@ def split_names(value: str, source: DataSource) -> list[str]:
 
 
 def map_validator(
-    sources: dict[str, DataSource], batch: Sequence[Concept] | None = None
+    sources: dict[str, DataSource], batch: Sequence[Concept] | None = None, sparse: bool = False
 ) -> Callable[[MapLike], list[str]]:
+    """`sparse`: the model returns only real mappings (see `fill_none_rows`), so an empty list and missing
+    (concept, source) pairs are accepted; everything it does return is checked as before."""
+
     def check(m: MapLike) -> list[str]:
         problems = []
-        if batch and not m.mappings:
+        if batch and not m.mappings and not sparse:
             problems.append("no mappings were returned; return one mapping per concept per data source listed")
         for x in m.mappings:
             if batch is not None and canonical_concept(x.concept, batch) is None:
@@ -120,13 +126,34 @@ def map_validator(
             if x.variable is None and x.compatibility != "none":
                 problems.append(f"mapping for {x.concept!r}: null variable requires compatibility 'none'")
         if batch and m.mappings:
-            problems.extend(_coverage_problems(m, sources, batch))
+            problems.extend(_coverage_problems(m, sources, batch, require_all=not sparse))
         return problems
 
     return check
 
 
-def _coverage_problems(m: MapLike, sources: dict[str, DataSource], batch: Sequence[Concept]) -> list[str]:
+def fill_none_rows(m: SchemaMapOut, sources: dict[str, DataSource], batch: Sequence[Concept]) -> int:
+    """Sparse mode: drop the "none" rows the model returned anyway and write one "none" row for every
+    (concept, source) pair it gave no mapping for, in place. Returns how many rows code wrote. Most of B's output
+    used to be such rows (about 100 output tokens each), which is where B's hours went."""
+    m.mappings = [x for x in m.mappings if x.variable]
+    covered = {(canonical_concept(x.concept, batch), x.source_id) for x in m.mappings}
+    n = 0
+    for c in batch:
+        for sid in sources:
+            if (c.name, sid) not in covered:
+                m.mappings.append(
+                    MappingOut(
+                        concept=c.name, source_id=sid, variable=None, compatibility="none", rationale=NOT_RETURNED
+                    )
+                )
+                n += 1
+    return n
+
+
+def _coverage_problems(
+    m: MapLike, sources: dict[str, DataSource], batch: Sequence[Concept], require_all: bool = True
+) -> list[str]:
     """Every (concept, source) pair needs a row, and no (concept, source, variable) may repeat. On 2026-11-10 the
     model filed its 'sex' rows under 'sex (male, female)': one concept doubled, the other left unmapped."""
     problems = []
@@ -149,7 +176,7 @@ def _coverage_problems(m: MapLike, sources: dict[str, DataSource], batch: Sequen
         )
     covered = {(c, s) for c, s, _ in seen}
     missing = [f"{c.name!r} / {sid}" for c in batch for sid in sources if (c.name, sid) not in covered]
-    if missing:
+    if missing and require_all:
         problems.append(
             f"no row for {', '.join(missing)}; return at least one row for every concept in every data source "
             "(variable null and compatibility 'none' when nothing matches)"
@@ -207,6 +234,7 @@ def map_schema(
     max_mappings_per_call: int = 50,
     checkpoint_dir: Path | None = None,
     salt: str = "",
+    sparse: bool = False,
 ) -> tuple[SchemaMap, list[LLMCallRecord], list[str]]:
     """One call per (source group, concept batch); large codebooks are split into groups and long concept
     lists into batches so each call fits the context and the output cap. Mappings are merged. For a concept
@@ -217,12 +245,16 @@ def map_schema(
 
     Returns (schema map, call records, warnings). Warnings record concept names rewritten to their sent form,
     rows split into one per variable, and resumed calls. A (concept, source) pair without a row, or a repeated
-    row, fails validation and is retried."""
+    row, fails validation and is retried.
+
+    `sparse`: the model is asked only for real mappings and code writes the "none" rows (`fill_none_rows`). The
+    embedding cross-check (`b_crosscheck`) is then the guard against a real match the model left out."""
     concepts = collect_concepts(decompositions)
     if not concepts:
         raise StageInputError("B", ["no concepts to map: Component A extracted no variables from any manuscript"])
-    prompt = load_prompt("b_schema_map")
+    prompt = load_prompt(SPARSE_PROMPT if sparse else "b_schema_map")
     merged = SchemaMap()
+    written = 0
     records = []
     warnings: list[str] = []
     resumed = total = 0
@@ -232,7 +264,7 @@ def map_schema(
             sent = concepts[bi : bi + batch]
             stage = f"B_schema_map_{gi}_{bi // batch}"
             user = prompt.render(concepts=concepts_text(sent), sources=sources_text(group))
-            validator = map_validator(group, sent)
+            validator = map_validator(group, sent, sparse)
             total += 1
             ckpt = (
                 checkpoint_dir / f"{stage}_{_call_key(salt, prompt.sha256, user)[:16]}.json" if checkpoint_dir else None
@@ -261,6 +293,8 @@ def map_schema(
                 if ckpt is not None:
                     ckpt.parent.mkdir(parents=True, exist_ok=True)
                     ckpt.write_text(obj.model_dump_json(indent=1))
+            if sparse:
+                written += fill_none_rows(obj, group, sent)
             renamed = canonicalize(obj, sent)
             if renamed:
                 warnings.append(f"{stage}: {renamed} concept names canonicalized to the names sent")
@@ -280,6 +314,11 @@ def map_schema(
     merged.mappings = [m for m in merged.mappings if m.variable or (m.concept, m.source_id) not in mapped]
     if resumed:
         warnings.append(f"B: resumed {resumed} of {total} calls from checkpoint")
+    if sparse:
+        warnings.append(
+            f"B (sparse): {written} 'none' rows were written in code for pairs the model returned no mapping for; "
+            "check the cross-check's possible misses in review_B.md"
+        )
     return merged, records, warnings
 
 
