@@ -301,11 +301,14 @@ Instead, it:
 - [x] Public `release` branch for the methods paper: the package, tests and examples without the project history (`scripts/make_release.sh`; 2026-11-25)
 - [ ] Blinded expert rating of the 27 benchmark questions (`runs/biomni_20261118/rater_sheet.md`; guide in [docs/RATING.md](docs/RATING.md))
 - [x] `mmf run` goes A → B → C0–C5 → D → E: the gaps ticked in the shortlist are D's input; E's blockers come from code checks (2026-11-25)
+- [x] Evaluation tooling: validators-off ablation, B0 baseline, single-paper configs, offline replay of the default flow (2026-11-25)
+- [x] Cheaper B (`b_sparse`) and parser 5 (linked-file death-record fields, page-crossing value lists): 6,041 variables (2026-11-25)
 - [ ] Rerun D and E on the investigator's 5 picks from the SUID shortlist (waiting for the picks)
+- [ ] Full SUID rerun with parser 5 and sparse B (new run directory; B reviewed again)
 - [ ] Internal validation (protocol in [docs/evaluation_protocol.md](docs/evaluation_protocol.md) is a draft and must be frozen before any scored run)
 - Pinned, only if funded: the Biomni benchmark with a large cloud model through an institutional endpoint
 
-Known issue: the PRAMS Phase 8 Standard Section II codebook parses to only 4 variables; its layout needs a dedicated parser.
+Note: the PRAMS Phase 8 Standard Section II codebook in `data/codebooks/` is a one-page document with five variables; it is parsed completely (four variables plus `ID`, which has no question number).
 
 The exploratory scripts that preceded this package are kept read-only in [legacy/ai_for_science/](legacy/ai_for_science/).
 

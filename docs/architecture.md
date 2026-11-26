@@ -183,6 +183,13 @@ Stage caching: `manifest.stage_hashes[stage]` is the sha256 of the stage's input
 
 The C shortlist is reviewed in `review_C_shortlist.md` by ticking gaps; see *Review (C5)* above. `mmf approve RUN` (no stage) approves whichever review is waiting.
 
+## Parser versions, sparse B and kept sources
+
+- `ingest/codebook.PARSER_VERSION` is part of every source's ingest key. Version 5 (2026-11-25) reads NVSS field headers that have no file-flag cell (the death-record section of the linked birth/infant death guide; a Len cell must agree with its Position cell, which tells a header from a value followed by a number), "value label" on one line, value lists that continue on the next page of the layout, and a PRAMS name wrapped onto two lines.
+- A parser change re-ingests every source, which changes B's key. `mmf run --keep-sources` keeps the sources a run directory already holds (the document hash must still match) so a reviewed B and everything after it stay valid; the manifest records a warning.
+- `b_sparse` (default true): B's prompt (`b_schema_map_sparse.md`) asks only for real mappings; `b_schema_map.fill_none_rows` writes the "none" rows. The embedding cross-check is the guard against a match the model left out.
+- A hand-edited `B_schema.json` is validated against the sources when it is reloaded.
+
 ## Evaluation switches
 
 - `validators: false` (config): the L− ablation. `structured.validators_off` makes `generate` accept the first answer that parses; salvage and content retries are off, and so is the B cross-check. The grammar, the ingestion audit and the empty-stage stops remain. The manifest records `validators: false`, the report carries a banner, and a run directory cannot switch setting.

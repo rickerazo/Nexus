@@ -161,3 +161,148 @@ def test_pass1_prams_section_without_qnum():
     assert vars_["SLEEPPOS"].levels == [".S=SKIP", "1=SIDE", "2=BACK"]
     # the unnumbered pass only reads pages without a Q# column
     assert "CIG_PRIOR" not in {v.name for v in pass1_regex(_doc("Q#\n" + page))}
+
+
+DEATH_SECTION = """Position
+Len
+File*
+Field
+
+Description
+
+Flag Position
+Values Definition
+
+1356-1358
+3
+AGED
+
+Age at Death in Days
+
+
+
+000-365 Number of days
+
+1359
+
+1
+AGER5
+Infant age recode 5
+
+
+
+1
+Under 1 hour
+
+
+
+5
+28 days and over (postneonatal)
+
+1367
+
+1              FILLER
+FILLER
+
+Blank
+
+UNDERLYING CAUSE OF DEATH
+
+1368-1371
+4
+UCOD
+
+ICD Code (10th Revision) See the International Classification of Diseases, 1992
+Revision, Volume 1.
+
+1372
+
+1              FILLER
+FILLER
+
+1672-1675
+4
+
+DOD_YY
+Data Year
+
+
+
+2015
+2015
+
+287
+
+1
+P,G
+BMI_R
+Body Mass Index Recode
+282
+
+1
+Underweight <18.5
+"""
+NEXT_PAGE = """Position
+Len
+File*
+Field
+
+Description
+
+Flag Position
+Values Definition
+
+Note: Flag definitions: 0 - not reported in either year
+
+2
+Normal 18.5-24.9
+
+9
+Unknown or not stated
+
+288
+
+1
+P,G
+WTGAIN
+Weight Gain
+
+00-97
+Weight gain in pounds
+"""
+APPENDIX = "Appendix\n\n054\nAcute upper respiratory infections (J00-J06)\n"
+
+
+def _doc(*pages):
+    from mmf.ingest.pdf import Document, Page
+
+    return Document(path="x", sha256="0", title="t", pages=[Page(number=i, text=p) for i, p in enumerate(pages, 1)])
+
+
+def test_pass1_nvss_death_record_section_and_page_crossing_values():
+    """Parser 5 (2026-11-25): headers without a file-flag cell, 'value label' on one line, value lists that cross a
+    page break, and no FILLER header mistaken for a value."""
+    vars_ = {v.name: v for v in pass1_regex(_doc(DEATH_SECTION, NEXT_PAGE, APPENDIX))}
+    assert set(vars_) == {"AGED", "AGER5", "UCOD", "DOD_YY", "BMI_R", "WTGAIN"}
+    assert vars_["AGED"].label == "Age at Death in Days" and vars_["AGED"].levels == ["000-365=Number of days"]
+    assert vars_["AGER5"].levels == ["1=Under 1 hour", "5=28 days and over (postneonatal)"]  # stops at the filler
+    assert vars_["UCOD"].label.startswith("Underlying cause of death: ICD Code (10th Revision)")
+    assert vars_["UCOD"].label.endswith("Revision, Volume 1.") and vars_["UCOD"].levels == []
+    assert vars_["DOD_YY"].label == "Data Year"  # a blank line between Len and the name
+    assert vars_["DOD_YY"].notes == "position=1672-1675; file=death record"
+    # the value list continues on the next page, past its repeated column header, and stops at the next field
+    assert vars_["BMI_R"].levels == ["1=Underweight <18.5", "2=Normal 18.5-24.9", "9=Unknown or not stated"]
+    assert vars_["WTGAIN"].levels == ["00-97=Weight gain in pounds"]  # and never runs on into an appendix
+
+
+def test_pass1_prams_name_wrapped_onto_two_lines():
+    page = (
+        "Variable\nSAS Label\nFormat\nCodes\nTRANS\nInfant transferred\nYNF\n.U=UNKNOWN\n1=YES\n2=NO\n"
+        "VT_NONHISPANIC_WHIT\nE\nVermont Collapsed Maternal\nRace/Ethnicity: Non-Hispanic White?\nYNF\n"
+        ".U=UNKNOWN\n1=YES\n2=NO\nYY4_DOB\nYear of birth\nBCF\n.U=UNKNOWN\n"
+    )
+    vars_ = {v.name: v for v in pass1_regex(_doc(page))}
+    assert set(vars_) == {"TRANS", "VT_NONHISPANIC_WHITE", "YY4_DOB"}
+    assert vars_["TRANS"].levels == [".U=UNKNOWN", "1=YES", "2=NO"]  # the split name no longer leaks into its levels
+    assert vars_["VT_NONHISPANIC_WHITE"].label == "Vermont Collapsed Maternal Race/Ethnicity: Non-Hispanic White?"
+    assert vars_["VT_NONHISPANIC_WHITE"].levels == [".U=UNKNOWN", "1=YES", "2=NO"]

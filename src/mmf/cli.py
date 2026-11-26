@@ -99,6 +99,13 @@ def ingest(
 def run(
     config: Path,
     run_dir: Annotated[Path | None, typer.Option(help="Resume/continue an existing run directory.")] = None,
+    keep_sources: Annotated[
+        bool,
+        typer.Option(
+            help="Keep the data dictionaries as this run directory parsed them, even if the parser has changed "
+            "since, so the reviewed B and everything after it stay valid."
+        ),
+    ] = False,
 ) -> None:
     """Execute the pipeline A→E. It stops at the review checkpoints: B (schema map), then the C shortlist (tick your
     gaps), or C (gaps) with `c_mode: legacy`."""
@@ -106,7 +113,7 @@ def run(
     from mmf.pipeline import ReviewPending, Run
 
     cfg = RunConfig.from_yaml(config)
-    r = Run(cfg, run_dir=run_dir)
+    r = Run(cfg, run_dir=run_dir, keep_sources=keep_sources)
     try:
         report = r.run()
     except ReviewPending as e:
@@ -123,6 +130,7 @@ def run(
 def ideate(
     config: Path,
     run_dir: Annotated[Path, typer.Option(help="Existing run directory with B approved.")],
+    keep_sources: Annotated[bool, typer.Option(help="As for `mmf run`.")] = False,
 ) -> None:
     """Run only C0-C5 on an existing run whose B is approved: inventory, ideas, dedupe, grounding, scoring, shortlist.
 
@@ -130,7 +138,7 @@ def ideate(
     shortlist is approved (unless the config sets `c_mode: legacy`)."""
     from mmf.pipeline import ReviewPending, Run
 
-    r = Run(RunConfig.from_yaml(config), run_dir=run_dir)
+    r = Run(RunConfig.from_yaml(config), run_dir=run_dir, keep_sources=keep_sources)
     try:
         out = r.ideate()
     except ReviewPending as e:

@@ -110,6 +110,8 @@ runs reported in the paper (`tests/unit/test_tuning_golden.py`).
 
 - First full run (November 2026, `qwen2.5:14b`): 85 candidate ideas → 78 grounded, 2 judged not groundable,
   5 failed → a shortlist of 10.
+- This branch's SUID config is the configuration of those runs (it keeps `b_sparse: false` and the `cdc_codenames`
+  lookup list). For a new run, set `b_sparse: true`: B then takes a fraction of the time.
 - Benchmark against [Biomni](https://github.com/snap-stanford/Biomni) on the same inputs and the same local model
   (`benchmarks/biomni/`): all 10 MMF questions passed every code check, against 1 of 17 Biomni questions. Biomni was
   built for frontier cloud models, so this tests it outside its intended setting. A blinded expert rating of the 27

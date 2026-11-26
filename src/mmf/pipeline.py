@@ -113,8 +113,10 @@ class Run:
         run_dir: Path | None = None,
         client: LLMClient | None = None,
         embedder: Embedder | None = None,
+        keep_sources: bool = False,
     ) -> None:
         self.cfg = cfg
+        self.keep_sources = keep_sources
         self.tuning = cfg.load_tuning()
         self.ground_truth, self.future_directions = cfg.papers(self.tuning)
         self._embedder = embedder
@@ -235,6 +237,19 @@ class Run:
             self._add_input(spec.path, doc.sha256, "codebook")
             key = _h(doc.sha256, "codebook_extract", PARSER_VERSION, self.cfg.model, str(self.cfg.chunk_tokens))
             ds = self._cached(f"ingest_{spec.id}", key, DataSource, f"sources/{spec.id}.json")
+            kept = self.run_dir / "sources" / f"{spec.id}.json"
+            if ds is None and self.keep_sources and kept.exists():
+                # An earlier parse of this run is kept on request, so B and everything after it stay valid when
+                # only the parser changed. The stage hash is left as it was.
+                ds = DataSource.model_validate_json(kept.read_text())
+                if ds.document_sha256 != doc.sha256:
+                    raise StageInputError(
+                        f"ingest_{spec.id}", [f"--keep-sources: {spec.path} has changed since {kept} was parsed"]
+                    )
+                self._warn(
+                    f"ingest_{spec.id}: kept the sources parsed earlier in this run (--keep-sources); the current "
+                    f"parser (version {PARSER_VERSION}) was not applied"
+                )
             if ds is None:
                 ds = self._ingest(spec, doc, key)
             self._audit(spec.id, doc, ds)  # on cache hits too, so an incomplete parse can never reach B
@@ -365,6 +380,9 @@ class Run:
             self._store("B", key, cached, "B_schema.json")
             self._reset_review("B")
         smap = SchemaMap.model_validate_json((self.run_dir / "B_schema.json").read_text())  # user may have edited
+        problems = b_schema_map.map_validator(sources)(smap)
+        if problems:  # a hand edit that names an unknown source or variable must not reach C and D
+            raise StageInputError("B", [*problems[:20], f"fix {self.run_dir / 'B_schema.json'} and re-run"])
         check = self.stage_b_check(smap, decs, sources) if self.cfg.b_crosscheck else None
         self._review_gate("B", smap, "Schema map", check)
         return smap

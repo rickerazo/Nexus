@@ -24,7 +24,7 @@ Public documentation, downloaded from CDC.
 | `LinkCO15Guide.pdf` | `cdc_linkco15` | NCHS user guide for the 2015 linked birth/infant death public-use file. Case series and births denominator. |
 | `PRAMS_Phase_7_ARF_Codebook.pdf` | `prams_p7_arf` | CDC PRAMS Phase 7 (2012–2015) Analytic Research File codebook. Population reference. |
 | `PRAMS_Phase_8_ARF_Codebook.pdf` | `prams_p8_arf` | CDC PRAMS Phase 8 (2016–2021) Analytic Research File codebook. Population reference. |
-| `PRAMS_Phase_8_Standard_Section_II_Codebook.pdf` | `prams_p8_std2` | CDC PRAMS Phase 8 Standard Section II codebook. Population reference. Currently parses to only 4 variables. |
+| `PRAMS_Phase_8_Standard_Section_II_Codebook.pdf` | `prams_p8_std2` | CDC PRAMS Phase 8 Standard Section II codebook. Population reference. A one-page document with five variables (`ID` and four weight-gain items); four are parsed. |
 
 ## documentation/
 

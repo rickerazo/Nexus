@@ -26,7 +26,9 @@ from mmf.schemas.run import LLMCallRecord
 log = logging.getLogger(__name__)
 
 # Bump whenever deterministic extraction changes; it is part of the ingest cache key so fixes re-ingest.
-PARSER_VERSION = "4"
+# 5 (2026-11-25): NVSS headers without a file-flag column (the death-record section of the linked file: UCOD, AGED,
+# DOD_YY, DOD_MM, ...), value lists that continue on the next page (BMI_R), "value label" on one line.
+PARSER_VERSION = "5"
 
 # Layout 1 (NVSS-style guides): "MAGER9   Mother's age recode 9" on one line.
 _VAR_LINE = re.compile(r"^\s*(?P<name>[A-Z][A-Z0-9_]{1,23})\s*[:\-\u2013]?\s{2,}(?P<label>[A-Za-z][^\n]{3,120})$")
@@ -127,9 +129,20 @@ def pass1_table(doc: Document) -> list[Variable]:
 def pass1_regex(doc: Document) -> list[Variable]:
     """Deterministic extraction for the codebook layouts seen so far. Never invents names."""
     found: dict[str, Variable] = {v.name: v for v in pass1_table(doc)}
-    for page in doc.pages:
+    for pi, page in enumerate(doc.pages):
         lines = [ln.strip() for ln in page.text.splitlines()]
-        for i, line in enumerate(lines):
+        n_own = len(lines)
+        nvss_page = "Position" in lines and "Len" in lines
+        if nvss_page and pi + 1 < len(doc.pages):
+            # a value list may continue on the next page of the layout (not into an appendix); names are still
+            # taken from this page's lines only
+            lines = lines + _nvss_continuation(doc.pages[pi + 1].text)
+        for i, line in enumerate(lines[:n_own]):
+            if nvss_page and _is_nvss_noflag_header(lines, i):
+                v = _nvss_noflag_variable(lines, i, page.number)
+                if v is not None:
+                    found[v.name] = v
+                continue
             m = _VAR_LINE.match(line)
             if m and m.group("name") not in _STOPWORDS:
                 found.setdefault(
@@ -179,17 +192,7 @@ def pass1_regex(doc: Document) -> list[Variable]:
             if li is None:
                 continue
             label = inline_label if inline_label is not None else lines[li]
-            levels = []
-            j = li + 1
-            while j < len(lines) and not _nvss_header_starts(lines, j):
-                if _VALUE.match(lines[j]):
-                    k = j + 1
-                    while k < len(lines) and not lines[k]:
-                        k += 1
-                    if k < len(lines) and not _VALUE.match(lines[k]) and not _nvss_header_starts(lines, k):
-                        levels.append(f"{lines[j]}={lines[k]}")
-                        j = k
-                j += 1
+            levels = _nvss_levels(lines, li + 1)
             prev = _prev_nonempty(lines, i, 3)
             found.setdefault(
                 name,
@@ -225,10 +228,24 @@ def _label_like(line: str) -> bool:
     return (re.search(r"[a-z]", line) is not None or " " in line or line.endswith(")")) and not _CODE.match(line)
 
 
+_NAME_TAIL = re.compile(r"^[A-Z0-9_]{1,8}$")
+
+
 def _unnumbered_name_at(ne: list[str], i: int) -> bool:
-    """A Variable cell of a PRAMS section without a Q# column: a bare name followed by a label line."""
+    """A Variable cell of a PRAMS section without a Q# column: a bare name followed by a label line. A long name
+    may be wrapped onto two lines by the PDF ('VT_NONHISPANIC_WHIT' + 'E')."""
+    if _BARE_NAME.match(ne[i]) is None or ne[i] in _STOPWORDS or i + 1 >= len(ne):
+        return False
+    return _label_like(ne[i + 1]) or _wrapped_name_at(ne, i)
+
+
+def _wrapped_name_at(ne: list[str], i: int) -> bool:
     return (
-        _BARE_NAME.match(ne[i]) is not None and ne[i] not in _STOPWORDS and i + 1 < len(ne) and _label_like(ne[i + 1])
+        len(ne[i]) >= 16
+        and i + 2 < len(ne)
+        and _NAME_TAIL.match(ne[i + 1]) is not None
+        and _label_like(ne[i + 2])
+        and not _label_like(ne[i + 1])
     )
 
 
@@ -247,6 +264,8 @@ def pass1_prams_unnumbered(doc: Document) -> list[Variable]:
                 i += 1
                 continue
             name, j = ne[i], i + 1
+            if not _label_like(ne[j]) and _wrapped_name_at(ne, i):
+                name, j = ne[i] + ne[i + 1], i + 2
             label_parts = []
             while j < len(ne) and _label_like(ne[j]):
                 label_parts.append(ne[j])
@@ -337,6 +356,110 @@ def _nvss_header_starts(lines: list[str], j: int) -> bool:
         and _LEN.match(nxt[0]) is not None
         and _FILEFLAG.match(nxt[1]) is not None
         and _nvss_name(nxt[2]) is not None
+    )
+
+
+def _nvss_any_header_starts(lines: list[str], j: int) -> bool:
+    return _nvss_header_starts(lines, j) or _nvss_noflag_header_starts(lines, j)
+
+
+_INLINE_VALUE = re.compile(r"^(?P<v>\d[\d.]*(?:-\d[\d.]*)?)\s+(?P<label>[A-Za-z].+)$")
+
+
+def _nvss_levels(lines: list[str], start: int) -> list[str]:
+    """Value/label pairs from `start` to the next field header: a value line followed by its label line, or
+    "value label" on one line ("000-365 Number of days")."""
+    levels = []
+    j = start
+    while j < len(lines) and not _nvss_any_header_starts(lines, j):
+        if _VALUE.match(lines[j]) or lines[j] == "Blank":
+            k = j + 1
+            while k < len(lines) and not lines[k]:
+                k += 1
+            if k < len(lines) and not _VALUE.match(lines[k]) and not _nvss_any_header_starts(lines, k):
+                levels.append(f"{lines[j]}={lines[k]}")
+                j = k
+        elif m := _INLINE_VALUE.match(lines[j]):
+            levels.append(f"{m['v']}={m['label'].strip()}")
+        j += 1
+    return levels
+
+
+def _nvss_continuation(next_page_text: str) -> list[str]:
+    """The next page's lines without its repeated column header, for value lists that cross a page break."""
+    lines = [ln.strip() for ln in next_page_text.splitlines()]
+    if "Values Definition" not in lines[:20]:
+        return []  # not a page of the field layout
+    lines = lines[lines.index("Values Definition") + 1 :]
+    return [ln for ln in lines if not ln.startswith("Note: Flag definitions")]
+
+
+def _len_fits(position: str, length: str) -> bool:
+    """Does a Len cell agree with a Position cell ('1368-1371' with '4', '1359' with '1')? This is what tells a
+    field header from a value line followed by a number."""
+    a, _, b = position.partition("-")
+    return int(length) == (int(b) - int(a) + 1 if b else 1)
+
+
+def _is_nvss_noflag_header(lines: list[str], i: int) -> bool:
+    """Is lines[i] the NAME of a 'Position / Len / Field' header with no file-flag cell? The death-record section
+    of the linked birth/infant death guide is laid out this way."""
+    if not _BARE_NAME.match(lines[i]) or lines[i] in _STOPWORDS or lines[i].startswith("FILLER"):
+        return False
+    prev = _prev_nonempty(lines, i, 2)
+    return (
+        len(prev) == 2
+        and _POSITION.match(prev[0]) is not None
+        and _LEN.match(prev[1]) is not None
+        and _len_fits(prev[0], prev[1])
+    )
+
+
+_FILLER_CELL = re.compile(r"^\d{1,3}\s+FILLER\b")
+
+
+def _nvss_noflag_header_starts(lines: list[str], j: int) -> bool:
+    """Does a header without a file flag begin at lines[j]: a position, then a fitting len, then a name; or a
+    position followed by a filler cell ('1              FILLER')?"""
+    if not _POSITION.match(lines[j]):
+        return False
+    nxt = [ln for ln in lines[j + 1 : j + 8] if ln][:2]
+    if nxt and _FILLER_CELL.match(nxt[0]):
+        return True
+    return (
+        len(nxt) == 2
+        and _LEN.match(nxt[0]) is not None
+        and _len_fits(lines[j], nxt[0])
+        and (_BARE_NAME.match(nxt[1]) is not None or nxt[1].startswith("FILLER"))
+    )
+
+
+_SECTION_HEADING = re.compile(r"^[A-Z][A-Z ,/()\-]{7,}$")
+
+
+def _nvss_noflag_variable(lines: list[str], i: int, page: int) -> Variable | None:
+    name = lines[i]
+    li = _nvss_label_index(lines, i)
+    if li is None:
+        return None
+    label_parts = [lines[li]]
+    k = li + 1  # a description wrapped onto the next line
+    while k < len(lines) and lines[k] and not _VALUE.match(lines[k]) and not _INLINE_VALUE.match(lines[k]):
+        if _nvss_any_header_starts(lines, k):
+            break
+        label_parts.append(lines[k])
+        k += 1
+    label = " ".join(label_parts)
+    prev = _prev_nonempty(lines, i, 3)
+    # A heading in capitals directly above the header names the field ("UNDERLYING CAUSE OF DEATH" above UCOD).
+    if len(prev) == 3 and " " in prev[0] and _SECTION_HEADING.match(prev[0]) and "FILLER" not in prev[0]:
+        label = f"{prev[0].capitalize()}: {label}"
+    return Variable(
+        name=name,
+        label=label,
+        levels=_nvss_levels(lines, k),
+        page=page,
+        notes=f"position={prev[-2]}; file=death record",
     )
 
 
