@@ -4,6 +4,10 @@ You are rating 27 research questions about sudden unexpected infant death. Some 
 another system; the sheet hides which. Plan about 15 minutes per question (roughly 7 hours in all; split it over
 several sittings).
 
+The sheet also comes in two halves (14 and 13 questions, each with a similar mix of the two systems) in
+`runs/biomni_20261118/rating_split/part1/` and `part2/`: two tasks of about 3.5 hours. Use those copies if you prefer;
+the rules below are the same, and the blinding holds until both raters have finished both parts.
+
 ## Before you start: what not to open
 
 Rate from two files only:
