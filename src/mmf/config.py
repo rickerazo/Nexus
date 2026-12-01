@@ -78,6 +78,24 @@ class SourceSpec(BaseModel):
         return self
 
 
+class LiteratureConfig(BaseModel):
+    """Stage C-L, the literature check between C3 and C4: gaps the retrieved literature already answers are dropped
+    before the shortlist. Off when the block is absent (earlier runs keep their cache keys)."""
+
+    pubmed: bool = True
+    europepmc: bool = True
+    google: bool = Field(
+        default=True,
+        description="Google in a Chrome window you start with a debug port (see mmf/literature/google_chrome.py); "
+        "needs `uv sync --extra browser`.",
+    )
+    google_port: int = 9222
+    n_lit: int = Field(default=20, description="Records per PubMed or Europe PMC query.")
+    n_web: int = Field(default=10, description="Results per Google search.")
+    max_records: int = Field(default=60, description="Records shown to the model per gap (reviews first).")
+    drop_answered: bool = Field(default=True, description="False: answered gaps stay, flagged (not recommended).")
+
+
 class RunConfig(BaseModel):
     """Everything that determines a run's outputs. Its sha256 is part of the run id."""
 
@@ -213,6 +231,9 @@ class RunConfig(BaseModel):
         default_factory=list,
         description="Older place for the tuning folder's importance_anchors.md (ideas the investigator judged "
         "important, shown to the C4 importance rating for calibration). Set one or the other, not both.",
+    )
+    literature: LiteratureConfig | None = Field(
+        default=None, description="The literature check (stage C-L); None = not run."
     )
     out_dir: Path = Path("runs")
     cache_dir: Path = Path(".cache/documents")

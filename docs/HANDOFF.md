@@ -98,11 +98,13 @@ Phases 1 and 2 of [the 2026-11-09 plan](plans/2026-11-09-ingest-audit-and-b-cros
 
 ## 4. Where to go next (priority order)
 
-**Now (as of 2026-11-25).** The tuning folder and the public `release` branch are done. Items A–D below predate the C redesign; where they conflict, this list wins.
+**Now (as of 2026-11-30).** The blinded rating came back (split in two: a colleague rated part 1, 14 questions; the investigator part 2, 13). It was coarser than expected and critical on two points: (1) question quality has not improved, because of the local model; (2) questions that are already answered reach humans (Q736, "does maternal smoking during pregnancy increase the risk of SUID?", is answered by a web search). In response (plan approved 2026-11-30):
+- ~~**Claude as the main model.**~~ Done: `backend: claude_code` runs Claude through the Claude Code CLI on the investigator's institutional seat (approved 2026-11-30), with `allow_cloud: true`. Embeddings stay on local Ollama.
+- ~~**Literature check before any human sees a question (stage C-L).**~~ Built: PubMed, Europe PMC and Google (in a Chrome window the investigator starts), saved snapshots, a model verdict whose quotes are verified in code, and answered gaps dropped before C4. `mmf litcheck` runs it on any question list. The SUID replay check still makes zero calls (736 → 736, no stage hash changed).
+- **Next:** validate the check on the 27 benchmark questions (Q736 must come out `answered`); a live run of the minimal example on Claude with the check; then the SUID rerun on Claude (new run directory, `b_sparse: true`, no `cdc_codenames`, B reviewed again). The rerun waits for the investigator's go-ahead.
+- **Rating sheets:** put the two filled sheets in `runs/biomni_20261118/rating_split/part1/` and `part2/` so they can be analysed (one rater per half: no between-rater agreement).
 
 *The investigator's own pending items (they gate parts of the list below):*
-- **Blinded rating of the 27 benchmark questions**, with one colleague: follow [RATING.md](RATING.md). It gates any tuning of C and freezing the protocol. Afterwards the two sheets are analysed and added to the report.
-- **Recruit the second rater** and send them only `rater_sheet.md` and `rater_sheet.csv`.
 - **Pick 5 of the 10 shortlisted gaps** by ticking boxes in `runs/suid_poc_20261103_ideas/review_C_shortlist.md` (after rating: the shortlist shows which questions are MMF's). Gates the D and E rerun.
 - **Check two guesses in `data/README.md`:** what `INFRrace_AI.txt` is, and where the NFR-CRS codebook and the CDC code-name spreadsheet came from.
 - **Push:** `git push origin main release` (never `--all`: a local backup branch holds old institutional emails).

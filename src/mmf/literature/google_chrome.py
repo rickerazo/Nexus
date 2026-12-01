@@ -19,6 +19,7 @@ import socket
 import sys
 import time
 import urllib.parse
+from collections.abc import Callable
 from typing import Any
 
 import lxml.html
@@ -162,3 +163,15 @@ class GoogleChrome:
         html = self._wait_for_results(query)
         self._last = time.time()
         return parse_results(html, query, n)
+
+
+def lazy_search(port: int = PORT) -> Callable[[str, int], SearchSnapshot]:
+    """A Google searcher that attaches to Chrome on its first call (a rerun served from snapshots needs no browser)."""
+    chrome: list[GoogleChrome] = []
+
+    def run(query: str, n: int) -> SearchSnapshot:
+        if not chrome:
+            chrome.append(GoogleChrome(port=port))
+        return chrome[0].search(query, n)
+
+    return run

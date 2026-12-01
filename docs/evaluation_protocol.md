@@ -83,6 +83,10 @@ Questions and strategies are exported to rater sheets with condition and run id 
 ## Reporting
 All metrics are reported regardless of outcome, including low reproducibility or low novelty.
 
+## Proposed amendments (2026-11-30; the investigator confirms them before freezing)
+- **J. Condition C (Claude).** The pinned condition O is replaced by C: `backend: claude_code` on the investigator's institutional Claude Code seat, same pipeline and validators. The model is fixed by id (e.g. `claude-opus-5-5`); the model that actually answered and the CLI version are recorded per call. The CLI takes no seed or temperature, so the exact-repeat part of metric 2 measures run-to-run variation, and reruns are reproduced from logs and caches.
+- **K. Automated literature check (metric 7).** Every question rated by humans, from every condition and arm, is first run through `mmf litcheck` with the same engines and settings. Reported: the fraction judged `answered`, `partly_answered` and `open` by condition, and its agreement with the raters' novelty scores (answered vs novelty ≤ 2). The raters still run their own search (amendment C). In MMF runs with a `literature:` block, answered gaps never reach the shortlist; the count dropped is reported with the candidate-pool metrics (amendment G).
+
 ## External comparison: Biomni (2026-11-18)
 A benchmark of MMF against Biomni (agent `A1`) on the same inputs and the same local model, planned in [docs/plans/2026-11-18-biomni-benchmark.md](plans/2026-11-18-biomni-benchmark.md). It sits outside the protocol conditions above and does not count as a scored protocol run. Results are reported separately in [docs/reports/2026-11-19-mmf-first-runs-and-biomni-benchmark.md](reports/2026-11-19-mmf-first-runs-and-biomni-benchmark.md). A rerun with a large cloud model is pinned until funded through the institute.
 

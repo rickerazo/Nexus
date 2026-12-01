@@ -37,6 +37,11 @@ backend: ollama
 model: qwen2.5:14b
 allow_cloud: false
 seed: 0
+# Literature check before the shortlist: gaps the literature already answers are dropped. Google needs a Chrome
+# window you start yourself (see src/mmf/literature/google_chrome.py) and `uv sync --extra browser`; set
+# google: false to search only PubMed and Europe PMC. Delete the block to skip the check.
+literature:
+  google: true
 temperature: 0.0
 num_ctx: 32768
 chunk_tokens: 12000

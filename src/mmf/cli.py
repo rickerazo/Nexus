@@ -127,6 +127,78 @@ def run(
 
 
 @app.command()
+def litcheck(
+    questions: Annotated[Path, typer.Argument(help="JSON: a list of {id, statement, rationale}, or a gaps file.")],
+    out: Annotated[Path, typer.Option(help="Directory for snapshots, logs and the result.")],
+    backend: str = "claude_code",
+    model: str = "opus",
+    effort: Annotated[str | None, typer.Option(help="claude_code only: the CLI's effort level.")] = None,
+    allow_cloud: Annotated[
+        bool, typer.Option(help="Required for claude_code and openai_compatible (questions leave the machine).")
+    ] = False,
+    pubmed: bool = True,
+    europepmc: bool = True,
+    google: Annotated[bool, typer.Option(help="Google in a Chrome you started on --port.")] = True,
+    port: int = 9222,
+    n_lit: int = 20,
+    n_web: int = 10,
+    max_records: int = 60,
+    max_retries: int = 3,
+) -> None:
+    """Literature check of a list of questions on its own (stage C-L): is each already answered? Writes
+    C_literature.json and literature_check.md to --out. Searches are saved and reused on reruns."""
+    from mmf.components import c_literature
+    from mmf.literature import europepmc as epmc
+    from mmf.literature import google_chrome
+    from mmf.literature import pubmed as pm
+    from mmf.literature.snapshots import SnapshotStore
+    from mmf.llm.structured import make_client
+
+    qs = c_literature.load_questions(questions)
+    s = Settings()
+    client = make_client(
+        backend,
+        model,
+        ollama_host=s.ollama_host,
+        num_ctx=32768,
+        allow_cloud=allow_cloud,
+        api_key=s.api_key,
+        api_base_url=s.api_base_url,
+        effort=effort,
+    )
+    engines: dict[str, c_literature.Searcher] = {}
+    if pubmed:
+        engines["pubmed"] = pm.search
+    if europepmc:
+        engines["europepmc"] = epmc.search
+    if google:
+        engines["google"] = google_chrome.lazy_search(port)
+    out.mkdir(parents=True, exist_ok=True)
+    model_key = f"{model}@{effort}" if effort else model
+    check, recs = c_literature.check_gaps(
+        qs,
+        client,
+        SnapshotStore(out / "literature"),
+        engines,
+        n_lit=n_lit,
+        n_web=n_web,
+        max_records=max_records,
+        seed=0,
+        temperature=0.0,
+        max_retries=max_retries,
+        log_dir=out / "llm_log",
+        checkpoint_dir=out / "checkpoints",
+        salt=f"{backend}:{model_key}",
+    )
+    (out / "C_literature.json").write_text(check.model_dump_json(indent=1))
+    (out / "calls.json").write_text(json.dumps([r.model_dump(mode="json") for r in recs], indent=1))
+    (out / "literature_check.md").write_text(c_literature.summary_markdown(check, f"Literature check of {questions}"))
+    counts = {v: sum(r.verdict == v for r in check.results) for v in ("answered", "partly_answered", "open")}
+    typer.echo(f"{len(qs)} questions: {counts}; not completed: {sum(r.judgement is None for r in check.results)}")
+    typer.echo(f"-> {out / 'literature_check.md'}")
+
+
+@app.command()
 def ideate(
     config: Path,
     run_dir: Annotated[Path, typer.Option(help="Existing run directory with B approved.")],

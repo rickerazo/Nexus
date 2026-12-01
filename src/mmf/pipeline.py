@@ -32,6 +32,7 @@ from mmf.components import (
     b_schema_map,
     c_gaps,
     c_ideas,
+    c_literature,
     c_narrow,
     d_strategy,
     e_feasibility,
@@ -42,6 +43,8 @@ from mmf.config import RunConfig, Settings, SourceSpec, paper_id
 from mmf.ingest.audit import audit_codebook
 from mmf.ingest.codebook import PARSER_VERSION, build_datasource
 from mmf.ingest.pdf import Document, load_document, sha256_file
+from mmf.literature import europepmc, google_chrome, pubmed
+from mmf.literature.snapshots import SnapshotStore
 from mmf.llm.base import Embedder, LLMClient
 from mmf.llm.structured import GenerationFailedError, StageInputError, make_client, validators_off
 from mmf.report.markdown import render_report, render_review
@@ -66,6 +69,7 @@ from mmf.schemas.ideas import (
     SelectedGaps,
     Shortlist,
 )
+from mmf.schemas.literature import LiteratureCheck
 from mmf.schemas.run import Session
 from mmf.tuning import LEGACY_CHECKS, activated
 
@@ -612,7 +616,7 @@ class Run:
             c_narrow.C3_LOGIC_VERSION,
             c_ideas.designs_hash(self.tuning.designs),
             json.dumps(GroundingAnswer.model_json_schema(), sort_keys=True),
-            cfg.model,
+            self.model_key,
             str(cfg.seed),
             str(cfg.temperature),
             str(cfg.c_reason_temperature),
@@ -641,7 +645,7 @@ class Run:
                 max_retries=kw["max_retries"],
                 log_dir=kw["log_dir"],
                 checkpoint_dir=self.run_dir / "checkpoints" / "C_ground",
-                salt=_h(cfg.model, str(cfg.num_ctx)),
+                salt=_h(self.model_key, str(cfg.num_ctx)),
                 designs=self.tuning.designs,
                 checks=self.tuning.checks,
                 fd_decomps=fd_decs or [],
@@ -650,6 +654,11 @@ class Run:
             for stage in grounding.failed_calls:
                 self._warn(f"{stage}: no valid grounding after retries; skipped")
             self._store("C_ground", key, grounding, "C_grounding.json")
+        lit = self.stage_c_literature(grounding, key)
+        scored = grounding.gaps
+        if lit is not None and cfg.literature is not None and cfg.literature.drop_answered:
+            kept = lit.kept_ids()
+            scored = [g for g in grounding.gaps if g.id in kept]
         skey = _h(
             key,
             grounding.model_dump_json(),
@@ -657,12 +666,14 @@ class Run:
             str(self.shortlist_size),
             str(cfg.c_min_importance),
             str(cfg.c_shortlist_max_similarity),
+            # only when the check runs, so the keys of runs without it are unchanged
+            *([lit.model_dump_json(), str(cfg.literature.drop_answered)] if lit is not None and cfg.literature else []),
         )
         sl = self._cached("C_shortlist", skey, Shortlist, "C_shortlist.json")
         fresh = False
         if sl is None:
             ratings, recs = c_narrow.rate_importance(
-                grounding.gaps,
+                scored,
                 self.anchors,
                 source_roles,
                 self.client,
@@ -671,12 +682,12 @@ class Run:
                 max_retries=kw["max_retries"],
                 log_dir=kw["log_dir"],
                 checkpoint_dir=self.run_dir / "checkpoints" / "C_importance",
-                salt=_h(cfg.model, str(cfg.num_ctx)),
+                salt=_h(self.model_key, str(cfg.num_ctx)),
                 directions=c_ideas.directions_text(fd_decs or []),
             )
             self._record(recs)
             sl = c_narrow.shortlist(
-                grounding.gaps,
+                scored,
                 sources,
                 decs,
                 ratings,
@@ -694,10 +705,68 @@ class Run:
                 self._warn("C_shortlist was regenerated; its earlier picks and approval were cleared")
             out.write_text(
                 c_narrow.review_markdown(
-                    pool, deduped, grounding, sl, pick=self.tuning.shortlist.pick, checks=self.tuning.checks
+                    pool,
+                    deduped,
+                    grounding,
+                    sl,
+                    pick=self.tuning.shortlist.pick,
+                    checks=self.tuning.checks,
+                    literature=lit,
                 )
             )
         return out
+
+    def literature_engines(self) -> dict[str, c_literature.Searcher]:
+        lc = self.cfg.literature
+        assert lc is not None
+        engines: dict[str, c_literature.Searcher] = {}
+        if lc.pubmed:
+            engines["pubmed"] = pubmed.search
+        if lc.europepmc:
+            engines["europepmc"] = europepmc.search
+        if lc.google:
+            engines["google"] = google_chrome.lazy_search(lc.google_port)
+        return engines
+
+    def stage_c_literature(self, grounding: Grounding, ground_key: str) -> LiteratureCheck | None:
+        """C-L: search the literature for every grounded gap and judge whether it is already answered."""
+        lc = self.cfg.literature
+        if lc is None:
+            return None
+        key = _h(
+            ground_key,
+            grounding.model_dump_json(),
+            lc.model_dump_json(),
+            *c_literature.prompt_hashes(),
+            c_literature.LIT_LOGIC_VERSION,
+            self.model_key,
+        )
+        cached = self._cached("C_literature", key, LiteratureCheck, "C_literature.json")
+        if cached is not None:
+            return cached
+        kw = self._llm_kwargs()
+        # Chrome is attached on the first Google search that is not in a snapshot, so a rerun needs no browser.
+        check, recs = c_literature.check_gaps(
+            grounding.gaps,
+            self.client,
+            SnapshotStore(self.run_dir / "literature"),
+            self.literature_engines(),
+            n_lit=lc.n_lit,
+            n_web=lc.n_web,
+            max_records=lc.max_records,
+            seed=self.cfg.seed,
+            temperature=self.cfg.temperature,
+            max_retries=kw["max_retries"],
+            log_dir=kw["log_dir"],
+            checkpoint_dir=self.run_dir / "checkpoints" / "C_literature",
+            salt=_h(self.model_key),
+        )
+        self._record(recs)
+        for r in check.results:
+            if r.error:
+                self._warn(f"C_literature {r.gap_id}: check incomplete, gap kept: {r.error[:300]}")
+        self._store("C_literature", key, check, "C_literature.json")
+        return check
 
     def stage_c_select(self) -> SelectedGaps:
         """The gaps the investigator ticked in review_C_shortlist.md, once approved: C_selected.json, D's input.
@@ -720,6 +789,17 @@ class Run:
             raise StageInputError(c_narrow.SHORTLIST_STAGE, [f"ticked gaps {unknown} are not in C_grounding.json"])
         if len(picks) != self.tuning.shortlist.pick:
             self._warn(f"C_shortlist: {len(picks)} gap(s) ticked; the tuning asks for {self.tuning.shortlist.pick}")
+        lit_path = self.run_dir / "C_literature.json"
+        if self.cfg.literature is not None and lit_path.exists():
+            # The literature check's finding joins the prior art that D and the report read.
+            notes = {
+                r.gap_id: c_literature.prior_art_note(r)
+                for r in LiteratureCheck.model_validate_json(lit_path.read_text()).results
+            }
+            by_id = {
+                k: g.model_copy(update={"prior_art": f"{g.prior_art} {notes[k]}".strip()}) if notes.get(k) else g
+                for k, g in by_id.items()
+            }
         selected = SelectedGaps(gaps=[by_id[p] for p in dict.fromkeys(picks)])
         (self.run_dir / "C_selected.json").write_text(selected.model_dump_json(indent=2))
         return selected
@@ -751,7 +831,7 @@ class Run:
             gaps.model_dump_json(),
             *(d.model_dump_json() for d in fd_decs or []),
             *d_strategy.prompt_hashes(),
-            self.cfg.model,
+            self.model_key,
             json.dumps(sorted(denoms)),
             json.dumps(d_strategy.llm_strategy(self.tuning.schema_examples).model_json_schema(), sort_keys=True),
             d_strategy.D_LOGIC_VERSION,
@@ -773,7 +853,7 @@ class Run:
             strategies.model_dump_json(),
             *(s.model_dump_json() for s in sources.values()),
             *e_feasibility.prompt_hashes(),
-            self.cfg.model,
+            self.model_key,
             e_feasibility.E_LOGIC_VERSION,
         )
         cached = self._cached("E", key, FeasibilitySet, "E_feasibility.json")

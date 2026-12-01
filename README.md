@@ -134,6 +134,7 @@ Generate many candidate questions, then narrow them to a shortlist for the inves
 - **C1 ideas:** 6 study designs built on source roles (case–population, exposure rates, case–case, case-only, trends, measurement) × 3 seeds × 5 ideas, sampled at temperature 0.9
 - **C2 dedupe:** merge near-duplicate ideas (embedding cosine ≥ 0.93)
 - **C3 grounding:** a free-text reasoning turn, then a JSON turn checked in code against the variables and the design's role rules
+- **C-L literature check** (optional `literature:` block): PubMed, Europe PMC and Google are searched for every grounded gap, and the gaps the literature already answers are dropped before any human sees them; the evidence (verbatim quotes, checked in code) is listed in the review file
 - **C4 scoring:** novelty (distance from the manuscripts' claims), feasibility, and an importance filter
 - **C5 shortlist:** 10 gaps in `review_C_shortlist.md`; the investigator picks 5 (both set in the tuning folder)
 
@@ -299,7 +300,9 @@ Instead, it:
 - [x] Benchmark against Biomni on the same local model (2026-11-19): see [the report](docs/reports/2026-11-19-mmf-first-runs-and-biomni-benchmark.md)
 - [x] Project tuning folder (`mmf init`): goals, assumptions, primer, designs, examples, checks, ground-truth and future-directions papers; SUID moved to `examples/suid/` (2026-11-25)
 - [x] Public `release` branch for the methods paper: the package, tests and examples without the project history (`scripts/make_release.sh`; 2026-11-25)
-- [ ] Blinded expert rating of the 27 benchmark questions (`runs/biomni_20261118/rater_sheet.md`; guide in [docs/RATING.md](docs/RATING.md))
+- [x] Blinded expert rating of the 27 benchmark questions (2026-11-30): question quality limited by the local model, and already-answered questions (e.g. Q736, maternal smoking and SUID) reached the raters
+- [x] Claude as the main model through the Claude Code CLI on the institutional seat (`backend: claude_code`; 2026-11-30)
+- [x] Literature check before the shortlist (stage C-L, `mmf litcheck`): PubMed, Europe PMC and Google in an attached Chrome; answered questions are dropped with their evidence (2026-11-30)
 - [x] `mmf run` goes A → B → C0–C5 → D → E: the gaps ticked in the shortlist are D's input; E's blockers come from code checks (2026-11-25)
 - [x] Evaluation tooling: validators-off ablation, B0 baseline, single-paper configs, offline replay of the default flow (2026-11-25)
 - [x] Cheaper B (`b_sparse`) and parser 5 (linked-file death-record fields, page-crossing value lists): 6,041 variables (2026-11-25)

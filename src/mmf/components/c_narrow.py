@@ -19,6 +19,7 @@ from typing import Any, Literal
 import numpy as np
 from pydantic import Field, create_model
 
+from mmf.components import c_literature
 from mmf.components.b_crosscheck import QUERY_PREFIX, variable_fingerprint
 from mmf.components.c_gaps import citation_problems
 from mmf.components.c_ideas import DESIGNS, _checkpointed, domain_label, variable_line
@@ -43,6 +44,7 @@ from mmf.schemas.ideas import (
     ImportanceRating,
     Shortlist,
 )
+from mmf.schemas.literature import LiteratureCheck
 from mmf.schemas.manuscript import ClaimKind, ManuscriptDecomposition
 from mmf.schemas.run import LLMCallRecord
 from mmf.tuning import Checks, Design
@@ -726,8 +728,11 @@ def review_markdown(
     sl: Shortlist,
     pick: int = 5,
     checks: Checks | None = None,
+    literature: LiteratureCheck | None = None,
 ) -> str:
     gaps = {g.id: g for g in grounding.gaps}
+    lit = {r.gap_id: r for r in literature.results} if literature is not None else {}
+    n_answered = len(literature.dropped()) if literature is not None else 0
     ideas = {c.id: c for c in pool.candidates}
     short = sorted((s for s in sl.scores if s.shortlisted), key=lambda s: -s.score)
     lines = [
@@ -739,7 +744,9 @@ def review_markdown(
         "",
         f"{len(pool.candidates)} ideas → {len(deduped.groups)} after deduplication (cosine ≥ {deduped.threshold}) → "
         f"{len(grounding.gaps)} grounded, {len(grounding.dropped)} judged not groundable, "
-        f"{len(grounding.failed_calls)} failed → {len(short)} shortlisted.",
+        f"{len(grounding.failed_calls)} failed"
+        + (f" → {n_answered} already answered in the literature" if literature is not None else "")
+        + f" → {len(short)} shortlisted.",
         "",
         f"Selection rule: {sl.rule}",
         "",
@@ -768,6 +775,7 @@ def review_markdown(
             f"- Variables: {', '.join(f'{v.source_id}:{v.name}' for v in g.required_variables)}",
             f"- Rationale: {g.rationale}",
             f"- Prior art: {g.prior_art}",
+            *c_literature.gap_lines(lit.get(g.id)),
             f"- Cannot establish: {g.cannot_establish}",
             f"- Original idea: {ideas[g.idea_id].question if g.idea_id in ideas else ''}",
             *([f"- Years to acquire (not held yet): {'; '.join(g.years_to_acquire)}"] if g.years_to_acquire else []),
@@ -791,6 +799,8 @@ def review_markdown(
                 else ""
             )
         )
+    if literature is not None:
+        lines += ["", *c_literature.review_lines(literature)]
     if grounding.dropped:
         lines += ["", "## Judged not groundable by C3", ""]
         lines += [
