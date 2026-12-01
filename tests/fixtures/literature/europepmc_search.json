@@ -1,0 +1,654 @@
+{
+ "version": "6.9",
+ "hitCount": 1601,
+ "nextCursorMark": "AoIIQKRIlyg1NTQ1NTMxMQ==",
+ "nextPageUrl": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22maternal+smoking%22+AND+%22sudden+infant+death%22&cursorMark=AoIIQKRIlyg1NTQ1NTMxMQ%3D%3D&resultType=core&pageSize=3&format=json",
+ "request": {
+  "queryString": "\"maternal smoking\" AND \"sudden infant death\"",
+  "resultType": "core",
+  "cursorMark": "*",
+  "pageSize": 3,
+  "sort": "",
+  "synonym": false
+ },
+ "resultList": {
+  "result": [
+   {
+    "id": "30000646",
+    "source": "MED",
+    "pmid": "30000646",
+    "title": "Nicotine",
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "altmetrics",
+      "wikipedia"
+     ]
+    },
+    "pubYear": "2006",
+    "abstractText": "Smoking tobacco reduces milk yield and often results in early cessation of breastfeeding. Stopping smoking during pregnancy may increase the likelihood of initiating breastfeeding postpartum.[1] Maternal smoking is also a major risk factor for sudden infant death syndrome.. Some authors and guidelines have advocated use of nicotine replacement products in smoking mothers to reduce the risk to breastfed infants of inhaled smoke and toxins in maternal cigarette smoke.[2-4] However, others point out that based on animal data, nicotine may increase the risk of sudden infant death syndrome and might interfere with normal infant lung development. These authors recommend against using any form of nicotine in nursing mothers.[5,6] No studies have been performed to resolve these issues, but one report indicates that a neonate exposed to nicotine during pregnancy had withdrawal symptoms that were relieves somewhat by maternal breastmilk.[7] Only nicotine patches have been formally studied in nursing mothers, but a mother with high doses of oral nicotine pouches developed hyperprolactinemia of about 25 times normal. The Academy of Breastfeeding Medicine considers nicotine replacement products to be compatible with breastfeeding, with the type of product determined by the clinical needs of the breastfeeding mother.[4] An alternate smoking cessation product may be preferred during nursing.",
+    "publicationStatus": "ppublish",
+    "language": "eng",
+    "pubTypeList": {
+     "pubType": [
+      "Review"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "National Institute of Child Health and Human Development, Bethesda (MD)",
+     "comprisingTitle": "Drugs and Lactation Database (LactMed\u00ae)",
+     "yearOfPublication": 2006
+    },
+    "keywordList": {
+     "keyword": [
+      "Nicotine",
+      "Blip",
+      "Nicorette",
+      "Nikotin",
+      "Habitrol",
+      "Nicoderm",
+      "Nicotrol",
+      "Fumetobac",
+      "Nicocide",
+      "Nicotin",
+      "Nikotyna",
+      "Prostep",
+      "Emo-nik",
+      "Nico-fume",
+      "Mach-nic",
+      "Nic-sal",
+      "Nicabate",
+      "Niquitin",
+      "Nicotine Polacrilex",
+      "Tabazur",
+      "Exodus",
+      "Flux Maag",
+      "Caswell No. 597",
+      "Unii-6m3c89zy6r",
+      "Rcra Waste No. P075",
+      "Ccris 1637",
+      "Hsdb 1107",
+      "Nsc 5065",
+      "Ent 3,424",
+      "Einecs 200-193-3",
+      "Un1654",
+      "Epa Pesticide Chemical Code 056702",
+      "Ai3-03424",
+      "Ec 200-193-3",
+      "Aroamas Cot",
+      "Atevke Quit Smoking",
+      "Careone Mini",
+      "Botasun Quit Smoking",
+      "Elsophie",
+      "Equate Nicotine",
+      "Exchange Select Nicotine",
+      "Fiobow Quit Smoking",
+      "Foster And Thrive Nicotine",
+      "Good Sense Nicotine",
+      "Nicduic Quit Smoking",
+      "Nienjoy Nicotine Transdermal System",
+      "Nwrb Nicotine Transdermal Patch",
+      "Oneoo Nicotine Patches",
+      "Quitine",
+      "Rbugr Quit Smoking Nicotine Patches",
+      "Sefudun Quit Smoking Nicotine Patches",
+      "Sielkin Quit Smoking Nicotine Patches",
+      "Up And Up",
+      "Nicfix",
+      "Nicorelief",
+      "Rstrvbr Quit Smoking",
+      "3-[(2S)-1-methylpyrrolidin-2-yl]pyridine"
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "http://europepmc.org/books/NBK501586"
+      },
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "html",
+       "site": "NCBI_Bookshelf",
+       "url": "https://www.ncbi.nlm.nih.gov/books/NBK501586"
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "Y",
+    "bookid": "NBK501586",
+    "hasSuppl": "N",
+    "hasLabsLinks": "Y",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-07-15",
+    "firstPublicationDate": "2026-07-15",
+    "firstIndexDate": "2018-07-15",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "42565431",
+    "source": "MED",
+    "pmid": "42565431",
+    "pmcid": "PMC13449553",
+    "fullTextIdList": {
+     "fullTextId": [
+      "PMC13449553"
+     ]
+    },
+    "doi": "10.7189/jogh.16.04273",
+    "title": "Present or absent: risks and protective factors of sudden infant death syndrome (SIDS) in the Zambian context.",
+    "authorString": "Zulu E, Mwananyanda L, Pieciak R, Forman L, Shah J, Gill CJ, Chilengi R, Payne-Lohman B, Duffy C, Osei-Poku G, Thea D, Somwe SW, Herlihy JM.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Zulu E",
+       "lastName": "Zulu",
+       "firstName": "Ethan",
+       "initials": "E",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Right to Care Zambia, Lusaka, Zambia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Mwananyanda L",
+       "lastName": "Mwananyanda",
+       "firstName": "Lawrence",
+       "initials": "L",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Right to Care Zambia, Lusaka, Zambia."
+         },
+         {
+          "affiliation": "Department of Global Health, Boston University School of Public Health, Boston, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Pieciak R",
+       "lastName": "Pieciak",
+       "firstName": "Rachel",
+       "initials": "R",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Global Health, Boston University School of Public Health, Boston, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Forman L",
+       "lastName": "Forman",
+       "firstName": "Leah",
+       "initials": "L",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Center for Health Data Science, Boston University School of Public Health, Boston, USA."
+         },
+         {
+          "affiliation": "Department of Biostatistics, Boston University School of Public Health, Boston, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Shah J",
+       "lastName": "Shah",
+       "firstName": "Janaki",
+       "initials": "J",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Center for Health Data Science, Boston University School of Public Health, Boston, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Gill CJ",
+       "lastName": "Gill",
+       "firstName": "Christopher J",
+       "initials": "CJ",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Global Health, Boston University School of Public Health, Boston, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Chilengi R",
+       "lastName": "Chilengi",
+       "firstName": "Roma",
+       "initials": "R",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Centre for Infectious Disease Research in Zambia, Lusaka, Zambia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Payne-Lohman B",
+       "lastName": "Payne-Lohman",
+       "firstName": "Barbara",
+       "initials": "B",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Institute for Immunology and Informatics, University of Rhode Island, Providence, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Duffy C",
+       "lastName": "Duffy",
+       "firstName": "Cassandra",
+       "initials": "C",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Division of Maternal-Fetal Medicine, Department of Obstetrics & Gynecology, Beth Israel Deaconess Medical Center, Harvard Medical School, Boston, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Osei-Poku G",
+       "lastName": "Osei-Poku",
+       "firstName": "Godwin",
+       "initials": "G",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Division of Research and Analysis, Betsy Lehman Center for Patient Safety, Commonwealth of Massachusetts, Boston, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Thea D",
+       "lastName": "Thea",
+       "firstName": "Donald",
+       "initials": "D",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Global Health, Boston University School of Public Health, Boston, USA."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Somwe SW",
+       "lastName": "Somwe",
+       "firstName": "Somwe Wa",
+       "initials": "SW",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Pediatrics, School of Medicine, University of Zambia, Lusaka, Zambia."
+         }
+        ]
+       }
+      },
+      {
+       "fullName": "Herlihy JM",
+       "lastName": "Herlihy",
+       "firstName": "Julie M",
+       "initials": "JM",
+       "authorAffiliationDetailsList": {
+        "authorAffiliation": [
+         {
+          "affiliation": "Department of Global Health, Boston University School of Public Health, Boston, USA."
+         },
+         {
+          "affiliation": "Department of Pediatrics, Chobanian & Avedisian School of Medicine, Boston Medical Center, Boston University, Boston, USA."
+         }
+        ]
+       }
+      }
+     ]
+    },
+    "dataLinksTagsList": {
+     "dataLinkstag": [
+      "supporting_data"
+     ]
+    },
+    "journalInfo": {
+     "volume": "16",
+     "journalIssueId": 4240427,
+     "dateOfPublication": "2026 Aug",
+     "monthOfPublication": 8,
+     "yearOfPublication": 2026,
+     "journal": {
+      "medlineAbbreviation": "J Glob Health",
+      "title": "Journal of global health",
+      "essn": "2047-2986",
+      "issn": "2047-2978",
+      "nlmid": "101578780",
+      "isoabbreviation": "J Glob Health"
+     },
+     "printPublicationDate": "2026-08-01"
+    },
+    "pubYear": "2026",
+    "pageInfo": "04273",
+    "abstractText": "<h4>Background</h4>Despite a reduction in sudden unexplained infant death (SUID) in high-income countries, the incidence of SUID and the prevalence of its risk and protective factors remain poorly understood in Zambia due to limited research. We aimed to describe the infant sleep positions and sleep environments in an urban Zambian population to gain a better understanding of modifiable risk factors for SUID.<h4>Methods</h4>We used antenatal, birth, and postnatal data from the Zambian Infant Cohort Study, a prospective birth cohort, to describe infant sleep practices in Chawama, a densely populated peri-urban community in Lusaka, Zambia. In addition to the longitudinal cohort data, we collected cross-sectional data on infant sleep practices and environmental risk factors associated with SUID during the 20-week study visit using a structured questionnaire.<h4>Results</h4>We collected data from 596 caregivers and 605 infants. Overall, sudden infant death syndrome accounted for 8.3% (n/N\u2009=\u20093/36) of deceased infants. However, given the limited number of cases, this estimate should be interpreted with caution. Only 6.4% of caregivers attained an education beyond secondary school, and a significant proportion of infants (20.2%) had low birth weights, with 10.7% of infants confirmed by ultrasound as preterm. Furthermore, 96.5% of infants were placed to sleep on their side or in a prone position, and 98.2% of infants shared a sleep surface with their caregiver. Breastfeeding, a protective factor, reduced from 99.2% on day six to 43.1 at the 24-week visit.<h4>Conclusions</h4>Both modifiable (bed-sharing and prone sleep position) and non-modifiable risk factors (low birthweight and prematurity) of SUID are prevalent in this low socioeconomic setting in Zambia. Public health strategies to prevent SUID need to be innovative and culturally congruent in addressing modifiable risks in settings where there is a lack of space.",
+    "affiliation": "Right to Care Zambia, Lusaka, Zambia.",
+    "publicationStatus": "epublish",
+    "language": "eng",
+    "pubModel": "Electronic",
+    "pubTypeList": {
+     "pubType": [
+      "research-article",
+      "Journal Article"
+     ]
+    },
+    "grantsList": {
+     "grant": [
+      {
+       "agency": "NICHD NIH HHS",
+       "acronym": "HD",
+       "grantId": "R01 HD094650",
+       "orderIn": 0
+      }
+     ]
+    },
+    "meshHeadingList": {
+     "meshHeading": [
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Humans"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Sudden Infant Death",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "EP",
+          "qualifierName": "epidemiology"
+         },
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "PC",
+          "qualifierName": "prevention & control"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Risk Factors"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Prospective Studies"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Cross-Sectional Studies"
+      },
+      {
+       "majorTopic_YN": "Y",
+       "descriptorName": "Sleep"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Infant"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Infant, Newborn"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Urban Population"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Zambia",
+       "meshQualifierList": {
+        "meshQualifier": [
+         {
+          "majorTopic_YN": "N",
+          "abbreviation": "EP",
+          "qualifierName": "epidemiology"
+         }
+        ]
+       }
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Female"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Male"
+      },
+      {
+       "majorTopic_YN": "N",
+       "descriptorName": "Protective Factors"
+      }
+     ]
+    },
+    "keywordList": {
+     "keyword": [
+      "risk factors",
+      "Sudden Infant Death Syndrome",
+      "Sids",
+      "Infant Sleep Position",
+      "Sleep Position",
+      "Suid"
+     ]
+    },
+    "subsetList": {
+     "subset": [
+      {
+       "code": "IM",
+       "name": "Index Medicus"
+      }
+     ]
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Subscription required",
+       "availabilityCode": "S",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.7189/jogh.16.04273"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "html",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC13449553"
+      },
+      {
+       "availability": "Open access",
+       "availabilityCode": "OA",
+       "documentStyle": "pdf",
+       "site": "Europe_PMC",
+       "url": "https://europepmc.org/articles/PMC13449553?pdf=render"
+      }
+     ]
+    },
+    "commentCorrectionList": {
+     "commentCorrection": [
+      {
+       "source": "MED",
+       "id": "40470244",
+       "reference": "Res Sq. 2025 May 13:rs.3.rs-6427293. doi: 10.21203/rs.3.rs-6427293/v1.",
+       "type": "Update of",
+       "orderIn": 1
+      },
+      {
+       "source": "PPR",
+       "id": "PPR1019738",
+       "type": "Preprint in",
+       "note": "Link created based on a title-first author match",
+       "orderIn": 10002
+      }
+     ]
+    },
+    "isOpenAccess": "Y",
+    "inEPMC": "Y",
+    "inPMC": "Y",
+    "citedByCount": 0,
+    "hasReferences": "Y",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "Y",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "Y",
+    "license": "cc by",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "Y",
+    "tmAccessionTypeList": {
+     "accessionType": [
+      "doi"
+     ]
+    },
+    "dateOfCompletion": "2026-08-07",
+    "dateOfCreation": "2026-08-07",
+    "dateOfRevision": "2026-11-22",
+    "electronicPublicationDate": "2026-08-07",
+    "firstPublicationDate": "2026-08-07",
+    "firstIndexDate": "2026-08-07",
+    "fullTextReceivedDate": "2026-09-09",
+    "hasEvaluations": "N"
+   },
+   {
+    "id": "PPR1188775",
+    "source": "PPR",
+    "doi": "10.21203/rs.3.rs-9350673/v1",
+    "title": "National Patterns of SIDS Mortality: A CDC WONDER Population Analysis of Demographic and Geographic Disparities From 1999-2023",
+    "authorString": "Grisedale G, Seger L, Pavlish L, Murugan V, Tauseef A.",
+    "authorList": {
+     "author": [
+      {
+       "fullName": "Grisedale G",
+       "lastName": "Grisedale",
+       "firstName": "Graham",
+       "initials": "G"
+      },
+      {
+       "fullName": "Seger L",
+       "lastName": "Seger",
+       "firstName": "Lauren",
+       "initials": "L"
+      },
+      {
+       "fullName": "Pavlish L",
+       "lastName": "Pavlish",
+       "firstName": "Leah",
+       "initials": "L"
+      },
+      {
+       "fullName": "Murugan V",
+       "lastName": "Murugan",
+       "firstName": "Vikram",
+       "initials": "V"
+      },
+      {
+       "fullName": "Tauseef A",
+       "lastName": "Tauseef",
+       "firstName": "Abubakar",
+       "initials": "A"
+      }
+     ]
+    },
+    "pubYear": "2026",
+    "abstractText": "<title>Abstract</title>  <p>Background:  Sudden infant death syndrome (SIDS) is one of the major contributors to infant mortality in the United States (U.S.). Although the exact causes of SIDS have yet to be discovered, there are hypothesized contributors including maternal smoking, prematurity, and socioeconomic status. This study aims to identify the greatest changes in SIDS mortality rates using temporal trends. Understanding how demographic and geographic variables influence SIDS mortality is essential for identifying at-risk populations and developing targeted public health interventions aimed at education and prevention of infant deaths. Body:  This is a retrospective analysis of the CDC WONDER Database from 1999\u20132023. Centers for Disease Control and Prevention Wide-ranging Online Data for Epidemiologic Research (CDC WONDER) was used to identify SIDS-related deaths occurring within the U.S.. Records for infants aged\u2009<\u20091 year old were identified using ICD-10 code R95 for sudden infant death syndrome. Data was analyzed using the Joinpoint Regression Program to estimate annual percentage change (APC) and average annual percent change (AAPC) with 95% confidence intervals (CI) for each demographic group. From 1999 to 2023, there were 48,244 deaths due to SIDS in the U.S. Overall, mortality decreased during this period from 70.79 in 1999 to 40.81 in 2023, with an AAPC of \u2212\u20092.08%*. The Black community experienced the highest SIDS mortality rates throughout the study period, with a crude mortality rate of 147 in 1999, then decreasing to 101.76 in 2023. Geographic analysis demonstrates that all census regions demonstrated a decline in mortality over the study period. The Midwest region had the greatest decline in crude mortality rates. SIDS mortality rates were higher across rural areas. <h4>Conclusion:</h4> SIDS mortality in the U.S. has declined overall from 1999\u20132019 with a recent rise from 2019 to 2023. Despite these gains, substantial racial and geographic disparities persist, with Black infants and rural communities experiencing disproportionately higher mortality rates. The recent and sustained increases in mortality, however, temporally align with the ongoing residual effects of the COVID-19 pandemic.</p>",
+    "pubTypeList": {
+     "pubType": [
+      "Preprint"
+     ]
+    },
+    "bookOrReportDetails": {
+     "publisher": "Research Square",
+     "yearOfPublication": 2026
+    },
+    "fullTextUrlList": {
+     "fullTextUrl": [
+      {
+       "availability": "Free",
+       "availabilityCode": "F",
+       "documentStyle": "doi",
+       "site": "DOI",
+       "url": "https://doi.org/10.21203/rs.3.rs-9350673/v1"
+      }
+     ]
+    },
+    "isOpenAccess": "N",
+    "inEPMC": "N",
+    "inPMC": "N",
+    "citedByCount": 0,
+    "hasReferences": "N",
+    "hasTextMinedTerms": "Y",
+    "hasDbCrossReferences": "N",
+    "hasPDF": "N",
+    "hasBook": "N",
+    "hasSuppl": "N",
+    "hasLabsLinks": "N",
+    "hasData": "N",
+    "authMan": "N",
+    "epmcAuthMan": "N",
+    "nihAuthMan": "N",
+    "hasTMAccessionNumbers": "N",
+    "dateOfCreation": "2026-05-13",
+    "firstPublicationDate": "2026-05-11",
+    "firstIndexDate": "2026-05-13",
+    "versionList": {
+     "version": [
+      {
+       "id": "PPR1188775",
+       "source": "PPR",
+       "versionNumber": 1,
+       "firstPublishDate": "2026-05-11",
+       "pubTypeList": {
+        "pubType": [
+         "preprint"
+        ]
+       },
+       "hasEvaluations": "N"
+      }
+     ]
+    },
+    "versionNumber": 1,
+    "hasEvaluations": "N"
+   }
+  ]
+ }
+}

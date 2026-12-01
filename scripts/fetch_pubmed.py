@@ -17,54 +17,11 @@ from __future__ import annotations
 import argparse
 import json
 import re
-import time
-import urllib.parse
-import urllib.request
-import xml.etree.ElementTree as ET
 from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any
 
-BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-
-
-def esearch(term: str, retmax: int) -> list[str]:
-    q = urllib.parse.urlencode({"db": "pubmed", "term": term, "retmax": retmax, "retmode": "json"})
-    with urllib.request.urlopen(BASE + "esearch.fcgi?" + q, timeout=60) as r:
-        ids: list[str] = json.load(r)["esearchresult"]["idlist"]
-    return ids
-
-
-def efetch(ids: list[str]) -> list[dict[str, Any]]:
-    recs = []
-    for i in range(0, len(ids), 100):
-        q = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids[i : i + 100]), "retmode": "xml"})
-        with urllib.request.urlopen(BASE + "efetch.fcgi?" + q, timeout=120) as r:
-            root = ET.fromstring(r.read())
-        for art in root.findall(".//PubmedArticle"):
-            t = art.find(".//ArticleTitle")
-            ids_ = {a.get("IdType"): a.text for a in art.findall(".//ArticleIdList/ArticleId")}
-            recs.append(
-                {
-                    "pmid": art.findtext(".//PMID"),
-                    "title": "".join(t.itertext()) if t is not None else "",
-                    "abstract": " ".join(
-                        "".join(a.itertext()).strip() for a in art.findall(".//Abstract/AbstractText")
-                    ),
-                    "year": art.findtext(".//PubDate/Year") or art.findtext(".//PubDate/MedlineDate") or "",
-                    "journal": art.findtext(".//Journal/Title") or "",
-                    "authors": [
-                        f"{a.findtext('LastName')} {a.findtext('Initials') or ''}".strip()
-                        for a in art.findall(".//AuthorList/Author")
-                        if a.findtext("LastName")
-                    ],
-                    "pmc": ids_.get("pmc"),
-                    "doi": ids_.get("doi"),
-                    "mesh": [m.findtext("DescriptorName") for m in art.findall(".//MeshHeading")],
-                }
-            )
-        time.sleep(0.4)  # NCBI asks for at most 3 requests a second without a key
-    return recs
+from mmf.literature.pubmed import efetch, esearch
 
 
 def year(r: dict[str, Any]) -> int:
@@ -95,7 +52,7 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True)
     args = ap.parse_args()
 
-    ids = sorted(set().union(*(esearch(q, args.max) for q in args.query)), key=int)
+    ids = sorted(set().union(*(esearch(q, args.max)[0] for q in args.query)), key=int)
     recs = efetch(ids)
     keys = [k.lower() for k in args.keyword]
     kept = [
