@@ -21,6 +21,7 @@ from typing import Protocol
 from pydantic import BaseModel
 
 from mmf.components.c_ideas import _checkpointed
+from mmf.literature import europepmc
 from mmf.literature.snapshots import SnapshotStore
 from mmf.llm.base import LLMClient
 from mmf.llm.prompts import load_prompt
@@ -40,7 +41,7 @@ log = logging.getLogger(__name__)
 
 PROMPTS = ("c_lit_queries", "c_lit_judge")
 # Part of the stage key: bump when the search, merge or verdict rules change.
-LIT_LOGIC_VERSION = "1"
+LIT_LOGIC_VERSION = "2"  # 2 (2026-11-30): Europe PMC gets the PubMed queries without field tags
 MIN_QUOTE_WORDS = 5
 TEXT_CHARS = 1500  # per record, in the judge's input
 
@@ -177,7 +178,10 @@ def search(
     web searches and the statement itself to google. Returns the snapshots and the errors."""
     plan: list[tuple[str, str, int]] = []
     for q in queries.pubmed:
-        plan += [(e, q, n_lit) for e in ("pubmed", "europepmc") if e in engines]
+        if "pubmed" in engines:
+            plan.append(("pubmed", q, n_lit))
+        if "europepmc" in engines:
+            plan.append(("europepmc", europepmc.from_pubmed(q), n_lit))
     if "google" in engines:
         plan += [("google", q, n_web) for q in [*queries.web, statement]]
     snaps, errors = [], []

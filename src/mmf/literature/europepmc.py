@@ -16,6 +16,15 @@ URL = "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
 PAUSE = 0.2
 
 
+_FIELD_TAG = re.compile(r"\[(?:tiab|ti|ab|mesh|mh|majr|pt|tw|all fields|title/abstract|mesh terms)(?::noexp)?\]", re.I)
+
+
+def from_pubmed(query: str) -> str:
+    """A PubMed query in Europe PMC syntax: PubMed field tags ([tiab], [Mesh], [pt], ...) are dropped, so each
+    term is searched as text. Without this Europe PMC returns no hits (benchmark check, 2026-11-30)."""
+    return re.sub(r"\s+", " ", _FIELD_TAG.sub("", query)).strip()
+
+
 def clean(text: str) -> str:
     """Europe PMC titles and abstracts carry HTML markup (<h4>, <i>, entities)."""
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", text or ""))).strip()

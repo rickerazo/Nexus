@@ -75,3 +75,37 @@ def test_snapshot_store_saves_once(tmp_path):
     assert calls == ["x"] and a == b and store.sha256("pubmed", "x", 20)
     store.fetch("pubmed", "x", 10, fake)
     assert calls == ["x", "x"], "a different result count is a different search"
+
+
+def test_europepmc_query_from_pubmed():
+    q = '("maternal smoking"[tiab] OR "Tobacco Smoking"[Mesh]) AND (SIDS[tiab]) AND meta-analysis[pt]'
+    assert europepmc.from_pubmed(q) == '("maternal smoking" OR "Tobacco Smoking") AND (SIDS) AND meta-analysis'
+
+
+def test_http_get_retries_rate_limits(monkeypatch):
+    import io
+    import urllib.error
+
+    from mmf.literature import http
+
+    answers = [urllib.error.HTTPError("u", 429, "Too Many", {}, None), io.BytesIO(b"ok")]
+
+    class Resp:
+        def __init__(self, b):
+            self.b = b
+
+        def __enter__(self):
+            return self.b
+
+        def __exit__(self, *a):
+            return False
+
+    def fake_open(req, timeout, context):
+        a = answers.pop(0)
+        if isinstance(a, Exception):
+            raise a
+        return Resp(a)
+
+    monkeypatch.setattr(http.urllib.request, "urlopen", fake_open)
+    monkeypatch.setattr(http.time, "sleep", lambda s: None)
+    assert http.get("https://x", backoff=(1,)) == b"ok"
