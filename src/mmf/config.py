@@ -12,7 +12,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from mmf.tuning import Tuning, load_tuning
 
-Backend = Literal["ollama", "openai_compatible"]
+Backend = Literal["ollama", "openai_compatible", "claude_code"]
 SourceRole = Literal["case", "denominator", "reference"]
 
 
@@ -106,6 +106,11 @@ class RunConfig(BaseModel):
         default=False,
         description="Must be true to use a non-local backend. Documents then leave the machine; "
         "only institutional credentials may be used and restricted documents must not be sent.",
+    )
+    effort: str | None = Field(
+        default=None,
+        description="claude_code backend only: the CLI's --effort level (low, medium, high, xhigh, max); "
+        "None = the CLI default.",
     )
     seed: int = 0
     temperature: float = 0.0

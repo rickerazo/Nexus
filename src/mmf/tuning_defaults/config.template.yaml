@@ -31,7 +31,8 @@ codebooks:
   #   path: PROJECT_DIR/data/births_guide.pdf
   #   roles: [denominator]
 
-# Local model through Ollama (default; nothing leaves the machine).
+# Local model through Ollama (default; nothing leaves the machine). For Claude through the Claude Code CLI on your
+# logged-in seat: backend: claude_code, model: opus (or sonnet), allow_cloud: true (documents leave the machine).
 backend: ollama
 model: qwen2.5:14b
 allow_cloud: false

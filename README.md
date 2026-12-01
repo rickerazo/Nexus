@@ -379,6 +379,8 @@ Since 2026-11-25 `mmf run` uses the redesigned C (C0–C5) and continues to D an
 
 **LLM backends.** The default is local Ollama: nothing leaves the machine and no credential is needed. An OpenAI-compatible cloud backend (`backend: openai_compatible`) exists for institutional endpoints and for the evaluation's local-vs-cloud comparison. It refuses to run unless the run config sets `allow_cloud: true` and `MMF_API_KEY` (plus optional `MMF_API_BASE_URL`) is exported in the shell; no key file is ever loaded. This project is institute-funded: use only institutional credentials, never a personal account, and never send restricted documents to a cloud backend. See `.env.example`.
 
+**Claude through Claude Code** (`backend: claude_code`, `model: opus` or `sonnet`, optional `effort`) calls the Claude Code CLI in headless mode on the logged-in seat; no key is involved and `ANTHROPIC_API_KEY` is removed from the call's environment. It also needs `allow_cloud: true`. Each call runs with no tools, MCP servers, settings or saved session, in an empty directory. The CLI takes no seed or temperature, so answers are not seed-reproducible: reruns replay from the call logs and stage caches. Embeddings stay on local Ollama. For this project, only Ricardo's institutional (Seattle Children's) seat is approved (2026-11-30). The binary is `MMF_CLAUDE_BIN`, else `claude` on PATH, else the one bundled with the VS Code extension.
+
 ---
 
 ## Key Takeaway

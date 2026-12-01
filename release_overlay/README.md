@@ -124,7 +124,10 @@ plans and reports are on the [`main` branch](https://github.com/rickerazo/Nexus/
 
 The default backend is local Ollama: nothing leaves the machine and no credential is needed. An OpenAI-compatible
 backend (`backend: openai_compatible`) exists for institutional endpoints; it refuses to run unless the config sets
-`allow_cloud: true` and `MMF_API_KEY` is exported (see `.env.example`). Never send restricted documents to a cloud
+`allow_cloud: true` and `MMF_API_KEY` is exported (see `.env.example`). `backend: claude_code` (with `model: opus`
+or `sonnet`) runs Claude through the Claude Code CLI on your logged-in seat; it also needs `allow_cloud: true`. It
+takes no seed or temperature, so reruns are reproducible from the call logs and caches, not by calling the model
+again. Use only credentials or seats your institution allows, and never send restricted documents to a cloud
 backend.
 
 ## Limitations

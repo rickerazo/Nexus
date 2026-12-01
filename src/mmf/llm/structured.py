@@ -248,6 +248,7 @@ def make_client(
     allow_cloud: bool = False,
     api_key: str | None = None,
     api_base_url: str | None = None,
+    effort: str | None = None,
 ) -> LLMClient:
     if backend == "ollama":
         from mmf.llm.ollama import OllamaClient
@@ -264,4 +265,13 @@ def make_client(
         return OpenAICompatibleClient(
             model, api_key=api_key, base_url=api_base_url, max_output_tokens=max_output_tokens
         )
+    if backend == "claude_code":
+        if not allow_cloud:
+            raise PermissionError(
+                "backend 'claude_code' sends documents to Anthropic through the logged-in Claude Code seat; set "
+                "allow_cloud: true in the run config (institutional seat only) to proceed"
+            )
+        from mmf.llm.claude_code import ClaudeCodeClient
+
+        return ClaudeCodeClient(model, effort=effort)
     raise ValueError(f"unknown backend {backend!r}")

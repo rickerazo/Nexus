@@ -133,6 +133,7 @@ class Run:
             allow_cloud=cfg.allow_cloud,
             api_key=self.settings.api_key,
             api_base_url=self.settings.api_base_url,
+            effort=cfg.effort,
         )
         self.manifest = self._load_manifest()
         if self.manifest.validators != cfg.validators:
@@ -150,6 +151,11 @@ class Run:
             self.manifest.sessions.append(session)
         (self.run_dir / "config.yaml").write_text(yaml.safe_dump(json.loads(cfg.model_dump_json()), sort_keys=False))
         (self.run_dir / "tuning.json").write_text(self.tuning.model_dump_json(indent=2))
+
+    @property
+    def model_key(self) -> str:
+        """The model as it enters cache keys: the name, plus the effort level when one is set (claude_code)."""
+        return f"{self.cfg.model}@{self.cfg.effort}" if self.cfg.effort else self.cfg.model
 
     # ---- provenance -----------------------------------------------------------------
     def _load_manifest(self) -> RunManifest:
@@ -235,7 +241,7 @@ class Run:
         for spec in self.cfg.codebooks:
             doc = load_document(spec.path, self.cfg.cache_dir)
             self._add_input(spec.path, doc.sha256, "codebook")
-            key = _h(doc.sha256, "codebook_extract", PARSER_VERSION, self.cfg.model, str(self.cfg.chunk_tokens))
+            key = _h(doc.sha256, "codebook_extract", PARSER_VERSION, self.model_key, str(self.cfg.chunk_tokens))
             ds = self._cached(f"ingest_{spec.id}", key, DataSource, f"sources/{spec.id}.json")
             kept = self.run_dir / "sources" / f"{spec.id}.json"
             if ds is None and self.keep_sources and kept.exists():
@@ -325,7 +331,7 @@ class Run:
             key = _h(
                 doc.sha256,
                 *a_decompose.prompt_hashes(),
-                self.cfg.model,
+                self.model_key,
                 str(self.cfg.chunk_tokens),
                 str(self.cfg.max_output_tokens),
             )
@@ -354,7 +360,7 @@ class Run:
             *(d.model_dump_json() for d in decs),
             *(s.model_dump_json() for s in sources.values()),
             *b_schema_map.prompt_hashes(self.cfg.b_sparse),
-            self.cfg.model,
+            self.model_key,
             str(self.cfg.b_max_vars_per_call),
             str(self.cfg.b_max_mappings_per_call),
             *(("sparse",) if self.cfg.b_sparse else ()),
@@ -369,7 +375,7 @@ class Run:
                 max_mappings_per_call=self.cfg.b_max_mappings_per_call,
                 checkpoint_dir=self.run_dir / "checkpoints" / "B",
                 sparse=self.cfg.b_sparse,
-                salt=_h(self.cfg.model, str(self.cfg.seed), str(self.cfg.temperature), str(self.cfg.num_ctx)),
+                salt=_h(self.model_key, str(self.cfg.seed), str(self.cfg.temperature), str(self.cfg.num_ctx)),
                 **self._llm_kwargs(),
             )
             for w in warnings:
@@ -434,7 +440,7 @@ class Run:
             *(d.model_dump_json() for d in decs),
             smap.model_dump_json(),
             *c_gaps.prompt_hashes(),
-            self.cfg.model,
+            self.model_key,
             str(self.cfg.n_gaps),
             json.dumps(populations, sort_keys=True),
         )
@@ -468,7 +474,7 @@ class Run:
             json.dumps(sorted(used)),
             json.dumps(pops, sort_keys=True),
             c_ideas.inventory_prompt_hash(),
-            self.cfg.model,
+            self.model_key,
             str(self.cfg.c_inventory_block_vars),
         )
         inv = self._cached("C_inventory", key, DataInventory, "C_inventory.json")
@@ -480,7 +486,7 @@ class Run:
                 populations=pops,
                 block_vars=self.cfg.c_inventory_block_vars,
                 checkpoint_dir=self.run_dir / "checkpoints" / "C_inventory",
-                salt=_h(self.cfg.model, str(self.cfg.num_ctx)),
+                salt=_h(self.model_key, str(self.cfg.num_ctx)),
                 **self._llm_kwargs(),
             )
             self._record(recs)
@@ -563,14 +569,16 @@ class Run:
         return pool
 
     def _client_for(self, model: str) -> LLMClient:
-        if self.cfg.backend != "ollama":
-            raise ValueError("a separate C1 ideation model is supported only with the local ollama backend")
+        if self.cfg.backend not in ("ollama", "claude_code"):
+            raise ValueError("a separate C1 ideation model is supported only with the ollama or claude_code backend")
         return make_client(
-            "ollama",
+            self.cfg.backend,
             model,
             ollama_host=self.settings.ollama_host,
             num_ctx=self.cfg.num_ctx,
             max_output_tokens=self.cfg.max_output_tokens,
+            allow_cloud=self.cfg.allow_cloud,
+            effort=self.cfg.effort,
         )
 
     @_tuned
