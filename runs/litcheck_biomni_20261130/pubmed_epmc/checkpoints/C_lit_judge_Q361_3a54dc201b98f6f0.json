@@ -1,0 +1,32 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:38153374",
+   "quote": "Between 2000 and 2020, significant decreases in the prevalence of smoking before (23.0% to 14.0%; AAPC = -2.3% [95% CI = -2.9% to -1.7%]), during (13.2% to 6.5%",
+   "bears_on": "Annual PRAMS prevalence of smoking during pregnancy covering both Phase 7 (2012-2015) and Phase 8 (2016+) years, with joinpoint trends"
+  },
+  {
+   "record_id": "pmid:38153374",
+   "quote": "during: APC = -5.1% [2009-2020]",
+   "bears_on": "No joinpoint at the Phase 7/8 boundary (2016); the decline runs smoothly across both phases, so a phase-related discontinuity is not apparent"
+  },
+  {
+   "record_id": "pmid:35022922",
+   "quote": "From 2016-2019, exclusive ENDS use increased and exclusive cigarette smoking decreased both before and during pregnancy.",
+   "bears_on": "Phase 8 trends in cigarette smoking during pregnancy, after the questionnaire began asking about e-cigarettes"
+  },
+  {
+   "record_id": "pmid:31952968",
+   "quote": "Focusing on only the third trimester likely underestimates smoking prevalence",
+   "bears_on": "How the way PRAMS measures smoking (last 3 months of pregnancy) affects prevalence estimates"
+  },
+  {
+   "record_id": "pmid:9850126",
+   "quote": "Both birth certificates and questionnaires underestimated the true extent of smoking during pregnancy among these white women.",
+   "bears_on": "Measurement bias in PRAMS questionnaire vs birth certificate ascertainment of prenatal smoking"
+  }
+ ],
+ "what_is_known": "PRAMS data from 2000 to 2020 show smoking during pregnancy falling steadily, from 13.2% to 6.5%. The decline is about 5% per year from 2009 to 2020, with no reported break around 2016, when Phase 8 began. Separate studies cover Phase 8 smoking and e-cigarette trends, and how the way smoking is measured (third trimester only, self-report vs birth certificate) affects prevalence.",
+ "what_remains_open": "None of the records directly compares Phase 7 with Phase 8 smoking prevalence. None asks whether changes to the Phase 8 questionnaire (wording, or new questions on e-cigarettes and other tobacco products) caused a measurement jump beyond the long-term decline. A study could test for a break at the phase boundary, for example with interrupted time-series or same-state comparisons."
+}

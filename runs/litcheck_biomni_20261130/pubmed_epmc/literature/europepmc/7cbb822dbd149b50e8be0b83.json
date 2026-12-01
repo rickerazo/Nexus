@@ -1,0 +1,312 @@
+{
+ "engine": "europepmc",
+ "query": "(\"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\") AND (\"smoking during pregnancy\" OR \"prenatal smoking\" OR \"maternal smoking\" OR \"cigarette smoking\" OR \"tobacco use\")",
+ "retrieved_at": "2026-12-01T02:13:01.593599Z",
+ "total": 766,
+ "results": [
+  {
+   "id": "pmid:42712513",
+   "engine": "europepmc",
+   "title": "New teenage challenge: vaping and pregnancy.",
+   "text": "The use of nicotine and tobacco products in any form is unsafe, and nearly all tobacco product initiation occurs during adolescence. Vaping via electronic cigarettes (ECs) among young individuals remains a major public health concern. According to the 2025 National Youth Tobacco Survey, 5.2% of U.S. middle and high school students currently use ECs (7.1% of high school students and 2.6% of middle school students), making ECs the most consumed tobacco product among youth. While combustible cigarettes deliver high concentrations of carbon monoxide and combustion byproducts, EC aerosol contains variable levels of nicotine alongside chemical toxicants such as formaldehyde, acetaldehyde, nickel, and lead. Systemic nicotine delivery from ECs varies considerably by device design, liquid formulation, power output, and vaping behavior, but can equal or exceed that of conventional cigarettes. Cumulative clinical and epidemiological evidence indicates that exclusive EC use and dual use with combustible cigarettes during pregnancy are associated with adverse perinatal outcomes, including preterm birth and reduced birth weight. This perspective highlights epidemiology, fetal toxicology, adolescent susceptibility, and exposure-specific perinatal outcomes.",
+   "url": "https://europepmc.org/article/MED/42712513",
+   "year": "2026",
+   "journal": "Frontiers in medicine",
+   "pmid": "42712513",
+   "doi": "10.3389/fmed.2026.1940178",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42799806",
+   "engine": "europepmc",
+   "title": "Prenatal anxiety, tobacco use, and infant birth weight: a multilevel analysis of PRAMS data.",
+   "text": "Purpose Maternal anxiety is a clinically relevant mental health concern during pregnancy and may contribute to reduced fetal growth, particularly when co-occurring with prenatal tobacco use. To examine the individual and contextual associations of maternal anxiety and prenatal tobacco use with infant birth weight using 2021-2023 Pregnancy Risk Assessment Monitoring System data. The analytic sample included 29,288 mothers nested within 11 states or jurisdictions. Methods Two-level linear mixed models were estimated to predict continuous infant birth weight, with a random slope for maternal anxiety to assess whether the anxiety-birth weight association varied across states or jurisdictions. Results Prenatal tobacco use was associated with an approximately 219-gram reduction in birth weight (p Conclusions These findings support integrated prenatal care approaches that combine maternal mental health screening, tobacco cessation support, and attention to contextual systems that may shape maternal and infant health.",
+   "url": "https://europepmc.org/article/MED/42799806",
+   "year": "2026",
+   "journal": "Archives of women's mental health",
+   "pmid": "42799806",
+   "doi": "10.1007/s00737-026-01773-4",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42384052",
+   "engine": "europepmc",
+   "title": "Prenatal exposure to nicotine and postpartum depression: a systematic review and meta-analysis.",
+   "text": "Purpose Postpartum Depression (PPD) is the most common mental health complication of childbirth, and has short-term and long-term consequences for mother, child, and the entire family. PPD is a function of several factors. Prenatal exposure to nicotine (PEN) by Active Tobacco Smoking (ATS), Secondhand Smoking (SHS), or Electronic Nicotine Products (ENPs) is a major potential risk factor. This systematic review and meta-analysis aim to summarize and evaluate all evidence regarding the association between PEN and PPD. Methods We searched the following databases, PubMed, Medline, Cochrane, EMBASE, and CINHAL, for studies published between Jan.1st ,2000&Sep.19th ,2024, with the outcome PPD. Studies quality was assessed using the Newcastle-Ottawa Scale. Pooled Prevalence (PP) was calculated using the Freeman-Tukey Double Arcsine Transformation method. Pooled Odds Ratio (pooled-OR) was estimated using a random-effects model. Sensitivity analysis was conducted using the leave-one-out technique. Results Of 29 studies in the systematic review, 26 included in the meta-analysis. PP of PPD was 0.15,(95% CI[0.12-0.17]; I 2 = 99.80%,p Conclusion This meta-analysis reveals that the accumulated evidence shows a significant association between prenatal PEN and PPD; though this final finding should be interpreted cautiously due to the high heterogeneity. Therefore, the exposure-stratified estimates represent the principal findings of this meta-analysis. The findings indicates a significant association between prenatal ATS and PPD, but no clear conclusion could be drawn about prenatal SHS or ENPs use due to the limited number of studies. There is a need for future studies that prospectively assess the impact of SHS and ENP on PPD.",
+   "url": "https://europepmc.org/article/MED/42384052",
+   "year": "2026",
+   "journal": "Archives of women's mental health",
+   "pmid": "42384052",
+   "doi": "10.1007/s00737-026-01739-6",
+   "pub_types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41736813",
+   "engine": "europepmc",
+   "title": "Impact of minimum wage increases on smoking before, during and after pregnancy in the USA: a difference-in-differences analysis of cross-sectional surveillance data.",
+   "text": "Introduction Smoking before and during pregnancy has long-lasting adverse effects for children's health and development. Financial stress is an important risk factor for maternal smoking, but there is little evidence on how economic policies affect tobacco use. We examined whether increases in state minimum wages had an impact on maternal smoking and cessation. Methods This was a secondary analysis of cross-sectional surveillance data from 46 states between 2004 and 2019. Our analysis sample included women without college education. Outcomes were use of cigarettes in the 3 months before pregnancy, the last 3 months of pregnancy, and in the postpartum period, as well as cessation of smoking during and after pregnancy. For the main analysis, a two-way fixed effects difference-in-differences analysis was used to estimate the effects of state-level minimum wage policies on outcomes, adjusting for individual covariates (age, race and ethnicity, marital status, parity, education and month of birth), state-level economic and tobacco policies, and state and year fixed effects. We also explored robustness to de Chaisemartin & D'Haultfœuille (dCDH)'s heterogeneity-robust alternative estimator. Subgroup analysis examined heterogeneous impacts by race and ethnicity, age, marital status and pregnancy intention. We tested differences by subgroup using interaction models and testing the joint null hypothesis of coefficients. We used the Benjamini-Hochberg procedure to adjust p values for multiple comparisons. Results The study analysed 421 884 women of whom 28% smoked in the 3 months prior to pregnancy. A 10% increase in the minimum wage was associated with a 0.75 (95% CI -1.32 to -0.19) percentage point decrease in the probability of smoking before pregnancy. Associations were strongest for women who were American Indian/Alaska Native, non-Hispanic White, married and had an unintended pregnancy. Two-way fixed effect results were consistent when using the dCDH estimator. There were no significant associations between minimum wages and smoking during pregnancy or postpartum, or on smoking cessation. The conclusions of the analysis do not change when adjusted for multiple hypothesis testing. Conclusions Estimates suggest that an increase from the current federal minimum wage of US$7.25-US$14 would be associated with a 17% decrease in smoking prior to pregnancy in a demographic group that is disproportionately affected by poor health outcomes.",
+   "url": "https://europepmc.org/article/MED/41736813",
+   "year": "2026",
+   "journal": "BMJ public health",
+   "pmid": "41736813",
+   "doi": "10.1136/bmjph-2025-003755",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43089249",
+   "engine": "europepmc",
+   "title": "Efficacy and Safety of Pharmacotherapy for Smoking Cessation During Pregnancy: Systematic Review and Practice Recommendations.",
+   "text": "Background/Objectives : Smoking during pregnancy remains an important public health concern, affecting approximately 5% of pregnant people. Although behavioural interventions are recommended as first-line treatment, some individuals may require pharmacotherapy to achieve smoking cessation. Methods : We conducted a systematic review of the efficacy and safety of nicotine replacement therapy (NRT), bupropion, and varenicline for smoking cessation during pregnancy. Primary outcomes of interest were maternal and fetal outcomes, including smoking cessation rates, birth parameters, and congenital anomalies. Results : Twelve studies involving 5083 pregnant participants were included: ten randomized controlled trials and two cohort studies. Findings on smoking cessation with NRT were modest and inconsistent; however, some studies reported longer gestation and higher birth weight. Bupropion did not significantly improve smoking cessation compared with placebo. Evidence for varenicline was limited and likewise showed no cessation benefit. No significant adverse fetal or neonatal effects were identified for NRT, bupropion, or varenicline in the included studies. Conclusions : Overall, the evidence does not establish a consistently effective pharmacological option for smoking cessation during pregnancy, although the available safety findings are reassuring. Beyond counselling, NRT can be considered a first-line adjunct followed by bupropion. Larger comparative studies that are adequately powered are needed to clarify relative effectiveness, assess long-term maternal and infant outcomes, and support informed treatment decisions.",
+   "url": "https://europepmc.org/article/MED/43089249",
+   "year": "2026",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "43089249",
+   "doi": "10.3390/healthcare14223941",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42404401",
+   "engine": "europepmc",
+   "title": "Infant Caregiving as a Resilience Factor for Postpartum Substance Misuse: A Scoping Review.",
+   "text": "The postpartum is a period of profound psychological and physiological change characterized by heightened vulnerability to return to substance misuse for individuals with a history of substance use disorder. Much existing research has focused on how postpartum substance use disrupts caregiving behaviors and adversely affects infant outcomes (i.e., risk frameworks). Comparatively little attention has been given to the potential for caregiving behaviors to serve as protective factors against postpartum substance use (i.e., resilience framework). This scoping review synthesized empirical studies examining caregiving behaviors as potential predictors of postpartum substance use outcomes, as thus far the inverse association has received greater attention in the literature. Following a systematic search of PubMed, Embase, PsycINFO, and Scopus (2000-2024), 42 studies met inclusion criteria, most of which assessed breastfeeding as a predictor of maternal substance use. Breastfeeding demonstrated consistent protective associations, particularly against postpartum nicotine use, with 28 of 30 studies reporting reduced smoking among breastfeeding mothers. Limited evidence also suggested protective effects of breastfeeding on alcohol, cannabis, and opioid use. Preliminary studies of other caregiving behaviors (i.e., skin-to-skin care, babywearing) indicated potential reductions in substance use urges and cigarette smoking. In several studies, contextual moderators (e.g., partner smoking, socioeconomic status) influenced the strength of these associations. Findings support the hypothesis that caregiving behaviors, especially those involving high physical touch, may reduce risk for postpartum substance misuse through neuroendocrine, psychological, and social mechanisms. However, research remains limited in scope and diversity. Expanding investigations beyond breastfeeding to include varied caregiving practices and caregiver populations could inform strengths-based, family-centered interventions that promote recovery and family well-being.",
+   "url": "https://europepmc.org/article/MED/42404401",
+   "year": "2026",
+   "journal": "Adversity and resilience science",
+   "pmid": "42404401",
+   "doi": "10.1007/s42844-026-00235-1",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40682605",
+   "engine": "europepmc",
+   "title": "Maternal Smoking During Pregnancy and Adverse Childhood Experiences: The Role of Socioeconomic Status in Adulthood and Perinatal Abuse.",
+   "text": "Objectives Previous research has linked adverse childhood experiences (ACEs) to maternal smoking, but the role of socioeconomic status (SES) in adulthood and perinatal abuse remains unclear. This study examined the strength of the association between ACEs and maternal smoking behaviors before, during, and after pregnancy and investigated whether maternal SES and perinatal abuse modify this association. Methods This cross-sectional study used data from the Pregnancy Risk Assessment Monitoring System survey (2017-2020). The weighted prevalence of self-reported ACEs and smoking was calculated. Multivariate logistic regression models were conducted to examine the association between ACEs and maternal smoking throughout pregnancy, accounting for maternal SES and perinatal abuse. Results Of the 6,595 respondents, nearly 20% of mothers reported experiencing one ACEs, while 29.3% reported three or more. Smoking prevalence was significantly higher among those with ACEs: 2.3% (95% CI 1.7%-3.2%) for mothers reporting zero ACEs, compared to 18.7% (95% CI 16.7%-20.8%) for those reporting three or more ACEs. While SES and perinatal abuse partially explained the association, women with three or more ACEs still had over four times the odds of smoking during pregnancy (aOR = 4.84, 95% CI 3.29-7.10), even after full adjustment. Conclusions These results highlight the long-lasting consequences of adversities encountered in early life, which can shape the smoking behaviors of women even during the critical stages of their own pregnancy. There is a need for tobacco control interventions among the most vulnerable that extend beyond the traditional services and address deeply rooted factors from past experiences.",
+   "url": "https://europepmc.org/article/MED/40682605",
+   "year": "2025",
+   "journal": "Maternal and child health journal",
+   "pmid": "40682605",
+   "doi": "10.1007/s10995-025-04133-3",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41372833",
+   "engine": "europepmc",
+   "title": "Mental health and tobacco use as predictors of breastfeeding duration among Virginia mothers.",
+   "text": "Background Breastfeeding offers substantial positive health outcomes for both the mother and infant and has been identified as one of the most effective strategies for promoting infant health; however, the United States falls short in sustained breastfeeding rates. Additionally, with mental health conditions and substance use during pregnancy and the postpartum period affect nearly 1 in every 5 women in the U.S., more research is needed to better understand how these behavioral health factors, along with the co-occurrence of these factors, impact breastfeeding trends. Methods Cross-sectional data from the Virginia Pregnancy Risk Assessment Monitoring System (PRAMS) from 2016 to 2022 were analyzed to assess how maternal mental health and tobacco use before, during, and after pregnancy was associated with breastfeeding duration in Virginia mothers (n = 5,704). Results The simultaneous presence of depression and anxiety symptoms was negatively associated with breastfeeding duration; those who reported both depression and anxiety breastfed their infants nearly three weeks less (M = 10.45, SD = 7.82) than those who reported neither (M = 13.34, SD = 7.76, p Conclusion Enhanced smoking cessation, lactation support, and behavioral health services may be important for promoting breastfeeding among new mothers.",
+   "url": "https://europepmc.org/article/MED/41372833",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41372833",
+   "doi": "10.1186/s12884-025-08464-5",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42380902",
+   "engine": "europepmc",
+   "title": "The associations between maternal disability and perinatal outcomes among Black and/or Hispanic women in PRAMS.",
+   "text": "Background Women racialized as Black and/or Hispanic have high rates of adverse perinatal outcomes due to systemic racism. It is unknown if rates are higher among Black and/or Hispanic women with disabilities, who may experience additional barriers to perinatal healthcare, including disability-based discrimination (i.e., ableism). Therefore, we examined the associations between maternal disability and preterm birth ( Methods We conducted a cross-sectional study of Pregnancy Risk Assessment Monitoring System (PRAMS) data from participants who identified as Black and/or Hispanic between 2018 and 2019 across 22 jurisdictions (N = 9,034). Maternal disability was the primary exposure measured using the Washington Group-Short Set of Questions on Functioning, which asks respondents to rate their level of difficulty seeing, hearing, walking or climbing steps, remembering or concentrating, self-care, and communicating. Response options include \"no difficulty,\" \"some difficulty,\" \"a lot of difficulty,\" and \"I cannot do this at all.\" We examined differences in perinatal outcomes by overall disability status, disability severity, and disability type. We adjusted for demographic and clinical factors using multivariable logistic regression. Results The prevalence of disability was 7.7%. There were no significant differences in preterm birth or low birthweight by maternal disability. Participants with any disability were significantly less likely to have a small for gestational age infant (adjusted odds ratio [aOR] = 0.56, 95% confidence interval [CI] = 0.37, 0.86) and to attend the postpartum visit compared to participants without disabilities (aOR = 0.38, 95% CI = 0.25, 0.57). We also found that as the level of self-reported difficulty increased, the odds of attending a postpartum health visit significantly decreased. Participants who reported blindness/low vision, cognition disability, communication disability, or multiple disabilities had significantly lower odds of attending the visit compared to participants without disabilities. Conclusions Maternal disability was associated with lower odds of attending a postpartum health visit among Black and/or Hispanic participants in PRAMS, while small for gestational age differed by disability status and severity. Future research should identify barriers to postpartum healthcare for Black and/or Hispanic women with disabilities to inform culturally and disability-specific interventions.",
+   "url": "https://europepmc.org/article/MED/42380902",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "42380902",
+   "doi": "10.1186/s12884-026-09525-z",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42458502",
+   "engine": "europepmc",
+   "title": "The impact of postpartum smoking on breastfeeding initiation and duration: racial and ethnic analysis using PRAMS data in a nationally representative sample.",
+   "text": "Objectives To examine the associations between postpartum smoking and breastfeeding initiation and duration by race/ethnicity among U.S. women. Methods Cross-sectional survey weighted data from the 2016-2022 Pregnancy Risk Assessment Monitoring System (PRAMS) were analyzed. Breastfeeding initiation and duration were defined by self-report of ever breastfeeding and breastfeeding duration (weeks), postpartum smoking was any cigarette use in the prior three months. Multivariable logistic regression estimated the adjusted odds of breastfeeding initiation by smoking status. Cox proportional hazards regression quantified the median time to and adjusted hazard of breastfeeding cessation by smoking status. Significant interaction between smoking and race/ethnicity led to stratified analyses. Results Among 203,802 women, 87.9% initiated breastfeeding; 11.0% reported postpartum smoking with highest among American Indian/Alaska Native (AI/AN) women (28.8%) and lowest among Asian women (1.3%). Smoking was associated lower odds of initiation across all groups except Native Hawaiian/Pacific Islanders (NH/PI), with the strongest association among Hispanic women (aOR 0.39; 95% CI, 0.33-0.45) and Asian women (aOR 0.40; 0.25-0.63). In Cox models, smoking was associated with higher hazards of breastfeeding cessation for all groups except NH/PI; the greatest hazards were seen in non-Hispanic White women (aHR 1.90; 95% CI, 1.81-2.00), and AI/AN women (HR 1.82; 1.55-2.13). Median time to cessation was shorter for smokers. Conclusions for practice Postpartum smoking was associated with lower breastfeeding initiation and duration, with persistent racial/ethnic disparities. Culturally tailored interventions integrating smoking cessation support and breastfeeding promotion-including harm reduction strategies for continuing smokers-are essential to advance maternal and infant health equity.",
+   "url": "https://europepmc.org/article/MED/42458502",
+   "year": "2026",
+   "journal": "International breastfeeding journal",
+   "pmid": "42458502",
+   "doi": "10.1186/s13006-026-00871-4",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42272150",
+   "engine": "europepmc",
+   "title": "Postpartum Smoking Relapse Among Women Who Quit During Pregnancy: Findings from the US Pregnancy Risk Assessment Monitoring System (2016-2022).",
+   "text": "Background Postpartum smoking adversely affects maternal and infant health outcomes. Although many women discontinue cigarette smoking during pregnancy, relapse patterns remain underexplored. Objective To estimate the prevalence and identify demographic and behavioral correlates of postpartum smoking relapse among women who exclusively smoked cigarettes before pregnancy and discontinued smoking during pregnancy. Methods We analyzed 2016-2022 Pregnancy Risk Assessment Monitoring System data to examine postpartum smoking relapse among 15,981 women (weighted population: 770,973) who reported exclusive prepregnancy cigarette smoking and discontinued smoking during pregnancy. Weighted frequency estimates and logistic regression were used to evaluate the prevalence of postpartum smoking relapse and its associated factors, with results reported as adjusted odds ratios (AORs) and 95% confidence intervals (CIs). Sensitivity analysis excluding postpartum covariates was also performed. Results Postpartum smoking relapse occurred in 39.8% (95% CI:38.6-41.0) of women who quit smoking during pregnancy. Higher odds of relapse were observed among women aged below 20 years [AOR:1.7 (95% CI:1.3-2.4)], non-Hispanic Black women [AOR:1.6 (95% CI: 1.3-1.9)], and multiparous women [AOR: 1.6 (95% CI: 1.4-1.8)]. Mothers who never breastfed [AOR: 4.0 (95% CI: 3.3-4.8)] or discontinued breastfeeding [AOR: 3.1 (95% CI: 2.7-3.6)] had significantly greater relapse odds compared with those who continued breastfeeding. Sensitivity analysis excluding postpartum factors yielded similar associations with younger age, non-Hispanic Black race, and multiparity. Conclusion Postpartum smoking relapse is common among women who were exclusive cigarette smokers before pregnancy and discontinued smoking during pregnancy and is associated with distinct demographic and behavioral factors. Postpartum cessation support targeting high-risk groups may improve maternal and infant health outcomes.",
+   "url": "https://europepmc.org/article/MED/42272150",
+   "year": "2026",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "42272150",
+   "doi": "10.1177/15409996261459353",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41768870",
+   "engine": "europepmc",
+   "title": "Timing of smoking cessation before and during pregnancy and risk of gestational diabetes: A systematic review.",
+   "text": "Introduction Gestational diabetes mellitus (GDM) is one of the most common metabolic complications of pregnancy, with a steadily increasing global prevalence. Cigarette smoking is a well-established modifiable risk factor for metabolic disorders; however, its association with gestational diabetes mellitus remains unclear, partly due to the widespread use of simplified, binary exposure definitions. Of particular interest is the timing of smoking cessation before or during pregnancy, as it may differentially influence the risk of glucose dysregulation during gestation. Objective The objective of this systematic review was to synthesize available evidence from original studies that classify maternal smoking according to cessation timing-before pregnancy, during early pregnancy, or continued smoking beyond the first trimester-and to examine the association of these exposure patterns with gestational diabetes mellitus and pregnancy-related dysglycemia. Methods This review was designed and reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. A comprehensive systematic search was conducted in MEDLINE, Embase, Scopus, and Web of Science from inception with no date restrictions. Eligible studies were original observational investigations including pregnant women without pregestational diabetes, in which smoking exposure was clearly defined with respect to cessation timing. The primary outcome was gestational diabetes mellitus, while secondary outcomes included pregnancy-related dysglycemia. Due to substantial heterogeneity in exposure definitions and outcome assessment, results were synthesized narratively. Results Of 1672 identified records, four studies met the inclusion criteria. Overall, continued smoking beyond early pregnancy was consistently associated with an increased risk of gestational diabetes mellitus. In contrast, smoking cessation before pregnancy or during the first trimester appeared to attenuate or eliminate this excess risk, although some estimates did not reach statistical significance due to limited statistical power. Findings related to pregnancy dysglycemia further highlighted the complex interplay between smoking behavior, gestational weight gain, and maternal glucose metabolism. Conclusions The timing of smoking cessation is a critical modifier of gestational diabetes mellitus risk. Continued smoking after the first trimester is associated with increased metabolic risk, whereas early cessation before or during early pregnancy appears beneficial. These findings underscore the importance of timing-sensitive smoking exposure assessment in both epidemiological research and clinical counseling of pregnant women. However, these findings are based on a very limited evidence base, as only four observational studies met the inclusion criteria, substantially restricting the strength and generalizability of inferences.",
+   "url": "https://europepmc.org/article/MED/41768870",
+   "year": "2026",
+   "journal": "Metabolism open",
+   "pmid": "41768870",
+   "doi": "10.1016/j.metop.2026.100452",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42605120",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence Experienced Before Pregnancy and Preconception Health.",
+   "text": "Background Experiencing intimate partner violence (IPV) before or during pregnancy is associated with poor pregnancy and birth outcomes. Less is known about the effects of IPV before pregnancy on preconception health and health care. Methods We analyzed 2016-2022 data from the Pregnancy Risk Assessment Monitoring System, a population-based surveillance system that collects information about experiences around the time of pregnancy among women with a recent live birth. We estimated, separately, the prevalence of physical and emotional IPV in the 12 months before pregnancy and examined associations with preconception experiences using multivariable logistic regression. Results Compared with not experiencing the specific type of IPV, experiencing physical or emotional IPV in the 12 months before pregnancy was associated with higher odds of having a prepregnancy health care visit for depression or anxiety (adjusted odds ratio [aOR], 95% confidence interval [CI] physical: 2.73, 2.45-3.06; emotional: 3.17, 2.29-4.41) or for an illness or chronic condition (aOR, 95% CI physical: 1.54, 1.37-1.74; emotional: 2.04, 1.48-2.81). Both IPV types were associated with more than three times the odds of depression, anxiety, and cigarette smoking in the 3 months before pregnancy. Over half of women who experienced physical or emotional IPV in the 12 months before pregnancy subsequently experienced physical or emotional IPV during their pregnancy. Conclusion Preventing IPV before pregnancy, through primary prevention and screening with referrals as part of preconception or routine health care, is an important strategy to reduce violence against women and improve maternal and infant health.",
+   "url": "https://europepmc.org/article/MED/42605120",
+   "year": "2026",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "42605120",
+   "doi": "10.1177/15409996261478367",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42477777",
+   "engine": "europepmc",
+   "title": "Timing of intimate partner violence and alcohol and cigarette use across the perinatal period among American Indian and Alaska Native women.",
+   "text": "Background Intimate partner violence (IPV) and substance use are closely linked and pose significant risks during the perinatal period. American Indian and Alaska Native (AI/AN) women experience disproportionately high rates of IPV and inequities related to perinatal substance use outcomes, yet research is limited regarding timing of IPV exposure and how it relates to perinatal substance use. This study examined associations between IPV exposure before and during pregnancy and patterns of alcohol use and cigarette smoking across the perinatal and postpartum periods among AI/AN women. Methods We analyzed pregnancy risk assessment monitoring system (PRAMS) data from 2016 to 2022 in a cross-sectional design. IPV exposure was categorized as occurring before pregnancy, during pregnancy, or both. Outcomes included alcohol use frequency, heavy drinking (≥ 8 drinks per week), and cigarette smoking before pregnancy, during pregnancy, and postpartum. Survey-weighted ordinal logistic and logistic regression models were used, adjusting for sociodemographic and pregnancy-related factors. Predicted probabilities were calculated. Exploratory analyses examined associations between partner race and IPV. Results AI/AN women reported higher prevalence of IPV before and during pregnancy (p Conclusions IPV exposure was associated with more severe and persistent patterns of perinatal substance use, with the highest predicted probabilities of heavy drinking and persistent smoking observed among AI/AN women experiencing IPV. These findings underscore the importance of trauma-informed, culturally grounded harm reduction approaches that address both IPV and substance use across the perinatal period. Efforts should be situated within the broader context of structural and historical inequities while recognizing Indigenous communities strengths and resilience.",
+   "url": "https://europepmc.org/article/MED/42477777",
+   "year": "2026",
+   "journal": "Harm reduction journal",
+   "pmid": "42477777",
+   "doi": "10.1186/s12954-026-01506-x",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41774702",
+   "engine": "europepmc",
+   "title": "Tobacco product cessation and prenatal care utilization: A Pregnancy Risk Assessment Monitoring System phase 8 study of conventional cigarette, e-cigarette, and dual-use associated behaviors.",
+   "text": "Background Pregnancy is a critical window for tobacco cessation; socio-demographic correlates and prenatal care (PNC) utilization behaviors associated with quitting e-cigarette and dual use with conventional cigarettes remain understudied. Objective To examine the influence of socio-demographic characteristics and PNC utilization in the cessation of cigarette, e-cigarette, and dual-use during pregnancy, using Pregnancy Risk Assessment Monitoring System (2016-2022) data. Methods We analyzed data from 223,793 respondents (weighted count = 11,475,844) with singleton births who reported cigarette and/or e-cigarette use during the three months before and the last three months of pregnancy. Socio-demographic and PNC cessation correlates for cigarette, e-cigarette, and dual-use were examined versus continuation using logistic regression analysis. The Adequacy of Prenatal Care Utilization (APNCU) Index assessed PNC. Associations were expressed as adjusted odds ratios with 95% confidence intervals [AOR (95%CIs)]. Results Tobacco product use declined from 16.9% pre-pregnancy to 7.5% by late pregnancy. Pregnancy-associated cessation rates were 53.7% for cigarettes, 81.0% for e-cigarettes, and 48.1% for dual-use. Primiparity was associated with higher odds of quitting across all groups: cigarettes [1.8 (1.6‒2.0)], e-cigarettes [1.6 (1.2‒2.1)], and dual-use [2.3 (95% CI: 1.7‒3.1)]. Black race and Hispanic ethnicity were positively associated with cessation of cigarettes and dual-use, while Black race was also associated with higher odds of EC cessation. A higher smoking frequency was associated with reduced cessation odds of cigarette [0.2 (0.2‒0.3)] and dual-use [0.3 (0.2‒0.4)], while a higher vaping frequency was associated with reduced e-cigarette cessation [0.3 (0.2‒0.5)]. Inadequate APNCU Index was associated with lower odds of quitting cigarettes [0.6 (0.5‒0.7)] and dual-use [0.6 (0.4‒0.9)], but showed no significant association with e-cigarette cessation [0.9 (0.6‒1.5)]. Conclusions Distinct socio-demographic and PNC factors influence cessation patterns by product type. Findings underscore potential opportunities to integrate PNC with targeted cessation support, particularly for high-risk groups amid rising e-cigarette and dual use during pregnancy.",
+   "url": "https://europepmc.org/article/MED/41774702",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41774702",
+   "doi": "10.1371/journal.pone.0343423",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38696343",
+   "engine": "europepmc",
+   "title": "Cigarette Smoking Among Pregnant Women During the Perinatal Period: Prevalence and Health Care Provider Inquiries - Pregnancy Risk Assessment Monitoring System, United States, 2021.",
+   "text": "Cigarette smoking during pregnancy increases the risk for pregnancy complications and adverse infant outcomes such as preterm delivery, restricted fetal growth, and infant death. Health care provider counseling can support smoking cessation. Data from the 2021 Pregnancy Risk Assessment Monitoring System were analyzed to estimate the prevalence of smoking before, during, and after pregnancy; quitting smoking during pregnancy; and whether health care providers asked about cigarette smoking before, during, and after pregnancy among women with a recent live birth. In 2021, the prevalence of cigarette smoking was 12.1% before pregnancy, 5.4% during pregnancy, and 7.2% during the postpartum period; 56.1% of women who smoked before pregnancy quit smoking while pregnant. Jurisdiction-specific prevalences of smoking ranged from 3.5% to 20.2% before pregnancy, 0.4% to 11.0% during pregnancy, and 1.0% to 15.1% during the postpartum period. Among women with a health care visit during the associated period, the percentage of women who reported that a health care provider asked about smoking was 73.7% at any health care visit before pregnancy, 93.7% at any prenatal care visit, and 57.3% at a postpartum checkup. Routine assessment of smoking behaviors among pregnant and postpartum women can guide the development and implementation of evidence-based tobacco control measures at the jurisdiction and health care-system level to reduce smoking among pregnant and postpartum women.",
+   "url": "https://europepmc.org/article/MED/38696343",
+   "year": "2024",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "38696343",
+   "doi": "10.15585/mmwr.mm7317a2",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43048274",
+   "engine": "europepmc",
+   "title": "Association between Prepregnancy Obesity and Adverse Birth Outcomes among Mississippi Women.",
+   "text": "Background Prepregnancy obesity is associated with increased risk of adverse maternal and neonatal outcomes, including preterm birth and cesarean delivery. However, limited evidence exists from Mississippi-specific populations despite the state's high burden of obesity and adverse birth outcomes. Objective This study examined the association between prepregnancy obesity and adverse birth outcomes, including cesarean delivery and preterm birth, among Mississippi women. Methods We conducted a cross-sectional study using data from the Mississippi Pregnancy Risk Assessment Monitoring System, 2016-2022. The exposure was prepregnancy obesity (BMI ≥30.0 kg/m 2 ), and the outcomes were cesarean delivery and preterm birth. Multivariable logistic regression analyses estimated the crude ratios (ORs) and adjusted odds ratios (AORs) with 95% confidence intervals (CIs), adjusting for covariates. Results This study showed that among Mississippi women with live births (7,016), 51.6% were primarily White, and 53.4% were unmarried. About 57.3% had higher school education, 42.0% earned ≤$20,000 annually, and 77.5% had insurance before pregnancy. There was a statistically significant association between prepregnancy obesity and cesarean delivery in all the models. Mississippi women with prepregnancy obesity had higher odds of cesarean delivery (AOR = 2.09; 95% CI: 1.86 - 2.42) compared to women without obesity, after adjusting for covariates. Although prepregnancy obesity was associated with preterm birth in the unadjusted analyses (OR = 1.29; 95% CI: 1.11 - 1.51), but the association was not statistically significant after adjusting for covariates (AOR = 1.10; 95% CI: 0.93 - 1.31). Conclusion Prepregnancy obesity is an independent predictor of cesarean delivery among women in Mississippi. These findings may inform public health practitioners and policymakers in developing interventions that promote preconception weight screening and obesity prevention.",
+   "url": "https://europepmc.org/article/MED/43048274",
+   "year": "2026",
+   "journal": "Open journal of obstetrics and gynecology",
+   "pmid": "43048274",
+   "doi": "10.4236/ojog.2026.1610141",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-9605132/v1",
+   "engine": "europepmc",
+   "title": "Psychosocial Stressors as Risk Factors for Prenatal Cannabis Use: A Multilevel Analysis of U.S. PRAMS Data, 2016–2022",
+   "text": "Abstract Background: Cannabis legalization in the United States has coincided with increasing prenatal cannabis use, despite evidence linking prenatal exposure to adverse maternal and fetal outcomes. This study examined the associations between psychosocial stressors and prenatal cannabis use and assessed differences across state cannabis policy contexts. Methods: We conducted a cross-sectional multilevel analysis using nationally representative data from the Pregnancy Risk Assessment Monitoring System (PRAMS) from 2016 to 2022 (N = 35,587). The outcome was self-reported prenatal cannabis use. Individual-level predictors included psychosocial stressors (trauma-related, financial, partner-related, and emotional), sociodemographic characteristics, and concurrent substance use. State-level exposure was cannabis legalization status (recreational vs. medical-only). Multilevel logistic regression models were used to estimate adjusted odds ratios (ORs) and 95% confidence intervals (CIs). Results: Trauma-related stressors were strongly associated with prenatal cannabis use (OR = 2.16, 95% CI = 1.97–2.38), followed by financial (OR = 1.41, 95% CI = [1.29, 1.56]), partner-related (OR = 1.21, 95% CI = [1.10, 1.32), and emotional stressors (OR = 1.17, 95% CI = [1.08,1.28]). Smoking during pregnancy (OR = 3.28, 95% CI = [2.96, 3.64]) and alcohol use (OR = 2.46, 95% CI = [2.21, 2.74]) were also associated with higher odds. Higher socioeconomic status indicators, including college education (OR = 0.76, 95% CI = [0.69, 0.83]), private insurance (OR = 0.66, 95% CI = [0.59, 0.74]), and higher income (OR = 0.72, 95% CI = [0.69, 0.76]), were associated with lower odds. Compared with White individuals, Asian individuals had lower odds (OR = 0.51, 95% CI = [0.35, 0.76]), while Hispanic individuals had higher odds (OR = 1.87, 95% CI = [1.61, 2.16]). Residing in states with recreational cannabis legalization was associated with higher odds of prenatal cannabis use compared with medical-only legalization (OR = 2.43, 95% CI = [1.96, 3.01]). Conclusions: Psychosocial stressors and concurrent substance use are significant correlates of prenatal cannabis use, and residence in states with recreational legalization is associated with increased risk. These findings highlight the need for targeted interventions addressing psychosocial vulnerability and policy-informed prevention strategies.",
+   "url": "https://europepmc.org/article/PPR/PPR1285914",
+   "year": "2026",
+   "journal": "Research Square",
+   "pmid": null,
+   "doi": "10.21203/rs.3.rs-9605132/v1",
+   "pub_types": [
+    "Preprint"
+   ]
+  },
+  {
+   "id": "pmid:39702043",
+   "engine": "europepmc",
+   "title": "Unveiling socioeconomic disparities in maternal smoking during pregnancy: a comprehensive analysis of rural and Appalachian areas in Virginia utilizing the multi-dimensional YOST index.",
+   "text": "Background Maternal smoking during pregnancy carries significant health risks for both mothers and infants, especially in vulnerable regions like rural and Appalachian areas with high smoking rates. Understanding the causes of high smoking rates in vulnerable areas is crucial for designing effective interventions to promote smoking cessation and reduce preventable health disparities. Methods Data from the Virginia Pregnancy Risk Assessment Monitoring System (PRAMS; years 2009-2020) comprised of 7,861 women aged over 18 were used in this cross-sectional observational study. Pregnant individuals were categorized as smoking if they reported smoking during the last trimester. A multi-level logistic regression was employed to examine the association of individual sociodemographic factors, rurality, Appalachian status, and county socioeconomic status (SES) proxied by Yost Index quintiles with smoking behaviors during pregnancy. The county of residence was considered as a random factor in the analysis. Trend analysis were also conducted. Results Out of the overall sample, 92.8% (n = 7,292) were non-smokers, while 7.2% (n = 569) were smokers. The multi-level logistic regression analysis showed pregnant individuals aged 18-24 had 1.06 times higher odds of smoking compared to those over 35 (95% CI [1.02-1.10]). Those with a college education or higher had significantly reduced odds (OR: 0.10, 95% CI [0.10, 0.10]), as did racially minoritized individuals (OR: 0.59, 95% CI [0.51-0.68]) and Hispanic individuals (OR: 0.14, 95% CI [0.09-0.21]). Living in rural areas was associated with a 26% higher likelihood of smoking during pregnancy compared to urban areas (OR: 1.26, 95% CI [1.21-1.31]), while residing in Appalachian regions led to a 25% higher probability of smoking. Additionally, lower SES quintiles were linked to higher odds of smoking, with the lowest quintile at OR: 2.10 (95% CI [1.67-2.65]) and the second quintile at OR: 1.64 (95% CI [1.53-1.76]) as compared with the most affluent quintile. Trend analsysis shows smoking has declined across all quintiles, but a substantial gap persists between lowest and highest SES regions. Conclusions Smoking rates during pregnancy have dropped overall but remain alarmingly high in specific rural and Appalachian areas. As smoking during pregnancy poses significant health risks, targeted interventions and resources for tobacco cessation programs are needed in these highly vulnerable regions. Trial registration Not Applicable.",
+   "url": "https://europepmc.org/article/MED/39702043",
+   "year": "2024",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "39702043",
+   "doi": "10.1186/s12884-024-07032-7",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:42596936",
+   "engine": "europepmc",
+   "title": "Targeted regulation of abortion providers and infant mortality.",
+   "text": "Introduction Abortion restrictions on pregnant people, such as those that limit gestational age or ban abortion altogether, have been associated with infant mortality, but little is known about whether laws restricting abortion providers and clinics providing abortions have similar associations. This study examines the association between laws that restrict abortion providers, known as TRAP (targeted regulations of abortion providers) laws, and infant mortality on a state level. Methods This cross-sectional analysis was performed utilizing 2016-2021 Phase 8 data from the Pregnancy Risk Assessment Monitoring System (PRAMS). PRAMS data were linked with Guttmacher Institute data about state TRAP laws from 2016 to 2021. Infant death rates were calculated using PRAMS data of self-reported infant deaths. Multivariable Poisson regression testing the association between the existence of TRAP laws in a state and infant mortality was performed, adjusting for individual-level sociodemographic factors available in PRAMS. The exposure was defined as the existence of at least one TRAP law in a state during the study period. Results Among 178,210 participants, representing a weighted population of 9,099,586 birthing people, 47.5% people lived in states ( n = 19) that had at least one TRAP law during the study period. Overall, 0.4% of participants reported an infant death. In adjusted analysis, there was a 36% greater likelihood of infant mortality (adjusted incident rate ratio [aIRR], 1.36; 95% confidence interval [CI], 1.13-1.63) in states with TRAP laws in comparison to those without TRAP laws. Conclusions TRAP laws are associated with a greater likelihood of infant mortality, even after accounting for potential individual-level confounders. Restricted access to abortion may result in people with high-risk maternal or fetal health conditions continuing pregnancy rather than receiving desired abortion services.",
+   "url": "https://europepmc.org/article/MED/42596936",
+   "year": "2026",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42596936",
+   "doi": "10.1002/pmf2.70320",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"geographic variation\"[tiab] OR region[tiab] OR state[tiab] OR county[tiab] OR rural[tiab] OR urban[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death syndrome\"[tiab] OR SIDS[tiab])",
+ "retrieved_at": "2026-12-01T01:52:13.072578Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

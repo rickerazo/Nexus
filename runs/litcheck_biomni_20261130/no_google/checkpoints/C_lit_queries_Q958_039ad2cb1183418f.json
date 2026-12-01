@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "bed-sharing",
+  "bed sharing",
+  "co-sleeping",
+  "infant age",
+  "postconceptional age",
+  "gestational age"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "sudden infant death",
+  "SIDS"
+ ],
+ "pubmed": [
+  "(\"bed-sharing\" OR \"bed sharing\" OR \"co-sleeping\" OR cosleeping) AND (\"sudden infant death\" OR SIDS OR SUID OR \"sudden unexpected infant death\")",
+  "(\"bed-sharing\" OR \"bed sharing\" OR \"co-sleeping\") AND (\"sudden infant death\" OR SIDS OR SUID) AND (\"infant age\" OR \"age at death\" OR \"age-specific\" OR \"postnatal age\" OR \"younger infants\")",
+  "(\"bed-sharing\" OR \"bed sharing\" OR \"co-sleeping\") AND (\"sudden infant death\" OR SIDS OR SUID OR \"sudden unexpected infant death\") AND (\"postconceptional age\" OR \"postmenstrual age\" OR \"gestational age\" OR preterm)",
+  "(\"bed-sharing\" OR \"bed sharing\") AND (\"sudden infant death\" OR SIDS OR SUID) AND (\"case-control\" OR \"meta-analysis\" OR \"onset\" OR \"initiation\")"
+ ],
+ "web": [
+  "does the age a baby starts bed-sharing affect SIDS risk",
+  "bed sharing sudden unexpected infant death risk by infant age premature babies"
+ ]
+}

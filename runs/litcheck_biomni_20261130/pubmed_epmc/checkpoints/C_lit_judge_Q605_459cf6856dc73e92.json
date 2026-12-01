@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:29084835",
+   "quote": "Any breastfeeding ≥2 months was protective, with greater protection seen with increased duration",
+   "bears_on": "Individual participant data meta-analysis of 8 case-control studies (2267 SIDS cases) showing a duration-dependent protective effect of breastfeeding, including exclusive breastfeeding"
+  },
+  {
+   "record_id": "pmid:21669892",
+   "quote": "Breastfeeding is protective against SIDS, and this effect is stronger when breastfeeding is exclusive.",
+   "bears_on": "Meta-analysis of 18 case-control studies on feeding method (any vs exclusive breastfeeding) and SIDS risk"
+  },
+  {
+   "record_id": "pmid:40754214",
+   "quote": "exclusive BF or ever BF was associated with lower risks of sudden infant death syndrome [OR: 0.63; 95% confidence interval (CI): 0.54, 0.73]",
+   "bears_on": "Umbrella review grading the breastfeeding–SIDS association as convincing evidence"
+  },
+  {
+   "record_id": "pmid:11138219",
+   "quote": "bottle-fed infants were twice as likely to die from SIDS (pooled OR = 2.11; 95% CI 1.66-2.68)",
+   "bears_on": "Meta-analysis comparing bottle feeding with breastfeeding"
+  },
+  {
+   "record_id": "pmid:36257616",
+   "quote": "ever breastfeeding and any breastfeeding at 6 months were associated with significantly decreased SUID rates",
+   "bears_on": "Extends the association to the broader SUID outcome using US national data, and notes confounding by race/ethnicity"
+  },
+  {
+   "record_id": "pmid:34496779",
+   "quote": "Breastfeeding on demand and the use of pacifier during sleep time protect against SIDS and should be recommended.",
+   "bears_on": "Review of prevention evidence and guidance"
+  }
+ ],
+ "what_is_known": "Several meta-analyses, an individual participant data meta-analysis and an umbrella review agree: breastfeeding, especially exclusive breastfeeding lasting 2 months or more, is linked to lower SIDS risk. Formula or bottle feeding is linked to about twice the risk. National US data link breastfeeding to lower SUID rates.",
+ "what_remains_open": ""
+}

@@ -1,0 +1,318 @@
+{
+ "engine": "europepmc",
+ "query": "(\"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\") AND (\"Phase 7\" OR \"Phase 8\" OR \"questionnaire revision\" OR \"question wording\" OR trends) AND (\"prenatal counseling\" OR \"provider counseling\" OR \"preventive practices\" OR \"health care provider discussion\")",
+ "retrieved_at": "2026-12-01T02:17:15.430489Z",
+ "total": 38,
+ "results": [
+  {
+   "id": "pmid:41341329",
+   "engine": "europepmc",
+   "title": "Investigating Pre-pregnancy and Late-Pregnancy E-cigarette Use Exposure and Gestational Diabetes Mellitus.",
+   "text": "Background and objective E-cigarette (EC) use is on the rise, particularly among young adults, yet its impact on pregnancy remains poorly understood. Among women of reproductive age, rising EC use has raised concerns about adverse outcomes in pregnancy, including gestational diabetes mellitus (GDM). More than 40% of pregnant smokers report using non-cigarette nicotine products, but clinical guidance for EC use during pregnancy is limited. While prior studies suggest associations between EC use and adverse fetal outcomes, maternal risks have been sparsely explored. This study aimed to investigate whether EC use pre- or during pregnancy is associated with GDM in U.S. women with singleton births. Methods This was a secondary analysis of Pregnancy Risk Assessment and Monitoring System data (2016-2021). All data were based on self-reported responses collected from women after the birth of their index child. Self-reported EC use was categorized as follows: (1) three months pre-pregnancy, (2) last three months of pregnancy, (3) both periods, or (4) no use. GDM diagnosis (ever/never) was also self-reported. Logistic regression models were employed to estimate odds ratios (ORs) and 95% confidence intervals (CIs), adjusting for demographic, socioeconomic, and pregnancy-related factors, using Stata 17. Results Among 204,757 women with singleton births, <5% reported EC use, with 72% quitting before the third trimester. Overall, 7.7% developed GDM. In unadjusted models, EC use pre-pregnancy was not associated with GDM (OR: 1.0; 95% CI: 0.86-1.16), while EC use during both pre-pregnancy and in the third trimester was linked to lower odds (OR: 0.71; 95% CI: 0.54-0.93). Adjusted models showed that EC use pre-pregnancy was associated with increased GDM risk (adjusted OR: 1.27; 95% CI: 1.07-1.51; p = 0.006), with no significant associations observed for other categories. Conclusions EC use pre-pregnancy was linked to higher GDM odds, after adjustment for potential confounders. These findings underscore the need for further research on timing, frequency, and health effects to inform targeted public health interventions. Understanding the effects of EC use during pregnancy is crucial for the well-being of pregnant women and their unborn children, as well as to prevent adverse pregnancy outcomes. While there have been some analyses of associations between EC use during pregnancy and fetal birth complications, there is little information about its association with maternal complications during pregnancy and labor. This research adds to the body of evidence-based information that can inform policy decisions and guideline development. More importantly, it provides preliminary insights that will help healthcare professionals more effectively counsel patients and evaluate associated risks.",
+   "url": "https://europepmc.org/article/MED/41341329",
+   "year": "2025",
+   "journal": "Cureus",
+   "pmid": "41341329",
+   "doi": "10.7759/cureus.95936",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39702995",
+   "engine": "europepmc",
+   "title": "Association Between Emotional Intimate Partner Violence Around the Time of Pregnancy and Postpartum Contraceptive Use: Results from the Pregnancy Risk Assessment Monitoring System 2016-2021.",
+   "text": "This study assessed the relationships between emotional intimate partner violence (IPV) before, during, and after pregnancy and postpartum contraceptive use. We used 2016-2021 Pregnancy Risk Assessment Monitoring System data from seven sites ( n = 30,125). We used multivariable logistic regression to assess indicators of emotional IPV and provider counseling associated with postpartum contraceptive use. Emotional IPV 12 months before, during, and after pregnancy were all significantly associated with reduced odds of postpartum contraceptive use. Strengthening postpartum contraceptive services by integrating IPV prevention into care is an opportunity to improve the health of postpartum people.",
+   "url": "https://europepmc.org/article/MED/39702995",
+   "year": "2026",
+   "journal": "Violence against women",
+   "pmid": "39702995",
+   "doi": "10.1177/10778012241303468",
+   "pub_types": [
+    "Research Support, N.I.H., Intramural",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:39661615",
+   "engine": "europepmc",
+   "title": "Association between physical intimate partner violence and postpartum contraceptive use in the United States-evidence from PRAMS 2016-2021.",
+   "text": "Objective Intimate Partner Violence (IPV) continues to be a major global public health concern, impacting physical and psychological well-being of individuals, including their reproductive and sexual health. The objective of this study is to examine the association between physical intimate partner violence and the utilization of contraception during the postpartum period in the United States. Method This study used data from the CDC's Pregnancy Risk Assessment Monitoring System (PRAMS) survey study phase 8, covering 2016-2021. The sample included 165,204 women reporting physical IPV during pregnancy or 12 months before their last pregnancy and their postpartum contraceptive use. Descriptive, bivariate, and logistic regressions were used to analyze the relationship between IPV and postpartum contraceptive use, adjusting for relevant factors and addressing sampling weights. Results The study found a 3.2% prevalence of physical IPV, with state variances ranging from 2.2% to 5.5%. Among women who experienced physical IPV, 91.0% used contraception, compared to 94.5% of those who did not experience physical IPV. Experiencing physical IPV significantly decreased the likelihood of using any postpartum contraceptive method by 42% (aOR: 0.58; 95% CI: 0.48-0.70) compared to those who did not experience physical IPV during the same period, after adjusting for covariates. Factors that increased the probability of using contraception during the postpartum period included women's higher educational attainment, being married or cohabitating, being employed anytime during pregnancy, and having an unintended last pregnancy. Conclusion This study highlights the significant association between physical IPV and reduced use of postpartum contraception in the United States. It calls for the integration of IPV considerations into public health policies and clinical initiatives to improve maternal well-being.",
+   "url": "https://europepmc.org/article/MED/39661615",
+   "year": "2024",
+   "journal": "PloS one",
+   "pmid": "39661615",
+   "doi": "10.1371/journal.pone.0314938",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40380315",
+   "engine": "europepmc",
+   "title": "The impact of social determinants of health on infant and maternal health using a reproductive justice lens.",
+   "text": "Background Rates of preterm birth, low birth weight, and Neonatal Intensive Care Unit (NICU) admissions continue to rise in the United States (US). Social determinants of health (SDOH) are recognized as significant contributors to infant and maternal health, underscoring the need for use of research frameworks that incorporate SDOH concepts. The Restoring Our Own Through Transformation (ROOTT) theoretical framework is rooted in reproductive justice (i.e. reproductive rights and social justice-based framework) and emphasizes both structural and social determinants as root causes of health inequities. The impact of SDOH on maternal and infant mortality and morbidity can often be traced to structural determinants unique to the US, including slavery, Jim Crow laws, redlining, and the GI Bill. Aims Using data from the Pregnancy Risk Assessment Monitoring System (PRAMS) 8 database, we aimed to evaluate relationships between SDOH (as guided by the ROOTT Framework) and maternal and infant health outcomes. Methods Data were analyzed from 11 states that included the SDOH supplement in their PRAMS 8 data collection. We used bivariate analyses to examine relationships between SDOH measures guided by the ROOTT framework (e.g. abuse during pregnancy, access to prenatal care, housing stability and education) and maternal morbidity (i.e., gestational hypertension and gestational diabetes) and infant outcomes (i.e., preterm birth, NICU admission, breastfeeding). Pre-identified covariates were controlled for in the logistic and linear regression models. Results Preterm birth, NICU admission, breastfeeding, and maternal morbidities were significantly associated with SDOH measures linked to structural determinants in the US. Abuse during pregnancy, access to prenatal care, housing, and education were all significantly associated with poorer infant health outcomes in the final regression models. Women who received prenatal care beginning in the 3 rd trimester were twice as likely to develop gestational hypertension. Conclusions SDOHs rooted in structural determinants are important predictors of poorer maternal and infant health outcomes. Evaluating health outcomes using a reproductive justice framework reveals modifiable risk factors, including access to stable healthcare, safety, and housing. Comprehensive healthcare provision must ensure early and consistent access to healthcare and resources for safety and housing stability to support maternal and infant health.",
+   "url": "https://europepmc.org/article/MED/40380315",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "40380315",
+   "doi": "10.1186/s12884-025-07693-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39354006",
+   "engine": "europepmc",
+   "title": "Punitive state policies targeting alcohol use during pregnancy and alcohol consumption among pregnant women.",
+   "text": "This study aimed to determine whether punitive state alcohol policies targeting pregnant women who drink alcohol are associated with decreased alcohol consumption among pregnant women over time. This study used data from the Pregnancy Risk Assessment Monitoring System (15 states) between 1990 and 2015. A difference-in-difference (DiD) approach was employed to determine whether passage of state laws changed alcohol consumption rates among pregnant women, while controlling for state and time fixed effects. The study specifically examined punitive state alcohol policies that clarify the admissibility of evidence in child welfare proceedings related to prenatal alcohol exposure, focusing on allegations of child abuse, child neglect, child deprivation, or child dependence, as well as proceedings seeking termination of parental rights. Punitive state alcohol policies were not significantly associated with decreased rates of alcohol consumption among pregnant women (+ 1.54%, 95% CI, -1.47-4.55), within 3 years of implementation. State alcohol policies that adopted a punitive stance toward pregnant women who drink alcohol did not result in the reduction of drinking during pregnancy. Given that punitive policies may not effectively reduce alcohol consumption during pregnancy, our findings highlight the need for reevaluation and potential reform to better address maternal/child health outcomes.",
+   "url": "https://europepmc.org/article/MED/39354006",
+   "year": "2024",
+   "journal": "Scientific reports",
+   "pmid": "39354006",
+   "doi": "10.1038/s41598-024-74283-x",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39129561",
+   "engine": "europepmc",
+   "title": "Strengthening Maternal and Infant Health Resilience Before Weather and Climate Disasters: Preparedness Resources from CDC's Division of Reproductive Health.",
+   "text": "This report describes opportunities to address emergency preparedness to incorporate the needs of pregnant and postpartum populations. This report briefly summarizes data on the impacts of weather and climate disasters on maternal and infant health and outlines opportunities for individuals, health care providers, and public health practitioners to increase capacity to prepare for these occurrences, which are becoming more frequent and costly. Specific resources from the U.S. Centers for Disease Control and Prevention's Division of Reproductive Health are shared to support individual preparedness, communication of disaster safety messages, and emergency preparedness planning capacity among health care providers and health departments.",
+   "url": "https://europepmc.org/article/MED/39129561",
+   "year": "2024",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "39129561",
+   "doi": "10.1089/jwh.2024.0669",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38650474",
+   "engine": "europepmc",
+   "title": "Disparities in Maternal Health Visits Between Rural and Urban Communities in the United States, 2016-2018.",
+   "text": "Objective The objective was to estimate the rural-urban differences in the receipt of prepregnancy, prenatal, and postpartum services. Methods The authors conducted a cross-sectional data analysis using data from the Pregnancy Risk Assessment and Monitoring System from 2016 to 2018 to analyze rural-urban differences in the receipt of medical visits and care content delivery during the prepregnancy year, as well as the prenatal and postpartum periods among birthing people in the US, using survey-weighted multivariable logistic regression models. Results Rural-dwelling birthing people were significantly less likely to attend a medical visit in the prepregnancy year or postpartum period, even when controlled for sociodemographic and clinical characteristics. Compared to their urban counterparts, they were also less likely to receive comprehensive screening and counseling in the prepregnancy and postpartum maternity phases. Conclusion Efforts to ameliorate rural-urban differences in maternal care access and quality should explicitly adopt multilevel, systemic approaches to policy and program implementation and evaluation. Policymakers and practitioners should consider telehealth as a potential complementary tool to minimize gaps in quality of care which disproportionately impact rural-dwelling birthing people.",
+   "url": "https://europepmc.org/article/MED/38650474",
+   "year": "2024",
+   "journal": "The Permanente journal",
+   "pmid": "38650474",
+   "doi": "10.7812/tpp/23.067",
+   "pub_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39593248",
+   "engine": "europepmc",
+   "title": "Development and Testing of the Comprehensive Prenatal Care Index: Relationship With Preterm Birth and Small for Gestational Age Across Racial and Ethnic Groups.",
+   "text": "Introduction Preterm birth and small for gestational age (SGA) are significant public health concerns in the United States, with pronounced disparities across racial and ethnic groups. Traditional prenatal care adequacy indices have limitations in fully capturing their multifaceted nature. Our study introduces the Comprehensive Prenatal Care Index (CPCI) to provide a more holistic assessment of prenatal care by integrating key elements of prenatal counseling and health promotion. Methods This cross-sectional study used the Pregnancy Risk Assessment Monitoring System 2016-2021 data. The CPCI was developed based on a comprehensive literature review, incorporating components such as timing, frequency, and content of prenatal visits. The index was validated using Item Response Theory (IRT) and compared with the Kotelchuck and Kessner Indices. Results The study included 139,181 pregnant women. The CPCI demonstrated strong internal consistency (Cronbach's α, 0.75; ω total, 0.81). IRT analysis confirmed the index's ability to capture variability in the quality of prenatal care, with item difficulty parameters ranging from -2.93 to +2.10. CPCI scores were significantly associated with reduced odds of adverse birth outcomes. Adequate CPCI care was linked to a 63% reduction in the odds of preterm birth among non-Hispanic White women, with similar reductions observed in Hispanic women (odds ratio [OR], 0.59) and Asian women (OR, 0.38). For SGA, adequate care was protective among non-Hispanic White (OR, 0.86) and Hispanic women (OR, 0.82) but showed mixed results in other groups. Discussion The CPCI provides a more inclusive measure of the quality of prenatal care compared with traditional indices. The study's findings suggest a significant role of comprehensive prenatal care in reducing adverse birth outcomes and addressing racial and ethnic disparities. Future research should focus on refining the CPCI and exploring its applicability in diverse populations to inform targeted and culturally sensitive prenatal care strategies.",
+   "url": "https://europepmc.org/article/MED/39593248",
+   "year": "2024",
+   "journal": "Journal of midwifery & women's health",
+   "pmid": "39593248",
+   "doi": "10.1111/jmwh.13707",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37481336",
+   "engine": "europepmc",
+   "title": "Prenatal Alcohol Counseling Among American Indian and Alaska Native Women and Non-Hispanic White Women in the Pregnancy Risk Assessment Monitoring System.",
+   "text": "Objective Universal screening and counseling are recommended for alcohol use during pregnancy, but no prior study has examined differences in prenatal counseling by race or ethnicity. We used Pregnancy Risk Assessment Monitoring System (PRAMS) data to assess differences in provision of counseling on prenatal alcohol use between American Indian/Alaska Native (AI/AN) and non-Hispanic White (NHW) women during prenatal care. Methods We analyzed data from 2014-2015 from the four PRAMS states with the highest number of births to AI/AN women: Alaska, New Mexico, Oklahoma, and Washington. We estimated the prevalence of prenatal alcohol use, associated risk factors, and prenatal alcohol prevention counseling for AI/AN (n = 1,805) and NHW (n = 5,641) women. We then conducted multivariable logistic regression modeling stratified by race to estimate factors associated with receipt of prenatal alcohol prevention counseling. All analyses were weighted and accounted for the complex sampling design of PRAMS. Results Results showed that AI/AN women were counseled on prenatal alcohol use more often than NHW women (77% vs. 67%, p Conclusion Although race was not associated with prenatal alcohol use, AI/AN women were more likely than NHW women to be counseled about prenatal alcohol exposure. Factors associated with counseling receipt differed between the two groups. These findings suggest that receipt of counseling is associated with sociodemographic characteristics, and that counseling is not universally provided. More efforts to provide universal counseling are warranted.",
+   "url": "https://europepmc.org/article/MED/37481336",
+   "year": "2023",
+   "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+   "pmid": "37481336",
+   "doi": "10.1016/j.whi.2023.06.003",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:41449386",
+   "engine": "europepmc",
+   "title": "A systematic review of non-binary measures of pregnancy perceptions, attitudes and reactions, and associated outcomes.",
+   "text": "BACKGROUND: “Unintended pregnancy” is a ubiquitous indicator of poor public health, but is highly problematic and limited. A conceptual evolution in pregnancy intention measurement and categorization has led to numerous, often hard-to-compare studies using a multitude of non-binary, multi-dimensional pregnancy measures. Herein we conducted a systematic review of research studying non-binary measures of pregnancy perceptions, attitudes, and reactions, as predictors of public health outcomes. METHODS: Forty-three articles met inclusion criteria. We summarized existing pregnancy measures, cataloged the dimensions of pregnancy they measure, and tracked significant outcomes associated with these measures. RESULTS: We documented numerous pregnancy-related measures including those on ambivalence, acceptability, timing, intention, emotional response, use of contraception, preparation for pregnancy, opinions/reactions of partners and others, perceived fecundity, readiness, denial, and self-efficacy to prevent pregnancy. The strongest associations with maternal and child health outcomes were observed for depression. Relationships with pregnancy complications and outcomes, postpartum care, breastfeeding, attachment, and child health are very unclear. Temporal confounding precludes many conclusions about psychosocial outcomes. CONCLUSIONS: Acknowledging multiple dimensions of and pathways to pregnancy is critical for researchers in public health, clinical care, and the social sciences. Research questions should be clear in their hypothesized relationships and pathways, and specific in their dimensions of interest. New paradigms are needed that move beyond pregnancy planning and intention.",
+   "url": "https://europepmc.org/article/MED/41449386",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41449386",
+   "doi": "10.1186/s12884-025-08587-9",
+   "pub_types": [
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42317404",
+   "engine": "europepmc",
+   "title": "Prevalence of substance use during pregnancy in New Jersey: Investigating the effects of the COVID-19 public health emergency.",
+   "text": "Background Emerging evidence suggests that maternal substance use patterns may have changed following the declaration of the COVID-19 pandemic. We used comprehensive administrative birth record data to examine these changes at the population level. Methods We examined trends in prenatal substance use (alcohol, tobacco, and other substances) in New Jersey using birth certificate data from January 2016 to June 2021 (N = 566,568). Segmented logistic regression models were used to evaluate changes in substance use odds around the declaration of the COVID-19 public health emergency (March 1, 2020). All models were adjusted for maternal age and race/ethnicity. Interaction analyses were conducted to test whether observed changes differed by maternal employment and education. Results Alcohol and other substance use increased significantly after the declaration of COVID-19 public health emergency, while tobacco use decreased. Those changes in odds-ratios corresponded to an estimated 312 and 155 additional babies exposed to prenatal alcohol and other substance use, and 221 fewer babies exposed to prenatal tobacco during the year following declaration of the COVID-19 pandemic. Changes in alcohol and other substance use following the COVID-19 public health emergency differed as a function of maternal employment and education. Conclusions The COVID-19 pandemic was associated with significant shifts in trends in maternal substance use during pregnancy in New Jersey.",
+   "url": "https://europepmc.org/article/MED/42317404",
+   "year": "2026",
+   "journal": "Drug and alcohol dependence reports",
+   "pmid": "42317404",
+   "doi": "10.1016/j.dadr.2026.100452",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38900693",
+   "engine": "europepmc",
+   "title": "Chronic Disease Indicators: 2022-2024 Refresh and Modernization of the Web Tool.",
+   "text": "Easy access and display of state-level estimates of the prevalence of chronic diseases and their risk factors can guide evidence-based decision-making, policy development, and tailored efforts to improve population health outcomes; however, these estimates are often presented across multiple websites and reports. The Chronic Disease Indicators (CDI) web tool (www.cdc.gov/cdi) disseminates state-level data compiled from various data sources, including surveys, vital records, and administrative data, and applies standardized definitions to estimate and track a wide range of key indicators of chronic diseases and their risk factors. In 2022-2024, the indicators were refreshed to include 113 measures across 21 topic areas, and the web tool was modernized to enhance its key features and functionalities, including standardized indicator definitions; interactive charts, graphs, and maps that present data in a visually appealing format; an easy-to-use web-based interface for users to query and extract the data they need; and state comparison reports to identify geographic variations in disease and risk factor prevalence. National and state-level estimates are provided for the overall population and, where applicable, by sex, race and ethnicity, and age. We review the history of CDIs, describe the 2022-2024 refresh process, and explore the interactive features of the CDI web tool with the goal of demonstrating how practitioners, policymakers, and other users can easily examine and track a wide range of key indicators of chronic diseases and their risk factors to support state-level public health action.",
+   "url": "https://europepmc.org/article/MED/38900693",
+   "year": "2024",
+   "journal": "Preventing chronic disease",
+   "pmid": "38900693",
+   "doi": "10.5888/pcd21.240109",
+   "pub_types": [
+    "other",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33563096",
+   "engine": "europepmc",
+   "title": "Discordance Between Perinatal Alcohol Use Among Women and Provider Counseling for Alcohol Use: An Assessment of the Pregnancy Risk Assessment Monitoring System.",
+   "text": "Objective In the United States, guidelines indicate all pregnant women should be screened for and counseled on alcohol use to prevent adverse perinatal outcomes due to alcohol consumption. The objective of this study was to describe sociodemographic factors associated with receipt of prenatal alcohol counseling and perinatal alcohol use among US women. Methods State health departments collected data for the Pregnancy Risk Assessment Monitoring System Phase 7 during 2012-2015, and we restricted the sample to a complete case analysis (N = 135 111). The 3 dichotomous outcomes were preconception alcohol use (3 months before pregnancy), prenatal alcohol use (during last 3 months of pregnancy), and prenatal alcohol counseling. Predictor variables were age, race, Hispanic ethnicity, education, marital status, health insurance status, and previous live births. We estimated survey-weighted logistic regression models for each outcome. Results Half (56.0%) of pregnant women reported preconception alcohol use, 70.5% received prenatal alcohol counseling, and 7.7% reported prenatal alcohol use during the last 3 months of pregnancy. Black women were significantly less likely than White women (odds ratio [OR] = 0.49; 95% CI, 0.46-0.52) and Hispanic women were significantly less likely than non-Hispanic women (OR = 0.62; 95% CI, 0.58-0.66) to report preconception alcohol use. We found similar patterns for prenatal alcohol use among Black women. Black women were significantly more likely than White women (OR = 1.66; 95% CI, 1.55-1.77) and Hispanic women were significantly more likely than non-Hispanic women (OR = 1.51; 95% CI, 1.40-1.61) to receive prenatal alcohol counseling. We found similar patterns for age, education, and health insurance status. Conclusion Disparities in alcohol counseling occurred despite the national recommendation for universal screening and counseling prenatally. Continued integration of universal screening for alcohol use during pregnancy is needed.",
+   "url": "https://europepmc.org/article/MED/33563096",
+   "year": "2021",
+   "journal": "Public health reports (Washington, D.C. : 1974)",
+   "pmid": "33563096",
+   "doi": "10.1177/0033354920984146",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31460827",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence Before and During Pregnancy, and Prenatal Counseling Among Women with a Recent Live Birth, United States, 2009-2015.",
+   "text": "Background: Intimate partner violence (IPV) is a leading cause of injury for reproductive-aged women. Clinical guidelines exist to assist providers in counseling women for IPV, but information on provider counseling among pregnant women from population-based sources is limited. Materials and Methods: Data for 2009-2015 from 37 states and New York City participating in the Pregnancy Risk Assessment Monitoring System (PRAMS) were analyzed ( n = 258,263). We compared prevalence estimates overall and by site, of physical IPV occurring before and/or during pregnancy, and prenatal counseling on physical IPV. Multivariable logistic regression was used to identify factors associated with receiving prenatal counseling on physical IPV. Results: Overall, 3.8% of women reported experiencing any physical IPV in the 12 months before and/or during pregnancy (range: 1.5% [Connecticut] to 7.2% [Mississippi]). Prevalence of prenatal IPV counseling was 51.0% (range: 30.2% [Utah] to 63.1% [New Mexico]). Receipt of prenatal counseling on depression predicted a fourfold increase in prevalence of receiving counseling on physical IPV (adjusted prevalence ratio [aPR] = 4.20, 95% confidence interval [CI]: 4.06-4.34). In addition, non-Hispanic black race versus non-Hispanic white race, and having less than a high school education were associated with higher prevalence of receipt of IPV counseling ([aPR = 1.16, 95% CI: 1.14-1.18] and [aPR = 1.11, 95% CI: 1.08-1.13], respectively). Conclusion: Almost 4% of women with a recent live birth reported physical IPV before and/or during pregnancy. Only half of women received counseling on IPV during prenatal care, with counseling rates varying widely among states. Increased adherence to guidelines for universal screening and counseling of women could ensure all women are offered appropriate support and referral.",
+   "url": "https://europepmc.org/article/MED/31460827",
+   "year": "2019",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "31460827",
+   "doi": "10.1089/jwh.2018.7545",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36042834",
+   "engine": "europepmc",
+   "title": "Preventive Care Utilization among Rural versus Urban Women 12 Months Prior to Pregnancy.",
+   "text": "Introduction Pregnancy-related mortality in the United States occurs in 32.3 per 100,000 live births. Rural maternal mortality rates were even higher, and these patients were less likely to receive routine care. The purpose of this cross-sectional study was to compare primary and prenatal care and health behaviors among perinatal mothers living in rural and urban Kansas. Methods Data were collected from 1,971 pregnant women who participated in Phase 8 Pregnancy Risk Assessment Monitoring System (PRAMS) for Kansas between 2016 and 2018. Respondent location (urban or rural based on NIH classification) was abstracted from birth certificates and frequencies of healthcare visits and secondary healthcare variables were compared. Results Most respondents (75.1%, n = 1,481) resided in an urban area. Most (84.4%, n = 1,664) women were Caucasian, and the largest category (31.1%, n = 613) was 25 to 29 years old. More urban women reported visiting an obstetrician/gynecologist within 12 months before pregnancy than rural women (p Conclusions Rural women reported fewer routine primary and prenatal care behaviors compared to their urban counterparts. Efforts are needed to improve access to obstetrician/gynecologist services, especially for women in rural areas.",
+   "url": "https://europepmc.org/article/MED/36042834",
+   "year": "2022",
+   "journal": "Kansas journal of medicine",
+   "pmid": "36042834",
+   "doi": "10.17161/kjm.vol15.16221",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36464580",
+   "engine": "europepmc",
+   "title": "Trends in Postpartum Contraceptive Use in 20 U.S. States and Jurisdictions: The Pregnancy Risk Assessment Monitoring System, 2015-2018.",
+   "text": "Introduction In the last decade, state and national programs and policies aimed to increase access to postpartum contraception; however, recent data on population-based estimates of postpartum contraception is limited. Methods Using Pregnancy Risk Assessment Monitoring System data from 20 sites, we conducted multivariable-adjusted weighted multinomial regression to assess variation in method use by insurance status and geographic setting (urban/rural) among people with a recent live birth in 2018. We analyzed trends in contraceptive method use from 2015 to 2018 overall and within subgroups using weighted multinomial logistic regression. Results In 2018, those without insurance had lower odds of using permanent methods (adjusted odds ratio [AOR], 0.72; 95% confidence interval [CI], 0.53-0.98), long-acting reversible contraception (LARC) (AOR, 0.67; 95% CI, 0.51-0.89), and short-acting reversible contraception (SARC) (AOR, 0.61; 95% CI, 0.47-0.81) than those with private insurance. There were no significant differences in these method categories between public and private insurance. Rural respondents had greater odds than urban respondents of using all method categories: permanent (AOR, 2.15; 95% CI, 1.67-2.77), LARC (AOR, 1.31; 95% CI, 1.04-1.65), SARC (AOR, 1.42; 95% CI, 1.15-1.76), and less effective methods (AOR, 1.38; 95% CI, 1.11-1.72). From 2015 to 2018, there was an increase in LARC use (odds ratio [OR], 1.03; 95% CI, 1.01-1.05) and use of no method (OR, 1.05; 95% CI, 1.02-1.07) and a decrease in SARC use (OR, 0.97; 95% CI, 0.95-0.99). LARC use increased among those with private insurance (OR, 1.05; 95% CI, 1.02-1.08) and in urban settings (OR, 1.04; 95% CI, 1.02-1.07), but not in other subgroups. Conclusions We found that those without insurance had lower odds of using effective contraception and that LARC use increased among those who had private insurance and lived in urban areas. Strategies to increase access to contraception, including increasing insurance coverage and investigating whether effectiveness of existing initiatives varies by geographic setting, may increase postpartum contraceptive use and address these differences.",
+   "url": "https://europepmc.org/article/MED/36464580",
+   "year": "2023",
+   "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+   "pmid": "36464580",
+   "doi": "10.1016/j.whi.2022.10.002",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43040562",
+   "engine": "europepmc",
+   "title": "Contraceptive counseling among individuals with genetic conditions: a retrospective cohort study.",
+   "text": "Individuals with genetic conditions are at increased risk for adverse pregnancy outcomes; therefore, effective postpartum contraception is essential. Limited data exists regarding postpartum LARC counseling and uptake in this population. A retrospective chart review was used to evaluate documentation of LARC counseling in pregnancies of individuals with genetic diagnoses who delivered at two delivery sites from 2011 to 2024. LARC counseling was documented in 83.3% of patients, of which 27.1% initiated LARC. Nulliparity was associated with lower counseling rates, while antepartum disease progression and certain complications were associated with higher counseling. Variation by demographic and clinical factors suggests gaps in equitable counseling, highlighting the need to better understand barriers in this population.",
+   "url": "https://europepmc.org/article/MED/43040562",
+   "year": "2026",
+   "journal": "Contraception and reproductive medicine",
+   "pmid": "43040562",
+   "doi": "10.1186/s40834-026-00474-8",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29298984",
+   "engine": "europepmc",
+   "title": "Prenatal counseling on type 2 diabetes risk, exercise, and nutrition affects the likelihood of postpartum diabetes screening after gestational diabetes.",
+   "text": "Objective Screening rates for type 2 diabetes after a pregnancy with gestational diabetes are inadequate. We aimed to determine how prenatal counseling on exercise, nutrition, and type 2 diabetes risk affects postpartum screening for diabetes. Methods Using Pregnancy Risk Assessment Monitoring System data from Colorado (2009-2011) and Massachusetts (2012-2013), we performed multivariable logistic regression to examine the relationship between prenatal counseling and postpartum screening. Results Among 556 women, prenatal counseling was associated with increased postpartum diabetes screening, after adjusting for age; parity; and receipt of Women, Infants, and Children (WIC) benefits (adjusted odds ratio (AOR) 3.0 [95% CI 1.4-6.5]). This effect was modified by race/ethnicity. Primiparity (AOR 2.2 [95% CI 1.2-4.1]) and advanced maternal age (AOR 2.2 [95% CI 1.2-3.8]) were associated with increased screening, and receiving WIC benefits was associated with decreased screening (AOR 0.5 [95% CI 0.3-0.9]). Conclusions In women with gestational diabetes, culturally appropriate counseling on future diabetes risk, nutrition, and exercise may enhance postpartum diabetes screening.",
+   "url": "https://europepmc.org/article/MED/29298984",
+   "year": "2018",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "29298984",
+   "doi": "10.1038/s41372-017-0035-1",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:34459012",
+   "engine": "europepmc",
+   "title": "Racial inequities in the course of treating perinatal mental health challenges: Results from listening to mothers in California.",
+   "text": "Background Concern with depression during the perinatal period has resulted in multiple states enacting legislation to require universal screening of mothers for postpartum depression. Despite this concern, rates of women receiving mental health counseling during pregnancy and postpartum remain low. This study examines factors, especially inequities in race/ethnicity, associated with receiving perinatal mental health counseling. Methods This study draws on data from the Listening to Mothers in California survey of 2539 women, based on a representative sample of birth certificate files of women who gave birth in 2016. The survey included a series of mental health questions, based on the 4-item Patient Health Questionnaire (PHQ-4), and questions on the receipt of counseling, whether a practitioner asked respondents about their mental health, and whether the respondent was taking medications for anxiety or depression. Results We found non-Latina Black women to experience both higher rates of prenatal depressive symptoms and significantly lower use of postpartum counseling services and medications than non-Latina White women. Among women with depressive symptoms, those asked by a practitioner about their mental health status reported a 46% rate of counseling compared with 20% who were not asked, and in a multivariable analysis, those asked were almost six times more likely (aOR 5.96; 95% CI 1.6-21.7) to report counseling. Discussion These findings lend evidence to those advocating for state laws requiring universal screening for depressive symptoms to reduce inequities and help address the underuse of counseling services among all women with depressive symptoms, particularly women of color.",
+   "url": "https://europepmc.org/article/MED/34459012",
+   "year": "2022",
+   "journal": "Birth (Berkeley, Calif.)",
+   "pmid": "34459012",
+   "doi": "10.1111/birt.12584",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33823702",
+   "engine": "europepmc",
+   "title": "Prenatal Provider Breastfeeding Toolkit: Results of a Pilot to Increase Women's Prenatal Breastfeeding Support, Intentions, and Outcomes.",
+   "text": "Background Breastfeeding rates for United States women with lower incomes fall below the government's Healthy People 2020 Goals. Breastfeeding recommendations combined with support from providers and peer counselors help women decide to begin and sustain breastfeeding, but peer counselor uptake is low. Research aim To evaluate changes in referrals to Women, Infants, and Children's Supplemental Nutrition Program peer counselors, reported prenatal provider education and support, and breastfeeding outcomes (intention, initiation, 1-month duration of any and exclusive breastfeeding) after a prenatal breastfeeding promotion intervention. Method In this pre-post intervention study (2015-2016; upstate New York), providers implemented a Toolkit to discuss infant feeding recommendations and initiate peer counselor referral. We surveyed women pre- and post-implementation (after delivery; 1 month postpartum) about prenatal breastfeeding intentions, provider support, and breastfeeding outcomes. Analyses controlled for secular trends. Results Pre-intervention ( n = 71) and post-intervention ( n = 70) participants were 49% Black, 61% publicly insured, and 16% uninsured. More post-intervention participants had > 1 Toolkit use (76%), peer counselor program referrals (60.0% post vs. 36.6% pre, p p = .013), and intended to breastfeed for > 1 year (31% vs. 14%, p = .014). Post-intervention breastfeeding initiation and exclusivity were higher, but not significantly different. Post-intervention participants reported better prenatal breastfeeding support. Conclusions Implementing a prenatal Breastfeeding Toolkit, including facilitating peer counselor referral, was associated with increases in provider counseling, participants' breastfeeding intentions, and uptake of peer counselors. Replicating this approach may reinforce efforts to support breastfeeding in similar practices serving women with lower incomes.",
+   "url": "https://europepmc.org/article/MED/33823702",
+   "year": "2022",
+   "journal": "Journal of human lactation : official journal of International Lactation Consultant Association",
+   "pmid": "33823702",
+   "doi": "10.1177/08903344211008797",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

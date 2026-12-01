@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:32304589",
+   "quote": "younger chronologic age at death was associated with maternal smoking and factors associated with lower socio-economic status",
+   "bears_on": "Shows that maternal smoking shifts SUID age at death; analysis among cases using US linked birth/infant death data"
+  },
+  {
+   "record_id": "pmid:32304589",
+   "quote": "However, when age was corrected for gestation, these factors were associated with younger age.",
+   "bears_on": "Closest to a postconceptional-age axis: gestation-corrected age at death among SUID cases"
+  },
+  {
+   "record_id": "pmid:31818863",
+   "quote": "Maternal smoking during pregnancy was not a significant risk factor for deaths that occurred in the first 48 hours.",
+   "bears_on": "Smoking–SUID association differs by postnatal age window (early neonatal vs postperinatal)"
+  },
+  {
+   "record_id": "pmid:38684567",
+   "quote": "prenatal maternal smoking [2.25 (95% CI = 1.95-2.60), CE = hi",
+   "bears_on": "Umbrella review establishing the overall association of prenatal smoking with SIDS"
+  },
+  {
+   "record_id": "pmid:30858347",
+   "quote": "SUID risk more than doubled (adjusted odds ratio [aOR] = 2.44; 95% confidence interval [CI] 2.31-2.57) with any maternal smoking during pregnancy",
+   "bears_on": "Overall smoking–SUID association in the US national birth cohort"
+  },
+  {
+   "record_id": "pmid:36879656",
+   "quote": "sudden unexpected infant death (2.56, 2.40-2.73)",
+   "bears_on": "Nationwide cohort confirming the smoking–SUID association, with dose-response by trimester"
+  }
+ ],
+ "what_is_known": "Several meta-analyses, umbrella reviews and US linked birth/infant death cohorts establish that maternal smoking during pregnancy roughly doubles SUID risk, with a dose-response. Case-only analyses show that smoking is linked to a younger age at SUID death, including after correcting for gestation. One study found smoking was not a risk factor for SUID in the first 48 hours of life.",
+ "what_remains_open": "None of the records report SUID incidence rates, or rate ratios for smoking-exposed vs unexposed infants, stratified by postconceptional (postmenstrual) age. The existing age analyses look at age-at-death distributions among cases or use postnatal age windows. Whether the relative or absolute risk from smoking varies across postconceptional-age stages, for example in preterm vs term infants at the same postmenstrual age, has not been shown."
+}

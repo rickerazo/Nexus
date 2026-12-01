@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:15082732",
+   "quote": "An increased risk of sudden unexpected death in infancy was reported in 51 studies and 32 of 33 studies reporting graded measures of socioeconomic status showed a dose-response relation",
+   "bears_on": "Systematic review of 52 studies showing that SES is associated with SUDI, with a dose-response gradient"
+  },
+  {
+   "record_id": "pmid:15082732",
+   "quote": "Of the 10 studies in which adjustment was made for maternal smoking, socioeconomic status retained an independent effect on infant death in nine.",
+   "bears_on": "SES association holds after adjustment for confounders such as smoking, birth weight and sleep position"
+  },
+  {
+   "record_id": "pmid:42110082",
+   "quote": "Higher mortality rates were observed among infants born to younger mothers and mothers with lower educational attainment.",
+   "bears_on": "Recent US national linked birth-infant death data (2007-2023) showing an SES (maternal education) gradient in SUID"
+  },
+  {
+   "record_id": "pmid:36511387",
+   "quote": "there is marked variation in SUDI risk by DHB, but this is explained by socio-economic and demographic variation within DHBs",
+   "bears_on": "Population-based New Zealand cohort linking regional SUDI risk to socioeconomic deprivation"
+  },
+  {
+   "record_id": "pmid:34956982",
+   "quote": "Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age, low prenatal care",
+   "bears_on": "State-level US study finding low maternal education and other SES markers independently associated with SIDS"
+  },
+  {
+   "record_id": "pmid:24387772",
+   "quote": "Chi-square and logistic regression analyses confirmed that race and poverty have significant relationships with infant sleep-related deaths.",
+   "bears_on": "Case-control study linking poverty to sleep-related infant death"
+  }
+ ],
+ "what_is_known": "A systematic review of 52 observational studies found that lower socioeconomic status raises SUDI risk, with a dose-response gradient. The effect largely remained after adjusting for maternal smoking and birth weight. Recent US national data, a New Zealand cohort and US regional studies agree that lower maternal education, poverty and area deprivation are linked to higher SUID rates.",
+ "what_remains_open": ""
+}

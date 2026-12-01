@@ -1,0 +1,317 @@
+{
+ "engine": "europepmc",
+ "query": "(\"geographic variation\" OR state OR region) AND (SUID OR \"sudden unexpected infant death\" OR SIDS) AND (trends OR rates OR incidence) AND (\"United States\" OR \"linked birth/infant death\")",
+ "retrieved_at": "2026-12-01T02:14:44.650544Z",
+ "total": 95013,
+ "results": [
+  {
+   "id": "pmid:42110082",
+   "engine": "europepmc",
+   "title": "Racial and Socioeconomic Disparities in Sudden Unexpected Infant Death in the United States: A Population-Based Analysis Using Linked Birth-Infant Death Data.",
+   "text": "Background Sudden unexpected infant death (SUID) remains an important contributor to infant mortality in the United States. Previous national surveillance reports have documented differences in mortality across racial, socioeconomic, and birth-related characteristics. Continued examination of these patterns using national vital statistics data is important for understanding population-level disparities and informing prevention strategies. Objective To quantify disparities in SUID in the United States through 2023 by examining social determinants, including race, ethnicity, and maternal education, alongside clinical characteristics such as birth weight and gestational age. Methods A descriptive cross-sectional study was conducted using the Linked Birth Infant Death dataset accessed through the CDC Wide-Ranging Online Data for Epidemiologic Research system. The study included aggregated national data from 2007 to 2023, representing 66,381,536 live births and 61,594 SUIDs. Maternal age, maternal education, maternal race and ethnicity, birth weight, and gestational age were examined. Mortality rates were calculated as deaths per 1,000 live births within each category. Results: Higher mortality rates were observed among infants born to younger mothers and mothers with lower educational attainment. Mortality also varied across racial and ethnic groups, with higher rates among infants born to non-Hispanic Black mothers. Birth-related characteristics showed similar patterns, with higher rates among infants with low birth weight and earlier gestational age. Conclusion This study highlights persistent disparities in SUID across maternal demographic and birth-related characteristics in the United States. Continued public health efforts focused on safe sleep education, maternal health, and targeted prevention strategies may help address these disparities.",
+   "url": "https://europepmc.org/article/MED/42110082",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42110082",
+   "doi": "10.7759/cureus.106686",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42721075",
+   "engine": "europepmc",
+   "title": "Characteristics of Sudden Unexpected Infant Deaths - United States, 2020-2024.",
+   "text": "Sudden unexpected infant death (SUID) accounts for approximately 3,400 deaths among infants aged <1 year in the United States annually. To reduce SUID risk, the American Academy of Pediatrics recommends that infants be placed to sleep supine on a flat, firm, nonshared surface, without soft bedding. SUID vital statistics data do not include details on sleep environment and other contextual factors that are critical for SUID surveillance and prevention. CDC's SUID and Sudden Death in the Young Case Registry (case registry) helps fill this gap. The case registry, a multijurisdictional, population-based active surveillance system, builds on child death review programs, compiling detailed information on deaths in persons aged 0-18 years from multiple data sources. CDC analyzed 2020-2024 case registry data to describe 1) SUID by sociodemographic and sleep environment characteristics, 2) the case registry classification algorithm SUID categories, and 3) death investigation components. Among the 4,861 SUIDs included in this analysis, most decedents were aged 0-3 months, male, Black or African American or White, born full-term, and insured by Medicaid. Unsafe sleep factors were present in at least three fourths of SUIDs. Almost all infants had an autopsy and death investigation, although completed components varied. This newly reported, detailed case registry information can be used by public health professionals and clinicians to improve death investigations, increase understanding of etiologies and risk factors, and enhance focused prevention efforts to reduce SUIDs.",
+   "url": "https://europepmc.org/article/MED/42721075",
+   "year": "2026",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "42721075",
+   "doi": "10.15585/mmwr.mm7535a1",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39885457",
+   "engine": "europepmc",
+   "title": "The association of public health interventions regarding both infant sleep position and pertussis immunization with sudden infant death syndrome rates: an ecological study.",
+   "text": "Background Infections may play a role in the etiology of sudden infant death syndrome (SIDS), with Bordetella pertussis being a potential agent. The objective was to analyze the association of SIDS and infant pertussis hospitalization rates over time, comparing a previously unvaccinated population (West Germany) versus a predominantly vaccinated population (East Germany). Methods We calculated SIDS rates per 1000 live births per state. Live births and SIDS were available from 1980 onwards for the West German states and from 1991 onwards for the East German states. We applied interrupted time series (ITS) analyses to investigate the role of two public health interventions in 1991 (West Germany) and in 2000 (West and East Germany), respectively. Infant pertussis hospitalizations were available for five West German and three East German states between 1994 and 2019. We used multilayer and multivariate correlation analyses to determine the correlation between SIDS and pertussis hospitalization rates, including Pearson correlation test and vector autoregressive (VAR) analysis. Results In West Germany, the average annual SIDS rate (per 1000 live births) increased from 1.08 in 1980 to 1.68 in 1991, before declining to 1.18 in 1992 and subsequently to 0.10 in 2020. In East Germany, the average annual SIDS rate (per 1000 live births) decreased from 0.79 in 1991 to 0.12 in 2020. The results of the ITS model indicated a significant change in both level and slope at the 1991 interventions (West Germany) and in slope at the 2000 interventions (West and East Germany). The correlation coefficients between SIDS and infant pertussis hospitalization rates were 0.69 (95% CI [confidence interval] 0.41, 0.85; p Conclusions SIDS and infant pertussis hospitalization rates were correlated in both West and East Germany. Further studies - including improved diagnostic assessment of pertussis - seem warranted. Clinical trial number Not applicable.",
+   "url": "https://europepmc.org/article/MED/39885457",
+   "year": "2025",
+   "journal": "BMC pediatrics",
+   "pmid": "39885457",
+   "doi": "10.1186/s12887-025-05429-7",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42409377",
+   "engine": "europepmc",
+   "title": "A Resource to Understand and Prevent Sudden Unexpected Infant Deaths.",
+   "text": "",
+   "url": "https://europepmc.org/article/MED/42409377",
+   "year": "2026",
+   "journal": "Pediatrics",
+   "pmid": "42409377",
+   "doi": "10.1542/peds.2025-075460",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39166449",
+   "engine": "europepmc",
+   "title": "Using Social Vulnerability Indices to Predict Priority Areas for Prevention of Sudden Unexpected Infant Death in Cook County, IL: Cross-Sectional Study.",
+   "text": "Background The incidence of sudden unexpected infant death (SUID) in the United States has persisted at roughly the same level since the mid-2000s, despite intensive prevention efforts around safe sleep. Disparities in outcomes across racial and socioeconomic lines also persist. These disparities are reflected in the spatial distribution of cases across neighborhoods. Strategies for prevention should be targeted precisely in space and time to further reduce SUID and correct disparities. Objective We sought to aid neighborhood-level prevention efforts by characterizing communities where SUID occurred in Cook County, IL, from 2015 to 2019 and predicting where it would occur in 2021-2025 using a semiautomated, reproducible workflow based on open-source software and data. Methods This cross-sectional retrospective study queried geocoded medical examiner data from 2015-2019 to identify SUID cases in Cook County, IL, and aggregated them to \"communities\" as the unit of analysis. We compared demographic factors in communities affected by SUID versus those unaffected using Wilcoxon rank sum statistical testing. We used social vulnerability indicators from 2014 to train a negative binomial prediction model for SUID case counts in each given community for 2015-2019. We applied indicators from 2020 to the trained model to make predictions for 2021-2025. Results Validation of our query of medical examiner data produced 325 finalized cases with a sensitivity of 95% (95% CI 93%-97%) and a specificity of 98% (95% CI 94%-100%). Case counts at the community level ranged from a minimum of 0 to a maximum of 17. A map of SUID case counts showed clusters of communities in the south and west regions of the county. All communities with the highest case counts were located within Chicago city limits. Communities affected by SUID exhibited lower median proportions of non-Hispanic White residents at 17% versus 60% (P Conclusions Sharp racial and socioeconomic disparities in SUID incidence persisted within Cook County from 2015 to 2019. Our predictive model and maps identify precise regions within the county for local health departments to target for intervention. Other jurisdictions can adapt our coding workflows and data sources to predict which of their own communities will be most affected by SUID.",
+   "url": "https://europepmc.org/article/MED/39166449",
+   "year": "2024",
+   "journal": "JMIR public health and surveillance",
+   "pmid": "39166449",
+   "doi": "10.2196/48825",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41493782",
+   "engine": "europepmc",
+   "title": "Maternal Nativity, Race, and Ethnicity and Infant Mortality in the US.",
+   "text": "Importance Racial disparities in infant mortality in the US are well-established, but the associations among maternal nativity status, race, ethnicity, and infant mortality remain understudied. Objective To examine the associations among maternal nativity status and infant mortality by maternal race and ethnicity in the US, and to assess whether these associations differ by gestational age. Design, setting, and participants This retrospective, population-based cohort study used linked birth and infant death records for all recorded US live births from 2016 to 2022. Births to foreign residents and those with missing data on maternal nativity, race, ethnicity, or gestational age were excluded. Exposure Maternal nativity status (US born vs non-US born). Main outcomes and measures The primary outcome was infant mortality, defined as death within 364 days of life. Logistic regression was used to quantify the association between maternal nativity status and infant mortality, adjusting for maternal and infant characteristics. Leading causes of death among preterm ( Results Among 25 981 364 births, 20 141 084 (77.5%) were to US-born individuals, and 5 840 280 (22.5%) were to non-US-born individuals (mean [SD] age, 29.1 [5.8] years). US-born individuals had a higher infant mortality rate than non-US-born individuals (5.4 vs 4.0 deaths per 1000 births; adjusted odds ratio [aOR], 1.34; 95% CI, 1.32-1.36). This disparity was primarily seen for full-term births (aOR, 1.58; 95% CI, 1.54-1.63) and was less apparent among preterm births. Among full-term births, higher rates of infant mortality in US-born individuals were found among those identifying as Black (aOR, 1.55; 95% CI, 1.45-1.66), Hispanic (aOR, 1.39; 95% CI, 1.32-1.45), White (aOR, 1.45; 95% CI, 1.35-1.55), and more than 1 race (aOR, 1.33; 95% CI, 1.04-1.69). Leading causes of death differed by nativity and race and ethnicity, with US-born individuals having higher odds of sudden unexpected infant death compared with their non-US-born counterparts among full-term births (aOR, 2.90; 95% CI, 2.74-3.07). Conclusions and relevance This population-based cohort study found that US-born individuals had significantly higher odds of infant mortality compared with non-US-born individuals, particularly among full-term births and among those self-identifying as Black, Hispanic, White, or more than 1 race. Sudden unexpected infant death was a major contributor to these disparities. Investigation into the underlying factors contributing to these disparities is needed.",
+   "url": "https://europepmc.org/article/MED/41493782",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "41493782",
+   "doi": "10.1001/jamanetworkopen.2025.52230",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39325450",
+   "engine": "europepmc",
+   "title": "Rates of Sudden Unexpected Infant Death Before and During the COVID-19 Pandemic.",
+   "text": "Importance Infection has been postulated as a driver in the sudden infant death syndrome (SIDS) cascade. Epidemiologic patterns of infection, including respiratory syncytial virus and influenza, were altered during the COVID-19 pandemic. Comparing month-to-month variation in both sudden unexpected infant death (SUID) and SIDS rates before and during the pandemic offers an opportunity to generate and expand existing hypotheses regarding seasonal infections and SUID and SIDS. Objective To compare prepandemic and intrapandemic rates of SUID and SIDS, assessing for monthly variation. Design, setting, and participants This cross-sectional study assessed US mortality data provided by the Centers for Disease Control and Prevention for January 1, 2018, through December 31, 2021. Events with International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes for SIDS (R95), unknown (R99), and accidental suffocation and strangulation in bed (W75) causes of death were examined. The data analysis was performed between November 2, 2023, and June 2, 2024. Exposure COVID-19 pandemic. Main outcomes and measures The primary and secondary outcomes were the monthly rates of SUID and SIDS during the COVID-19 pandemic (March 1, 2020, to December 31, 2021) compared with the prepandemic period (March 1, 2018, to December 31, 2019) as measured using generalized linear mixed-effects models. Seasonal trends in RSV and influenza rates were also examined. Results There were 14 308 SUID cases from January 1, 2018, to December 31, 2021 (42% female infants). Compared with the prepandemic period, the risk of SUID increased during the intrapandemic period (intensity ratio [IR], 1.06; 95% CI, 1.05-1.07). Monthly assessments revealed an increased risk of SUID beyond the prepandemic baseline starting in July 2020, with a pronounced epidemiologic shift from June to December 2021 (ranging from 10% to 14%). Rates of SIDS were elevated throughout the intrapandemic period compared with the prepandemic baseline, with the greatest increase in July 2021 (IR, 1.18; 95% CI, 1.13-1.22) and August 2021 (IR, 1.17; 95% CI, 1.13-1.22). Seasonal shifts in RSV hospitalizations correlated with monthly changes in SUID observed during 2021. Conclusions and relevance This cross-sectional study found increased rates of both SUID and SIDS during the COVID-19 pandemic, with a significant shift in epidemiology from the prepandemic period noted in June to December 2021. These findings support the hypothesis that off-season resurgences in endemic infectious pathogens may be associated with SUID rates, with RSV rates in the US closely approximating this shift. Further investigation into the role of infection in SUID and SIDS is needed.",
+   "url": "https://europepmc.org/article/MED/39325450",
+   "year": "2024",
+   "journal": "JAMA network open",
+   "pmid": "39325450",
+   "doi": "10.1001/jamanetworkopen.2024.35722",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41439835",
+   "engine": "europepmc",
+   "title": "Designing Infant Mattresses Tailored to Developmental Sleep Characteristics: A Comprehensive Review.",
+   "text": "This paper reviews existing research on infant mattress design to promote safe and comfortable sleep and proposes evidence-based design recommendations. Focusing on safety related to Sudden Unexpected Infant Death (SUID) and comfort associated with infant development and thermoregulation, we examine mattress firmness, pressure distribution, breathability, and thermal properties. Since infants have difficulty turning over and possess immature thermoregulatory functions, mattress characteristics directly influence sleep quality and safety. Based on international studies, we clarify the requirements for infant mattresses and provide insights into future product development and evaluation standards.",
+   "url": "https://europepmc.org/article/MED/41439835",
+   "year": "2025",
+   "journal": "Clocks & sleep",
+   "pmid": "41439835",
+   "doi": "10.3390/clockssleep7040070",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41357802",
+   "engine": "europepmc",
+   "title": "Risk and protective factors for sudden infant death syndrome (SIDS) in low-resource communities in Kolkata India: a mixed methods exploratory study of semi-structured interviews and survey data.",
+   "text": "Sudden Unexpected Infant Death (SUID), Sudden Infant Death Syndrome (SIDS) and infant sleep practices are widely documented and studied in high-resource countries. Knowledge of SUID/SIDS occurrence, risk factors and protective factors in low or middle-resource countries such as India is lacking. This was an exploratory study using a mixed methods (qualitative and quantitative) approach to better understand infant sleep practices and the various factors that may influence them amongst caregivers in 5 low-income communities in Kolkata, India. Twenty-eight and 22 caregivers of infants Pratit International , a locally based NGO dedicated to providing comprehensive health care to disenfranchised communities in Kolkata. Analysis of qualitative and quantitative data found that infant caregivers frequently described risk factors (e.g., bedsharing, soft sleep surface, infant sleep position, objects in sleep area, environmental smoke exposure, low rates of pacifier use) and protective factors (e.g., breastfeeding, routine immunization/prenatal care, low rates of caregiver substance use) that have been associated with SIDS in high resource communities. Qualitative data revealed that certain caregivers' reasons for infant sleep position were rooted in cultural beliefs. Prenatal and postnatal sleep education given by a healthcare professional were limited and awareness of safer sleep advice in the community was low. These study findings suggest the need to provide safer sleep education resources in a culturally appropriate manner and can help guide future research on potential interventions such as the baby box.",
+   "url": "https://europepmc.org/article/MED/41357802",
+   "year": "2025",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "41357802",
+   "doi": "10.3389/fped.2025.1652669",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40522659",
+   "engine": "europepmc",
+   "title": "Sudden Unexpected Infant Death Rates and Social Determinants of Health Among Hispanic Infants.",
+   "text": "Importance Sudden unexpected infant death (SUID) is the leading cause of postneonatal mortality, with disparities attributed to social determinants of health (SDOH). SUID in the Hispanic population has received limited attention, despite the fact that one-fourth of US children are Hispanic. Objective To compare SUID rates and risk factors among Hispanic and non-Hispanic infants, and associated interactions among SUID, SDOH, and acculturation. Design, setting, and participants This US nationwide retrospective cohort study used US National Center for Health Statistics (NCHS) linked birth and infant death data, and Pregnancy Risk Assessment Monitoring System (PRAMS) data from 1996 to 2017. All live births (NCHS) or participants (PRAMS) with documented maternal ethnicity were included. Data were analyzed from February to October 2024. Exposure Maternal Hispanic ethnicity. Main outcomes and measures The primary outcome was postneonatal SUID occurring at age 28 to 364 days, as designated by International Classification of Diseases, Ninth Revision codes 798, 799, and 913 (1996-1999), and International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes R95, R99, and W75 (2000-2017). Odds ratios (ORs) were calculated by exposure, and adjusted ORs controlled for risk factors in a multivariable model. Maternal nativity variables associated with race, poverty, local SUID rates, and region of origin were investigated. Subgroup analysis explored the relative association of Hispanic ethnicity with SUID risk factors. Maternally reported risk factors were compared according to Hispanic ethnicity. Results Among 88 067 608 live births (median [IQR] maternal age, 27 [22-32] years; median [IQR] gestational age, 39 [38-40] weeks) and 54 828 SUID deaths, there were 7173 SUID deaths among 19 887 156 Hispanic infants. The SUID rate was lower for Hispanic infants (0.36 deaths per 1000 live births) than for non-Hispanic infants (0.70 deaths per 1000 live births), across essentially all factors analyzed. Overall, Hispanic infants had 33% lower odds of SUID than non-Hispanic infants (adjusted OR, 0.67; 95% CI, 0.65-0.69). Infants of non-US-born Hispanic mothers had lower SUID rates, regardless of race, county-level poverty, local SUID rates, or Hispanic region of origin, except Puerto Rican infants. Altered associations with detrimental and protective factors were found, despite a mixed picture of risk. Conclusions and relevance In this cohort study of SUID in infants born from 1996 to 2017, Hispanic infants had lower SUID rates than non-Hispanic infants, despite adverse SDOH. Risk factors operated differently in Hispanic infants, challenging current conceptualizations of risk. Understanding how risk operates in Hispanic populations can help to better address the mortality burden of SUID.",
+   "url": "https://europepmc.org/article/MED/40522659",
+   "year": "2025",
+   "journal": "JAMA network open",
+   "pmid": "40522659",
+   "doi": "10.1001/jamanetworkopen.2025.15986",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42952128",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence Around the Time of Pregnancy and Infant Safe Sleep Practices.",
+   "text": "Does intimate partner violence (IPV) before or during pregnancy increase the likelihood of unsafe infant sleep practices (surface sharing and non-supine positioning) among women with a recent live birth? The sample included 213,556 women with a recent live birth participating in the 2016 to 2022 Pregnancy Risk Assessment Monitoring System (PRAMS) from 41 U.S. jurisdictions. We analyzed PRAMS data to estimate the prevalence of physical IPV 12 months before or during pregnancy and infant sleep practices (i.e., surface sharing and supine positioning) by demographic characteristics. We calculated adjusted odds ratios (aORs) to examine associations between physical IPV and infant sleep practices. Overall, 3.2% (95% confidence interval [CI] [3.1, 3.3]) of women reported physical IPV in the 12 months before or during pregnancy. Experiences of physical IPV in the 12 months before or during pregnancy were significantly associated with an increased likelihood of reporting surface sharing in the 2 weeks before survey administration and those who had experienced physical IPV had 20% higher odds of putting their infant in a non-supine sleep position compared to those who had not experienced IPV (aOR = 1.2, 95% CI [1.1, 1.4]). Physical IPV before or during pregnancy may be an important risk factor for unsafe infant sleep practices. Attention to IPV as a potential barrier to safe infant sleep practices may be an important consideration for perinatal care and support.",
+   "url": "https://europepmc.org/article/MED/42952128",
+   "year": "2026",
+   "journal": "Journal of interpersonal violence",
+   "pmid": "42952128",
+   "doi": "10.1177/08862605261494596",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38575302",
+   "engine": "europepmc",
+   "title": "Understanding three approaches to reporting sudden unexpected infant death in the USA.",
+   "text": "Introduction In the USA each year, there are approximately 3400 sudden unexpected infant ( Discussion SUID subtype groups are distinct and not directly interchangeable. They vary in purpose, strengths, limitations, uses, history, data years available, population coverage, assigning entity, guidance documentation and information available to assign subtypes. Conclusion Making informed decisions about which SUID subtype group to use is important for reporting statistics, increasing knowledge of SUID epidemiology and informing prevention strategies.",
+   "url": "https://europepmc.org/article/MED/38575302",
+   "year": "2024",
+   "journal": "Injury prevention : journal of the International Society for Child and Adolescent Injury Prevention",
+   "pmid": "38575302",
+   "doi": "10.1136/ip-2023-044959",
+   "pub_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41694518",
+   "engine": "europepmc",
+   "title": "How AI can be used to promote public and population health.",
+   "text": "Here, we summarize the work that Microsoft's philanthropic Artificial Intelligence (AI) for Good Lab has completed in the realm of promoting public and population health. In particular, after providing examples of how the AI for Good Lab has articulated the value of using AI to improve public and population health, we provide examples and references of the work demonstrating how the Lab has: applied Artificial Intelligence (AI) to improve maternal, fetal, and infant health; leveraged large language models to improve population health; and applied AI to improve rural health and healthcare. We also summarize what we have learned through our work, finding that: getting the question right and ensuring the limitations of any analysis are understood is important; collaboration across public, private, and educational institutions with subject matter experts will be the most effective and efficient way to harness this new technology; and that focusing on metrics that reflect health, and not just the accuracy of the model, is the most impactful way to improve the health of populations, worldwide.",
+   "url": "https://europepmc.org/article/MED/41694518",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "41694518",
+   "doi": "10.3389/fpubh.2026.1773572",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42535358",
+   "engine": "europepmc",
+   "title": "Global, regional, and national characteristics and incidence of sudden death from 1948 to 2022: a systematic review and modelling study.",
+   "text": "Background Sudden death (SD) poses great health and social challenges worldwide. There are a few studies investigating the epidemiological characteristics and disease burden of SD globally. The study aimed to assess the epidemiological characteristics and global burden of SD in different population and regional groups, and to determine the incidence of SD and its influencing factors. Methods We conducted a systematic review and spatiotemporal analysis to estimate global, regional, and national SD incidence. A comprehensive search was conducted across four databases, including PubMed, Embase, the Cochrane Library and Web of Science, between 1 July 2003 and 30 June 2023. The included studies reported the incidence of SD in the general population of a country or region, or provided data on which the incidence could be calculated. We utilised a Bayesian hierarchical linear mixed model to estimate global, regional, and national SD incidence and to describe the characteristics. Results Our search identified 9797 records, with 108 studies meeting our inclusion criteria. The incidence of SD was significantly different among super-regions. South Asia was estimated to have the highest incidence for 4.01 cases (95% confidence interval (CI) = 1.40, 7.51) per 100 000 person-years on a log-transformed basis, followed by South East Asia, East Asia, and Oceania. Among them, Guyana showed the highest estimated incidence of 5.06 cases (95% CI = 2.78, 8.20) per 100 000 person-years, followed by India of 4.89 cases (95% CI = 2.08, 7.76) per 100 000. Sub-Saharan Africa had the lowest estimated incidence, at 1.79 cases (95% CI = -1.83, 3.98) per 100 000 person-years. The temporal trends in SD incidence rates exhibited remarkable heterogeneity across regions. The downward trend was most pronounced in high-income countries, while Sub-Saharan Africa maintained a stable high incidence rate. Conversely, Latin America and the Caribbean exhibited continuous growth, with the Andean sub-region showing the most striking trend. Risk factors associated with SD include diabetes, hypertension, hyperlipidaemia, and heart disease. Conclusions This study provides a comprehensive assessment of the global incidence of SD. The findings emphasise the need for targeted strategies to effectively reduce the burden of SD. Registration PROSPERO: CRD42023432992.",
+   "url": "https://europepmc.org/article/MED/42535358",
+   "year": "2026",
+   "journal": "Journal of global health",
+   "pmid": "42535358",
+   "doi": "10.7189/jogh.16.04222",
+   "pub_types": [
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40880923",
+   "engine": "europepmc",
+   "title": "Using the Reach, Effectiveness, Adoption, Implementation, and Maintenance framework to evaluate a state-wide safe infant sleep education program for continuous improvement.",
+   "text": "Introduction The Kansas Infant Death and SIDS (KIDS) Network facilitates a two-day conference certifying Safe Sleep Instructors to provide standardized trainings based on the American Academy of Pediatrics (AAP) Safe Sleep Recommendations. Within one-year of certification, Safe Sleep Instructors are tasked with (a) disseminating safe sleep education to 10 professionals or parent/caregivers; and (b) hosting one Safe Sleep Community Baby Shower or 10 Safe Sleep Crib Clinics. Methods A retrospective study was implemented to assess the impact of the Safe Sleep Instructor certification program using data from participants trained in Fiscal Year 2022. Data was assessed using the RE-AIM framework and aspects of the Kirkpatrick Evaluation Model. Reach and Effectiveness were evaluated at the conference, as were Kirkpatrick Reaction and Learning. Adoption and Implementation, and Kirkpatrick Behavior, were assessed through post-conference activities. Maintenance was measured based on Safe Sleep Instructor recertification the following year. Results Results suggested the Safe Sleep Instructor certification was successful in terms of Reach, Effectiveness, Implementation and Maintenance, and Kirkpatrick Evaluation Model. Adoption was less than expected. Conclusion Utilizing dissemination and implementation science allowed for identification of strengths and limitations regarding the Safe Sleep Instructor program promoting the AAP Safe Sleep Recommendations. Modification to program requirements and expectations, post-conference support for activities, and increased ability to tailor to community needs may enhance Adoption efforts. In addition, Safe Sleep Instructors must have capacity, resources, expertise, and institutional support. Future studies are needed to assess characteristics that impact Adoption to enhance promotion of the AAP Safe Sleep Recommendations.",
+   "url": "https://europepmc.org/article/MED/40880923",
+   "year": "2025",
+   "journal": "Frontiers in public health",
+   "pmid": "40880923",
+   "doi": "10.3389/fpubh.2025.1540451",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41193137",
+   "engine": "europepmc",
+   "title": "Sleep-Related Infant Death.",
+   "text": "Sudden unexpected infant death (SUID) is the leading cause of post-neonatal mortality in the United States, claiming ∼3700 infants annually. There are significant race and ethnic disparities that vary by geographic region. Although much is known about SUID risk factors, progress in reducing SUID rates has been hampered by inconsistent application of diagnostic coding, lack of a national surveillance system, and low risk perception. These issues and promising progress in SUID surveillance and prevention are discussed.",
+   "url": "https://europepmc.org/article/MED/41193137",
+   "year": "2025",
+   "journal": "Pediatric clinics of North America",
+   "pmid": "41193137",
+   "doi": "10.1016/j.pcl.2025.07.004",
+   "pub_types": [
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41819564",
+   "engine": "europepmc",
+   "title": "Maternal adherence to safe infant sleep recommendations in the USA: trends and disparities from PRAMS 2016-2022.",
+   "text": "Purpose Sleep-related infant deaths in the USA have plateaued despite long-standing evidence-based recommendations for safe sleep. Understanding maternal patterns of adherence and associated disparities is critical to improving infant safety. Using nationally representative Pregnancy Risk Assessment Monitoring System (PRAMS) Phase 8 surveillance data (2016-2022), we estimated adherence to four safe sleep recommendations, examined temporal trends and assessed sociodemographic and behavioural correlates of non-adherence. Methods We analysed 125 931 weighted maternal responses (weighted count: 6 372 445) on infant sleep position, location, surface and bedding. Temporal trends were assessed using log-linear regression and expressed as the average annual percentage change (APC). Disparities were examined using multiple logistic regression, reporting adjusted ORs (AORs) and 95% CIs. Results Adherence was highest for supine sleep position (79.8%; 95% CI 79.4 to 80.2) and lowest for safe bedding (32.8%; 95% CI 32.4 to 33.2). Significant improvements were observed in adherence to safe bedding (APC=11.5%) and safe sleep surfaces (APC=2.8%). Compared with non-Hispanic white mothers, non-Hispanic black mothers had substantially higher odds of unsafe practices, including non-supine position (AOR 3.4; 95% CI 3.2 to 3.7), infant bed-sharing (AOR 2.4; 95% CI 2.3 to 2.6), unsafe sleep surfaces (AOR 1.5; 95% CI 1.4 to 1.6) and loose bedding (AOR 3.6; 95% CI 3.3 to 3.9). Elevated risks were also seen among Hispanic mothers, Medicaid or uninsured, unmarried, smokers and those not receiving healthcare worker advice. Conclusion Maternal adherence to safe sleep recommendations remains low, with persistent sociodemographic disparities. These findings highlight the need for stronger integration of safe sleep counselling within antenatal and postpartum care.",
+   "url": "https://europepmc.org/article/MED/41819564",
+   "year": "2026",
+   "journal": "BMJ paediatrics open",
+   "pmid": "41819564",
+   "doi": "10.1136/bmjpo-2025-004382",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42986875",
+   "engine": "europepmc",
+   "title": "Temporal Trends and Disparities in Mortality Associated With Type 2 Diabetes and Ischemic Heart Disease in the United States (1999-2024).",
+   "text": "Introduction Patients with co-existing type 2 diabetes mellitus (T2DM) and ischemic heart disease (IHD) face a higher mortality risk than those with either condition alone. We examined US mortality trends and disparities in adults with both conditions, 1999-2024. Methods CDC WONDER death certificate data were used to identify adults aged ≥ 45 years with both T2DM (ICD-10 E11) and IHD (I20-I25) listed as underlying or contributing causes. Age-adjusted mortality rates (AAMRs) per 100 000 were calculated, and trends were assessed with Joinpoint regression (permutation test) to estimate annual percent change (APC) and average annual percent change (AAPC). Results T2DM and IHD were co-listed on 828 250 death certificates. The AAMR rose from 18.87 in 1999 to 37.65 in 2021 and was 32.97 in 2024 (AAPC 2.06%; 95% CI, 1.68-2.61). AAMRs increased until 2005 (APC 3.51%), declined until 2015 (APC -0.93%), surged until 2021 (APC 9.06%), and declined thereafter (APC -4.04%). AAMRs were higher in males than females (36.33 vs. 18.53) and highest among non-Hispanic American Indian or Alaska Native adults (44.27). Age-specific rates rose from 2.74 (45-54 years) to 149.59 (≥ 85 years). AAMRs were higher in non-metropolitan than metropolitan areas (30.89 vs. 22.59; 1999-2020) and highest in the West (31.24) and Midwest (30.57). Conclusions AAMRs increased overall from 1999 to 2024 despite a decline after 2021, with marked demographic and geographic disparities. Targeted interventions and equitable access to cardioprotective therapies are needed for high-risk populations.",
+   "url": "https://europepmc.org/article/MED/42986875",
+   "year": "2026",
+   "journal": "Clinical cardiology",
+   "pmid": "42986875",
+   "doi": "10.1002/clc.70513",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42690480",
+   "engine": "europepmc",
+   "title": "Trends in opioid-, alcohol-, and drug-related mortality among US children aged 0-4 years: an analysis of the CDC WONDER Database trends, 1999-2023.",
+   "text": "Over the past two decades, the USA has observed fluctuating increases in opioid-, alcohol-, and drug-related mortality amongst children under the age of 4. Many factors contribute to mortality, and identifying preventative measures represents a critical gap in public health. This study aims to identify trends in related deaths and highlight potential target areas to combat mortality increases. Data was extracted from the Center for Disease Control and Prevention Wide-ranging Online data for Epidemiologic Research (CDC WONDER) database, and trends in crude mortality rate were analyzed for children ages 0-4 from 1999 to 2023. Results were stratified according to sex, region, race, and age; trends were assessed utilizing Joinpoint analysis software. Overall, crude mortality rates demonstrated an upward trend. Across every census region, there was an increase in mortality, noting the highest in the Midwest region. In nearly every year, rural regions are noted to have a higher crude mortality rate. Male sex was associated with a higher crude mortality rate, and the Non-Hispanic Black or African American population had the largest increase in crude mortality rate compared to other racial/ethnic groups. Conclusion: Complex factors contribute to mortality in this population, with clear disparities across geographic locations and demographic groups. These disparities highlight the need for further exploration regarding the effects of the opioid epidemic in the pediatric population. Integrating preventative measures and educational tools into medical education and healthcare systems across the country represents a notable absence in current practice, and direction for future research.",
+   "url": "https://europepmc.org/article/MED/42690480",
+   "year": "2026",
+   "journal": "European journal of pediatrics",
+   "pmid": "42690480",
+   "doi": "10.1007/s00431-026-07373-9",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43092355",
+   "engine": "europepmc",
+   "title": "Short-Term Climate Variability and Its Association with Dengue Transmission in the Southern United States.",
+   "text": "Dengue fever has re-emerged in parts of the Southern United States (U.S.), raising concerns about how short-term climate variability may influence transmission risk. This ecological study evaluates whether changes in mean annual temperature and total annual precipitation between 2020 and 2024 were associated with shifts in dengue incidence across seven Southern U.S. states. Dengue case data were obtained from CDC ArboNET, and climate data from NOAA monitoring systems. Incidence rates were standardized using U.S. Census population estimates, and associations were assessed using Spearman's rank correlation and longitudinal mixed-effects models. All study states experienced increases in mean annual temperature over the five-year period, while precipitation patterns varied. Dengue incidence rose across all states, with Florida showing the most substantial increase. Moderate correlations were observed between temperature change and dengue incidence (r s = 0.54) and between precipitation change and dengue incidence (r s = 0.71), though neither reached statistical significance. Longitudinal mixed-effects models identified a statistically significant positive association between temperature and both cumulative incidence and locally acquired incidence. These findings suggest that modest short-term climate shifts may be associated with variations in dengue dynamics in the Southern U.S., underscoring the need for expanded surveillance and longer-term analyses to better characterize these emerging vector-borne disease risks.",
+   "url": "https://europepmc.org/article/MED/43092355",
+   "year": "2026",
+   "journal": "Microorganisms",
+   "pmid": "43092355",
+   "doi": "10.3390/microorganisms14112490",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

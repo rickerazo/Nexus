@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:23219585",
+   "quote": "The prenatal and postnatal maternal smoking was associated with a significantly increased risk of SIDS (OR=2.25, 95% CI=2.03-2.50 for prenatal maternal smoking analysis",
+   "bears_on": "Meta-analysis of 35 studies shows that smoking during pregnancy is linked to SIDS, with a dose-response pattern"
+  },
+  {
+   "record_id": "pmid:38684567",
+   "quote": "prenatal maternal smoking [2.25 (95% CI = 1.95-2.60), CE = hi",
+   "bears_on": "Umbrella review of meta-analyses grades prenatal maternal smoking as a credible SIDS risk factor"
+  },
+  {
+   "record_id": "pmid:41911268",
+   "quote": "Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94)",
+   "bears_on": "US population cohort (2017-2021 linked birth-infant death files) uses SUID itself as the outcome"
+  },
+  {
+   "record_id": "pmid:9487351",
+   "quote": "Maternal smoking doubles the risk of sudden infant death syndrome. The relationship is almost certainly causal.",
+   "bears_on": "Systematic quantitative review, with pooled adjusted OR 2.08"
+  },
+  {
+   "record_id": "pmid:36271297",
+   "quote": "Prenatal smoking increases the risk of Sudden Unexpected Infant Death (SUID).",
+   "bears_on": "Study of US linked birth/infant death files showing the SUID association in both Black and White mothers"
+  },
+  {
+   "record_id": "pmid:16898673",
+   "quote": "Over 60 studies have examined the relation between maternal smoking during pregnancy and risk of SIDS.",
+   "bears_on": "Meta-analytic review giving pooled relative risks of about 2.9 to 3.9"
+  }
+ ],
+ "what_is_known": "Several meta-analyses and an umbrella review show that smoking during pregnancy roughly doubles to triples the risk of SIDS, and that the risk rises with the amount smoked. Large US cohorts using linked birth and infant death records, including one covering 2017-2021, find the same link with SUID, and they also report results by timing, intensity, quitting and race.",
+ "what_remains_open": ""
+}

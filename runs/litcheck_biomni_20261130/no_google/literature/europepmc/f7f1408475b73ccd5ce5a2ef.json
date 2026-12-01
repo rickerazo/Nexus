@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"prenatal exposure\"[tiab] OR pregnancy[tiab] OR gestational[tiab] OR maternal[tiab] OR \"Prenatal Exposure Delayed Effects\"[Mesh]) AND (\"air pollution\"[tiab] OR \"particulate matter\"[tiab] OR PM2.5[tiab] OR \"environmental pollutants\"[tiab] OR pesticides[tiab] OR \"heavy metals\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+ "retrieved_at": "2026-12-01T01:59:47.414120Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

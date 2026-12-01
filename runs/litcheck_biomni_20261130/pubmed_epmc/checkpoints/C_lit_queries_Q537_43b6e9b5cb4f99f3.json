@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "pre-pregnancy",
+  "maternal smoking",
+  "maternal obesity",
+  "pregestational diabetes",
+  "maternal health behaviors",
+  "prepregnancy BMI"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "sudden infant death",
+  "SIDS"
+ ],
+ "pubmed": [
+  "(\"maternal smoking\" OR \"maternal obesity\" OR \"prepregnancy BMI\" OR \"pregestational diabetes\" OR \"pre-pregnancy\") AND (\"sudden unexpected infant death\" OR \"sudden infant death\" OR SUID OR SIDS)",
+  "(\"pre-pregnancy\"[tiab] OR prepregnancy[tiab] OR preconception[tiab]) AND (smoking OR obesity OR \"body mass index\" OR diabetes OR hypertension OR depression OR alcohol) AND (\"sudden unexpected infant death\" OR SUID OR \"sudden infant death\" OR SIDS)",
+  "(\"maternal smoking\" OR \"pre-pregnancy\" OR \"maternal obesity\") AND (\"sudden unexpected infant death\" OR SUID OR SIDS) AND (\"population attributable\" OR \"birth cohort\" OR \"linked birth/infant death\" OR \"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\")",
+  "(\"maternal health behaviors\" OR \"maternal smoking\" OR \"pregestational diabetes\") AND (\"sudden unexpected infant death\" OR SUID) AND (\"child death review\" OR \"case registry\" OR surveillance)"
+ ],
+ "web": [
+  "does mom's pre-pregnancy smoking or obesity raise risk of sudden infant death SIDS",
+  "maternal pre-pregnancy health and sudden unexpected infant death SUID risk"
+ ]
+}

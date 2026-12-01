@@ -1,0 +1,32 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:32304589",
+   "quote": "older age was associated with low birthweight, prematurity and admission to the neonatal intensive care unit. However, when age was corrected for gestation, these factors were associated with younger age.",
+   "bears_on": "Prematurity shifts SUID age at death; the direction of the shift reverses when age is corrected for gestation, which is close to the postconceptional-age framing"
+  },
+  {
+   "record_id": "pmid:38641787",
+   "quote": "we confirmed an almost linear and negative correlation between gestational age and the week of death due to SIDS",
+   "bears_on": "Gestational age at birth relates to the timing of SIDS death in CDC data"
+  },
+  {
+   "record_id": "pmid:38538469",
+   "quote": "This study confirms prematurity as a risk factor for SUID",
+   "bears_on": "Core association: in France, SUID incidence was higher in very preterm infants than in full-term infants (0.60 vs 0.18 per 1000), with similar postnatal age at death"
+  },
+  {
+   "record_id": "pmid:34852708",
+   "quote": "preterm delivery (0.09%; aHR 2.1, 95% CI 1.5, 3.0)",
+   "bears_on": "Preterm birth is associated with higher SUID risk in a large population cohort"
+  },
+  {
+   "record_id": "pmid:2209473",
+   "quote": "The postnatal age at death in these infants did not differ significantly from age at death in other cot death infants.",
+   "bears_on": "Earlier finding on how age at death compares between very preterm and other cot-death infants"
+  }
+ ],
+ "what_is_known": "Several records show that preterm birth raises SUID risk. Records on timing show that preterm infants die at an older chronological age but a younger gestation-corrected age, and that gestational age is negatively correlated with week of death. Those timing findings describe age at death among cases, not incidence rates.",
+ "what_remains_open": "Incidence rates or rate ratios of SUID for preterm versus term infants, computed for each postconceptional-age interval from person-time at risk, so that we can see whether the excess risk from prematurity is concentrated in particular developmental windows."
+}

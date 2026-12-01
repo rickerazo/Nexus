@@ -1,0 +1,27 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:27734747",
+   "quote": "maternal chronic hypertension, 1.73 [1.21-2.48]",
+   "bears_on": "A US population-based cohort (CDC Linked Birth-Infant Death data, 2010) found that maternal chronic (pre-pregnancy) hypertension is linked to higher odds of SIDS, which is the core association."
+  },
+  {
+   "record_id": "pmid:27734747",
+   "quote": "Our cohort consisted of 4,007,105 deliveries and 24,174 infant deaths during the first year of life, of which 1991 (8.2%) were due to SIDS",
+   "bears_on": "Shows this comes from large national data, though the outcome is SIDS only rather than all SUID."
+  },
+  {
+   "record_id": "pmid:10791657",
+   "quote": "mothers of 49 cases (2.4%) and 406 controls (1.9%) had a diagnosis of either pre-eclampsia or eclampsia noted on the birth certificate",
+   "bears_on": "A population-based case-control study found that a hypertensive disorder (pre-eclampsia, not pre-pregnancy hypertension) was more common among mothers of SIDS cases than among controls."
+  },
+  {
+   "record_id": "pmid:38470708",
+   "quote": "Infant mortality risk was significantly higher in deliveries to women with superimposed preeclampsia, HDP, and CHTN compared with no hypertension",
+   "bears_on": "Supporting evidence that maternal chronic hypertension is associated with infant death overall, not specifically SUID."
+  }
+ ],
+ "what_is_known": "One large US linked birth-infant death cohort found that maternal chronic hypertension is associated with SIDS (OR 1.73). A California case-control study found pre-eclampsia/eclampsia was more common among mothers of SIDS cases than among controls. Chronic hypertension is also linked to higher infant mortality overall.",
+ "what_remains_open": "The evidence covers SIDS only and rests mainly on one cohort study; no meta-analysis was found. It does not cover the broader SUID category, which also includes accidental suffocation and ill-defined causes. No record compares the prevalence of pre-pregnancy hypertension among SUID cases with a weighted population-representative estimate, such as one from a survey sample, as this case-population design would."
+}

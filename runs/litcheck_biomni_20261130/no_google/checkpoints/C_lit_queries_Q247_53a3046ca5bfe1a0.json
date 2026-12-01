@@ -1,0 +1,27 @@
+{
+ "exposure_terms": [
+  "socioeconomic status",
+  "socioeconomic",
+  "poverty",
+  "income",
+  "deprivation",
+  "maternal education"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "sudden infant death",
+  "SIDS",
+  "infant mortality"
+ ],
+ "pubmed": [
+  "(\"socioeconomic status\"[tiab] OR socioeconomic[tiab] OR poverty[tiab] OR income[tiab] OR deprivation[tiab] OR \"Socioeconomic Factors\"[MeSH]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab] OR \"Sudden Infant Death\"[MeSH])",
+  "(socioeconomic[tiab] OR deprivation[tiab] OR poverty[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (review[pt] OR \"systematic review\"[tiab] OR meta-analysis[tiab])",
+  "(\"maternal education\"[tiab] OR income[tiab] OR Medicaid[tiab] OR \"neighborhood deprivation\"[tiab] OR \"area-level\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab]) AND (disparit*[tiab] OR inequalit*[tiab] OR trend*[tiab])",
+  "(socioeconomic[tiab] OR poverty[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (\"safe sleep\"[tiab] OR bed-sharing[tiab] OR \"prenatal smoking\"[tiab] OR mediat*[tiab])"
+ ],
+ "web": [
+  "does poverty or low income increase risk of SIDS sudden infant death",
+  "socioeconomic status and sudden unexpected infant death SUID disparities"
+ ]
+}

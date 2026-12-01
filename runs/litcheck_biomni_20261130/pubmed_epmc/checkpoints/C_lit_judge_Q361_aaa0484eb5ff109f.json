@@ -1,0 +1,32 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:38153374",
+   "quote": "Between 2000 and 2020, significant decreases in the prevalence of smoking before (23.0% to 14.0%; AAPC = -2.3% [95% CI = -2.9% to -1.7%]), during (13.2% to 6.5%",
+   "bears_on": "Year-by-year PRAMS prevalence of smoking during pregnancy across the Phase 7 (2012-2015) and Phase 8 (2016+) years, with joinpoint trends"
+  },
+  {
+   "record_id": "pmid:40566322",
+   "quote": "From 2009 to 2021, persistent smoking decreased significantly in both rural and urban areas",
+   "bears_on": "Prenatal smoking trends in PRAMS that span the Phase 7 to Phase 8 transition"
+  },
+  {
+   "record_id": "pmid:23633733",
+   "quote": "PRAMS captured more women who smoked before and during the last trimester than the revised BC",
+   "bears_on": "Measurement differences in prenatal smoking by data source, not by PRAMS phase"
+  },
+  {
+   "record_id": "pmid:31952968",
+   "quote": "Focusing on only the third trimester likely underestimates smoking prevalence",
+   "bears_on": "Shows that how smoking is defined and measured changes the prevalence estimates"
+  },
+  {
+   "record_id": "pmid:18828413",
+   "quote": "Combining the data from the two different sources led to higher ascertainment of prenatal smoking",
+   "bears_on": "Ascertainment bias in how prenatal smoking is recorded"
+  }
+ ],
+ "what_is_known": "Several PRAMS trend analyses cover both Phase 7 and Phase 8 years. Self-reported smoking during pregnancy fell steadily from 13.2% in 2000 to 6.5% in 2020, with the fastest drop from 2009 to 2020, and no break at the phase change was reported. Other records show that measurement choices change prevalence estimates: the birth certificate versus the PRAMS questionnaire, and asking only about the third trimester versus any trimester.",
+ "what_remains_open": "None of the records tests whether the questionnaire changes between Phase 7 and Phase 8 (wording, the added e-cigarette and other tobacco items) produced a step change or measurement artifact in reported prenatal smoking. That would need to be separated from the ongoing secular decline, for example by comparing the same states with an interrupted time-series around 2016."
+}

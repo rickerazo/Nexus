@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "PRAMS",
+  "Pregnancy Risk Assessment Monitoring System",
+  "Phase 8",
+  "questionnaire",
+  "survey phase"
+ ],
+ "outcome_terms": [
+  "smoking during pregnancy",
+  "prenatal smoking",
+  "maternal smoking",
+  "cigarette smoking",
+  "tobacco use"
+ ],
+ "pubmed": [
+  "(\"PRAMS\"[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab] OR \"maternal smoking\"[tiab] OR \"cigarette smoking\"[tiab] OR \"tobacco use\"[tiab])",
+  "(\"PRAMS\"[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"Phase 8\"[tiab] OR \"Phase 7\"[tiab] OR \"survey phase\"[tiab] OR \"questionnaire\"[tiab] OR trend*[tiab]) AND (\"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab] OR \"maternal smoking\"[tiab] OR \"tobacco use\"[tiab])",
+  "(\"questionnaire\"[tiab] OR \"question wording\"[tiab] OR \"birth certificate\"[tiab] OR \"survey phase\"[tiab]) AND (\"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab] OR \"maternal smoking\"[tiab]) AND (prevalence[tiab] OR validity[tiab] OR agreement[tiab] OR comparison[tiab])",
+  "(\"Pregnancy Risk Assessment Monitoring System\"[tiab] OR \"PRAMS\"[tiab]) AND (\"cigarette smoking\"[tiab] OR \"maternal smoking\"[tiab] OR \"tobacco use\"[tiab]) AND (\"e-cigarette\"[tiab] OR \"2016\"[tiab] OR \"revised\"[tiab] OR \"measurement\"[tiab])"
+ ],
+ "web": [
+  "PRAMS Phase 8 questionnaire changes smoking during pregnancy",
+  "has smoking during pregnancy changed PRAMS Phase 7 vs Phase 8 CDC data"
+ ]
+}

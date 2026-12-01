@@ -1,0 +1,313 @@
+{
+ "engine": "pubmed",
+ "query": "(\"preterm birth\" OR prematurity OR \"preterm infants\" OR \"gestational age\") AND (SUID OR SIDS OR \"sudden unexpected infant death\" OR \"sudden infant death\")",
+ "retrieved_at": "2026-12-01T01:40:41.968639Z",
+ "total": 1311,
+ "results": [
+  {
+   "id": "pmid:17764214",
+   "engine": "pubmed",
+   "title": "Breastfeeding and maternal and infant health outcomes in developed countries.",
+   "text": "We reviewed the evidence on the effects of breastfeeding on short- and long-term infant and maternal health outcomes in developed countries. We searched MEDLINE(R), CINAHL, and the Cochrane Library in November of 2005. Supplemental searches on selected outcomes were searched through May of 2006. We also identified additional studies in bibliographies of selected reviews and by suggestions from technical experts. We included systematic reviews/meta-analyses, randomized and non-randomized comparative trials, prospective cohort, and case-control studies on the effects of breastfeeding and relevant outcomes published in the English language. Included studies must have a comparative arm of formula feeding or different durations of breastfeeding. Only studies conducted in developed countries were included in the updates of previous systematic reviews. The studies were graded for methodological quality. We screened over 9,000 abstracts. Forty-three primary studies on infant health outcomes, 43 primary studies on maternal health outcomes, and 29 systematic reviews or meta-analyses that covered approximately 400 individual studies were included in this review. We found that a history of breastfeeding was associated with a reduction in the risk of acute otitis media, non-specific gastroenteritis, severe lower respiratory tract infections, atopic dermatitis, asthma (young children), obesity, type 1 and 2 diabetes, childhood leukemia, sudden infant death syndrome (SIDS), and necrotizing enterocolitis. There was no relationship between breastfeeding in term infants and cognitive performance. The relationship between breastfeeding and cardiovascular diseases was unclear. Similarly, it was also unclear concerning the relationship between breastfeeding and infant mortality in developed countries. For maternal outcomes, a history of lactation was associated with a reduced risk of type 2 diabetes, breast, and ovarian cancer. Early cessation of breastfeeding or not breastfeeding was associated with an increased risk of maternal postpartum depression. There was no relationship between a history of lactation and the risk of osteoporosis. The effect of breastfeeding in mothers on return-to-pre-pregnancy weight was negligible, and the effect of breastfeeding on postpartum weight loss was unclear. A history of breastfeeding is associated with a reduced risk of many diseases in infants and mothers from developed countries. Because almost all the data in this review were gathered from observational studies, one should not infer causality based on these findings. Also, there is a wide range of quality of the body of evidence across different health outcomes. For future studies, clear subject selection criteria and definition of \"exclusive breastfeeding,\" reliable collection of feeding data, controlling for important confounders including child-specific factors, and blinded assessment of the outcome measures will help. Sibling analysis provides a method to control for hereditary and household factors that are important in certain outcomes. In addition, cluster randomized controlled studies on the effectiveness of various breastfeeding promotion interventions will provide further opportunity to investigate any disparity in health outcomes as a result of the intervention.",
+   "url": "",
+   "year": "2007",
+   "journal": "Evidence report/technology assessment",
+   "pmid": "17764214",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:39250160",
+   "engine": "pubmed",
+   "title": "Early Newborn Metabolic Patterning and Sudden Infant Death Syndrome.",
+   "text": "Sudden infant death syndrome (SIDS) is a major cause of infant death in the US. Previous research suggests that inborn errors of metabolism may contribute to SIDS, yet the relationship between SIDS and biomarkers of metabolism remains unclear. To evaluate and model the association between routinely measured newborn metabolic markers and SIDS in combination with established risk factors for SIDS. This was a case-control study nested within a retrospective cohort using data from the California Office of Statewide Health Planning and Development and the California Department of Public Health. The study population included infants born in California between 2005 and 2011 with full metabolic data collected as part of routine newborn screening (NBS). SIDS cases were matched to controls at a ratio of 1:4 by gestational age and birth weight z score. Matched data were split into training (2/3) and testing (1/3) subsets. Data were analyzed from January 2005 to December 2011. Metabolites measured by NBS and established risk factors for SIDS. The primary outcome was SIDS. Logistic regression was used to evaluate the association between metabolic markers combined with known risk factors and SIDS. Of 2 276 578 eligible infants, 354 SIDS (0.016%) cases (mean [SD] gestational age, 38.3 [2.3] weeks; 220 male [62.1%]) and 1416 controls (mean [SD] gestational age, 38.3 [2.3] weeks; 723 male [51.1%]) were identified. In multivariable analysis, 14 NBS metabolites were significantly associated with SIDS in a univariate analysis: 17-hydroxyprogesterone, alanine, methionine, proline, tyrosine, valine, free carnitine, acetyl-L-carnitine, malonyl carnitine, glutarylcarnitine, lauroyl-L-carnitine, dodecenoylcarnitine, 3-hydroxytetradecanoylcarnitine, and linoleoylcarnitine. The area under the receiver operating characteristic curve for a 14-marker SIDS model, which included 8 metabolites, was 0.75 (95% CI, 0.72-0.79) in the training set and was 0.70 (95% CI, 0.65-0.76) in the test set. Of 32 infants in the test set with model-predicted probability greater than 0.5, a total of 20 (62.5%) had SIDS. These infants had 14.4 times the odds (95% CI, 6.0-34.5) of having SIDS compared with those with a model-predicted probability less than 0.1. Results from this case-control study showed an association between aberrant metabolic analytes at birth and SIDS. These findings suggest that we may be able to identify infants at increased risk for SIDS soon after birth, which could inform further mechanistic research and clinical efforts focused on monitoring and prevention.",
+   "url": "",
+   "year": "2024",
+   "journal": "JAMA pediatrics",
+   "pmid": "39250160",
+   "doi": "10.1126/scitranslmed.3005893",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:8287078",
+   "engine": "pubmed",
+   "title": "Infant mortality.",
+   "text": "Infant mortality continues to be a major public health issue in the United States. Although some preventive strategies for neonatal mortality are emerging for congenital malformations, notably neural tube defects, the prevention of preterm deliveries among disadvantaged populations remains elusive, suggesting the need for different approaches to women's health needs. Despite the lack of success in preventing preterm birth, neonatal mortality rates continued to decline substantially, a decline attributed to improvements in neonatal intensive care associated with surfactant use. The increasing survival of very preterm infants continues to raise questions about their longer term outcomes especially with several recent studies on difficulties in school, and about the need for postdischarge developmental interventions. Attempts to decrease postneonatal mortality received marked attention with the recommendations for specific positioning to prevent sudden infant death syndrome and heightened attention to increased immunization completion rates. The dismal ranking of the United States in infant mortality rates among industrialized countries, however, continues to present a social policy challenge.",
+   "url": "",
+   "year": "1993",
+   "journal": "Current opinion in pediatrics",
+   "pmid": "8287078",
+   "doi": "10.1097/00008480-199310000-00006",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:35778907",
+   "engine": "pubmed",
+   "title": "Perinatal risk factors for SUDEP: A population-based case-control study.",
+   "text": "Sudden unexpected death in epilepsy (SUDEP) is a leading epilepsy-related cause of death. Researchers have highlighted the similarities between SUDEP and sudden infant death syndrome (SIDS), but perinatal risk factors such as those identified for SIDS have not been assessed previously for SUDEP. We conducted a population-based case-control study of 58 SUDEP individuals and 384 living epilepsy controls born after 1982, utilizing the Swedish Medical Birth Register together with other national health registers and individual medical records to examine if prenatal and perinatal factors are associated with SUDEP risk. We observed a 3-fold SUDEP risk increase for infants who were small for gestational age (SGA) (odds ratio [OR] 3.13; 95% confidence interval [CI] 1.05-9.30) and for those with an Apgar score of 0-6 compared to 9-10 at 10 min (OR 3.22; 95% CI 1.05-9.87). After adjusting for a number of known SUDEP risk factors, we observed that the Apgar score between 0 and 6 after 10 min had a 10-fold increased risk for SUDEP OR 10.37 (95% CI 1.49-72.01) and over a 2-fold risk for those born after the 40th gestational week (OR 2.42; 95% CI 1.03-5.65). The potential mechanisms linking low Apgar score, gestational age, and SGA to SUDEP risk remain to be explored.",
+   "url": "",
+   "year": "2022",
+   "journal": "Epilepsia",
+   "pmid": "35778907",
+   "doi": "10.1111/epi.17354",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:29645275",
+   "engine": "pubmed",
+   "title": "Central and peripheral chemoreceptors in sudden infant death syndrome.",
+   "text": "The pathogenesis of sudden infant death syndrome (SIDS) has been ascribed to an underlying biological vulnerability to stressors during a critical period of development. This paper reviews the main data in the literature supporting the role of central (e.g. retrotrapezoid nucleus, serotoninergic raphe nuclei, locus coeruleus, orexinergic neurons, ventral medullary surface, solitary tract nucleus) and peripheral (e.g. carotid body) chemoreceptors in the pathogenesis of SIDS. Clinical and experimental studies indicate that central and peripheral chemoreceptors undergo critical development during the initial postnatal period, consistent with the age range of SIDS (<1 year). Most of the risk factors for SIDS (gender, genetic factors, prematurity, hypoxic/hyperoxic stimuli, inflammation, perinatal exposure to cigarette smoke and/or substance abuse) may structurally and functionally affect the developmental plasticity of central and peripheral chemoreceptors, strongly suggesting the involvement of these structures in the pathogenesis of SIDS. Morphometric and neurochemical changes have been found in the carotid body and brainstem respiratory chemoreceptors of SIDS victims, together with functional signs of chemoreception impairment in some clinical studies. However, the methodological problems of SIDS research will have to be addressed in the future, requiring large and highly standardized case series. Up-to-date autopsy protocols should be produced, involving substantial, and exhaustive sampling of all potentially involved structures (including peripheral arterial chemoreceptors). Morphometric approaches should include unbiased stereological methods with three-dimensional probes. Prospective clinical studies addressing functional tests and risk factors (including genetic traits) would probably be the gold standard, allowing markers of intrinsic or acquired vulnerability to be properly identified.",
+   "url": "",
+   "year": "2018",
+   "journal": "The Journal of physiology",
+   "pmid": "29645275",
+   "doi": "10.1113/JP274355",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:28864275",
+   "engine": "pubmed",
+   "title": "Racial disparity in infant mortality.",
+   "text": "In the United States, African-American infants have significantly higher mortality than white infants. Previous work has identified associations between individual socioeconomic factors and select community-level factors. In this review, the authors look beyond traditional risk factors for infant mortality and examine the social context of race in this country, in an effort to understand African-American women's long-standing birth outcome disadvantage. In the process, recent insights are highlighted concerning neighborhood-level factors such as crime, segregation, built environment, and institutional racism, other likely causes for the poor outcomes of African-American infants in this country compared with infants in most other industrialized nations.",
+   "url": "",
+   "year": "2017",
+   "journal": "Seminars in perinatology",
+   "pmid": "28864275",
+   "doi": "10.1053/j.semperi.2017.07.003",
+   "pub_types": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:41046298",
+   "engine": "pubmed",
+   "title": "A Review Study of Causes of Sudden Infant Death Syndrome.",
+   "text": "The Sudden Infant Death Syndrome (SIDS) is the unexpected death of an apparently healthy infant for which no reason can be found after a postmortem examination. The primary causes of SIDS have not been determined. The purpose of this study was to examine the primary causes of this syndrome by reviewing the research results and new theories and in view of recent experimental findings. The theories on SIDS were reviewed. The results of computer simulations of this disorder using an isomorphic model that were published in the past were compared to new experimental results and hypotheses. The most important factors contributing to periodic breathing and prolonged apneic spells in infants were confirmed to be the factors related to the development of the respiratory control system, including the maturity factors of arterial and central receptors in response to carbon dioxide, the maturity factor of arterial receptors to oxygen, as well as the lung functional residual capacity (FRC), which is affected by the infant's age. The lung shunt ratio in preterm infants and poor gas exchange in the lungs were also significant factors, but to a lesser degree. SIDS is primarily caused by the prematurity of arterial and central respiratory receptors during a developmental period and the size of FRC. Infants who are at high risk of SIDS may be monitored using pulse oximetry during sleep. Low oxygen levels in those infants can be detected and trigger an alarm, which may save the lives of those infants.",
+   "url": "",
+   "year": "2025",
+   "journal": "Annals of biomedical engineering",
+   "pmid": "41046298",
+   "doi": "10.1016/j.earlhumdev.2021.105457",
+   "pub_types": [
+    "Review",
+    "Letter"
+   ]
+  },
+  {
+   "id": "pmid:33421331",
+   "engine": "pubmed",
+   "title": "An overview of developmental dysregulation of autonomic control in infants.",
+   "text": "In this short review, we provide an overview of developmental disorders causing autonomic nervous system dysregulation. We briefly discuss perinatal conditions that adversely impact developmental outcomes including apnea of prematurity, sudden infant death syndrome, and Rett syndrome. We provide a brief clinical description, an overview of known or hypothesized mechanisms for the disorder, and current standard of practice for treatment of each condition. Additionally, we consider preventative measures and complications of these disorders to provide further insight into the pathogenesis of specific autonomic dysregulation in neonates. The goal of this short review is to provide an updated understanding of the impact of autonomic dysregulation on development of brainstem circuits and to briefly highlight promising future treatment options and controversies.",
+   "url": "",
+   "year": "2021",
+   "journal": "Birth defects research",
+   "pmid": "33421331",
+   "doi": "10.1002/bdr2.1855",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:31733340",
+   "engine": "pubmed",
+   "title": "Premature birth, homeostatic plasticity and respiratory consequences of inflammation.",
+   "text": "Infants who are born premature can have persistent apnea beyond term gestation, reemergence of apnea associated with inflammation during infancy, increased risk of sudden unexplained death, and sleep disorder breathing during infancy and childhood. The autonomic nervous system, particularly the central neural networks that control breathing and peripheral and central chemoreceptors and mechanoreceptors that modulate the activity of the central respiratory network, are rapidly developing during the last trimester (22-37 weeks gestation) of fetal life. With advances in neonatology, in well-resourced, developed countries, infants born as young as 23 weeks gestation can survive. Thus, a substantial part of maturation of central and peripheral systems that control breathing occurs ex-utero in infants born at the limit of viability. The balance of excitatory and inhibitory influences dictates the ultimate output from the central respiratory network. We propose in this review that simply being born early in the last trimester can trigger homeostatic plasticity within the respiratory network tipping the balance toward inhibition that persists in infancy. We discuss the intersection of premature birth, homeostatic plasticity and biological mechanisms leading to respiratory depression during inflammation in former premature infants.",
+   "url": "",
+   "year": "2020",
+   "journal": "Respiratory physiology & neurobiology",
+   "pmid": "31733340",
+   "doi": "10.1016/j.resp.2019.103337",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:28378502",
+   "engine": "pubmed",
+   "title": "Infant pacifiers for reduction in risk of sudden infant death syndrome.",
+   "text": "Sudden infant death syndrome (SIDS) has been most recently defined as the sudden unexpected death of an infant less than one year of age, with onset of the fatal episode apparently occurring during sleep, that remains unexplained after a thorough investigation, including the performance of a complete autopsy and a review of the circumstances of death and clinical history. Despite the success of several prevention campaigns, SIDS remains a leading cause of infant mortality. In 1994, a 'triple risk model' for SIDS was proposed that described SIDS as an event that results from the intersection of three factors: a vulnerable infant; a critical development period in homeostatic control (age related); and an exogenous stressor. The association between pacifier (dummy) use and reduced incidence of SIDS has been shown in epidemiological studies since the early 1990s. Pacifier use, given its low cost, might be a cost-effective intervention for SIDS prevention if it is confirmed effective in randomised controlled trials. To determine whether the use of pacifiers during sleep versus no pacifier during sleep reduces the risk of SIDS. We used the standard search strategy of the Cochrane Neonatal Review Group to search the Cochrane Central Register of Controlled Trials (CENTRAL 2016, Issue 2), MEDLINE via PubMed, Embase, and CINAHL to 16 March 2016. We also searched clinical trials databases, conference proceedings, and the reference lists of retrieved articles for randomised controlled trials and quasi-randomised trials. Published and unpublished controlled trials using random and quasi-random allocations of infants born at term and at preterm (less than 37 weeks' gestation) or with low birth weight (< 2500 g). Infants must have been randomised by one month' postmenstrual age. We planned to include studies reported only by abstracts, and cluster and cross-over randomised trials. Two review authors independently reviewed studies from searches. We found no eligible studies. We identified no randomised controlled trials examining infant pacifiers for reduction in risk of SIDS. We found no randomised control trial evidence on which to support or refute the use of pacifiers for the prevention of SIDS.",
+   "url": "",
+   "year": "2017",
+   "journal": "The Cochrane database of systematic reviews",
+   "pmid": "28378502",
+   "doi": "10.1002/14651858.CD001069.pub5",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:16383180",
+   "engine": "pubmed",
+   "title": "Putting babies \"back to sleep\": can we do better?",
+   "text": "The American Academy of Pediatrics first recommended in 1992 that infants be placed on their backs for sleep to reduce the risk for sudden infant death syndrome (SIDS). Since that time, there has been a national drop in the incidence of SIDS of more than 40 percent. Unfortunately, many parents and other caregivers are still receiving inconsistent information and observing varying practices regarding infant sleep position. This article emphasizes the role of the health care professional in both teaching and modeling these potentially life-saving practices consistently and unambiguously. Available literature is reviewed regarding attitudes and beliefs about infant sleep positioning, and specific concerns are addressed in order to allow for better tailoring of educational programs.",
+   "url": "",
+   "year": "2005",
+   "journal": "Neonatal network : NN",
+   "pmid": "16383180",
+   "doi": "10.1891/0730-0832.24.6.9",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:19405412",
+   "engine": "pubmed",
+   "title": "Risks and benefits of pacifiers.",
+   "text": "Physicians are often asked for guidance about pacifier use in children, especially regarding the benefits and risks, and when to appropriately wean a child. The benefits of pacifier use include analgesic effects, shorter hospital stays for preterm infants, and a reduction in the risk of sudden infant death syndrome. Pacifiers have been studied and recommended for pain relief in newborns and infants undergoing common, minor procedures in the emergency department (e.g., heel sticks, immunizations, venipuncture). The American Academy of Pediatrics recommends that parents consider offering pacifiers to infants one month and older at the onset of sleep to reduce the risk of sudden infant death syndrome. Potential complications of pacifier use, particularly with prolonged use, include a negative effect on breastfeeding, dental malocclusion, and otitis media. Adverse dental effects can be evident after two years of age, but mainly after four years. The American Academy of Family Physicians recommends that mothers be educated about pacifier use in the immediate postpartum period to avoid difficulties with breastfeeding. The American Academy of Pediatrics and the American Academy of Family Physicians recommend weaning children from pacifiers in the second six months of life to prevent otitis media. Pacifier use should not be actively discouraged and may be especially beneficial in the first six months of life.",
+   "url": "",
+   "year": "2009",
+   "journal": "American family physician",
+   "pmid": "19405412",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:36195459",
+   "engine": "pubmed",
+   "title": "Sudden unexpected infant death risk profiles in the first month of life.",
+   "text": "Limited improvement in current SUID rates requires further identification of its characteristics, including age-specific risk patterns. Compare SUID risk factors in the first week versus the remainder in the first month of life. We compared maternal and infant data from New Jersey databases for SUID from 2000 to 2015 in infants ≥ 34 weeks GA in the two groups. In the period studied, 123 died in the first 27 days, 24 before seven. Deaths in the first week had a higher percentage of mothers with post-High School education (OR 3.50, CI: 1.38-8.87) and a primary Cesarean section delivery (OR 4.0, CI: 1.39-11.49), and a smaller percentage with inadequate prenatal care (OR 0.36, CI: 0.14, 0.94). A smaller percentage of first-week deaths had mothers who smoked during pregnancy or identified as Black, non-Hispanic, but these findings did not reach significance (p < .08 and p < .09, respectively). SUID in the first week and the first month of life is rare. However, despite a limited sample size, data suggest that even within the first month of life, there are differences in risk patterns for SUID based on age at death. Age-specific profiles may lead to new hypotheses regarding causality and more refined risk-reduction guidelines and warrant further study.",
+   "url": "",
+   "year": "2022",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "36195459",
+   "doi": "10.1080/14767058.2022.2128662",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23292938",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome: review for the obstetric care provider.",
+   "text": "Sudden infant death syndrome (SIDS) is the leading cause of death among infants aged 1 to 12 months. In this article, we review risk factors that may predispose infants to increased vulnerability. Maternal characteristics, including nonmodifiable and modifiable factors, antenatal medical conditions, labor and delivery events, and infant characteristics, are reviewed, with the purpose of helping obstetric care providers target risk reduction efforts. We have reviewed over 85 case-control, retrospective, and prospective cohort studies published between 1975 and 2011. Major modifiable risk factors include maternal and paternal smoking, drug use, alcohol use, and insufficient prenatal care. Infants at increased risk include males, premature infants, infants of low birth weight or growth-restricted infants, and infants in multiple gestations. By targeting modifiable and nonmodifiable risk factors, it may be possible to decrease the incidence of SIDS. Efforts should be put on decreasing high-risk behaviors and encouraging sufficient antenatal follow-up. In view of recent increases in ethnic and social disparity with SIDS, it is essential that risk reduction guidelines, which have recently been expanded by the American Association of Pediatrics, be explained in a culturally sensitive manner.",
+   "url": "",
+   "year": "2013",
+   "journal": "American journal of perinatology",
+   "pmid": "23292938",
+   "doi": "10.1055/s-0032-1331035",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:30136404",
+   "engine": "pubmed",
+   "title": "Sudden infant death and social justice: A syndemics approach.",
+   "text": "Sudden unexpected infant death (SUID) and sudden infant death syndrome (SIDS) prevention has focused on modifying individual behavioural risk factors, especially bedsharing. Yet these deaths are most common among poor and marginalized people in wealthy countries, including U.S. Blacks, American Indians/Alaskan Natives, New Zealand Māori, Australian Aborigines, indigenous Canadians, and low-income British people. The United States now has the world's highest prevalence of SUID/SIDS, where even Whites' SIDS prevalence now approaches that of the Māori. Using public databases and the literature, we examine SUID/SIDS prevalence and the following risk factors in selected world populations: maternal smoking, preterm birth, alcohol use, poor prenatal care, sleep position, bedsharing, and formula feeding. Our findings suggest that risk factors cluster in high-prevalence populations, many are linked to poverty and discrimination and have independent effects on perinatal outcomes. Moreover, populations with the world's lowest rates of SUID/SIDS have low income-inequality or high relative wealth, yet have high to moderate rates of bedsharing. Employing syndemics theory, we suggest that disproportionately high prevalence of SUID/SIDS is primarily the result of socially driven, co-occurring epidemics that may act synergistically to amplify risk. SUID must be examined through the lens of structural inequity and the legacy of historical trauma. Emphasis on bedsharing may divert attention from risk reduction from structural interventions, breastfeeding, prenatal care, and tobacco cessation. Medical organizations play an important role in advocating for policies that address the root causes of infant mortality via poverty and discrimination interventions, tobacco control, and culturally appropriate support to families.",
+   "url": "",
+   "year": "2019",
+   "journal": "Maternal & child nutrition",
+   "pmid": "30136404",
+   "doi": "10.1016/j.legalmed.2012.10.007",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29128160",
+   "engine": "pubmed",
+   "title": "Prone sleeping position in infancy: Implications for cardiovascular and cerebrovascular function.",
+   "text": "Advances in neonatal care have improved the survival rates of preterm infants, however, the likelihood of brain injury and neurodevelopmental disability remains a significant problem. Whilst the etiology of preterm brain injury is complex, impairments in the cardio- and cerebro-vascular function have been implicated. During infancy, sleep is vital for brain development. However, instabilities in cardio- and cerebro-vascular function are most marked during sleep. Sleeping position is an important part of a safe sleeping environment. Prone sleeping increases the risk of sudden infant death syndrome and is associated with reduced blood pressure, cerebral oxygenation and impaired autonomic cardiovascular control in infants born at term. Importantly, these effects are amplified by preterm birth. Hospitalized preterm infants are often slept in the prone position to improve respiratory function. However, there is little consensus regarding the sustained benefits of prone sleeping in this population. In light of the impaired cardio- and cerebro-vascular function during prone sleeping in term and preterm infants after hospital discharge, the likely adverse effects of prone sleeping in hospitalized preterm infants are concerning. This review examines the cardiovascular and cerebrovascular effects of prone sleeping in infants born at term, those born preterm after term equivalent age and whilst hospitalized.",
+   "url": "",
+   "year": "2018",
+   "journal": "Sleep medicine reviews",
+   "pmid": "29128160",
+   "doi": "10.1016/j.smrv.2017.10.001",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:15050213",
+   "engine": "pubmed",
+   "title": "Clinical correlates, natural history and outcome of neonatal apnoea.",
+   "text": "Apnoea is common in the newborn period and especially in preterm newborns. Bradycardia and desaturation of oxyhaemoglobin typically occur with apnoea. These abnormalities reflect an immature cardiorespiratory system and resolution of this immaturity can be expected within a predictable time frame. Infants who have apnoea in the newborn period are thought not to be at higher risk for sudden infant death syndrome (SIDS). Whether apnoea episodes are associated with a higher incidence of long-term handicap for these infants is not yet clear.",
+   "url": "",
+   "year": "2004",
+   "journal": "Seminars in neonatology : SN",
+   "pmid": "15050213",
+   "doi": "10.1016/j.siny.2003.11.007",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:23580045",
+   "engine": "pubmed",
+   "title": "Prenatal alcohol exposure and miscarriage, stillbirth, preterm delivery, and sudden infant death syndrome.",
+   "text": "In addition to fetal alcohol syndrome and fetal alcohol spectrum disorders, prenatal alcohol exposure is associated with many other adverse pregnancy and birth outcomes. Research suggests that alcohol use during pregnancy may increase the risk of miscarriage, stillbirth, preterm delivery, and sudden infant death syndrome. This research has some inherent difficulties, such as the collection of accurate information about alcohol consumption during pregnancy and controlling for comorbid exposures and conditions. Consequently, attributing poor birth outcomes to prenatal alcohol exposure is a complicated and ongoing task, requiring continued attention to validated methodology and to identifying specific biological mechanisms.",
+   "url": "",
+   "year": "2011",
+   "journal": "Alcohol research & health : the journal of the National Institute on Alcohol Abuse and Alcoholism",
+   "pmid": "23580045",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:28370132",
+   "engine": "pubmed",
+   "title": "Infant sudden death: Mutations responsible for impaired Nav1.5 channel trafficking and function.",
+   "text": "Two genetic variants in SCN5A, encoding the Nav1.5 Na+ channel α-subunit, were found in a 5-month-old girl who died suddenly in her sleep. The first variant is a missense mutation, resulting in an amino acid change (Q1832E), which has been described (but not characterized) in a patient with Brugada syndrome. The second is a nonsense mutation that produces a premature stop codon and a C-terminal truncation (R1944Δ). To investigate their functional relevance with patch clamp experiments in transfected HEK-293 cells. The Q1832E mutation drastically reduced Nav1.5 current density. The R1944Δ C-terminal truncation had negligible effects on Nav1.5 current density. Neither of the mutations affected the voltage dependence of steady activation and inactivation or influenced the late Na+ current or the recovery from inactivation. Biochemical and immunofluorescent approaches demonstrated that the Q1832E mutation caused severe trafficking defects. Polymerase chain reaction cloning and sequencing the victim's genomic DNA allowed us to determine that the two variants were in trans. We investigated the functional consequences by coexpressing Nav1.5(Q1832E) and Nav1.5(R1944Δ), which led to a significantly reduced current amplitude relative to wild-type. These sudden infant death syndrome (SIDS)-related variants caused a severely dysfunctional Nav1.5 channel, which was mainly due to trafficking defects caused by the Q1832E mutation. The decreased current density is likely to be a major contributing factor to arrhythmogenesis in Brugada syndrome and the sudden death of this SIDS victim.",
+   "url": "",
+   "year": "2017",
+   "journal": "Pacing and clinical electrophysiology : PACE",
+   "pmid": "28370132",
+   "doi": "10.1111/pace.13087",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:1945452",
+   "engine": "pubmed",
+   "title": "[Physiology and pathophysiology of postnatal pulmonary adaptation. 2: Pathophysiology].",
+   "text": "Subject of this review is the pathophysiology of the respiratory distress syndrome (RDS), the apnea, and the sudden-death infant syndrome (SIDS). The fatality rate of the RDS yet amounts to 24%. Preterm infants are preferably involved because of their deficient surfactant synthesis. The lack of surfactant causes atelectases, hyaline membranes, lung oedema, and augmentation of respiration work. Only towards the very end of gestation the amount of surfactant of the fetal lung increases rapidly so that the normal postnatal respiration is guaranteed. RDS produces a pathological circulatory situation with insufficiency of the right heart and congestion. The atrial natriuretic hormone is increased about tenfold in the serum of RDS-infants. Modern treatment of the RDS uses instillations of exogenous surfactants before the first breath. Apneic attacks are observed predominantly during REM-sleep. They seem to have pathological value only if they exceed 15 seconds. Infants with recurrent apnoea breathe periodically, they were mostly preterm newborns. Probably, the cause of recurrent apneic attacks are central regulatory deficits and adenosine may play an important pathological role as neurotransmitter. Arrhythmias of the heart including the QT-syndrome observed in SIDS-infants at risk may have the same central pathophysiological source.",
+   "url": "",
+   "year": "1991",
+   "journal": "Padiatrie und Grenzgebiete",
+   "pmid": "1945452",
+   "doi": null,
+   "pub_types": [
+    "English Abstract",
+    "Journal Article",
+    "Review"
+   ]
+  }
+ ],
+ "note": ""
+}

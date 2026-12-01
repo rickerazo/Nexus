@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"preconception care\"[Mesh] OR \"preconception care\"[tiab] OR \"preconception health\"[tiab] OR \"pre-pregnancy health check\"[tiab] OR \"prepregnancy checkup\"[tiab] OR \"preconception visit\"[tiab]) AND (\"Sudden Infant Death\"[Mesh] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab])",
+ "retrieved_at": "2026-12-01T01:46:05.642265Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

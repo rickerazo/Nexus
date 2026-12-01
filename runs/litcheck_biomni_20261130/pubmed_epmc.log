@@ -1,0 +1,3 @@
+WARNING mmf.llm.structured: C_lit_judge_Q319 attempt 1 rejected: ["quote 'maternal pre-eclampsia/eclampsia during pregnancy was associated with a 50% incr' does not occur verbatim in pmid:10791657; copy its words exactly"]
+27 questions: {'answered': 12, 'partly_answered': 11, 'open': 4}; not completed: 0
+-> runs/litcheck_biomni_20261130/pubmed_epmc/literature_check.md

@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:42110082",
+   "quote": "Higher mortality rates were observed among infants born to younger mothers and mothers with lower educational attainment.",
+   "bears_on": "National US linked birth–infant death data (2007–2023; 61,594 SUIDs) show SUID rates differ by maternal age, with the highest rates among younger mothers."
+  },
+  {
+   "record_id": "pmid:12666457",
+   "quote": "The following have been consistently identified across studies as independent risk factors for SIDS: prone sleep position, sleeping on a soft surface, maternal smoking during pregnancy, young maternal age",
+   "bears_on": "A review states that young maternal age is a consistent, independent risk factor for SIDS."
+  },
+  {
+   "record_id": "pmid:34572203",
+   "quote": "After adjusting for potential confounders, infants with mothers aged <20 years had 2.81 times higher risk of SIDS.",
+   "bears_on": "Nationwide Taiwan cohort finds an adjusted link between maternal age under 20 and SIDS."
+  },
+  {
+   "record_id": "pmid:34956982",
+   "quote": "Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age",
+   "bears_on": "North Carolina population data find young maternal age independently associated with SIDS."
+  },
+  {
+   "record_id": "pmid:19878129",
+   "quote": "Independent risk factors were smoking during early pregnancy, parents not living together, low maternal age, high parity and short gestational age.",
+   "bears_on": "Swedish birth register shows low maternal age remained a risk factor for SIDS even when SIDS was rare."
+  },
+  {
+   "record_id": "pmid:39484876",
+   "quote": "Infants who died of SUPC had higher odds of a mother ≥40 years",
+   "bears_on": "Older maternal age is tied to SUID in the first week of life (sudden unexpected postnatal collapse), so the effect differs by the infant's age."
+  }
+ ],
+ "what_is_known": "Young maternal age, especially under 20, is a well-established, independent risk factor for SIDS/SUID. This holds across US national linked vital statistics, state data, and Taiwanese, Swedish, Dutch and Japanese studies, and reviews list it among the consistent risk factors. Older maternal age (40 or more) is linked to SUID in the first week of life.",
+ "what_remains_open": ""
+}

@@ -1,0 +1,296 @@
+{
+ "engine": "pubmed",
+ "query": "(\"PRAMS\"[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"Phase 8\"[tiab] OR \"Phase 7\"[tiab] OR \"survey phase\"[tiab] OR \"questionnaire\"[tiab] OR trend*[tiab]) AND (\"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab] OR \"maternal smoking\"[tiab] OR \"tobacco use\"[tiab])",
+ "retrieved_at": "2026-12-01T01:50:48.735123Z",
+ "total": 20,
+ "results": [
+  {
+   "id": "pmid:38153374",
+   "engine": "pubmed",
+   "title": "Trends in Smoking Before, During, and After Pregnancy in the United States from 2000 to 2020: Pregnancy Risk Assessment Monitoring System.",
+   "text": "Objectives: This study used 2000-2020 Pregnancy Risk Assessment Monitoring System data to estimate trends in smoking before, during, and after pregnancy, as well as quitting smoking during pregnancy. Materials and Methods: Weighted prevalence and 95% confidence intervals (CIs) were calculated by year for each smoking-related measure. Annual percent change (APC) and average annual percent change (AAPC) in prevalence were estimated using Joinpoint regression to characterize trends over time. Results: Between 2000 and 2020, significant decreases in the prevalence of smoking before (23.0% to 14.0%; AAPC = -2.3% [95% CI = -2.9% to -1.7%]), during (13.2% to 6.5%; AAPC = -3.4% [95% CI = -4.0% to -2.7%]), and after pregnancy (18.9% to 8.8%; AAPC = -3.6% [95% CI = -4.3% to -2.9%]) were observed. For each measure, the fastest declines occurred largely throughout the 2010s (before: APC = -5.5% [2012-2020]; during: APC = -5.1% [2009-2020]; and after: APC = -6.4% [2012-2020]). The proportion of people who quit smoking during pregnancy significantly increased from 43.2% in 2000 to 53.7% in 2020 (AAPC = 1.0%; 95% CI = 0.2%-1.9%); however, Joinpoint regression detected relatively no change in quitting during pregnancy between 2010 and 2020 (APC = 0.0%; 95% CI = -0.4% to 0.5%). Conclusions: The prevalence of smoking before, during, and after pregnancy has reduced dramatically in the United States between 2000 and 2020, with the fastest declines occurring throughout the second decade of the twenty-first century. However, prevention and cessation efforts are still needed since approximately half of people who smoked before pregnancy continue to smoke during pregnancy.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "38153374",
+   "doi": "10.1089/jwh.2023.0641",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37737325",
+   "engine": "pubmed",
+   "title": "Investigating the Role of Race and Stressful Life Events on the Smoking Patterns of Pregnant and Postpartum Women in the United States: A Multistate Pregnancy Risk Assessment Monitoring System Phase 8 (2016-2018) Analysis.",
+   "text": "To examine the smoking patterns of women who experienced stressful life events and the impact of racial disparities on the relationship between stressful life events, and prenatal/ postpartum smoking. The study analyzed data from the Pregnancy Risk Assessment Monitoring System Phase 8 (2016-2018) survey across five states (CT, LA, MA, MO, WI). Four stressful life event categories were created using thirteen affiliated questions: financial, trauma, partner, and emotional. We assessed: 1) the association between smoking and stressful life events, 2) the impact of race on the relation between smoking and stressful life events, and 3) the long-term effects of smoking on health by assessing the association between smoking and maternal morbidity. Bivariate statistics and multivariate Poisson regression models were conducted. A total of 24,209 women from five states were included. 8.9% of respondents reported smoking during pregnancy, and 12.7% reported smoking postpartum. There was a significant association between all stressful life events and smoking. Trauma stressful life event had the strongest association with smoking during pregnancy (adjusted PR=2.01; CI: 1.79-2.27) and postpartum (adjusted PR= 1.80; CI: 1.64-1.98). Race and stressful life event interaction effects on smoking had varied significant findings, but at least one racial/ ethnic minority group (Black, Hispanic, Asian) had a higher smoking prevalence than non-Hispanic White per stressful life event category. Lastly, the prevalence of maternal morbidity was higher for smoking during pregnancy (adjusted PR= 1.28; CI: 1.19-1.38) and postpartum (adjusted PR= 1.30; CI: 1.22-1.38) compared to no smoking. Culturally congruent, multi-disciplinary care teams are needed to address both clinical and social needs to reduce stressful life events and smoking. Screenings for stress should be standardized with a referral system in place to provide ongoing support.",
+   "url": "",
+   "year": "2023",
+   "journal": "Maternal and child health journal",
+   "pmid": "37737325",
+   "doi": "10.1016/j.socscimed.2014.01.030",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35022922",
+   "engine": "pubmed",
+   "title": "Patterns and Trends in Use of Electronic Nicotine Delivery Systems Before and During Pregnancy: Pregnancy Risk Assessment Monitoring System, United States, 2016-2019.",
+   "text": "This study used 2016-2019 Pregnancy Risk Assessment Monitoring System data to estimate prevalence of electronic nicotine delivery system (ENDS) use around pregnancy, changes in ENDS use and cigarette smoking from before to during pregnancy, and trends in these behaviors over time. ENDS and cigarette use during the 3 months before and the last three months of pregnancy were measured. Weighted prevalence estimates and 95% confidence intervals were estimated for outcomes overall and ENDS use by maternal characteristic for 2016-2019; logistic regression tested for differences in ENDS use by maternal characteristic and for linear trends in ENDS and cigarette use before and during pregnancy. Analyses were completed in 2021. In 2019, 4.3% (N = 98,050) of women used ENDS before and 1.3% (N = 28,811) used ENDS during pregnancy. Most exclusive ENDS users (82.2%) and exclusive cigarette smokers (55.0%) stopped use during pregnancy. Among dual users, 46.3% stopped use during pregnancy while 20.2% continued dual use and 24.9% smoked cigarettes exclusively. Few dual users (8.6%) and exclusive cigarette smokers (0.5%) reported using ENDS exclusively during pregnancy. From 2016-2019, exclusive ENDS use increased and exclusive cigarette smoking decreased both before and during pregnancy. ENDS use during pregnancy is low but increased since 2016. Less than one-half of dual ENDS and cigarettes users quit during pregnancy; few dual users or exclusive cigarette smokers switched to exclusive ENDS use during pregnancy. Continued surveillance of ENDS and other tobacco use during pregnancy is critical to inform public health activities that protect maternal and child health.",
+   "url": "",
+   "year": "2022",
+   "journal": "Journal of community health",
+   "pmid": "35022922",
+   "doi": "10.1007/s10900-021-01055-3",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:26717489",
+   "engine": "pubmed",
+   "title": "Postpartum Smoking Relapse After Quitting During Pregnancy: Pregnancy Risk Assessment Monitoring System, 2000-2011.",
+   "text": "Relapsing to smoking postpartum jeopardizes a woman's health and her infant's health. Our study estimated the proportion and identified characteristics associated with postpartum relapse using a large population-based sample. We analyzed Pregnancy Risk Assessment Monitoring System data among women with live births. Relapse was defined as smoking at survey completion among those who quit by the last 3 months of pregnancy. We assessed linear trends for relapse during 2000-2011 in 40 sites overall and individually using logistic regression. Adjusted prevalence ratios (aPRs) were calculated to assess characteristics associated with relapse during 2009-2011 (n = 13,076). During 2000-2011, the proportion of women who relapsed postpartum remained unchanged overall (p = 0.84) and by site (p ≥ 0.05 for each), ranging in 2011 from 30.8% to 52.2% (Wyoming-Arkansas). Characteristics associated with relapse compared with reference groups were prepregnancy daily smoking (aPR = 1.80; 95% confidence interval (CI): 1.59-2.04); age <20 years (aPR = 1.51; 1.24-1.84), 20-24 years (aPR = 1.39; 1.17-1.65), or 25-34 years (aPR = 1.26; 1.07-1.48); not initiating breastfeeding (aPR = 1.34; 1.24-1.44); not having a complete home smoking ban (aPR = 1.27; 1.14-1.42); being black non-Hispanic (aPR = 1.25; 1.14-1.38); being multiparous (aPR = 1.20; 1.11-1.28); experiencing 3-5 stressors during pregnancy (aPR = 1.12; 1.01-1.24); having an unintended pregnancy (aPR = 1.11; 1.03-1.19); and having 12 years of education (aPR = 1.09; 1.01-1.17). There was no change in the proportion of women relapsing postpartum during 2000-2011. In 2011, nearly half (42%) of women relapsed after quitting smoking during pregnancy. Disparities exist by site and by maternal characteristics. A comprehensive approach maximizing tobacco control efforts and developing effective clinical interventions delivered across sectors is necessary for long-term tobacco abstinence among women.",
+   "url": "",
+   "year": "2016",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "26717489",
+   "doi": "10.1089/jwh.2015.5244",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41372833",
+   "engine": "pubmed",
+   "title": "Mental health and tobacco use as predictors of breastfeeding duration among Virginia mothers.",
+   "text": "Breastfeeding offers substantial positive health outcomes for both the mother and infant and has been identified as one of the most effective strategies for promoting infant health; however, the United States falls short in sustained breastfeeding rates. Additionally, with mental health conditions and substance use during pregnancy and the postpartum period affect nearly 1 in every 5 women in the U.S., more research is needed to better understand how these behavioral health factors, along with the co-occurrence of these factors, impact breastfeeding trends. Cross-sectional data from the Virginia Pregnancy Risk Assessment Monitoring System (PRAMS) from 2016 to 2022 were analyzed to assess how maternal mental health and tobacco use before, during, and after pregnancy was associated with breastfeeding duration in Virginia mothers (n = 5,704). The simultaneous presence of depression and anxiety symptoms was negatively associated with breastfeeding duration; those who reported both depression and anxiety breastfed their infants nearly three weeks less (M = 10.45, SD = 7.82) than those who reported neither (M = 13.34, SD = 7.76, p < .001). The more timepoints a mother reported depressive symptoms (before, during, and after pregnancy) was associated with statistically significant decreases in average breastfeeding duration (p < .001). Mothers who reported smoking at any timepoint breastfed their babies nearly six weeks less (M = 7.63, SD = 7.49) than mothers who did not smoke (M = 13.4, SD = 7.71, p < .001). However, among smokers, statistically significant improvements in breastfeeding duration were found in those who took initiatives to quit smoking during pregnancy (p < .001). Receiving breastfeeding support from a lactation specialist was protective, especially in smokers, as those who met with a lactation consultant had 3.53 times the odds (95% CI: 2.30, 5.43) of breastfeeding at least 12 weeks. Marital status was also protective, as married women breastfed their infants more than a month longer (M = 14.22, SD = 7.11) than non-married women (M = 9.82, SD = 8.49). Additionally, smoking was associated with shorter breastfeeding duration for those with high anxiety (p = .03), particularly among non-Hispanic Whites, Medicaid enrollees, and mothers with a high school diploma or less. Enhanced smoking cessation, lactation support, and behavioral health services may be important for promoting breastfeeding among new mothers.",
+   "url": "",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41372833",
+   "doi": "10.1111/j.1651-2227.2004.tb02639.x",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:19478726",
+   "engine": "pubmed",
+   "title": "Trends in smoking before, during, and after pregnancy - Pregnancy Risk Assessment Monitoring System (PRAMS), United States, 31 sites, 2000-2005.",
+   "text": "Smoking among nonpregnant women contributes to reduced fertility, and smoking during pregnancy is associated with delivery of preterm infants, low infant birthweight, and increased infant mortality. After delivery, exposure to secondhand smoke can increase an infant's risk for respiratory tract infections and for dying of sudden infant death syndrome. During 2000-2004, an estimated 174,000 women in the United States died annually from smoking-attributable causes, and an estimated 776 infants died annually from causes attributed to maternal smoking during pregnancy. 2000-2005. The Pregnancy Risk Assessment Monitoring System (PRAMS) was initiated in 1987 and is an ongoing state- and population-based surveillance system designed to monitor selected maternal behaviors and experiences that occur before, during, and after pregnancy among women who deliver live-born infants in the United States. Self-reported questionnaire data are linked to selected birth certificate data and are weighted to represent all women delivering live infants in the state. Self-reported smoking data were obtained from the PRAMS questionnaire and birth certificates. This report provides data on trends (aggregated and site-specific estimates) of smoking before, during, and after pregnancy and describes characteristics of female smokers during these periods. For the study period 2000-2005, data from 31 PRAMS sites (Alabama, Alaska, Arkansas, Colorado, Florida, Georgia, Hawaii, Illinois, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Montana, Nebraska, New Jersey, New Mexico, New York, New York City, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, Utah, Vermont, Washington, and West Virginia) were included in this report. All 31 sites have met the Healthy People 2010 (HP 2010) objective of increasing the percentage of pregnant smokers who stop smoking during pregnancy to 30%; site-specific quit rates in 2005 ranged from 30.2% to 61.0%. However, none of the sites achieved the HP 2010 objective of reducing the prevalence of prenatal smoking to 1%; site-specific prevalence of smoking during pregnancy in 2005 ranged from 5.2% to 35.7%. During 2000--2005, two sites (New Mexico and Utah) experienced decreasing rates for smoking before, during, and after pregnancy, and two sites (Illinois and New Jersey) experienced decreasing rates during pregnancy only. Three sites (Louisiana, Ohio, and West Virginia) had increases in the rates for smoking before, during, and after pregnancy, and Arkansas had increases in rates before pregnancy only. For the majority of sites, smoking rates did not change over time before, during, or after pregnancy. For 16 sites (Alaska, Arkansas, Colorado, Florida, Hawaii, Illinois, Maine, Nebraska, New Mexico, New York [excluding New York City], North Carolina, Oklahoma, South Carolina, Utah, Washington, and West Virginia) for which data were available for the entire 6-year study period, the prevalence of smoking before pregnancy remained unchanged, with approximately one in five women (from 22.3% in 2000 to 21.5% in 2005) reporting smoking before pregnancy. The prevalence of smoking during pregnancy declined (p = 0.01) from 15.2% in 2000 to 13.8% in 2005, and the prevalence of smoking after delivery declined (p = 0.04) from 18.1% in 2000 to 16.4% in 2005. The results indicate that efforts to reduce smoking prevalence among female smokers before pregnancy have not been effective; however, efforts targeting pregnant women have met some success as rates have declined during pregnancy and after delivery. Current tobacco-control efforts and smoking-cessation efforts targeting pregnant women are not sufficient to reach the HP 2010 objective of reducing prevalence of smoking during pregnancy. The data provided in this report are important for developing, monitoring, and evaluating state tobacco-control policies and programs to reduce smoking among female and pregnant smokers. States can reduce smoking before, during, and after pregnancy through sustained and comprehensive tobacco-control efforts (e.g., smoke-free policies and tobacco excise taxes). Health-care providers should increase efforts to assess the smoking status of their patients and offer effective smoking-cessation interventions to every female or pregnant smoker to whom they provide health-care services.",
+   "url": "",
+   "year": "2009",
+   "journal": "Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 2002)",
+   "pmid": "19478726",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:9850126",
+   "engine": "pubmed",
+   "title": "Completeness of ascertainment of prenatal smoking using birth certificates and confidential questionnaires: variations by maternal attributes and infant birth weight. PRAMS Working Group. Pregnancy Risk Assessment Monitoring System.",
+   "text": "Birth certificate data frequently are used to monitor the prevalence of smoking during pregnancy. The authors used a two-sample capture-recapture method to estimate the completeness of ascertainment of prenatal smoking on birth certificates and on confidential questionnaires in six US states. Completeness of ascertainment was also examined according to maternal attributes and infant birth weight. The samples included white women who delivered a live infant between 1993 and 1995 in one of six states (Alabama, Alaska, Georgia, Maine, South Carolina, or West Virginia) and who responded to a questionnaire mailed to them 2-6 months postpartum as part of the Pregnancy Risk Assessment Monitoring System. State-specific sample sizes ranged from 2,647 to 4,795. The completeness of ascertainment ranged from 70.6% to 82.0% using birth certificates and from 86.2% to 90.3% using confidential questionnaires. In all six states, the birth certificates' completeness of ascertainment varied by maternal education and infant birth weight, and the questionnaires' completeness varied by maternal age. Both birth certificates and questionnaires underestimated the true extent of smoking during pregnancy among these white women. Differential reporting by birth weights recorded on birth certificates would result in an overestimated association between low birth weight and prenatal smoking.",
+   "url": "",
+   "year": "1998",
+   "journal": "American journal of epidemiology",
+   "pmid": "9850126",
+   "doi": "10.1093/oxfordjournals.aje.a009581",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:28101759",
+   "engine": "pubmed",
+   "title": "Trends in Modification of Smoking Behaviors Among Pregnant Women in West Virginia.",
+   "text": "Background Rates of smoking among pregnant women in West Virginia are higher than national prenatal smoking rates. Recent research has pointed to the benefit of smoking reduction among a sample of pregnant women who participated in a clinical study in West Virginia. The purpose of the current study is to examine trends associated with reduced smoking exposure among a representative sample of pregnant women in the state. Method Secondary data analysis was conducted using de-identified weighted PRAMS 2005-2010 data from West Virginia examining factors associated with favorable change in prenatal smoking behavior, either quitting or reducing smoking in pregnancy. Results Multivariable analyses results demonstrate that pregnant women are more likely to engage in a favorable smoking behavior change if they were younger (<35 years of age), were primiparous, and had a higher level of education. Discussion Findings from the study identified factors that contribute to women's likelihood of quitting or reducing smoking in pregnancy in West Virginia. Health care providers and policy makers should consider these factors in implementing approaches that will be effective in promoting smoking cessation and reduction among pregnant women in the state thereby reducing prenatal smoking exposure. Conclusion Population-based research has been used to identify factors associated with smoking cessation or reduction that can be used to develop appropriate and effective approaches to modifying health behaviors in specific populations.",
+   "url": "",
+   "year": "2017",
+   "journal": "Maternal and child health journal",
+   "pmid": "28101759",
+   "doi": "10.1007/s10995-017-2265-4",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40508892",
+   "engine": "pubmed",
+   "title": "Smoking During Pregnancy and Its Association with Maternal Health Among Women of Reproductive Age in Alabama: An Analysis Using the Three Delays Model and PRAMS Phase 8 Data.",
+   "text": "Smoking during pregnancy endangers maternal and infant health outcomes, posing significant risks such as preterm birth and developmental complications. Applying the Three Delays Framework, this study examines how smoking behaviors impact maternal health in Alabama, focusing on barriers to prenatal care. This cross-sectional study utilized PRAMS Phase 8 data collected from 2016 to 2021, comprising 533 observations from the Alabama Department of Public Health. Prenatal care barriers were categorized into three domains: seeking, reaching, and receiving care. Analyses included descriptive statistics, hierarchical clustering of barrier items, derivation of an informational barrier latent score using item-response theory (θ_info), and multivariable logistic regression adjusted for age, race/ethnicity, income, and BMI. Multivariable logistic regression analysis revealed that informational barriers (OR = 2.42, p < 0.001) and system-level barriers (OR = 1.77, p = 0.047) were significant predictors of adverse maternal health outcomes. In the baseline model, which included sociodemographic covariates, prenatal smoking was not significantly associated with poor maternal health (OR = 0.83, 95% CI [0.58, 1.17]). After adjusting for informational, structural, and system barriers, the association further attenuated and remained non-significant (adjusted OR = 0.72, 95% CI [0.50, 1.03]). While smoking during pregnancy remains a modifiable health behavior, informational and system barriers emerged as the more immediate determinants of poor maternal outcomes in this cohort. Addressing these barriers through targeted prenatal education initiatives and system-level improvements can enhance care utilization and improve maternal and infant health outcomes, even among pregnant smokers.",
+   "url": "",
+   "year": "2025",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "40508892",
+   "doi": "10.1080/07370016.2011.614827",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39702043",
+   "engine": "pubmed",
+   "title": "Unveiling socioeconomic disparities in maternal smoking during pregnancy: a comprehensive analysis of rural and Appalachian areas in Virginia utilizing the multi-dimensional YOST index.",
+   "text": "Maternal smoking during pregnancy carries significant health risks for both mothers and infants, especially in vulnerable regions like rural and Appalachian areas with high smoking rates. Understanding the causes of high smoking rates in vulnerable areas is crucial for designing effective interventions to promote smoking cessation and reduce preventable health disparities. Data from the Virginia Pregnancy Risk Assessment Monitoring System (PRAMS; years 2009-2020) comprised of 7,861 women aged over 18 were used in this cross-sectional observational study. Pregnant individuals were categorized as smoking if they reported smoking during the last trimester. A multi-level logistic regression was employed to examine the association of individual sociodemographic factors, rurality, Appalachian status, and county socioeconomic status (SES) proxied by Yost Index quintiles with smoking behaviors during pregnancy. The county of residence was considered as a random factor in the analysis. Trend analysis were also conducted. Out of the overall sample, 92.8% (n = 7,292) were non-smokers, while 7.2% (n = 569) were smokers. The multi-level logistic regression analysis showed pregnant individuals aged 18-24 had 1.06 times higher odds of smoking compared to those over 35 (95% CI [1.02-1.10]). Those with a college education or higher had significantly reduced odds (OR: 0.10, 95% CI [0.10, 0.10]), as did racially minoritized individuals (OR: 0.59, 95% CI [0.51-0.68]) and Hispanic individuals (OR: 0.14, 95% CI [0.09-0.21]). Living in rural areas was associated with a 26% higher likelihood of smoking during pregnancy compared to urban areas (OR: 1.26, 95% CI [1.21-1.31]), while residing in Appalachian regions led to a 25% higher probability of smoking. Additionally, lower SES quintiles were linked to higher odds of smoking, with the lowest quintile at OR: 2.10 (95% CI [1.67-2.65]) and the second quintile at OR: 1.64 (95% CI [1.53-1.76]) as compared with the most affluent quintile. Trend analsysis shows smoking has declined across all quintiles, but a substantial gap persists between lowest and highest SES regions. Smoking rates during pregnancy have dropped overall but remain alarmingly high in specific rural and Appalachian areas. As smoking during pregnancy poses significant health risks, targeted interventions and resources for tobacco cessation programs are needed in these highly vulnerable regions. Not Applicable.",
+   "url": "",
+   "year": "2024",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "39702043",
+   "doi": "10.1186/s12978-019-0807-5",
+   "pub_types": [
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:10507247",
+   "engine": "pubmed",
+   "title": "Prevalence of selected maternal and infant characteristics, Pregnancy Risk Assessment Monitoring System (PRAMS), 1997.",
+   "text": "Certain maternal behaviors and experiences (e.g., unintended pregnancy, late entry into prenatal care, smoking cigarettes during pregnancy, and physical abuse during pregnancy) might be related to adverse reproductive outcomes (e.g., low birthweight, infant morbidity and mortality, and maternal morbidity). Information on the prevalence of these behaviors and experiences is needed to monitor trends over time, to increase understanding of maternal behaviors and experiences and their relation to perinatal and maternal outcomes, and to develop and assess programs and policies designed to reduce these adverse outcomes among pregnant women and their infants. From 1993 through 1997. The Pregnancy Risk Assessment Monitoring System (PRAMS) is a CDC-developed, ongoing, state- and population-based surveillance system designed to collect information on self-reported maternal behaviors and experiences that occur before, during, and shortly after pregnancy among women who deliver a live-born infant. A 14-page questionnaire is mailed to a sample of mothers that is randomly selected from state birth certificate records. The questionnaire is followed by two additional mailings and follow-up with nonresponders by telephone. Responses are accumulated during the calendar year, combined with birth certificate data, and then weighted to be representative of all mothers who had a live-born infant in the state. Data for 1997 from 13 states were examined. The prevalence of unintended pregnancy resulting in a live-born infant ranged from 33.9% to 50.0% in the 13 states. From 1993 through 1997, data from Georgia demonstrated a significant decreasing trend (p = .01) in unintended pregnancy, whereas this trend significantly increased in New York (p = .03). In most states, women who were younger (aged <20 years), had less than 12 years of education, were black, and received Medicaid were more likely to report an unintended pregnancy. In 1997, 16.6%-30.7% of women entered prenatal care after the first 3 months of pregnancy. In most states, women who were younger (aged <20 years), black, had lower levels of education, and received Medicaid were more likely to enter prenatal care late or not at all. Georgia and Washington experienced significant decreasing trends in smoking during pregnancy. Across the 13 states, 11.0%-23.9% of women reported smoking during pregnancy. In seven of 13 states, white women were more likely to smoke during pregnancy than black women. In eight of 13 states, smoking was significantly more prevalent among women who delivered a low birthweight infant than women who delivered a normal weight infant. In seven states, the proportion of women who initiated breast-feeding significantly increased from 1993 through 1997; the prevalence in 1997 ranged from 48.1% to 86.8%. Women who were most likely to breast-feed were older, more educated, white, and did not receive Medicaid. The state-specific prevalence of physical abuse during pregnancy by a husband or partner ranged from 2.4% to 5.6%. In most of these states, women who had less than a high school education and women who received Medicaid were more likely to report having been abused. Findings indicate that many women report high-risk behaviors or experience high-risk conditions before, during, and shortly after pregnancy. Furthermore, several specific groups of women were significantly more likely to report these behaviors or experience these conditions. In many states, women who were younger, less educated, and Medicaid recipients were more likely to experience unintended pregnancy, enter prenatal care after the first 3 months of pregnancy or not at all, smoke during the last 3 months of pregnancy, and never initiate breast-feeding. These findings are useful for state agencies to monitor trends in behaviors and experiences and to design public health programs and policies that addre",
+   "url": "",
+   "year": "1999",
+   "journal": "MMWR. CDC surveillance summaries : Morbidity and mortality weekly report. CDC surveillance summaries",
+   "pmid": "10507247",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40566322",
+   "engine": "pubmed",
+   "title": "Rural-Urban Disparities in Perinatal Smoking in the United States: Trends and Determinants.",
+   "text": "To examine trends in perinatal smoking across rural and urban areas and investigate whether structural and intermediary health factors explain rural-urban disparities. This cross-sectional study used data from the Pregnancy Risk Assessment Monitoring System (PRAMS) collected between 2009 and 2021 in the United States. Perinatal smoking patterns were based on self-reported smoking before, during, and after pregnancy. Weighted prevalence estimates with 95% confidence intervals (CIs) were calculated for persistent smoking and cessation, stratified by rural-urban residence. Temporal trends were analyzed using logistic regression. Multivariable weighted logistic regression was performed on Phase 8 data (2016-2021) to examine associations between rural-urban status and perinatal smoking patterns, adjusting for maternal age, year of delivery, region, and structural (e.g., education, Tobacco 21 policy) and intermediary (e.g., perinatal stressors) health determinants. All analyses accounted for the complex survey design. Although perinatal smoking declined over time, prevalence remained consistently higher among rural mothers. From 2009 to 2021, persistent smoking decreased significantly in both rural and urban areas (p < 0.001). Smoking cessation rates remained stable (p = 0.087), with no significant difference by rural-urban status (p = 0.475). After adjustment, rural women were 45% more likely to smoke persistently than urban women (OR = 1.45, 95% CI: 1.35-1.56) and 26% less likely to quit smoking. While perinatal smoking declined overall, rural mothers remained more likely to smoke throughout pregnancy. Structural and intermediary determinants partially explained this persistent rural-urban disparity.",
+   "url": "",
+   "year": "2025",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "40566322",
+   "doi": "10.1016/S2214-109X(18)30246-8",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:18712464",
+   "engine": "pubmed",
+   "title": "Prenatal cigarette smoking and smokeless tobacco use among Alaska native and white women in Alaska, 1996-2003.",
+   "text": "To examine trends in prenatal cigarette smoking and smokeless tobacco use among Alaska Native (AN) and white women in Alaska. Using 1996-2003 data from the population-based Pregnancy Risk Assessment Monitoring System, we determined trends in self-reported prenatal tobacco use among AN and white women and used chi-square tests and multiple variable logistic regression analysis to identify maternal factors associated with prenatal tobacco use. Over the study period, prevalence of any tobacco use during pregnancy declined by 27% among AN women (from 55.8 to 40.9%) (P < 0.0001) and by 17% among white women (from 18.8 to 15.6%) (P < 0.0001). In 2003, among AN women the prevalence of self-reported smokeless tobacco use was 16.9%, cigarette smoking was 25.7%, and any tobacco use was 40.9%; corresponding values for white women were 0.4, 15.0, and 15.6%, respectively. Western Alaska had the highest prevalence of tobacco use. The prevalence of tobacco use decreased between 1996 and 2003, but remained higher among AN women than white women, especially for smokeless tobacco. Support for cessation interventions targeting pregnant women should be made a public health priority in Alaska.",
+   "url": "",
+   "year": "2009",
+   "journal": "Maternal and child health journal",
+   "pmid": "18712464",
+   "doi": "10.1007/s10995-008-0402-9",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:32967660",
+   "engine": "pubmed",
+   "title": "Electronic cigarettes may not be a \"safer alternative\" of conventional cigarettes during pregnancy: evidence from the nationally representative PRAMS data.",
+   "text": "Conventional cigarette (CC) smoking is one of the most preventable causes of adverse birth outcomes. Although electronic cigarettes (ECs) are considered to be safer than CCs during pregnancy, the evidence is yet to be presented. This study examines the effects of prenatal EC use on neonatal birth outcomes compared to those of CC smokers and complete tobacco abstainers. Data was extracted from 55,251 pregnant women who participated in the Phase 8 survey of the Pregnancy Risk Assessment Monitoring System between 2016 and 2018. Participants were classified into three groups based on their smoking behaviors in the third trimester: complete tobacco abstinence, exclusive CC smoking, or exclusive EC use. Adverse outcomes included infants being small-for-gestational-age (SGA), having low birthweight (LBW), and being born at preterm. EC users were matched to complete abstainers and CC smokers who share the same baseline characteristics in race/ethnicity, age, educational attainment, income, prenatal care adequacy, and first- and second-trimester CC smoking statuses. The association between EC use and adverse birth outcomes were examined by survey-weighted logistic regression analyses in the matched population. Among participants, 1.0% of women reported having used ECs during the third trimester, 60% of which reported using ECs exclusively. Neonates of EC users were significantly more likely to be SGA (OR 1.76; 95% CI 1.04, 2.96), have LBW (OR 1.53; 95% CI 1.06, 2.22), or be born preterm (OR 1.86; 95% CI 1.11, 3.12) compared to tobacco abstainers. However, odds of EC users' pregnancies resulting in SGA (OR 0.67; 95% CI 0.30, 1.47), LBW (OR 0.71; 95% CI 0.37, 1.37), or preterm birth (OR 1.06; 95% CI 0.46, 2.48) were not significantly lower than those of CC smokers. Even after accounting for shared risk factors between prenatal tobacco use and adverse birth outcomes, EC use remains an independent risk factor for neonatal complications and is not a safer alternative to CC smoking during pregnancy. Until further research is completed, all pregnant women are encouraged to abstain from all tobacco products including ECs.",
+   "url": "",
+   "year": "2020",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "32967660",
+   "doi": "10.1021/acs.chemrestox.5b00220",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:18828413",
+   "engine": "pubmed",
+   "title": "Prenatal smoking prevalence ascertained from two population-based data sources: birth certificates and PRAMS questionnaires, 2004.",
+   "text": "This study provided a population-based estimate of the prevalence of smoking during pregnancy by combining information from two data sources: birth certificates (BCs) and a self-administered questionnaire. We analyzed data from 39,345 women who delivered live births in one of 24 states and responded to a questionnaire from the Pregnancy Risk Assessment Monitoring System (PRAMS), an ongoing, state- and population-based surveillance system. We compared prevalence of smoking during pregnancy based on the BC, the PRAMS questionnaire, and the two data sources combined. Data were weighted to represent all women delivering live births in each of the 24 states during 2004. The combined estimate indicated that 15.1% of women reported smoking during pregnancy, whereas the BCs alone reported 10.4% and the PRAMS questionnaires alone reported 13.4%. Based on the combined BC and PRAMS questionnaire data, the number of infants exposed to tobacco in-utero may be 31% higher than is currently reported on the BCs. Combining the data from the two different sources led to higher ascertainment of prenatal smoking.",
+   "url": "",
+   "year": "2008",
+   "journal": "Public health reports (Washington, D.C. : 1974)",
+   "pmid": "18828413",
+   "doi": "10.1177/003335490812300508",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:41484565",
+   "engine": "pubmed",
+   "title": "Trends and Correlates of Cigarette, Electronic Cigarette, and Hookah Use Among Women of Childbearing Age in the U.S. Health and Human Services Regions: Insights from PRAMS Phase 8 (2016‒2022) Data.",
+   "text": "The study aimed to analyze the prevalence, trends, and sociodemographic factors associated with the use of conventional cigarettes (CCs), electronic cigarettes (ECs), hookahs, or polytobacco products (PTPs) among women of childbearing age. The U.S. Pregnancy Risk Assessment Monitoring System Phase 8 (2016‒2022) surveys women who have recently given birth on various tobacco products during the preceding two years. The study included 228,353 women (weighted count: 11,656,616), comparing exclusive CC, EC, and hookah users to non-users. Multiple logistic regression was used to estimate adjusted odds ratios (AORs) with 95% confidence intervals (95%CIs). Tobacco use preferences in the Health and Human Services regions were mapped. Approximately 21.5% of respondents reported tobacco product use, with CC (11.7%) widely prevalent. Trends showed a decline in CC and PTP use alongside increased EC use. CC users were defined by low-income (AOR:2.2; 95%CI:2.0‒2.4) and low-education (AOR:1.6; 95%CI:1.5‒1.7). Significant correlates for EC use were the survey year 2022 (AOR:5.8; 95%CI:4.5-7.6) and age under 20 (AOR:3.5; 95%CI:2.8-4.4). Hookah use was higher among Blacks (AOR:8.3; 95%CI:7.2-9.5) and Hispanics (AOR:4.6; 95%CI:4.0-5.3). PTP use correlated with low income (AOR:1.9; 95%CI:1.7-2.1) and young age (AOR:1.3; 95%CI:1.2-1.4). Variations within the U.S. were noted, with a high prevalence of hookahs in New York and Philadelphia and CC and PTP in Atlanta, Dallas, Chicago, and the Kansas City regions. The findings underscore the need for targeted pre-pregnancy counseling based on sociodemographic and regional correlates. Public health strategies should incorporate ECs and hookahs into pre-pregnancy and prenatal care counseling.",
+   "url": "",
+   "year": "2026",
+   "journal": "Maternal and child health journal",
+   "pmid": "41484565",
+   "doi": "10.1007/s10995-025-04209-0",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:17021594",
+   "engine": "pubmed",
+   "title": "Monitoring progress toward achieving Maternal and Infant Healthy People 2010 objectives--19 states, Pregnancy Risk Assessment Monitoring System (PRAMS), 2000-2003.",
+   "text": "Certain modifiable maternal behaviors and experiences before, during, and after pregnancy are associated with adverse health outcomes for the mother and her infant (e.g., physical abuse, insufficient folic acid consumption, smoking during pregnancy, and improper infant sleep position). Information about these behaviors and experiences is needed to monitor trends in maternal and infant health, enhance understanding of the relation between maternal behaviors and infant health outcomes, plan and evaluate maternal and infant health programs, direct policy decisions, and monitor progress toward achieving the national Healthy People 2010 [HP 2010] objectives (US Department of Health and Human Services. Healthy people 2010. 2nd ed. With understanding and improving health and objectives for improving health [2 vols.]. Washington, DC: US Department of Health and Human Services; 2000). 2000-2003. The Pregnancy Risk Assessment Monitoring System (PRAMS) is an ongoing, state- and population-based surveillance system designed to monitor selected maternal behaviors and experiences that occur before, during, and after pregnancy among women who deliver live-born infants. PRAMS employs a mixed mode data-collection methodology; up to three self-administered surveys are mailed to a sample of mothers; nonresponders are followed up with telephone interviews. Self-reported survey data are linked to selected birth certificate data and weighted for sample design, nonresponse, and noncoverage to create annual PRAMS analysis data sets that can be used to produce statewide estimates of perinatal health behaviors and experiences among women delivering live infants. This report summarizes data for 2000-2003 from 19 states (Alabama, Alaska, Arkansas, Colorado, Florida, Hawaii, Illinois, Louisiana, Maine, Nebraska, New Mexico, New York, North Carolina, Ohio, Oklahoma, South Carolina, Utah, Washington, and West Virginia) that measured progress toward achieving HP 2010 objectives for eight perinatal indicators: 1) pregnancy intention, 2) multivitamin use, 3) physical abuse, 4) cigarette smoking during pregnancy, 5) cigarette smoking cessation, 6) drinking alcohol during pregnancy, 7) breastfeeding initiation, and 8) infant sleep position. In 2003, prevalence of intended pregnancy among women having a live birth ranged from 48.1% in Louisiana to 66.5% in Maine; during 2000-2003, no state experienced a statistically significant (p< or =0.05) increase in prevalence of intended pregnancy, and one state experienced a significant decrease. In 2003, prevalence of multivitamin use at least four times per week during the month before pregnancy ranged from 23.0% in Arkansas to 45.2% in Maine; during 2000-2003, multivitamin use increased significantly in three states (Illinois, North Carolina, and Utah). In 2003, prevalence of physical abuse by a husband or partner during the 12 months before pregnancy ranged from 2.2% in Maine to 7.6% in New Mexico; during 2000-2003, significant decreases were recorded in three states (Alaska, Hawaii, and Nebraska). In 2003, prevalence of abstinence from cigarette smoking during the last 3 months of pregnancy ranged from 72.5% in West Virginia to 96.1% in Utah; during 2000-2003, a significant increase was recorded in Utah. In 2003, prevalence of smoking cessation during pregnancy ranged from 30.2% in West Virginia to 65.8% in Utah; during 2000-2003, a significant increase was recorded in Utah. In 2003, prevalence of abstinence from alcohol during the last 3 months of pregnancy ranged from 91.3% in Colorado to 98.0% in Utah; during 2000-2003, abstinence increased significantly in Louisiana and Utah but decreased significantly in Florida and Nebraska. In 2003, prevalence of mothers who breastfed their babies in the early postpartum period ranged from 51.2% in Louisiana to 90.3% in Alaska; during 2000-2003, significant increases were recorded in six states (Arkansas, Illinois, Louisiana, Nebraska, North Carolina, and South Carolina). In 2003, prevalence of healthy full-term infants who were placed to sleep on their backs ranged from 50.0% in Arkansas to 78.7% in Washington; during 2000-2003, significant increases were recorded in eight states (Alaska, Colorado, Illinois, Louisiana, Maine, Nebraska, North Carolina, and West Virginia). In 2003, all 19 states achieved or exceeded the HP 2010 objective for smoking cessation during pregnancy, and 16 states achieved the HP 2010 objective for abstinence from alcohol during the last 3 months of pregnancy. In addition, nearly half of the states achieved the objectives for breastfeeding in the early postpartum period and infant back sleep position. However, no state achieved the HP 2010 objectives for intended pregnancy, multivitamin use before pregnancy, absence of physical abuse before pregnancy, or abstinence from smoking during pregnancy. PRAMS data indicate variability among states regarding progress toward achieving HP 2010 objectives in the area of maternal and child health. More progress has been made in achieving objectives focused on the period during and after pregnancy (e.g., smoking cessation and proper infant sleep position); less progress has been made in achieving objectives related to behaviors and experiences in the preconception period (e.g., pregnancy intention and multivitamin use). State maternal and child health programs can use these state- and population-based data to monitor progress toward achieving HP 2010 objectives, identify indicators to target for intervention, and plan and evaluate programs that promote positive maternal and infant health behaviors, experiences, and outcomes. These data also can be used to guide policy decisions that could affect the health of mothers and infants.",
+   "url": "",
+   "year": "2006",
+   "journal": "Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 2002)",
+   "pmid": "17021594",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23633733",
+   "engine": "pubmed",
+   "title": "Estimates of smoking before and during pregnancy, and smoking cessation during pregnancy: comparing two population-based data sources.",
+   "text": "We compared three measures of maternal smoking status--prepregnancy, during pregnancy, and smoking cessation during pregnancy-between the Pregnancy Risk Assessment Monitoring System (PRAMS) questionnaire and the 2003 revised birth certificate (BC). We analyzed data from 10,485 women with live births in eight states from the 2008 PRAMS survey, a confidential, anonymous survey administered in the postpartum period that is linked to select BC variables. We calculated self-reported prepregnancy and prenatal smoking (last trimester only) prevalence based on the BC, the PRAMS survey, and the two data sources combined, and the percentage of smoking cessation during pregnancy based on the BC and PRAMS survey. We used two-sided t-tests to compare BC and PRAMS estimates. Prepregnancy smoking prevalence estimates were 17.3% from the BC, 24.4% from PRAMS, and 25.4% on one or both data sources. Prenatal smoking prevalence estimates were 11.3% from the BC, 14.0% from PRAMS, and 15.2% on one or both data sources. The percentages of prepregnancy smokers who indicated that they quit smoking by the last trimester were 35.1% from the BC and 42.6% from PRAMS. The PRAMS estimates of prepregnancy and prenatal smoking, and smoking cessation during pregnancy were statistically higher than the corresponding BC estimates (t-tests, p<0.05). PRAMS captured more women who smoked before and during the last trimester than the revised BC. States implementing PRAMS and the revised BC should consider information from both sources when developing population-based estimates of smoking before pregnancy and during the last trimester of pregnancy.",
+   "url": "",
+   "year": "2013",
+   "journal": "Public health reports (Washington, D.C. : 1974)",
+   "pmid": "23633733",
+   "doi": "10.1177/003335491312800308",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24196750",
+   "engine": "pubmed",
+   "title": "Trends in smoking before, during, and after pregnancy--Pregnancy Risk Assessment Monitoring System, United States, 40 sites, 2000-2010.",
+   "text": "Smoking during pregnancy increases the risk for complications such as fetal growth restriction, preterm delivery, and infant death. In 2002, 5%-8% of preterm deliveries, 13%-19% of term infants with growth restriction, 5%-7% of preterm-related deaths, and 23%-34% of deaths from sudden infant death syndrome were attributable to prenatal smoking in the United States. 2000-2010. The Pregnancy Risk Assessment Monitoring System (PRAMS) was initiated in 1987 and is an ongoing state- and population-based surveillance system designed to monitor selected maternal behaviors and experiences that occur before, during, and after pregnancy among females who deliver live-born infants in the United States. Self-reported questionnaire data are linked to selected birth certificate data and are weighted to represent all women delivering live infants in the state. Self-reported smoking data were obtained from the PRAMS questionnaire and birth certificates. This report provides data on trends (aggregated and site-specific estimates) in smoking before, during, and after pregnancy from 40 PRAMS sites during 2000-2010. For the majority of sites, smoking prevalence before, during, or after pregnancy did not change over time. During 2000-2010, smoking prevalence decreased in three sites (Minnesota, New York state, and Utah) for all three measures and in eight sites (Colorado, Illinois, New Jersey, New Mexico, New York City, Washington, Wisconsin and Wyoming) for one or two of the measures. Smoking prevalence increased for all three measures in three sites (Louisiana, Mississippi, and West Virginia); an increase in prevalence before pregnancy (only) occurred in Oklahoma, and an increase during and after pregnancy occurred in Maine. For a subgroup of 10 sites for which data were available for the entire 11-year study period (Alaska, Arkansas, Colorado, Hawaii, Maine, Nebraska, Oklahoma, Utah, Washington, and West Virginia), the prevalence of smoking before pregnancy remained unchanged, with approximately one in five women reporting smoking before pregnancy (23.6% in 2000 to 24.7% in 2010). The prevalence of smoking during pregnancy decreased (p = 0.04; linear trend assessed with logistic regression) from 13.3% in 2000 to 12.3% in 2010, and the prevalence of smoking after delivery decreased (p<0.01) from 18.6% in 2000 to 17.2% in 2010. The results indicate that efforts to reduce smoking prevalence among female smokers before pregnancy have not been effective; however, tobacco-control efforts have been minimally effective in reducing smoking prevalence during and after pregnancy. Current tobacco-control efforts in most sites might be insufficient to reach national objectives related to reducing prevalence of smoking during pregnancy. States with no change in or increasing smoking prevalence before, during, and after pregnancy can help reduce prevalence through sustained and comprehensive tobacco-control efforts (e.g., mass media campaigns, coverage of tobacco cessation, 100% smoke-free policies, and tobacco excise taxes).",
+   "url": "",
+   "year": "2013",
+   "journal": "Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 2002)",
+   "pmid": "24196750",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:8315528",
+   "engine": "pubmed",
+   "title": "Cigarette smoking among women in Oklahoma: before, during, and after pregnancy.",
+   "text": "Data from the Oklahoma Pregnancy Risk Assessment Monitoring System (PRAMS) were assessed to determine the prevalence of maternal cigarette smoking and its relationship to pregnancy outcomes. A mail and telephone questionnaire was used to survey mothers between four and six months postpartum to obtain information about smoking and other maternal behaviors. Monthly samples were drawn from the state's live birth registry utilizing a systematic stratified sampling approach based on infant birth weight. A total of 3,051 responses were received between 1988 and 1990 for an overall return rate of 70%. Results of the study show approximately one-third (32%) of women in Oklahoma smoked 3 months prior to pregnancy, 22% smoked in their last 3 months of pregnancy, and 29% smoked shortly after delivery. Women who smoked during pregnancy were 2.2 times more likely to deliver a low birth weight (LBW) infant than nonsmokers, and 1.4 times more likely to have gained less than the recommended amount of weight. Additionally, women who smoked during pregnancy were 1.4 times more likely to begin prenatal care in the second or third trimester, or to receive no care at all. In conclusion, maternal smoking cessation has the potential for dramatically reducing preventable adverse outcomes of pregnancy.",
+   "url": "",
+   "year": "1993",
+   "journal": "The Journal of the Oklahoma State Medical Association",
+   "pmid": "8315528",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  }
+ ],
+ "note": ""
+}

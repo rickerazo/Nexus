@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(trends[tiab] OR \"Medicaid expansion\"[tiab]) AND (\"Medicaid coverage\"[tiab] OR \"insurance coverage\"[tiab] OR uninsured[tiab] OR \"insurance churn\"[tiab]) AND (preconception[tiab] OR prenatal[tiab] OR postpartum[tiab] OR perinatal[tiab]) AND (2012[dp] : 2024[dp])",
+ "retrieved_at": "2026-12-01T01:50:20.883713Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

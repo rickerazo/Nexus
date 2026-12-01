@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:41911268",
+   "quote": "Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10",
+   "bears_on": "SUID rates differ by maternal pre-pregnancy smoking in US linked birth-infant death data"
+  },
+  {
+   "record_id": "pmid:39073792",
+   "quote": "To determine whether maternal obesity is a risk factor for SUID and the proportion of SUID cases attributable to maternal obesity.",
+   "bears_on": "SUID risk and attributable share by maternal pre-pregnancy BMI in US birth cohorts"
+  },
+  {
+   "record_id": "pmid:30858347",
+   "quote": "we aim to investigate the effects of maternal prepregnancy smoking, reduction during pregnancy, and smoking during pregnancy on SUID rates",
+   "bears_on": "SUID rates by pre-pregnancy and pregnancy smoking, with population attributable fraction"
+  },
+  {
+   "record_id": "pmid:36271297",
+   "quote": "Maternal smoking history: never, pre-pregnancy only, and pre-pregnancy plus first, first, second, or all trimesters.",
+   "bears_on": "SUID rates by pre-pregnancy smoking history, stratified by race"
+  },
+  {
+   "record_id": "pmid:27734747",
+   "quote": "maternal chronic hypertension, 1.73 [1.21-2.48]",
+   "bears_on": "Pre-existing maternal condition (chronic hypertension) associated with SIDS"
+  },
+  {
+   "record_id": "pmid:38684567",
+   "quote": "prenatal maternal smoking [2.25 (95% CI = 1.95-2.60), CE = hi",
+   "bears_on": "Umbrella review confirming maternal smoking as an established SIDS risk factor"
+  }
+ ],
+ "what_is_known": "Large US cohort studies using linked birth-infant death files show that SUID rates differ by maternal pre-pregnancy smoking (dose and timing), pre-pregnancy BMI/obesity (with attributable fractions), and chronic hypertension. Meta-analyses and an umbrella review confirm that maternal smoking is a strong SUID risk factor.",
+ "what_remains_open": "These records don't report SUID rates for other pre-pregnancy factors that PRAMS measures, such as pre-pregnancy depression, pregestational diabetes, alcohol use or multivitamin use. They also don't test the proposed hybrid design, which takes case counts from child death review (NCFRP), exposure prevalence from PRAMS and denominators from natality data. For smoking and obesity, a new study would mostly repeat what is already known."
+}

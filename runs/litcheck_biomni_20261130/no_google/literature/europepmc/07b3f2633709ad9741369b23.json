@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab]) AND (PRAMS[tiab] OR \"birth certificate\"[tiab]) AND (missing[tiab] OR completeness[tiab] OR validity[tiab] OR agreement[tiab] OR \"sudden infant death\"[tiab])",
+ "retrieved_at": "2026-12-01T01:59:07.547396Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

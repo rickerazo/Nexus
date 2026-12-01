@@ -1,0 +1,20 @@
+{
+  "stage": "C_lit_queries_Q158",
+  "prompt": "c_lit_queries",
+  "system": "You are a research librarian. Before a proposed research question reaches the investigators, you search the literature to find out whether it is already answered. Write the searches a careful reviewer would run to find the studies, reviews and public health guidance that would answer it.\nRules:\n- `exposure_terms`: 1-6 words or short phrases that name the exposure, risk factor or comparison of the question (synonyms included). `outcome_terms`: 1-6 that name its outcome (synonyms and abbreviations included).\n- `pubmed`: 2-4 PubMed queries. Use the field's standard vocabulary, synonyms joined by OR, AND between concepts, quotes for phrases. One query must target the core association alone (exposure AND outcome), without the question's specific angle: if that association is established, the reviews that say so must be found. Others may add the angle (subgroup, time axis, data source, design).\n- `web`: 2 plain-language searches a curious non-specialist would type into a web search engine.\n- Every query must contain at least one of the exposure terms and at least one of the outcome terms, written the same way.\n- Do not search for variable codes or dataset names unless the question is about the dataset itself.",
+  "transcript": [
+    {
+      "attempt": 1,
+      "user": "Proposed research question:\nThe SUID rate is higher among infants whose mothers experienced severe mental health issues during pregnancy compared to those who did not.\n\nContext (how it was proposed):\n- Rationale: This design uses the case series (ncfrp_v51) for numerator and population reference sources (prams_p8_arf, prams_p7_arf) to determine maternal mental health issues during pregnancy. The denominator source (cdc_natl15) provides necessary live birth denominators.\n- Design: -",
+      "response": "{\"exposure_terms\": [\"maternal depression\", \"maternal mental illness\", \"prenatal depression\", \"perinatal mental health\", \"antenatal anxiety\", \"maternal psychiatric disorder\"], \"outcome_terms\": [\"SUID\", \"sudden unexpected infant death\", \"sudden infant death syndrome\", \"SIDS\", \"infant mortality\"], \"pubmed\": [\"(\\\"maternal depression\\\"[tiab] OR \\\"maternal mental illness\\\"[tiab] OR \\\"maternal psychiatric disorder\\\"[tiab] OR \\\"prenatal depression\\\"[tiab] OR \\\"perinatal mental health\\\"[tiab] OR \\\"Mental Disorders\\\"[Mesh]) AND (\\\"SUID\\\"[tiab] OR \\\"sudden unexpected infant death\\\"[tiab] OR \\\"sudden infant death syndrome\\\"[tiab] OR \\\"SIDS\\\"[tiab] OR \\\"Sudden Infant Death\\\"[Mesh])\", \"(\\\"prenatal depression\\\"[tiab] OR \\\"antenatal anxiety\\\"[tiab] OR \\\"perinatal mental health\\\"[tiab] OR \\\"maternal depression\\\"[tiab]) AND (\\\"Pregnancy\\\"[Mesh] OR pregnan*[tiab] OR antenatal[tiab]) AND (\\\"SUID\\\"[tiab] OR \\\"sudden unexpected infant death\\\"[tiab] OR \\\"SIDS\\\"[tiab] OR \\\"infant mortality\\\"[tiab])\", \"(\\\"maternal mental illness\\\"[tiab] OR \\\"maternal psychiatric disorder\\\"[tiab] OR \\\"maternal depression\\\"[tiab] OR schizophrenia[tiab] OR \\\"bipolar disorder\\\"[tiab]) AND (\\\"sudden infant death syndrome\\\"[tiab] OR \\\"SIDS\\\"[tiab] OR \\\"infant mortality\\\"[tiab]) AND (cohort[tiab] OR registry[tiab] OR \\\"systematic review\\\"[pt] OR meta-analysis[pt])\", \"(\\\"maternal depression\\\"[tiab] OR \\\"perinatal mental health\\\"[tiab]) AND (\\\"SUID\\\"[tiab] OR \\\"sudden unexpected infant death\\\"[tiab]) AND (\\\"safe sleep\\\"[tiab] OR \\\"child death review\\\"[tiab] OR PRAMS[tiab])\"], \"web\": [\"does maternal depression during pregnancy increase risk of SIDS\", \"maternal mental illness and sudden unexpected infant death SUID risk\"]}",
+      "usage": {
+        "prompt_tokens": 2286,
+        "completion_tokens": 965,
+        "duration_ms": 7829,
+        "served_model": "claude-opus-5-5",
+        "cost_usd_list_price": 0.0288605
+      },
+      "problems": []
+    }
+  ]
+}

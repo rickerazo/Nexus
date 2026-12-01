@@ -1,0 +1,314 @@
+{
+ "engine": "europepmc",
+ "query": "(\"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\") AND (\"weight gain\") AND (validity OR agreement OR \"data quality\" OR missing OR comparison)",
+ "retrieved_at": "2026-12-01T02:16:25.937108Z",
+ "total": 302,
+ "results": [
+  {
+   "id": "pmid:42954142",
+   "engine": "europepmc",
+   "title": "Examining the Association Between Food Insecurity and Pregnancy Outcomes.",
+   "text": "Food insecurity (FI) is a critical yet under-identified social determinant of health among pregnant populations. Prior research links FI to adverse perinatal outcomes, but few studies have examined whether these associations are modified by participation in food assistance programs such as the USDA's Special Supplemental Nutrition Program for Women, Infants, and Children (WIC). This study assessed the association between prenatal FI and four perinatal outcomes-postpartum depression (PPD), gestational hypertension, gestational diabetes, and gestational weight gain (GWG)-and examined whether prenatal WIC participation moderated these relationships. We conducted a cross-sectional analysis using state-representative data from Phase 8 of the Pregnancy Risk Assessment Monitoring System (PRAMS). Ten states with relevant data were included. The sample was limited to WIC-eligible mothers (income < 185% of the federal poverty level or Medicaid enrollment). Logistic regression models estimated associations between FI and each outcome in unadjusted and adjusted models, with interaction terms used to assess moderation by WIC participation. Models adjusted for sociodemographic and pregnancy-related characteristics. Among WIC-eligible mothers, 13.65% reported FI during pregnancy. After adjustment, FI was associated with higher odds of PPD (OR: 2.47, 95% CI: 2.16-2.82), gestational diabetes (OR: 1.22, 95% CI: 1.00-1.49), gestational hypertension (OR: 1.38, 95% CI: 1.18-1.60), and GWG below recommendations (OR: 1.29, 95% CI: 1.09-1.52). Adjusting for depression before and during pregnancy attenuated associations. WIC participation did not significantly moderate these relationships. Prenatal FI remains associated with adverse perinatal outcomes, suggesting that while WIC provides nutritional support, additional stressors linked to food insecurity may persist.",
+   "url": "https://europepmc.org/article/MED/42954142",
+   "year": "2026",
+   "journal": "Maternal & child nutrition",
+   "pmid": "42954142",
+   "doi": "10.1111/mcn.70283",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41858426",
+   "engine": "europepmc",
+   "title": "Race/ethnicity, disability, and antenatal depression in the United States: population-level insights from machine learning.",
+   "text": "Objective Women with intersecting identities, such as being both Black and disabled, face heightened risk of antenatal depression, yet few studies examine its nuanced mechanisms. To capture complex, interactive associations among risk factors, we applied explainable machine learning to predict antenatal depression and identify key predictors among non-Hispanic Black (NHB) and non-Hispanic White (NHW) women with and without disabilities in the U.S. Methods Using 2019 Pregnancy Risk Assessment Monitoring System data merged with its disability supplement ( n = 23,104), we developed random forest models for four subgroups defined by race/ethnicity and disability status. Model performance was evaluated using repeated 10-fold cross-validation with AUC. Variable importance and its stability were assessed through 50 refits of the final models with optimal hyperparameters. Results NHW women and women with disabilities had higher rates of antenatal depression. Model performance was strong across subgroups (AUC: 0.79-0.89). Depression before pregnancy was the strongest predictor, followed by hypertension during pregnancy or smoking across subgroups. Having at least one disability contributed more strongly to prediction among NHB women, whereas depression screening was uniquely predictive among NHW women. Conclusions Antenatal depression risk is shaped by women's intersecting identities. Nuanced subgroup differences should inform more targeted and equitable prevention strategies.",
+   "url": "https://europepmc.org/article/MED/41858426",
+   "year": "2026",
+   "journal": "Preventive medicine reports",
+   "pmid": "41858426",
+   "doi": "10.1016/j.pmedr.2026.103437",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41633278",
+   "engine": "europepmc",
+   "title": "COVID-19 vaccination during or just prior to pregnancy and hypertensive disorders of pregnancy.",
+   "text": "Hypertensive disorders of pregnancy (HDP) are leading causes of maternal and fetal morbidity/mortality. To identify potential safety concerns, we evaluated whether COVID-19 vaccination during pregnancy or within 30 days of last menstrual period was associated with self-reported HDP. We also evaluated HDP risk associated with COVID-19 illness during pregnancy. We conducted a matched cohort study using data from the Centers for Disease Control and Prevention's COVID-19 Vaccine Pregnancy Registry (C19VPR; vaccinated) and Pregnancy Risk Assessment Monitoring System (PRAMS; unvaccinated). Participants included nulliparous women with singleton pregnancies ending in livebirth (C19VPR, December 2020-March 2022; PRAMS, 2019-2021). Participants were matched by age group, race/ethnicity, and gestational age at delivery. We estimated relative risk (RR) for self-reported HDP by vaccination status using Poisson regression, adjusting for confounders. We tested for effect modification by vaccine manufacturer and vaccination timing (<20 or ≥ 20 weeks' gestation). Among matched pairs with data on self-reported COVID-19 illness in pregnancy, we estimated risk of HDP by illness status. Of 8030 eligible C19VPR participants, 8024 (99.9%) were matched to a PRAMS participant. Most C19VPR participants delivered in 2021 (98.9%); PRAMS participants delivered predominantly in 2020 (54.5%) and 2019 (17.4%). Adjusted RR for HDP was 1.24 (95% confidence interval [CI]: 1.08, 1.43) among C19VPR versus PRAMS participants. We observed no effect modification. Results of an analysis restricted to matched pairs who delivered in 2021 (n = 2231) were similar. Among matched pairs (n = 4039) with data on COVID-19 illness in pregnancy, adjusted RR for HDP was 1.28 (95%CI: 1.02, 1.60) for those reporting illness compared with no illness. Risk of HDP was higher among COVID-19 vaccinated compared to unvaccinated women; however, the two groups were sampled from different cohorts. Risk was similar to those who reported COVID-19 illness. Given cohort differences, the associations observed cannot be considered causal; updated assessments of HDP risks after illness and vaccination would be useful.",
+   "url": "https://europepmc.org/article/MED/41633278",
+   "year": "2026",
+   "journal": "Vaccine",
+   "pmid": "41633278",
+   "doi": "10.1016/j.vaccine.2026.128268",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42481248",
+   "engine": "europepmc",
+   "title": "Disability, race, and risk of perinatal intimate partner violence: Findings from a nationally representative U.S. sample.",
+   "text": "Background Intimate partner violence (IPV) during the perinatal period poses serious risks to maternal and infant health. Women with disabilities and those from racially and ethnically minoritized groups experience disproportionately high rates of IPV, yet little is known about how these identities intersect to shape risk. Objective To examine the association between race, ethnicity, disability, and perinatal IPV in a nationally representative sample of U.S. Respondents Methods This cross-sectional study analyzed 2018-2021 Pregnancy Risk Assessment Monitoring System data, including respondents with known IPV, race, ethnicity, and disability status. IPV was defined as self-reported violence in the 12 months prior to pregnancy and during pregnancy; given conceptual differences in timing, these periods were examined separately. Disability was assessed using the Washington Group Short Set. Logistic regression models estimated odds of IPV by race, ethnicity, and disability, with and without covariate adjustment for maternal age, insurance payer, and education. Results Our analysis included 39,914 respondents, with 2744 (7.0%) respondents reporting a disability. In adjusted models, disability remained a strong predictor of IPV in the 12 months prior to pregnancy and during pregnancy across all racial and ethnic groups. In the 12 months prior to pregnancy, compared to non-disabled respondents, Non-Hispanic American Indian/Alaska Native (aOR = 3.35; 95% CI 1.85-6.08), non-Hispanic White (aOR = 3.04; 95% CI 2.19-4.23), Hispanic (aOR = 2.75; 95% CI 1.62-4.66), and non-Hispanic Black (aOR = 2.77; 95% CI 1.83-4.19) respondents with disabilities faced a higher risk of IPV. During pregnancy, compared to non-disabled respondents, Non-Hispanic American Indian/Alaska Native (aOR = 4.13; 95% CI 2.19-7.78), non-Hispanic White (aOR = 2.97; 95% CI 1.92-4.57), Hispanic (aOR = 2.52; 95% CI 1.29-4.93), and non-Hispanic Black (aOR = 3.51; 95% CI 2.34, 5.26) respondents with disabilities faced a higher risk of IPV. Conclusions Respondents with disabilities experienced substantially higher risk of IPV across all racial and ethnic groups. Findings highlight the need for accessible, trauma-informed IPV screening and intervention strategies that address both ableism and racism within perinatal care systems.",
+   "url": "https://europepmc.org/article/MED/42481248",
+   "year": "2026",
+   "journal": "Disability and health journal",
+   "pmid": "42481248",
+   "doi": "10.1016/j.dhjo.2026.102122",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41341329",
+   "engine": "europepmc",
+   "title": "Investigating Pre-pregnancy and Late-Pregnancy E-cigarette Use Exposure and Gestational Diabetes Mellitus.",
+   "text": "Background and objective E-cigarette (EC) use is on the rise, particularly among young adults, yet its impact on pregnancy remains poorly understood. Among women of reproductive age, rising EC use has raised concerns about adverse outcomes in pregnancy, including gestational diabetes mellitus (GDM). More than 40% of pregnant smokers report using non-cigarette nicotine products, but clinical guidance for EC use during pregnancy is limited. While prior studies suggest associations between EC use and adverse fetal outcomes, maternal risks have been sparsely explored. This study aimed to investigate whether EC use pre- or during pregnancy is associated with GDM in U.S. women with singleton births. Methods This was a secondary analysis of Pregnancy Risk Assessment and Monitoring System data (2016-2021). All data were based on self-reported responses collected from women after the birth of their index child. Self-reported EC use was categorized as follows: (1) three months pre-pregnancy, (2) last three months of pregnancy, (3) both periods, or (4) no use. GDM diagnosis (ever/never) was also self-reported. Logistic regression models were employed to estimate odds ratios (ORs) and 95% confidence intervals (CIs), adjusting for demographic, socioeconomic, and pregnancy-related factors, using Stata 17. Results Among 204,757 women with singleton births, <5% reported EC use, with 72% quitting before the third trimester. Overall, 7.7% developed GDM. In unadjusted models, EC use pre-pregnancy was not associated with GDM (OR: 1.0; 95% CI: 0.86-1.16), while EC use during both pre-pregnancy and in the third trimester was linked to lower odds (OR: 0.71; 95% CI: 0.54-0.93). Adjusted models showed that EC use pre-pregnancy was associated with increased GDM risk (adjusted OR: 1.27; 95% CI: 1.07-1.51; p = 0.006), with no significant associations observed for other categories. Conclusions EC use pre-pregnancy was linked to higher GDM odds, after adjustment for potential confounders. These findings underscore the need for further research on timing, frequency, and health effects to inform targeted public health interventions. Understanding the effects of EC use during pregnancy is crucial for the well-being of pregnant women and their unborn children, as well as to prevent adverse pregnancy outcomes. While there have been some analyses of associations between EC use during pregnancy and fetal birth complications, there is little information about its association with maternal complications during pregnancy and labor. This research adds to the body of evidence-based information that can inform policy decisions and guideline development. More importantly, it provides preliminary insights that will help healthcare professionals more effectively counsel patients and evaluate associated risks.",
+   "url": "https://europepmc.org/article/MED/41341329",
+   "year": "2025",
+   "journal": "Cureus",
+   "pmid": "41341329",
+   "doi": "10.7759/cureus.95936",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41768870",
+   "engine": "europepmc",
+   "title": "Timing of smoking cessation before and during pregnancy and risk of gestational diabetes: A systematic review.",
+   "text": "Introduction Gestational diabetes mellitus (GDM) is one of the most common metabolic complications of pregnancy, with a steadily increasing global prevalence. Cigarette smoking is a well-established modifiable risk factor for metabolic disorders; however, its association with gestational diabetes mellitus remains unclear, partly due to the widespread use of simplified, binary exposure definitions. Of particular interest is the timing of smoking cessation before or during pregnancy, as it may differentially influence the risk of glucose dysregulation during gestation. Objective The objective of this systematic review was to synthesize available evidence from original studies that classify maternal smoking according to cessation timing-before pregnancy, during early pregnancy, or continued smoking beyond the first trimester-and to examine the association of these exposure patterns with gestational diabetes mellitus and pregnancy-related dysglycemia. Methods This review was designed and reported in accordance with the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines. A comprehensive systematic search was conducted in MEDLINE, Embase, Scopus, and Web of Science from inception with no date restrictions. Eligible studies were original observational investigations including pregnant women without pregestational diabetes, in which smoking exposure was clearly defined with respect to cessation timing. The primary outcome was gestational diabetes mellitus, while secondary outcomes included pregnancy-related dysglycemia. Due to substantial heterogeneity in exposure definitions and outcome assessment, results were synthesized narratively. Results Of 1672 identified records, four studies met the inclusion criteria. Overall, continued smoking beyond early pregnancy was consistently associated with an increased risk of gestational diabetes mellitus. In contrast, smoking cessation before pregnancy or during the first trimester appeared to attenuate or eliminate this excess risk, although some estimates did not reach statistical significance due to limited statistical power. Findings related to pregnancy dysglycemia further highlighted the complex interplay between smoking behavior, gestational weight gain, and maternal glucose metabolism. Conclusions The timing of smoking cessation is a critical modifier of gestational diabetes mellitus risk. Continued smoking after the first trimester is associated with increased metabolic risk, whereas early cessation before or during early pregnancy appears beneficial. These findings underscore the importance of timing-sensitive smoking exposure assessment in both epidemiological research and clinical counseling of pregnant women. However, these findings are based on a very limited evidence base, as only four observational studies met the inclusion criteria, substantially restricting the strength and generalizability of inferences.",
+   "url": "https://europepmc.org/article/MED/41768870",
+   "year": "2026",
+   "journal": "Metabolism open",
+   "pmid": "41768870",
+   "doi": "10.1016/j.metop.2026.100452",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42809573",
+   "engine": "europepmc",
+   "title": "Vaping during pregnancy and maternal, fetal, and infant health outcomes: A scoping review of human and animal studies.",
+   "text": "Background The prevalence of vaping, defined as the use of e-cigarettes, during pregnancy is increasing, but its effects on maternal, fetal, and infant health remain incompletely understood. Human studies are heterogeneous and largely observational with a primary focus on neonatal and infant outcomes and limited assessment of maternal physiology. In contrast, pre-clinical animal studies suggest potential biological effects across maternal vascular, respiratory, metabolic, and neurodevelopmental systems. A comprehensive mapping of the existing evidence is therefore needed to characterise the scope of research to date and identify key gaps in the literature. Objective To map the extent, range, and nature of human and animal studies examining the effects of vaping during pregnancy on maternal, fetal, and infant health outcomes, and to describe key methodological features and gaps to inform future research. Materials and methods A scoping review was conducted following Joanna Briggs Institute methodology and PRISMA-ScR guidelines. Electronic database searches for human and animal studies examining the effects of vaping during pregnancy were conducted in MEDLINE, EMBASE, CINAHL, CENTRAL, PsycInfo, and grey literature, which were completed September 10th, 2025. Data were extracted on study design, population, exposure definitions, outcome domains, and use of biochemical exposure validation. No formal risk-of-bias assessment was undertaken, consistent with scoping review methodology, instead study characteristics were mapped descriptively. Results 64 studies were included (34 animal, 30 human). Human studies were predominantly observational and varied in design. Most relied on retrospective self-report without biochemical validation, potentially contributing to contradictory findings. Outcomes were focused mainly on perinatal measures, with maternal outcomes limited to breastfeeding, postpartum depression, and gestational weight gain, and little or no assessment of maternal physiological outcomes such as vascular or autonomic function. In contrast, animal studies frequently investigated mechanistic outcomes, suggesting potential biological effects across multiple systems including metabolic, respiratory, neurobehavioural, and cardiovascular impairment, with greater severity in nicotine-exposed groups. However, exposure paradigms and species differences limit direct translation to human pregnancy. Conclusion The existing evidence base on vaping in pregnancy is characterised by substantial heterogeneity and notable gaps. In particular, there is a lack of prospective human studies incorporating objective exposure assessment and mechanistic maternal outcomes. Comparative analyses frequently evaluated vaping relative to combustible cigarette smoking. However, substantial variability in exposure classification, comparator groups, and adjustment for confounding limits interpretability. Animal studies more thoroughly examine mechanistic pathways and multiple organ systems. However physiological differences and unrealistic exposure models limit generalisability to human pregnancy. Overall, the current literature is insufficient to draw firm conclusions regarding risk. These findings highlight priorities for future research to strengthen the evidence base and improve understanding of the biological effects of vaping during pregnancy.",
+   "url": "https://europepmc.org/article/MED/42809573",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "42809573",
+   "doi": "10.1371/journal.pone.0356305",
+   "pub_types": [
+    "Scoping Review",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41161470",
+   "engine": "europepmc",
+   "title": "Postpartum Contraception Use among Adolescent Mothers.",
+   "text": "Study objective To describe patterns of postpartum contraception use among primiparous and multiparous adolescent mothers. Methods Cross-sectional data came from the Pregnancy Risk Assessment Monitoring System Phase 7 (2012-2015). The analytic sample included postpartum respondents ages 15-19 in 40 US states (N = 5535). Exposures included age, race, parity, intimate partner violence, psychosocial stressors, prenatal care utilization, postpartum home health visits, and insurance type. The primary outcome was postpartum use of effective contraception. The secondary outcome was reasons for not using postpartum contraception. Results Adolescents who attended postpartum check-ups (AOR = 2.12; 95% CI 1.58-2.84) or received home health visits (AOR = 1.37; 95% CI 1.06-1.77) were more likely to use effective contraception postpartum, whereas those experiencing more stressors were less likely (AOR = 0.93; 95% CI: 0.86-1.00). Non-Hispanic Black adolescents were less likely to use effective contraception (AOR = 0.69; 95% CI 0.50-0.94) compared to non-Hispanic White adolescents. Among those who did not use contraception postpartum, having a postpartum home health visit was associated with lower odds of endorsing contraceptive side effects (AOR = 0.33; 95% CI 0.18-0.60) or not wishing to use contraception (AOR = 0.43; 95% CI 0.22-0.86) as reasons for nonuse. Conclusion Access to postpartum care via home health and postpartum clinic visits was associated with significantly higher likelihood of using effective contraception. However, disparities persisted among non-Hispanic Black adolescents and those experiencing high levels of psychosocial stress. For postpartum adolescents who do not desire a subsequent birth, increasing their ability to obtain effective contraceptives can be achieved through increased access to postpartum care, particularly for underserved populations.",
+   "url": "https://europepmc.org/article/MED/41161470",
+   "year": "2026",
+   "journal": "Journal of pediatric and adolescent gynecology",
+   "pmid": "41161470",
+   "doi": "10.1016/j.jpag.2025.10.011",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40075540",
+   "engine": "europepmc",
+   "title": "Perinatal Health and Healthcare Utilisation During the COVID-19 Pandemic: A Nationwide Interrupted Time Series Analysis.",
+   "text": "Background Perinatal health was profoundly affected as a result of the socioeconomic hardships and public health measures during the COVID-19 pandemic. Few studies have evaluated changes and disparities in perinatal health using population-based data and rigorous methods. Objective To examine changes related to the COVID-19 pandemic in perinatal health and healthcare utilisation. Methods Using population-based data from the 2016-2021 Pregnancy Risk Assessment Monitoring System (N = 116,170), we employed a Bayesian structural time-series approach to examine deviations in perinatal health and healthcare utilisation outcomes from predicted trends following the onset of the COVID-19 pandemic in March 2020, adjusting for covariates. Results The onset of the COVID-19 pandemic was associated with delayed prenatal care initiation (1.1%, 95% confidence interval [CI] 0.2, 2.0), reduced prenatal care (-2.8%, 95% CI -3.6, -1.7), reduced postpartum visits (-1.0%, 95% CI -1.5, -0.4), and increased gestational hypertension (11.1%, 95% CI 5.4, 16.7), gestational diabetes mellitus (GDM), (17.6%, 95% CI 10.1, 26.2), and prenatal depression (7.3%, 95% CI 1.9, 13.0). Stratified models showed that Black participants experienced earlier prenatal care initiation; Native American participants experienced lower prenatal care visits and greater increases in gestational hypertension and GDM; Asian/Pacific Islander participants experienced delayed prenatal care initiation and heightened prenatal depression and postnatal depressive symptoms; and Hispanic participants experienced higher GWG and reduced postpartum visits. Conclusions As perinatal health imparts enduring impacts for pregnant people and infants, this study provides insight into the pandemic's potentially long-lasting population health effects. Future work should examine longer-term trends and how pandemic-related policies contributed to disparate impacts.",
+   "url": "https://europepmc.org/article/MED/40075540",
+   "year": "2025",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "40075540",
+   "doi": "10.1111/ppe.70000",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41449386",
+   "engine": "europepmc",
+   "title": "A systematic review of non-binary measures of pregnancy perceptions, attitudes and reactions, and associated outcomes.",
+   "text": "BACKGROUND: “Unintended pregnancy” is a ubiquitous indicator of poor public health, but is highly problematic and limited. A conceptual evolution in pregnancy intention measurement and categorization has led to numerous, often hard-to-compare studies using a multitude of non-binary, multi-dimensional pregnancy measures. Herein we conducted a systematic review of research studying non-binary measures of pregnancy perceptions, attitudes, and reactions, as predictors of public health outcomes. METHODS: Forty-three articles met inclusion criteria. We summarized existing pregnancy measures, cataloged the dimensions of pregnancy they measure, and tracked significant outcomes associated with these measures. RESULTS: We documented numerous pregnancy-related measures including those on ambivalence, acceptability, timing, intention, emotional response, use of contraception, preparation for pregnancy, opinions/reactions of partners and others, perceived fecundity, readiness, denial, and self-efficacy to prevent pregnancy. The strongest associations with maternal and child health outcomes were observed for depression. Relationships with pregnancy complications and outcomes, postpartum care, breastfeeding, attachment, and child health are very unclear. Temporal confounding precludes many conclusions about psychosocial outcomes. CONCLUSIONS: Acknowledging multiple dimensions of and pathways to pregnancy is critical for researchers in public health, clinical care, and the social sciences. Research questions should be clear in their hypothesized relationships and pathways, and specific in their dimensions of interest. New paradigms are needed that move beyond pregnancy planning and intention.",
+   "url": "https://europepmc.org/article/MED/41449386",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41449386",
+   "doi": "10.1186/s12884-025-08587-9",
+   "pub_types": [
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40898051",
+   "engine": "europepmc",
+   "title": "Multidimensional predictors of preterm birth risk among black and white primiparous women in the U.S.: insights from machine learning.",
+   "text": "BACKGROUND: Unmeasured contextual factors contribute to Black-White disparities in preterm birth (PTB), but their effects are difficult to isolate due to complex relationships with individual factors connected in non-linear ways. To address this, we applied explainable machine learning to model interactions between individual and contextual factors to predict PTB and identify its key predictors among non-Hispanic Black (NHB) and non-Hispanic White (NHW) primiparous women in the U.S. METHODS: Elastic Net, Random Forest, and XGBoost models were developed using Pregnancy Risk Assessment Monitoring System and the Social Vulnerability Index data from nine U.S. states. SHAP (SHapley Additive exPlanations) values were computed to assess feature importance. Model performance was evaluated using the area under the ROC curve (AUC). RESULTS: Our models predicted PTB with high accuracy (AUC: 0.87–0.93) for NHB and NHW primiparous women, identifying both shared and distinct multidimensional predictors. Shared individual predictors included ≥ 9 prenatal care visits (protective; mean |SHAP| 0.42–1.58), adequate + prenatal care (risk-increasing; mean |SHAP| 0.69 for NHB and 1.18 for NHW), and gestational hypertension (risk-increasing; mean |SHAP| 0.17 and 0.20, respectively). Contextual socioeconomic status and household composition also contributed significantly to PTB prediction, with a stronger impact among NHB women. CONCLUSIONS: Explainble machine learning with SHAP values can accurately quantify the contribution of individual and contextual factors to PTB risk specific to NHB and NHW primiparous women. By integrating feature importance with the prevalence of risk factors, this approach offers actionable insights to identify priority areas for intervention and inform tailored preventive strategies aimed at reducing Black-White disparities in PTB.",
+   "url": "https://europepmc.org/article/MED/40898051",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "40898051",
+   "doi": "10.1186/s12884-025-08021-0",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39593248",
+   "engine": "europepmc",
+   "title": "Development and Testing of the Comprehensive Prenatal Care Index: Relationship With Preterm Birth and Small for Gestational Age Across Racial and Ethnic Groups.",
+   "text": "Introduction Preterm birth and small for gestational age (SGA) are significant public health concerns in the United States, with pronounced disparities across racial and ethnic groups. Traditional prenatal care adequacy indices have limitations in fully capturing their multifaceted nature. Our study introduces the Comprehensive Prenatal Care Index (CPCI) to provide a more holistic assessment of prenatal care by integrating key elements of prenatal counseling and health promotion. Methods This cross-sectional study used the Pregnancy Risk Assessment Monitoring System 2016-2021 data. The CPCI was developed based on a comprehensive literature review, incorporating components such as timing, frequency, and content of prenatal visits. The index was validated using Item Response Theory (IRT) and compared with the Kotelchuck and Kessner Indices. Results The study included 139,181 pregnant women. The CPCI demonstrated strong internal consistency (Cronbach's α, 0.75; ω total, 0.81). IRT analysis confirmed the index's ability to capture variability in the quality of prenatal care, with item difficulty parameters ranging from -2.93 to +2.10. CPCI scores were significantly associated with reduced odds of adverse birth outcomes. Adequate CPCI care was linked to a 63% reduction in the odds of preterm birth among non-Hispanic White women, with similar reductions observed in Hispanic women (odds ratio [OR], 0.59) and Asian women (OR, 0.38). For SGA, adequate care was protective among non-Hispanic White (OR, 0.86) and Hispanic women (OR, 0.82) but showed mixed results in other groups. Discussion The CPCI provides a more inclusive measure of the quality of prenatal care compared with traditional indices. The study's findings suggest a significant role of comprehensive prenatal care in reducing adverse birth outcomes and addressing racial and ethnic disparities. Future research should focus on refining the CPCI and exploring its applicability in diverse populations to inform targeted and culturally sensitive prenatal care strategies.",
+   "url": "https://europepmc.org/article/MED/39593248",
+   "year": "2024",
+   "journal": "Journal of midwifery & women's health",
+   "pmid": "39593248",
+   "doi": "10.1111/jmwh.13707",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42021189",
+   "engine": "europepmc",
+   "title": "Depression, anxiety, and stress across the perinatal period: longitudinal trends and associations with adverse outcomes : Article Type: Original Paper.",
+   "text": "BACKGROUND: Depression, anxiety, and stress are common during the perinatal period and may adversely affect maternal and neonatal outcomes. However, longitudinal data on their trajectories across pregnancy and the postpartum period, as well as their associations with adverse outcomes, remain limited. AIM: To assess the prevalence and longitudinal trends of depression, anxiety, and stress from the first trimester through three months postpartum and to examine their associations with adverse perinatal outcomes, along with sociodemographic and obstetric factors. METHODS: This prospective cohort study included 253 pregnant women followed from early pregnancy to three months postpartum at five time points. Psychological symptoms were assessed using the Depression, Anxiety and Stress Scale–21 (DASS-21). Longitudinal changes were analyzed using linear mixed-effects models. Associations with perinatal outcomes (cesarean delivery, postpartum hemorrhage, gestational diabetes mellitus, gestational hypertension, and selected neonatal outcomes) were examined using univariable and multivariable Firth penalized logistic regression. RESULTS: The prevalence of clinically relevant depressive symptoms ranged from 4.5% to 9.9%, anxiety symptoms from 18.2% to 28.3%, and stress symptoms from 12.3% to 20.3% across the study period. Depressive symptoms remained relatively stable across the perinatal period. After correction for multiple testing, only anxiety showed a significant decline after childbirth, while no consistent significant changes were observed for stress. In multivariable analyses, cesarean delivery was associated with BMI ≥ 25 kg/m² and a history of obstetric complications, whereas no significant associations were found for postpartum hemorrhage, small for gestational age, or gestational diabetes. CONCLUSIONS: Perinatal psychological symptoms show distinct longitudinal patterns, with a decline in anxiety after childbirth. Most associations with adverse outcomes were not statistically significant or were imprecise. Larger multicenter studies are needed to clarify these relationships.",
+   "url": "https://europepmc.org/article/MED/42021189",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "42021189",
+   "doi": "10.1186/s12884-026-09114-0",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42404401",
+   "engine": "europepmc",
+   "title": "Infant Caregiving as a Resilience Factor for Postpartum Substance Misuse: A Scoping Review.",
+   "text": "The postpartum is a period of profound psychological and physiological change characterized by heightened vulnerability to return to substance misuse for individuals with a history of substance use disorder. Much existing research has focused on how postpartum substance use disrupts caregiving behaviors and adversely affects infant outcomes (i.e., risk frameworks). Comparatively little attention has been given to the potential for caregiving behaviors to serve as protective factors against postpartum substance use (i.e., resilience framework). This scoping review synthesized empirical studies examining caregiving behaviors as potential predictors of postpartum substance use outcomes, as thus far the inverse association has received greater attention in the literature. Following a systematic search of PubMed, Embase, PsycINFO, and Scopus (2000-2024), 42 studies met inclusion criteria, most of which assessed breastfeeding as a predictor of maternal substance use. Breastfeeding demonstrated consistent protective associations, particularly against postpartum nicotine use, with 28 of 30 studies reporting reduced smoking among breastfeeding mothers. Limited evidence also suggested protective effects of breastfeeding on alcohol, cannabis, and opioid use. Preliminary studies of other caregiving behaviors (i.e., skin-to-skin care, babywearing) indicated potential reductions in substance use urges and cigarette smoking. In several studies, contextual moderators (e.g., partner smoking, socioeconomic status) influenced the strength of these associations. Findings support the hypothesis that caregiving behaviors, especially those involving high physical touch, may reduce risk for postpartum substance misuse through neuroendocrine, psychological, and social mechanisms. However, research remains limited in scope and diversity. Expanding investigations beyond breastfeeding to include varied caregiving practices and caregiver populations could inform strengths-based, family-centered interventions that promote recovery and family well-being.",
+   "url": "https://europepmc.org/article/MED/42404401",
+   "year": "2026",
+   "journal": "Adversity and resilience science",
+   "pmid": "42404401",
+   "doi": "10.1007/s42844-026-00235-1",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40380315",
+   "engine": "europepmc",
+   "title": "The impact of social determinants of health on infant and maternal health using a reproductive justice lens.",
+   "text": "Background Rates of preterm birth, low birth weight, and Neonatal Intensive Care Unit (NICU) admissions continue to rise in the United States (US). Social determinants of health (SDOH) are recognized as significant contributors to infant and maternal health, underscoring the need for use of research frameworks that incorporate SDOH concepts. The Restoring Our Own Through Transformation (ROOTT) theoretical framework is rooted in reproductive justice (i.e. reproductive rights and social justice-based framework) and emphasizes both structural and social determinants as root causes of health inequities. The impact of SDOH on maternal and infant mortality and morbidity can often be traced to structural determinants unique to the US, including slavery, Jim Crow laws, redlining, and the GI Bill. Aims Using data from the Pregnancy Risk Assessment Monitoring System (PRAMS) 8 database, we aimed to evaluate relationships between SDOH (as guided by the ROOTT Framework) and maternal and infant health outcomes. Methods Data were analyzed from 11 states that included the SDOH supplement in their PRAMS 8 data collection. We used bivariate analyses to examine relationships between SDOH measures guided by the ROOTT framework (e.g. abuse during pregnancy, access to prenatal care, housing stability and education) and maternal morbidity (i.e., gestational hypertension and gestational diabetes) and infant outcomes (i.e., preterm birth, NICU admission, breastfeeding). Pre-identified covariates were controlled for in the logistic and linear regression models. Results Preterm birth, NICU admission, breastfeeding, and maternal morbidities were significantly associated with SDOH measures linked to structural determinants in the US. Abuse during pregnancy, access to prenatal care, housing, and education were all significantly associated with poorer infant health outcomes in the final regression models. Women who received prenatal care beginning in the 3 rd trimester were twice as likely to develop gestational hypertension. Conclusions SDOHs rooted in structural determinants are important predictors of poorer maternal and infant health outcomes. Evaluating health outcomes using a reproductive justice framework reveals modifiable risk factors, including access to stable healthcare, safety, and housing. Comprehensive healthcare provision must ensure early and consistent access to healthcare and resources for safety and housing stability to support maternal and infant health.",
+   "url": "https://europepmc.org/article/MED/40380315",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "40380315",
+   "doi": "10.1186/s12884-025-07693-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42364812",
+   "engine": "europepmc",
+   "title": "Cardiometabolic Risk in United States Pregnant Women and Associations with Food Insecurity, Diet Quality, and Special Supplemental Nutrition Program for Women, Infants, and Children Participation.",
+   "text": "Background Suboptimal cardiometabolic health in pregnancy increases risk of perinatal complications and long-term negative health outcomes. Objectives This study aimed to provide updated prevalence estimates of cardiometabolic risk factors among United States pregnant women, and examine associations with food insecurity, diet quality, and United States Department of Agriculture's Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) participation. Methods This cross-sectional study used National Health and Nutrition Examination Survey (NHANES) data from 1999 to 2023. This analysis included pregnant women aged 20-44 y. From 1999 to 2023, 1538 women had available cardiometabolic data to estimate prevalence, which were examined using survey-weighted descriptive statistics. Associations of cardiometabolic outcomes with food insecurity, diet quality, and WIC participation were examined using survey-weighted multivariable linear regression models. Food insecurity was assessed using the United States Food Security Survey. Diet quality was assessed with Healthy Eating Index-2020 (HEI-2020) scores using the simple ratio method. WIC participation was ascertained from the Food Security Questionnaire. Models were adjusted for age, race/ethnicity, gravidity, income, education, and marital status. Outcomes included prepregnancy body mass index (BMI), fasting plasma glucose, blood pressure, high-density lipoprotein cholesterol (HDL-cholesterol), and C-reactive protein (CRP). Results Prepregnancy overweight/obesity was found in 51.9% of women, elevated fasting glucose in 29.3%, and elevated blood pressure or hypertension in 10.7%. The median HDL-cholesterol in the highest quartile was 84 mg/dL [interquartile range (IQR): 78-93], and for CRP was 14.6 mg/L [IQR: 12.4-16.8]. Food insecurity was associated with lower HDL-cholesterol [β = -4.02, standard error (SE) = 2.03; P = 0.05], but not with CRP, fasting glucose, or blood pressure. Higher HEI-2020 scores were associated with higher HDL-cholesterol levels (β = 1.45; SE = 0.71; P = 0.04), but not with CRP, blood pressure, or fasting glucose. Participation in WIC strengthened the positive association between HEI-2020 scores and systolic blood pressure. Conclusions Prevalence of cardiometabolic risk factors was high among United States pregnant women, with food insecurity and suboptimal diet quality associated with some risk factors.",
+   "url": "https://europepmc.org/article/MED/42364812",
+   "year": "2026",
+   "journal": "The Journal of nutrition",
+   "pmid": "42364812",
+   "doi": "10.1016/j.tjnut.2026.101689",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40111587",
+   "engine": "europepmc",
+   "title": "Association Between Infant-Mother Room-Sharing and Symptoms of Postpartum Depression: A Population-Based Study.",
+   "text": "Objectives This study aimed to (1) examine the relationship between infant-mother room-sharing and postpartum depression (PPD) symptoms and (2) determine whether the relationship between infant-mother room-sharing and PPD symptoms varies by other maternal or infant characteristics. Methods This cross-sectional study utilized de-identified secondary data from the 2016-2019 Pregnancy Risk Assessment and Monitoring System (PRAMS) (N=105,144). Frequencies and percentages were used to describe the characteristics of the study sample. Rao-Scott chi-square tests were used to examine differences in PPD symptoms and infant-mother room-sharing by maternal and infant characteristics. Multivariable logistic regression was performed to examine the independent association between infant sleeping arrangements and PPD symptoms. Pairwise interaction between infant sleeping arrangement and each covariate were included in the regression model, and stratified analyses were performed for variables with significant pairwise interactions. Results The prevalence of PPD symptoms was 11.7%, and 79.5% reported that their infant sleeps in the same room. Significant pairwise interactions were found between infant-mother room-sharing and marital status, education, insurance, and receipt of WIC food assistance on PPD symptoms. The odds of having PPD symptoms were higher in those whose infants shared the same room compared to those whose infants slept in a different room. However, the observed association was present only in the subgroups of participants who were married, had greater than a high school level of education, had private insurance, and did not receive WIC food assistance during pregnancy. Conclusions for practice Findings suggest that infant-mother room-sharing is independently associated with increased odds of PPD symptoms.",
+   "url": "https://europepmc.org/article/MED/40111587",
+   "year": "2025",
+   "journal": "Maternal and child health journal",
+   "pmid": "40111587",
+   "doi": "10.1007/s10995-025-04073-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42032536",
+   "engine": "europepmc",
+   "title": "Risk factors for low birthweight among multinational mothers: results from the first population-based maternal and infant health monitoring system in the capital emirate of the United Arab Emirates.",
+   "text": "BACKGROUND: Low birth weight (LBW; <2500 g) remains a major contributor to neonatal morbidity and mortality. The United Arab Emirates (UAE) is a high-income country (HIC) with a developing economy. In the United Arab Emirates (UAE), population-level evidence on LBW determinants remains limited despite reported national prevalence being higher (13.9%) than in many high-income settings (Less than 7%). Using Phase one data from the Abu Dhabi Maternal and Infant Health Monitoring System, we examined factors associated with LBW and identified priorities for refinement for the monitoring system. METHODS: We analyzed 711 mother-infant pairs enrolled across four birthing hospitals in Abu Dhabi between July and October 2023. Mothers were interviewed within 48 h postpartum using a standardized questionnaire covering sociodemographic, clinical, healthcare access, family planning, mental health, and behavioral factors. Associations were examined using chi-square/Wilcoxon tests and multivariable logistic regression, with information-gain feature selection used as an additional exploratory method. RESULTS: Preterm birth was associated with LBW (aOR 27.94, 95% CI 15.18–54.60), as were maternal underweight (aOR 5.87, 95% CI 1.51–20.91) and hypertension during pregnancy (aOR 4.22, 95% CI 1.48–11.70). Pregnancies reported as occurring at the “right time” were also associated with higher odds of LBW (aOR 2.86, 95% CI 1.06–8.94). Among Emirati mothers, prior family-planning visits were associated with LBW (aOR 15.33, 95% CI 2.34–119.10). Information-gain feature selection additionally highlighted nationality and intake of multivitamins. CONCLUSIONS: In our sample, LBW was associated with preterm birth, underweight mothers, and hypertension during pregnancy. Clinical visits for family planning and birth control added extra risk of LBW, specifically for the Emirati population. The findings support strengthening preconception nutrition, antenatal hypertension surveillance, and collection of additional variables such as assisted reproductive technology, gestational weight gain, and parity in the scaled-up monitoring system, which is currently underway.",
+   "url": "https://europepmc.org/article/MED/42032536",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "42032536",
+   "doi": "10.1186/s12884-026-09045-w",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42272684",
+   "engine": "europepmc",
+   "title": "Common data elements for maternal health research: Expert consensus emerging from a modified Delphi study.",
+   "text": "Introduction Common data elements (CDEs) are critical for providing consistency in data collection and promoting collaboration across research endeavors. This study aims to develop a minimum set of priority CDEs for maternal health research. Methods The Eunice Kennedy Shriver National Institute of Child Health and Human Development convened a panel of experts, including representatives from research centers, professional associations, and government agencies, to advise on CDEs for maternal health research. A landscape analysis identified constructs, such as health conditions, health behaviors, or patient attributes, commonly measured in maternal health research. Using a modified Delphi technique, panelists prioritized which constructs were important to standardize and then rated the validity and feasibility of CDE candidates for each priority construct. Results Delphi panelists prioritized 36 biomedical and 22 psychosocial constructs for standardized data collection. A literature review identified 204 CDE candidates (89 biomedical and 115 psychosocial) for measuring priority constructs. Delphi panelists rated their validity and feasibility and, subsequently, endorsed top-rated CDEs. CDE recommendations include expert-endorsed, standardized measures for maternal health conditions, outcomes, medical care, health history, behavioral health, social factors, and demographics, with guidance on data sources, measurement methods, and ethical considerations. Conclusion Through an expert consensus-building process, our study produced recommendations for harmonizing data collection of a minimum set of priority constructs for maternal health research. These CDEs are expected to help improve data quality and interoperability, fostering opportunities to synthesize information and advance maternal health science.",
+   "url": "https://europepmc.org/article/MED/42272684",
+   "year": "2025",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42272684",
+   "doi": "10.1002/pmf2.70125",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38881220",
+   "engine": "europepmc",
+   "title": "Perinatal care among Hispanic birthing people: Differences by primary language and state policy environment.",
+   "text": "Objective The study aims to examine maternal care among Hispanic birthing people by primary language and state policy environment. Data sources and study setting Pooled data from 2016 to 2020 Pregnancy Risk Assessment Monitoring System surveys from 44 states and two jurisdictions. Study design Using multivariable logistic regression, we calculated adjusted predicted probabilities of maternal care utilization (visit attendance, timeliness, adequacy) and quality (receipt of guideline-recommended care components). We examined outcomes by primary language (Spanish, English) and two binary measures of state policy environment: (1) expanded Medicaid eligibility to those Data collection/extraction methods Survey responses from 35,779 postpartum individuals with self-reported Hispanic ethnicity who gave birth during 2016-2020. Principal findings Compared to English-speaking Hispanic people, Spanish-speaking individuals reported lower preconception care attendance and worse timeliness and adequacy of prenatal care. In states without Medicaid expansion and immigrant Medicaid coverage, Hispanic birthing people had, respectively, 2.3 (95% CI:0.6, 3.9) and 3.1 (95% CI:1.6, 4.6) percentage-point lower postpartum care attendance and 4.2 (95% CI:2.1, 6.3) and 9.2 (95% CI:7.2, 11.2) percentage-point lower prenatal care quality than people in states with these policies. In states with these policies, Spanish-speaking Hispanic people had 3.3 (95% CI:1.3, 5.4) and 3.0 (95% CI:0.9, 5.1) percentage-point lower prenatal care adequacy, but 1.3 (95% CI:-1.1, 3.6) and 2.7 (95% CI:0.2, 5.1) percentage-point higher postpartum care quality than English-speaking Hispanic people. In states without these policies, those same comparisons were 7.3 (95% CI:3.8, 10.8) and 7.9 (95% CI:4.6, 11.1) percentage-points lower and 9.6 (95% CI:5.5, 13.7) and 5.3 (95% CI:1.8, 8.9) percentage-points higher. Conclusions Perinatal care utilization and quality vary among Hispanic birthing people by primary language and state policy environment. States with Medicaid expansion and immigrant Medicaid coverage had greater equity between Spanish-speaking and English-speaking Hispanic people in adequate prenatal care and postpartum care quality among those who gave birth.",
+   "url": "https://europepmc.org/article/MED/38881220",
+   "year": "2024",
+   "journal": "Health services research",
+   "pmid": "38881220",
+   "doi": "10.1111/1475-6773.14339",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,22 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:27734747",
+   "quote": "Prominent risk factors for SIDS included (OR [95% CI]): black race, 1.89 [1.68-2.13]; maternal smoking, 3.56 [3.18-3.99]; maternal chronic hypertension, 1.73 [1.21-2.48]",
+   "bears_on": "A US national linked birth–infant death cohort finds that maternal chronic (pre-existing) hypertension is associated with SIDS, which is the core association"
+  },
+  {
+   "record_id": "pmid:10791657",
+   "quote": "maternal pre-eclampsia/ eclampsia during pregnancy was associated with a 50% increased risk of SIDS in the offspring",
+   "bears_on": "Related evidence: hypertension arising during pregnancy (not before it) is linked to SIDS"
+  },
+  {
+   "record_id": "pmid:38470708",
+   "quote": "Infant mortality risk was significantly higher in deliveries to women with superimposed preeclampsia, HDP, and CHTN compared with no hypertension",
+   "bears_on": "Chronic hypertension is associated with infant mortality overall, not specifically with SUID"
+  }
+ ],
+ "what_is_known": "One large US national linked birth–infant death cohort (2010) reports that maternal chronic hypertension raises the odds of SIDS (OR 1.73). A California case-control study links pre-eclampsia/eclampsia to SIDS, and a South Carolina cohort links chronic hypertension to infant mortality overall.",
+ "what_remains_open": "None of the records compare the prevalence of pre-pregnancy hypertension among SUID cases with a weighted, representative general-population prevalence (a case-population design). None cover the broader SUID category: SIDS plus accidental suffocation and deaths of undetermined cause. There is no meta-analysis, and only one study addresses chronic hypertension and SIDS specifically."
+}

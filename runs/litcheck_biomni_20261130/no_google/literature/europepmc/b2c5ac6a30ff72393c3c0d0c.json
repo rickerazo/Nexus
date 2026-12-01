@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"Medicaid expansion\"[tiab] OR \"Affordable Care Act\"[tiab] OR \"Patient Protection and Affordable Care Act\"[Mesh]) AND (\"insurance coverage\"[tiab] OR \"Medicaid coverage\"[tiab] OR uninsured[tiab] OR \"Insurance Coverage\"[Mesh]) AND (pregnan*[tiab] OR prenatal[tiab] OR postpartum[tiab] OR perinatal[tiab] OR \"Pregnant People\"[Mesh])",
+ "retrieved_at": "2026-12-01T01:50:06.156765Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

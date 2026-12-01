@@ -1,0 +1,110 @@
+{
+ "engine": "pubmed",
+ "query": "(\"child death review\"[tiab] OR \"SUID Case Registry\"[tiab] OR \"National Fatality Review\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (missing[tiab] OR completeness[tiab] OR \"data quality\"[tiab] OR maternal[tiab] OR prenatal[tiab])",
+ "retrieved_at": "2026-12-01T01:58:26.535950Z",
+ "total": 7,
+ "results": [
+  {
+   "id": "pmid:38151718",
+   "engine": "pubmed",
+   "title": "Structural Bias in the Completeness of Death Investigations for Sudden Unexpected Infant Deaths (SUIDs).",
+   "text": "To assess sudden unexpected infant death (SUID) investigations for structural inequities by race/ethnicity and geography. The SUID Case Registry compiles data on death investigations. We analyzed cases from 2015 to 2018 (N = 3847) to examine likelihood of an incomplete death investigation, defined as missing autopsy, missing scene investigation, or missing detailed information about where and how the body was found. We also analyzed which specific components of death investigations led to the greatest number of incomplete investigations. Twenty-four percent of SUIDs had incomplete death investigations. Death scenes in rural places had 1.51 times the odds of incomplete death investigations (95% confidence interval [CI], 1.19-1.92) compared with urban areas. Scene investigations led by law enforcement were more likely to result in incomplete death investigations (odds ratio [OR] = 1.49; 95% CI, 1.18-1.88) than those led by medical examiners. American Indian/Alaska Native SUIDs were more likely than other racial groups to have an incomplete investigation (OR = 1.49; 95% CI, 0.92-2.42), more likely to occur in rural places ( P = .055), and more likely to be investigated by law enforcement ( P < .001). If doll reenactments had been performed, 358 additional cases would have had complete investigations, and if SUID investigation forms had been performed, 243 additional cases would have had complete investigations. American Indian/Alaska Native SUIDs were also more likely to be missing specific components of death investigations. To produce equitable public health surveillance data used in prevention efforts, it is crucial to improve SUID investigations, especially in rural areas and among American Indian/Alaska Native babies.",
+   "url": "",
+   "year": "2024 Mar-Apr 01",
+   "journal": "Journal of public health management and practice : JPHMP",
+   "pmid": "38151718",
+   "doi": "10.1177/10541373221075300",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:27113380",
+   "engine": "pubmed",
+   "title": "Death Scene Investigation and Autopsy Practices in Sudden Unexpected Infant Deaths.",
+   "text": "To describe and compare sudden unexpected infant death (SUID) investigations among states participating in the SUID Case Registry from 2010 through 2012. We analyzed observational data from 770 SUID cases identified and entered into the National Child Death Review Case Reporting System. We examined data on autopsy and death scene investigation (DSI) components, including key information about the infant sleep environment. We calculated the percentage of components that were complete, incomplete, and missing/unknown. Most cases (98%) had a DSI. The DSI components most frequently reported as done were the narrative description of the circumstances (90%; range, 85%-99%), and witness interviews (88%, range, 85%-98%). Critical information about 10 infant sleep environment components was available for 85% of cases for all states combined. All 770 cases had an autopsy performed. The autopsy components most frequently reported as done were histology, microbiology, and other pathology (98%; range, 94%-100%) and toxicology (97%; range, 94%-100%). This study serves as a baseline to understand the scope of infant death investigations in selected states. Standardized and comprehensive DSI and autopsy practices across jurisdictions and states may increase knowledge about SUID etiology and also lead to an improved understanding of the cause-specific SUID risk and protective factors. Additionally, these results demonstrate practices in the field showing what is feasible in these select states. We encourage pediatricians, forensic pathologists, and other medicolegal experts to use these findings to inform system changes and improvements in DSI and autopsy practices and SUID prevention efforts.",
+   "url": "",
+   "year": "2016",
+   "journal": "The Journal of pediatrics",
+   "pmid": "27113380",
+   "doi": "10.1016/j.jpeds.2016.03.057",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:22232303",
+   "engine": "pubmed",
+   "title": "The sudden unexpected infant death case registry: a method to improve surveillance.",
+   "text": "This article describes a multistate population-based surveillance system for monitoring sudden unexpected infant deaths (SUIDs) known as the SUID Case Registry pilot program. The pilot program represents collaboration between the Centers for Disease Control and Prevention and the National Center for Child Death Review (NCCDR), which is funded by the Health Resources and Services Administration. The SUID Case Registry builds on existing child death review system activities and protocols. The objectives of the SUID Case Registry are to collect accurate and consistent population-based data about the circumstances and events associated with SUID cases, to improve the completeness and quality of SUID case investigations, and to use a decision-making algorithm with standardized definitions to categorize SUID cases. States who participate in the pilot program commit to review all SUID cases in their state by using their multidisciplinary state and local child death review teams. These teams request and review data from death scene investigators, medical examiners and coroners, law enforcement, social services, pediatric and obstetric providers, and public health per usual, but as part of the pilot program, supplement their SUID case reviews by discussing additional medical, environmental, and behavioral factors, and entering this data using the NCCDR Web-based Case Reporting System. This new surveillance system aims to improve knowledge of factors surrounding SUID events and improve investigation practices. The surveillance system will allow researchers and program planners to create prevention strategies and interventions, ultimately reducing SUIDs and injury-related infant deaths.",
+   "url": "",
+   "year": "2012",
+   "journal": "Pediatrics",
+   "pmid": "22232303",
+   "doi": "10.1542/peds.2011-0854",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31858383",
+   "engine": "pubmed",
+   "title": "Estimating the Burden of Prematurity on Infant Mortality: A Comparison of Death Certificates and Child Fatality Review in Ohio, 2009-2013.",
+   "text": "Introduction Infant mortality is a key population health indicator, and accurate cause of death reporting is necessary to design infant mortality prevention strategies. Death certificates and child fatality review (CFR) both track leading infant causes of death in Ohio but produce different results. Our aim was to determine the frequency and characteristics of differences between the two systems to understand both cause of death ranking systems for Ohio. Methods We linked and analyzed data from death certificates and CFR records for all infant deaths (aged < 1 year) in Ohio during 2009-2013. Death certificate and CFR cause of death assignments were compared. Kappa statistic was used to measure concordance. Death certificate-CFR cause of death pairs were plotted to identify common concordant and discordant pairs. Results A total of 5030 infant deaths with death certificate and CFR records were analyzed. The most common discordant cause of death pair was other perinatal condition on the death certificate and prematurity by CFR (1119). Specific injury categories had higher concordance (kappa 0.71-1.00) than medical categories (kappa 0.00-0.78). Among 456 deaths categorized as sudden infant death syndrome on death certificates, approximately 50% (230) were categorized as missing, unknown, or undetermined by CFR. Discussion Linking death certificate and CFR causes of death provided a more robust understanding of infant causes of death in Ohio. Separately, each system serves distinct and valuable purposes that should be reviewed before selecting one system for ranking leading causes of infant mortality.",
+   "url": "",
+   "year": "2020",
+   "journal": "Maternal and child health journal",
+   "pmid": "31858383",
+   "doi": "10.1043/1543-2165(2005)129[1476:Dceaaa]2.0.Co;2.",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40617291",
+   "engine": "pubmed",
+   "title": "Social Factors Associated with Sudden Unexpected Infant Death.",
+   "text": "To characterize social factors associated with sudden unexpected infant death (SUID), we examined distribution of social factors across infant race, ethnicity, cause of death (medical, injury-related, unknown) and investigator-derived death grouping utilizing a multi-jurisdictional case registry. Retrospective analysis of Centers for Disease Control and Prevention SUID and Sudden Death in the Young Case Registry for infant deaths occurring 2015-2020, including child death review team-compiled clinical and investigative information. Of 2212 infants who experienced SUID, social factors including caregiver criminal history, substance use, and intimate partner violence were associated with lower odds of medical cause of death versus other causes. Over one-third (n = 226, 36%) of infants with injury-related deaths had caregivers with substance use concerns; caregiver substance use was common among SUID overall (n = 753, 34%). Utilizing an investigator-derived schema, both injury-related deaths and undetermined deaths were grouped together and social factors compared across that cohort versus deaths from medical causes; no statistically significant differences in social factors were identified across groups. Utilizing a multi-jurisdictional registry, relationships between social factors and cause of death among infants experiencing SUID were identified; social factors (caregiver criminal history, substance use, intimate partner violence) were associated with lower odds of medical cause of death versus other causes. Distribution of social factors among infants experiencing SUID may contribute to emerging disparities and requires further study; efforts are needed to improve social factor data quality. SUID prevention efforts should address impact of social factors on fatality vulnerability and advocacy for social policy change.",
+   "url": "",
+   "year": "2025",
+   "journal": "Academic pediatrics",
+   "pmid": "40617291",
+   "doi": "10.1016/j.acap.2025.102883",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:20656738",
+   "engine": "pubmed",
+   "title": "How children die: classifying child deaths.",
+   "text": "To validate a descriptive tool for the causes of child death, which was designed to circumvent problems posed by the analysis of a confidential enquiry. 3 participants from different healthcare backgrounds used clinical data, including the entries on the medical certificate of the cause of death, to classify the root cause of 783 deaths from the Confidential Enquiry into Maternal and Child Health child death review. A bespoke hierarchical system was used. Unanimity of allocation within categories and inter-rater and intra-rater agreement were assessed. Two methods for treating disagreements were compared by assessing their effect upon the apparent incidence of different causes of death. The participants were most consistent in grouping deaths due to trauma, malignancy and sudden infant death. Each was highly consistent in allocating cases to groups (κ 0.85-0.99), but the agreement between participants, although \"good\", was worse (κ 0.66-0.78). The greatest number of discrepancies was between diseases identified as congenital by the doctor and as chronic medical conditions by others. The method for treating disagreement between participants does not affect the commonest cause of death (trauma) but alters the ranking of the subordinate causes. Agreement within diagnostic categories might be improved by greater training of assessors in the use of the technique. This level of performance compares well with that of other coding systems upon their target groups.",
+   "url": "",
+   "year": "2011",
+   "journal": "Archives of disease in childhood",
+   "pmid": "20656738",
+   "doi": "10.1136/adc.2009.177089",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Validation Study"
+   ]
+  },
+  {
+   "id": "pmid:42850656",
+   "engine": "pubmed",
+   "title": "Layered risk factors for sudden unexpected infant death.",
+   "text": "Sudden Unexpected Infant Death occurs about once a week in Cook County, Illinois, the second largest county in the United States, where SUID disproportionately affects families from high hardship communities. The Cook County SUID Case Registry was established in 2019 to collect, analyze, and disseminate data to advance SUID prevention. Cook County SUID Case Registry data from 2019 to 2023 were analyzed for descriptive characteristics including infant age, race, ethnicity, gestational age, birth weight, maternal age, prenatal/household smoke exposure, and sleep environment hazards. Case reviews (including narrative review) identified patterns of risk which were quantified to provide proportions of SUID that occurred among families with histories of domestic violence, substance use, and among families whose infant died when they were away from their usual home (\"temporary stays\"). SUID that occurred among preterm infants during temporary stays were further analyzed to detail risk among this population. From 2019 to 2023, 208 sleep-related infant deaths occurred in Cook County, Illinois. These deaths peaked at 1-2 months of age. The rate among non-Hispanic Black and Hispanic infants was 14 and 2.3 times that of white infants respectively. Most sleep-related infant deaths involved unsafe sleep situations including a sleep surface other than a crib/bassinet [175/208 (84%)], surface sharing [135/206 (66%)], and soft bedding in the sleep environment [190/205 (93%)]. Families whose infants died experienced social challenges including histories of domestic violence [32/182 (18%)], maternal substance use [53/185 (29%)] and temporary stays outside of the usual home [34/208 (16%)]. Preterm infants who died during temporary stays [12/34 (35%)] had multiple sleep environment hazards [non-supine sleep (4/12, 33%), non-approved sleep surface (12/12,100%), surface sharing (10/11, 91%), soft bedding (12/12,100%)] and social challenges [histories of domestic violence (3/12, 25%), maternal substance use (5/12, 42%) and child welfare involvement (9/12, 75%)]. SUID in Cook County is closely tied to complex social issues and high hardship resulting in layered risk for vulnerable infants. Future work is needed to better understand how these challenges translate into unsafe sleep situations. Preventing SUID connected to these issues necessitates approaches that engage and equip families alongside trusted partners within communities most impacted by sleep-related infant death.",
+   "url": "",
+   "year": "2026",
+   "journal": "Injury epidemiology",
+   "pmid": "42850656",
+   "doi": "10.1007/s10900-015-0088-z",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

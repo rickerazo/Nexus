@@ -1,0 +1,309 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"cigarette smoking\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (\"dose-response\"[tiab] OR \"cigarettes per day\"[tiab] OR trimester[tiab] OR cessation[tiab] OR \"population attributable\"[tiab])",
+ "retrieved_at": "2026-12-01T01:51:41.812433Z",
+ "total": 41,
+ "results": [
+  {
+   "id": "pmid:2216618",
+   "engine": "pubmed",
+   "title": "Chronic fetal hypoxia and sudden infant death syndrome: interaction between maternal smoking and low hematocrit during pregnancy.",
+   "text": "To investigate the hypothesis that chronic fetal hypoxia contributes to the etiology of sudden infant death syndrome (SIDS), a possible interaction between the effect of maternal cigarette smoking and low hematocrit during pregnancy on the risk of SIDS was studied using the US Collaborative Perinatal Project cohort. The 193 SIDS cases identified in the cohort were analyzed with 1930 controls randomly selected from infants who survived the first year of life. After adjustment for maternal age, infants born to mothers who smoked 10 or more cigarettes per day and who were anemic (hematocrit less than 30%) during pregnancy were at a much higher risk of SIDS than infants born to mothers who did not smoke and were not anemic (odds ratio = 4.0; 95% confidence limits, 2.1 and 7.4). Smoking 10 or more cigarettes per day vs none increased the risk of SIDS by 70% among women with hematocrit at or above 30% but increased risk threefold among women with hematocrit below 30%. After adjustment for more potential confounders in a logistic regression model, the effect of smoking on SIDS continued to increase with lower levels of hematocrit during pregnancy. Birth weight accounted for very little of these associations. Low hematocrit was not a risk factor for SIDS among nonsmokers but became an important predictor among heavy smokers. These findings are in agreement with the hypothesis that chronic fetal hypoxia may predispose to SIDS, possibly by impairing the normal development of the fetal central nervous system.",
+   "url": "",
+   "year": "1990",
+   "journal": "Pediatrics",
+   "pmid": "2216618",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:34900622",
+   "engine": "pubmed",
+   "title": "Active and Passive Maternal Smoking During Pregnancy and Birth Outcomes: A Study From a Developing Country.",
+   "text": "Smoking is one of the modifiable risk factors for adverse maternal and neonatal outcomes and is associated with low birth weight, preterm birth, respiratory, antepartum and intrapartum stillbirth, and perinatal death as well as long-term morbidity in offspring and sudden unexpected infant death. The rate of smoking in low- and middle-income countries is still relevantly high, and Jordan is no exception. To investigate the effect of active and passive smoking during pregnancy on adverse pregnancy outcomes. The case-control study was conducted in Jordan in June 2020. Healthy women with full-term singleton pregnancy (n = 180) were interviewed and stratified into three groups: Group I, active smokers; Group II, passive smokers; and Group III, nonsmokers. The study variables included demographic data, current pregnancy history, cotinine level of mothers and newborns, and perinatal outcomes. Statistical analysis was performed using the application package IBM SPSS 25. Various algorithms of statistical analysis were used depending on the type of distribution of feature and data quality. The threshold for statistical significance was set at p < 0.05. Active smokers had significantly lower gestational age at delivery compared to passive and nonsmoking women (p = 0.038 and p = 0.003, respectively). Neonates from active smoking mothers had significantly lower birth weight compared to neonates from passive and nonsmoking women (p = 0.016 and p = 0.019, respectively), significantly lower head and chest circumferences compared to babies from passive smokers (p < 0.001 and p = 0.036, respectively), and significantly lower first-minute Apgar score compared to those from nonsmoking women (p = 0.023). The urine cotinine level was significantly higher in both active and passive smoking women (both p < 0.01), and it was significantly higher in newborns who had been exposed to smoking in utero despite maternal active or passive smoking status (both p < 0.001). There was a weak negative correlation between urine cotinine level and birth weight: r = -0.14 for maternal cotinine level and r = -0.15 for neonate cotinine level. The current study illustrated that smoking during pregnancy leads to offspring with reduced birth weight, birth length, and head and chest circumference; reduces delivery gestational age; and lowers the first-minute Apgar score. Our study findings highlight the need for further research issued to smoking effects on perinatal outcomes, the implementation of actions to develop cessation interventions in the preconception period, and an evaluation of useful interventions to enhance a smoking-free environment during pregnancy.",
+   "url": "",
+   "year": "2021",
+   "journal": "Annals of global health",
+   "pmid": "34900622",
+   "doi": "10.1007/s00404-013-2731-1",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:8921481",
+   "engine": "pubmed",
+   "title": "Smoking during pregnancy and poor antenatal care: two major preventable risk factors for sudden infant death syndrome.",
+   "text": "In this case-control study on sudden infant death syndrome (SIDS), the magnitude of the risk factors 'maternal smoking during pregnancy' and 'poor antenatal care' was assessed and the attributable proportions of SIDS incidence estimated. Perinatal data from 190 SIDS cases, who died between 1986 and 1990 at age > 7 days and had a diagnosis of SIDS confirmed by autopsy, were compared to 5920 controls. Adjusted odds ratios (OR) and 95% confidence intervals (CI) were computed by unconditional logistic regression. The attributable risk per cent among the exposed (AR%) and the population attributable risk per cent (PAR%) were calculated. Maternal smoking during pregnancy was associated with a more than twofold risk of SIDS (OR = 2.4; 95% CI: 1.7-3.4) and showed a significant dose-response. Low numbers of antenatal care visits were also associated with an increased risk of SIDS: OR = 1.6 (95% CI: 1.1-2.3) for 4.8 consultations and 2.9 (95% CI: 1.4-5.8) for 0-3 consultations; reference: > 8 consultations. Maternal smoking during pregnancy yielded an AR% of 58% (95% CI: 42-70) and a PAR% of 28% (95% CI: 16-40). The AR% for < or = 8 antenatal care visits versus > 8 consultations was 41% (95% CI: 16-59); the PAR% 10% (95% CI: 3-17). Assuming causality, our data suggest that a reduction of the prevalence of either risk factor by population-based interventions may yield a worthwhile public health impact in terms of a substantially lower SIDS incidence.",
+   "url": "",
+   "year": "1996",
+   "journal": "International journal of epidemiology",
+   "pmid": "8921481",
+   "doi": "10.1093/ije/25.5.959",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33193050",
+   "engine": "pubmed",
+   "title": "The Role of Maternal Smoking in Sudden Fetal and Infant Death Pathogenesis.",
+   "text": "Maternal smoking is a risk factor for both sudden infant death syndrome (SIDS) and sudden intrauterine unexplained death syndrome (SIUDS). Both SIDS and SIUDS are more frequently observed in infants of smoking mothers. The global prevalence of smoking during pregnancy is 1.7% and up to 8.1% of women in Europe smoke during pregnancy and worldwide 250 million women smoke during pregnancy. Infants born to mothers who smoke have an abnormal response to hypoxia and hypercarbia and they also have reduced arousal responses. The harmful effects of tobacco smoke are mainly mediated by release of carbon monoxide and nicotine. Nicotine can enter the fetal circulation and affect multiple developing organs including the lungs, adrenal glands and the brain. Abnormalities in brainstem nuclei crucial to respiratory control, the cerebral cortex and the autonomic nervous system have been demonstrated. In addition, hypodevelopment of the intermediolateral nucleus in the spinal cord has been reported. It initiates episodic respiratory movements that facilitate lung development. Furthermore, abnormal maturation and transmitter levels in the carotid bodies have been described which would make infants more vulnerable to hypoxic challenges. Unfortunately, smoking cessation programs do not appear to have significantly reduced the number of pregnant women who smoke.",
+   "url": "",
+   "year": "2020",
+   "journal": "Frontiers in neurology",
+   "pmid": "33193050",
+   "doi": "10.1038/npjpcrm.2016.67",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:30136404",
+   "engine": "pubmed",
+   "title": "Sudden infant death and social justice: A syndemics approach.",
+   "text": "Sudden unexpected infant death (SUID) and sudden infant death syndrome (SIDS) prevention has focused on modifying individual behavioural risk factors, especially bedsharing. Yet these deaths are most common among poor and marginalized people in wealthy countries, including U.S. Blacks, American Indians/Alaskan Natives, New Zealand Māori, Australian Aborigines, indigenous Canadians, and low-income British people. The United States now has the world's highest prevalence of SUID/SIDS, where even Whites' SIDS prevalence now approaches that of the Māori. Using public databases and the literature, we examine SUID/SIDS prevalence and the following risk factors in selected world populations: maternal smoking, preterm birth, alcohol use, poor prenatal care, sleep position, bedsharing, and formula feeding. Our findings suggest that risk factors cluster in high-prevalence populations, many are linked to poverty and discrimination and have independent effects on perinatal outcomes. Moreover, populations with the world's lowest rates of SUID/SIDS have low income-inequality or high relative wealth, yet have high to moderate rates of bedsharing. Employing syndemics theory, we suggest that disproportionately high prevalence of SUID/SIDS is primarily the result of socially driven, co-occurring epidemics that may act synergistically to amplify risk. SUID must be examined through the lens of structural inequity and the legacy of historical trauma. Emphasis on bedsharing may divert attention from risk reduction from structural interventions, breastfeeding, prenatal care, and tobacco cessation. Medical organizations play an important role in advocating for policies that address the root causes of infant mortality via poverty and discrimination interventions, tobacco control, and culturally appropriate support to families.",
+   "url": "",
+   "year": "2019",
+   "journal": "Maternal & child nutrition",
+   "pmid": "30136404",
+   "doi": "10.1016/j.legalmed.2012.10.007",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:19169678",
+   "engine": "pubmed",
+   "title": "Smoking in pregnancy and lactation: a review of risks and cessation strategies.",
+   "text": "Despite documented evidence of harm to fetus and infant, a substantial number of women continue to smoke during pregnancy and lactation. To examine the literature regarding smoking during pregnancy and breastfeeding to ascertain adverse effects as well as the efficacy of interventions to enable women to stop smoking in the perinatal period. A comprehensive literature search was undertaken to identify all published studies reporting on smoking in pregnancy and lactation. MEDLINE, EMBASE, PUBMED, and Web of Science databases were searched for studies published in English from 1966 to 2008 that reported on smoking in pregnancy and breastfeeding, with information on adverse effects and on all forms of smoking cessation, including behavioral interventions, nicotine replacement therapy, and pharmacotherapy such as antidepressants. There is evidence that smoking in pregnancy and lactation may cause many adverse affects in the perinatal period, childhood, and up to adulthood. These adverse effects include infertility, ectopic pregnancy, spontaneous abortion, placenta insufficiency, low birth weight, fetal growth restriction, preterm delivery, orofacial clefts, SIDS, craniosynostosis, clubfoot, childhood respiratory disease, attention deficit disorder, and some childhood cancers. A number of strategies have been developed to assist pregnant women in quitting smoking, including both behavioral interventions and pharmacological therapies, such as nicotine replacement and antidepressant therapy. Behavioral interventions report only modest success rates. Nicotine replacement therapy and antidepressants appear to be safe to use in pregnancy, but do not achieve a substantially higher success rate for quitting.",
+   "url": "",
+   "year": "2009",
+   "journal": "European journal of clinical pharmacology",
+   "pmid": "19169678",
+   "doi": "10.1007/s00228-008-0609-0",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:36271297",
+   "engine": "pubmed",
+   "title": "Racial differences in the impact of maternal smoking on sudden unexpected infant death.",
+   "text": "Prenatal smoking increases the risk of Sudden Unexpected Infant Death (SUID). Whether exposure patterns and associations differ by race requires further study. Determine if patterns of exposure and associations between SUID and maternal smoking before and during pregnancy differ by race. Using U.S. National Center for Health Statistics linked birth/infant death files 2012-2013, we documented SUID by smoking duration and race. Maternal smoking history: never, pre-pregnancy only, and pre-pregnancy plus first, first, second, or all trimesters. Smoking was more common in non-Hispanic White (NHW) than non-Hispanic Black (NHB) mothers and more evident for both in SUID cases. The most common exposure duration is from before and throughout pregnancy (SUID: 78.3% NHW, 66.9% NHB; Survivors: 60.22% and 53.96%, respectively). NHB vs. NHW SUID rates per 1000 live births were 1.07 vs. 0.34 for non-smokers and 3.06 and 1.79 for smokers, ORs trended upward for both with increasing smoking duration. Fewer NHB mothers smoked, but both NHB and NHW groups exhibited a dose-response relationship between smoking duration and SUID. The most common duration was from before to the end of pregnancy, suggesting difficulty in quitting and a need for effective interventions.",
+   "url": "",
+   "year": "2023",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "36271297",
+   "doi": "10.1093/jnen/nlz062",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:27734747",
+   "engine": "pubmed",
+   "title": "Maternal and obstetrical predictors of sudden infant death syndrome (SIDS).",
+   "text": "Public Health initiatives, such as the \"Safe to Sleep\" campaign, have traditionally targeted infants' risk factors for the prevention of Sudden Infant Death Syndrome (SIDS). However, controversy remains regarding maternal and obstetrical risk factors for SIDS. In our study, we sought out to determine both modifiable and non-modifiable obstetrical and maternal risk factors associated with SIDS. We conducted a population-based cohort study using the CDC's Linked Birth-Infant Death data from the United States for the year 2010. The impact of several obstetrical and maternal risk factors on the risk of overall infant mortality and SIDS was estimated using unconditional regression analysis, adjusting for relevant confounders. Our cohort consisted of 4,007,105 deliveries and 24,174 infant deaths during the first year of life, of which 1991 (8.2%) were due to SIDS. Prominent risk factors for SIDS included (OR [95% CI]): black race, 1.89 [1.68-2.13]; maternal smoking, 3.56 [3.18-3.99]; maternal chronic hypertension, 1.73 [1.21-2.48]; gestational hypertension, 1.51 [1.23-1.87]; premature birth <37 weeks, 2.16 [1.82-2.55]; IUGR, 2.46 [2.14-2.82]; and being a twin, 1.81 [1.43-2.29], p < 0.0001. Relative to a cohort of infants who died of other causes, risk factors with a predilection for SIDS were maternal smoking, 2.48 [2.16-2.83] and being a twin, 1.52 [1.21-1.91], p < 0.0001. Conclusions for practice: While certain socio-demographic and gestational characteristics are important risk factors, maternal smoking remains the strongest prenatal modifiable risk factor for SIDS. We recommend the continuation of Public Health initiatives that promote safe infant sleeping practices and smoking cessation during and after pregnancy.",
+   "url": "",
+   "year": "2017",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "27734747",
+   "doi": "10.1080/14767058.2016.1247265",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:7699353",
+   "engine": "pubmed",
+   "title": "Effect of maternal cigarette smoking on pregnancy complications and sudden infant death syndrome.",
+   "text": "The purpose of this study was to estimate the annual morbidity and mortality among fetuses and infants that can be attributed to the use of tobacco products by pregnant women. Published research reports identified by literature review were combined in a series of meta-analyses to compute pooled risk ratios, which, in turn, were used to determine the population attributable risk. Each year, use of tobacco products is responsible for an estimated 19,000 to 141,000 tobacco-induced abortions, 32,000 to 61,000 infants born with low birthweight, and 14,000 to 26,000 infants who require admission to neonatal intensive care units. Tobacco use is also annually responsible for an estimated 1900 to 4800 infant deaths resulting from perinatal disorders, and 1200 to 2200 deaths from sudden infant death syndrome (SIDS). Tobacco use is an important preventable cause of abortions, low birthweight, and deaths from perinatal disorders and SIDS. All pregnant women should be advised that smoking places their unborn children in danger. The low success rate of smoking cessation among pregnant women suggests that efforts to reduce the complications of pregnancy attributable to tobacco use by pregnant women should focus on preventing nicotine addiction among teenaged girls.",
+   "url": "",
+   "year": "1995",
+   "journal": "The Journal of family practice",
+   "pmid": "7699353",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:30858347",
+   "engine": "pubmed",
+   "title": "Maternal Smoking Before and During Pregnancy and the Risk of Sudden Unexpected Infant Death.",
+   "text": "Maternal smoking during pregnancy is an established risk factor for sudden unexpected infant death (SUID). Here, we aim to investigate the effects of maternal prepregnancy smoking, reduction during pregnancy, and smoking during pregnancy on SUID rates. We analyzed the Centers for Disease Control and Prevention Birth Cohort Linked Birth/Infant Death Data Set (2007-2011: 20 685 463 births and 19 127 SUIDs). SUID was defined as deaths at <1 year of age with International Classification of Diseases, 10th Revision codes R95 (sudden infant death syndrome), R99 (ill-defined or unknown cause), or W75 (accidental suffocation or strangulation in bed). SUID risk more than doubled (adjusted odds ratio [aOR] = 2.44; 95% confidence interval [CI] 2.31-2.57) with any maternal smoking during pregnancy and increased twofold between no smoking and smoking 1 cigarette daily throughout pregnancy. For 1 to 20 cigarettes per day, the probability of SUID increased linearly, with each additional cigarette smoked per day increasing the odds by 0.07 from 1 to 20 cigarettes; beyond 20 cigarettes, the relationship plateaued. Mothers who quit or reduced their smoking decreased their odds compared with those who continued smoking (reduced: aOR = 0.88, 95% CI 0.79-0.98; quit: aOR = 0.77, 95% CI 0.67-0.87). If we assume causality, 22% of SUIDs in the United States can be directly attributed to maternal smoking during pregnancy. These data support the need for smoking cessation before pregnancy. If no women smoked in pregnancy, SUID rates in the United States could be reduced substantially.",
+   "url": "",
+   "year": "2019",
+   "journal": "Pediatrics",
+   "pmid": "30858347",
+   "doi": "10.1542/peds.2018-3325",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:11330657",
+   "engine": "pubmed",
+   "title": "Risks and benefits of nicotine to aid smoking cessation in pregnancy.",
+   "text": "Cigarette smoking during pregnancy is the single largest modifiable risk for pregnancy-related morbidity and mortality in the US. Addiction to nicotine prevents many pregnant women who wish to quit smoking from doing so. The safety and efficacy of nicotine replacement therapy (NRT) for smoking cessation during pregnancy have not been well studied. Nicotine is classified by the US Food and Drug Administration as a Pregnancy Category D drug. Animal studies indicate that nicotine adversely affects the developing fetal CNS, and nicotine effects on the brain may be involved in the pathophysiology of sudden infant death syndrome (SIDS). It has been assumed that the cardiovascular effects of nicotine resulting in reduced blood flow to the placenta (uteroplacental insufficiency) is the predominant mechanism of the reproductive toxicity of cigarette smoking during pregnancy. Short term high doses of nicotine in pregnant animals do adversely affect the maternal and fetal cardiovascular systems. However, studies of the acute effects of NRT in pregnant humans indicate that nicotine alone has minimal effects upon the maternal and fetal cardiovascular systems. Cigarette smoking delivers thousands of chemicals, some of which are well documented reproductive toxins (e.g. carbon monoxide and lead). A myriad of cellular and molecular biological abnormalities have been documented in placentas, fetuses, and newborns of pregnant women who smoke. The cumulative abnormalities produced by the various toxins in cigarette smoke are probably responsible for the numerous adverse reproductive outcomes associated with smoking. It is doubtful that the reproductive toxicity of cigarette smoking is primarily related to nicotine. We recommend the following. Efficacy trials of NRT as adjunctive therapy for smoking cessation during pregnancy should be conducted. The initial dose of nicotine in NRT should be similar to the dose of nicotine that the pregnant woman received from smoking. Intermittent-use formulations of NRT (gum, spray, inhaler) are preferred because the total dose of nicotine delivered to the fetus will be less than with continuous-use formulations (transdermal patch). A national registry for NRT use during pregnancy should be created to prospectively collect obstetrical outcome data from NRT efficacy trials and from individual use. The goal of this registry would be to determine the safety of NRT use during pregnancy, especially with respect to uncommon outcomes such as placental abruption. Finally, our review of the data indicate that minimal amounts of nicotine are excreted into breast milk and that NRT can be safely used by breast-feeding mothers.",
+   "url": "",
+   "year": "2001",
+   "journal": "Drug safety",
+   "pmid": "11330657",
+   "doi": "10.2165/00002018-200124040-00005",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:34913189",
+   "engine": "pubmed",
+   "title": "Neurological repercussions of neonatal nicotine exposure: A review.",
+   "text": "Smoking during pregnancy is hazardous to both the mother and the foetus, according to a substantial amount of recorded data. Exposure to nicotine and other compounds in cigarette smoke increases the risk of sudden infant death syndrome (SIDS) by two to five times during pregnancy. Serotonergic abnormalities have been discovered in SIDS infants in the zone of the medulla oblongata, which is known to control cardio-respiratory function. SIDS establishes a connection between depression, learning difficulties and behavioural disorders. Prenatal nicotine intake during the second trimester affects the dopaminergic neurological system, making the foetal brain more susceptible to nicotine and developing ADHD symptoms not just in a foetus but in adolescents also. Prenatal nicotine exposure alters the neurological route of neurotransmitters, acetylcholine and dopamine. Nicotine enhances neuronal activity in adults but desensitizes these processes in babies and young children exposed prenatally. The impact of a neurotoxin like nicotine is determined by the amount and duration of exposure. Continued exposure throughout pregnancy will influence a wide range of activities in the neurodevelopment, whereas exposure confined to a single stage of pregnancy may only affect the processes that are forming at that stage. To decrease the effect of nicotine on neonates due to maternal smoking strategies like nicotine replacement therapy (NRT), folic acid treatment and other behavioural treatments have been studied. Hence, this review focuses on the impact of exposure to nicotine on neonates, which results in various neurological consequences and smoking cessation therapies.",
+   "url": "",
+   "year": "2022",
+   "journal": "International journal of developmental neuroscience : the official journal of the International Society for Developmental Neuroscience",
+   "pmid": "34913189",
+   "doi": "10.1002/jdn.10163",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:32818512",
+   "engine": "pubmed",
+   "title": "Decreasing smoking during pregnancy: Potential economic benefit of reducing sudden unexpected infant death.",
+   "text": "Sudden Unexpected Infant Death (SUID) remains the leading cause of death among U.S. infants age 1-12 months. Extensive epidemiological evidence documents maternal prenatal cigarette smoking as a major risk factor for SUID, but leaves unclear whether quitting reduces risk. This Commentary draws attention to a report by Anderson et al. (Pediatrics. 2019, 143[4]) that represents a breakthrough on this question and uses their data on SUID risk reduction to delineate potential economic benefits. Using a five-year (2007-11) U.S. CDC Birth Cohort Linked Birth/Infant Death dataset, Anderson et al. demonstrated that compared to those who continued smoking, women who quit or reduced smoking by third trimester decreased the adjusted odds of SUID risk by 23% (95% CI, 13%-33%) and 12% (95% CI, 2%-21%), respectively. We applied these reductions to the U.S. Department of Health and Human Services' recommended value of a statistical life in 2020 ($10.1 million). Compared to continued smoking during pregnancy, the economic benefits per woman of quitting or reducing smoking are $4700 (95% CI $2700-$6800) and $2500 (95% CI, $400-$4300), respectively. While the U.S. obtained aggregate annual economic benefits of $0.58 (95% CI, 0.35-0.82) billion from pregnant women who quit or reduced smoking, it missed an additional $1.16 (95%CI 0.71-1.60) billion from the women who continued smoking. Delineating the health and economic impacts of decreasing smoking during pregnancy using large epidemiological studies like Anderson et al. is critically important for conducting meaningful economic analyses of the benefits-costs of developing more effective interventions for decreasing smoking during pregnancy.",
+   "url": "",
+   "year": "2020",
+   "journal": "Preventive medicine",
+   "pmid": "32818512",
+   "doi": "10.1093/aje/154.4.322",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:41911268",
+   "engine": "pubmed",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1097/JAN.0000000000000347",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:35620144",
+   "engine": "pubmed",
+   "title": "Maternal Smoking, Alcohol and Recreational Drug Use and the Risk of SIDS Among a US Urban Black Population.",
+   "text": "Rates of sudden infant death syndrome (SIDS) are twice as high among Black infants compared to white infants in the US. While the contribution of sleep environment factors to this disparity is known, little is known about the risk of SIDS among Black infants in relation to maternal prenatal smoking, alcohol and drug use as well as infant smoke exposure. To assess the contribution of maternal substance use during pregnancy and the potential interactions with infant bedsharing in a high-risk, urban Black population. The Chicago Infant Mortality Study (CIMS) collected data on 195 Black infants who died of SIDS and 195 controls matched on race, age and birthweight. Risk of SIDS was calculated for maternal smoking, alcohol and drug use, adjusting for potential confounding variables and other risk factors for SIDS. Interactions between these substance use variables and bedsharing were also calculated. Infants were more likely to die from SIDS if the mother smoked during pregnancy (aOR 3.90, 95% CI 1.37-3.30) and post-pregnancy (aOR 2.49, 95% CI 1.49-4.19). There was a dose response seen between amount smoked during pregnancy and risk of SIDS. Use of alcohol (aOR 2.89, 95% CI 1.29-6.99), cocaine (aOR 4.78, 95% CI 2.45-9.82) and marijuana (aOR 2.76, 95% CI 1.28-5.93) were associated with increased risk of SIDS. In the final, multivariable model controlling for sociodemographic factors and covariates, maternal smoking (aOR 3.03, 95% CI 1.03-8.88) and cocaine use (aOR 4.65, 95% CI 1.02-21.3) during pregnancy remained significant. There were significant, positive interactions between bedsharing and maternal smoking during pregnancy and post-pregnancy, alcohol use and cocaine use. Maternal use of tobacco, alcohol and cocaine during pregnancy is associated with significantly increased risk of SIDS in a Black, urban population. Reducing substance use and eliminating disparities in SIDS, sudden unexpected infant death (SUID) (also known as sudden unexpected death in infancy or SUDI) and infant mortality need to involve more than individual level education, but instead will require a comprehensive examination of the role of social determinants of health as well as a multi-pronged approach to address both maternal and infant health and wellbeing.",
+   "url": "",
+   "year": "2022",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "35620144",
+   "doi": "10.1080/10810730.2011.551990",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:22708221",
+   "engine": "pubmed",
+   "title": "Maternal smoking and alcohol consumption during pregnancy as risk factors for sudden infant death.",
+   "text": "A population based case control study was conducted to examine alcohol consumption and maternal smoking during pregnancy and the risk of SIDS in an Irish population. Each SIDS case (n = 287) was compared with control infants (n = 832) matched for date and place of birth for infants born from 1994 to 2001. Conditional logistic regression was used to investigate differences between Cases and Controls establishing Odds Ratio's (OR) and 95% Confidence Intervals (CI). Mothers who smoked were 3 times more likely to have a SIDS Case, and a dose response effect was apparent, with mothers smoking 1-10 cigarettes/day OR 2.93 (CI 1.50-5.71), and those smoking > 10 cigarettes/day OR 4.36 (CI 2.50-7.61). More Case mothers consumed alcohol during pregnancy than Control mothers and, within drinkers, the amount of alcohol consumed was also greater (p < 0.05). A dose response with frequency of drinking was apparent. The adjusted odds ratio for those consuming alcohol in all three trimesters was 3.59 (CI:1.40-9.20). Both of these risk factors are modifiable and need to be incorporated into antenatal education from a SIDS point of view.",
+   "url": "",
+   "year": "2012",
+   "journal": "Irish medical journal",
+   "pmid": "22708221",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:30582312",
+   "engine": "pubmed",
+   "title": "[INTERVENTIONS FOR SUPPORTING WOMEN TO STOP SMOKING IN PREGNANCY].",
+   "text": "Smoking during pregnancy is a public health problem because of the many adverse effects associated with it. These include intrauterine growth restriction, placenta previa, abruptio placentae, decreased maternal thyroid function, preterm premature rupture of membranes, low birth weight, perinatal mortality, and ectopic pregnancy. An estimated 5-8% of pre-term deliveries, 13-19% of term deliveries of infants with low birth weight, 23-34% cases of sudden infant death syndrome (SIDS), and 5-7% of preterm-related infant deaths can be attributed to prenatal maternal smoking. The risks of smoking during pregnancy extend beyond pregnancy-related complications. Children born to mothers who smoke during pregnancy are at an increased risk of asthma, infantile colic, and childhood obesity. Cigarette smoking and tobacco use during pregnancy have been associated with adverse pregnancy outcomes, including spontaneous pregnancy loss, placental abruption, preterm delivery and low birth weight. In addition, smoking during pregnancy impacts fetal and neonatal development, increase infections rate and is associated with an increased risk for long term pediatric cardiovascular morbidity of the offspring. Identifying maternal tobacco product use allows for targeted interventions. Cessation of tobacco use and prevention of secondhand smoke exposure are key clinical intervention strategies during pregnancy and are recommended by obstetrical guidelines. Inquiry into tobacco use and smoke exposure should be a routine part of the prenatal visit and clinicians should provide pregnancy-tailored counseling for those who smoke. National guidelines from Australia, the UK, New Zealand and Canada recommend the use of nicotine replacement therapy (NRT) by pregnant women who have been unable to quit smoking without medication. According to the American College of Obstetrics and Gynecology, nicotine replacement therapy use in pregnancy has not been sufficiently evaluated to determine safety or efficacy and should only be used under supervision, after a risk benefit analysis. The aim of this review is to provide an overview of current guidelines regarding NRT use in pregnancy, considering the existing evidence base on safety, efficacy and effectiveness.",
+   "url": "",
+   "year": "2018",
+   "journal": "Harefuah",
+   "pmid": "30582312",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:27664161",
+   "engine": "pubmed",
+   "title": "Environmental risk factors for sudden infant death syndrome in Japan.",
+   "text": "While the prevalence of sudden infant death syndrome (SIDS) has decreased worldwide, this decline has plateaued recently. Strategies are needed to resume the constant decrease of SIDS in Japan. A prospective electrocardiographic screening program for infants was performed between July 2010 and March 2011. Parents of 4319 infants were asked about environmental factors related to SIDS through questionnaires at a one-month medical checkup and one year. Parental awareness of prone position, smoke exposure, and breast feeding as environmental factors were 81.4 %, 69.0 %, and 47.8 %, respectively. The prevalence of laying infants exclusively in a supine position was 96.7 %. At the one-month medical checkup, smoking prevalence was 41.7 % in fathers and 2.1 % in mothers. Maternal smoking prevalence was significantly increased at one year after (p < 0.001). Multivariate regression analysis showed that risk factors for new or continued maternal smoking habits were maternal smoking habits at one month (p < 0.001), paternal smoking habits one year later (p < 0.001), and younger maternal age (p = 0.02). Most parents already avoid laying infants in the prone position, and parental smoking is still a SIDS risk concern in Japan. Smoking cessation programs should be further implemented for parents to decrease risks of SIDS in Japan. What is Known: • The prevalence of sudden infant death syndrome (SIDS) has decreased worldwide, however, this decline has plateaued recently. What is New: • Most infants were laid sleeping in the supine position (96.7 %) and were fed breast milk or a mix of expressed milk and formula (92.7 %), and 2.1 % of mothers smoked at the one-month medical checkup. • Maternal smoking prevalence significantly increased from the one-month medical checkup to one year later, and smoking mothers were more likely to feed infants by formula rather than breast milk. • Independent risk factors for new or continued maternal smoking habits included younger maternal age, maternal smoking habits at one month, and paternal smoking habits one year later.",
+   "url": "",
+   "year": "2016",
+   "journal": "European journal of pediatrics",
+   "pmid": "27664161",
+   "doi": "10.1007/s00431-016-2786-7",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24933145",
+   "engine": "pubmed",
+   "title": "Women's perspectives on smoking and pregnancy and graphic warning labels.",
+   "text": "To explore women's knowledge, attitudes, and beliefs about adverse outcomes associated with smoking during pregnancy and which outcomes might motivate cessation; to explore reactions to graphic warnings depicting 2 adverse outcomes. Twelve focus groups were conducted with women of childbearing age who were current smokers. Participants had low to moderate awareness of many outcomes and believed it was acceptable to smoke in the first trimester before knowledge of pregnancy. Perceived susceptibility to outcomes was low. Motivators included risk-focused information, especially serious risks to the baby (eg, stillbirth, SIDS). Graphic warnings produced strong reactions, especially the warning with a real photo. Despite barriers to reducing rates of smoking during pregnancy, educational information and photos depicting babies' risks could motivate women to quit.",
+   "url": "",
+   "year": "2014",
+   "journal": "American journal of health behavior",
+   "pmid": "24933145",
+   "doi": "10.1136/tobac-cocontrol-2013-051170",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32140668",
+   "engine": "pubmed",
+   "title": "Concurrent prenatal drinking and smoking increases risk for SIDS: Safe Passage Study report.",
+   "text": "Sudden infant death syndrome (SIDS) is the leading cause of postneonatal mortality. Although the rate has plateaued, any unexpected death of an infant is a family tragedy thus finding causes and contributors to risk remains a major public health concern. The primary objective of this investigation was to determine patterns of drinking and smoking during pregnancy that increase risk of SIDS. The Safe Passage Study was a prospective, multi-center, observational study with 10,088 women, 11,892 pregnancies, and 12,029 fetuses, followed to 1-year post delivery. Subjects were from two sites in Cape Town, South Africa and five United States sites, including two American Indian Reservations. Group-based trajectory modeling was utilized to categorize patterns of drinking and smoking exposure during pregnancy. One-year outcome was ascertained in 94·2% infants, with 28 SIDS (2·43/1000) and 38 known causes of death (3·30/1000). The increase in relative risk for SIDS, adjusted for key demographic and clinical characteristics, was 11·79 (98·3% CI: 2·59-53·7, p < 0·001) in infants whose mothers reported both prenatal drinking and smoking beyond the first trimester, 3.95 (98·3% CI: 0·44-35·83, p = 0·14), for drinking only beyond the first trimester and 4·86 (95% CI: 0·97-24·27, p = 0·02) for smoking only beyond the first trimester as compared to those unexposed or reported quitting early in pregnancy. Infants prenatally exposed to both alcohol and cigarettes continuing beyond the first trimester have a substantially higher risk for SIDS compared to those unexposed, exposed to alcohol or cigarettes alone, or when mother reported quitting early in pregnancy. Given that prenatal drinking and smoking are modifiable risk factors, these results address a major global public health problem. National Institute on Alcohol Abuse and Alcoholism, Eunice Kennedy Shriver National Institute of Child Health and Human Development, and the National Institute on Deafness and Other Communication Disorders.",
+   "url": "",
+   "year": "2020",
+   "journal": "EClinicalMedicine",
+   "pmid": "32140668",
+   "doi": "10.1016/j.eclinm.2019.100247",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

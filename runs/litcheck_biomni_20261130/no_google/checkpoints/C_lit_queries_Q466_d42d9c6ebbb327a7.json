@@ -1,0 +1,28 @@
+{
+ "exposure_terms": [
+  "air pollution",
+  "particulate matter",
+  "PM2.5",
+  "environmental pollutants",
+  "nitrogen dioxide",
+  "prenatal exposure"
+ ],
+ "outcome_terms": [
+  "sudden infant death",
+  "SIDS",
+  "SUID",
+  "sudden unexpected infant death",
+  "postneonatal mortality",
+  "infant mortality"
+ ],
+ "pubmed": [
+  "(\"air pollution\"[tiab] OR \"particulate matter\"[tiab] OR PM2.5[tiab] OR \"nitrogen dioxide\"[tiab] OR \"environmental pollutants\"[tiab] OR \"Air Pollution\"[Mesh] OR \"Particulate Matter\"[Mesh]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+  "(\"prenatal exposure\"[tiab] OR pregnancy[tiab] OR gestational[tiab] OR maternal[tiab] OR \"Prenatal Exposure Delayed Effects\"[Mesh]) AND (\"air pollution\"[tiab] OR \"particulate matter\"[tiab] OR PM2.5[tiab] OR \"environmental pollutants\"[tiab] OR pesticides[tiab] OR \"heavy metals\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+  "(\"air pollution\"[tiab] OR \"particulate matter\"[tiab] OR PM2.5[tiab]) AND (\"postneonatal mortality\"[tiab] OR \"infant mortality\"[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[tiab] OR cohort[tiab])",
+  "(\"environmental pollutants\"[tiab] OR \"air pollution\"[tiab] OR \"Environmental Exposure\"[Mesh]) AND (\"sudden infant death\"[tiab] OR SUID[tiab]) AND (\"birth certificate\"[tiab] OR linked[tiab] OR registry[tiab] OR \"case-control\"[tiab])"
+ ],
+ "web": [
+  "does air pollution during pregnancy increase risk of sudden infant death (SIDS)",
+  "prenatal exposure to environmental pollutants and SUID risk study"
+ ]
+}

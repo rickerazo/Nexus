@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal age\"[MeSH Terms] OR \"maternal age\"[tiab]) AND (\"Sudden Infant Death\"[MeSH Terms] OR \"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+ "retrieved_at": "2026-12-01T02:01:39.844756Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

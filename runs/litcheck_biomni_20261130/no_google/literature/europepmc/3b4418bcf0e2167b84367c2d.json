@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"PRAMS\"[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab] OR \"Gestational Weight Gain\"[MeSH])",
+ "retrieved_at": "2026-12-01T01:56:12.758212Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

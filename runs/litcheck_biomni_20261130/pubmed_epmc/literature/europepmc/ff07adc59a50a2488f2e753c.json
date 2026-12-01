@@ -1,0 +1,316 @@
+{
+ "engine": "europepmc",
+ "query": "(\"chronic hypertension\" OR \"maternal hypertension\" OR \"hypertensive disorders of pregnancy\") AND (\"infant mortality\" OR \"sudden unexpected infant death\" OR \"sudden infant death\") AND (\"birth certificate\" OR \"linked birth\" OR cohort OR \"case-control\" OR population-based)",
+ "retrieved_at": "2026-12-01T02:04:38.558993Z",
+ "total": 1629,
+ "results": [
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42656538",
+   "engine": "europepmc",
+   "title": "Gestational age, birthweight, and maternal factors associated with neonatal mortality in the United States.",
+   "text": "Background Neonatal mortality remains a key indicator of maternal and infant health and continues to show substantial variation across demographic and clinical groups in the United States. A clearer understanding of nonlinear associations and effect modification may help characterize epidemiologic patterns of neonatal mortality and inform perinatal prevention efforts. Methods We conducted a population-based retrospective cohort study using the U.S. Linked Birth-Infant Death Database from 2015 to 2020. Neonatal mortality was defined as death occurring from day 0 through day 27 after live birth, inclusive. The study included 22,184,639 live births, among which 77,523 neonatal deaths were identified. Multivariable logistic regression was used to estimate adjusted odds ratios and 95% confidence intervals. Restricted cubic splines were used to characterize nonlinear associations, and subgroup analyses were conducted to evaluate potential effect heterogeneity. Results Among 22,184,639 live births, 77,523 neonatal deaths occurred, corresponding to a neonatal mortality rate of 0.35%. Preterm birth was strongly associated with neonatal mortality (aOR, 4.81; 95% CI, 4.62-5.04), as was low birthweight (aOR, 5.21; 95% CI, 5.04-5.45). Late or absent prenatal care was associated with higher odds of neonatal mortality (aOR, 1.70; 95% CI, 1.60-1.82), as were non-Hispanic Black race/ethnicity (aOR, 1.45; 95% CI, 1.38-1.53), maternal smoking (aOR, 1.35; 95% CI, 1.28-1.43), hypertensive disorders of pregnancy (aOR, 1.22; 95% CI, 1.15-1.31), and male infant sex (aOR, 1.12; 95% CI, 1.08-1.16). Restricted cubic spline analyses showed nonlinear associations for both gestational age and birthweight, with the lowest mortality odds near 39-40 weeks and approximately 3,200-3,600 g. Conclusion In this nationwide observational cohort, gestational age, birthweight, and several maternal and infant characteristics were associated with neonatal mortality. The identified nonlinear patterns and subgroup differences may help characterize population-level mortality gradients and identify groups with comparatively elevated risk, although causal inferences cannot be made.",
+   "url": "https://europepmc.org/article/MED/42656538",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "42656538",
+   "doi": "10.3389/fpubh.2026.1840829",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42684701",
+   "engine": "europepmc",
+   "title": "Perinatal Depression and Infant Mortality.",
+   "text": "Importance Perinatal depression is the most common maternal morbidity, but few US studies have examined whether perinatal depression is associated with infant mortality. Objectives To examine the association between maternal depressive symptoms and infant mortality, assess heterogeneity by maternal and infant demographic and socioeconomic characteristics and risk factors, and explore heterogeneity across leading causes of infant mortality. Design, setting, and participants This population-based retrospective cohort study used birth records from 2016 to 2020 linked to death records from 2016 to 2021 in New Jersey, which mandates screening for depressive symptoms in the immediate postpartum period. The cohort included singleton infants born in New Jersey between 2016 and 2020. Statistical analysis was performed between October 2025 and June 2026. Exposures Edinburgh Postnatal Depression Scale score of 10 or higher, which indicated maternal depressive symptoms. Main outcomes and measures The primary outcome was infant death within 364 days after birth. Adjusted relative risk (ARR) of infant death was estimated using log-link generalized linear models. Results Among the 414 890 infants (212 760 males [51.3%]) with complete data included in the analysis, 413 984 (99.8%) did not die and 906 (0.2%) died. Their mothers had a mean (SD) age of 30.5 (5.7) years, and 63.0% were born in the US, 60.0% were privately insured, and 70.6% completed high school or college. The infant mortality rate was 7.2 per 1000 births for infants whose mothers had depressive symptoms and 2.0 per 1000 births for infants whose mothers did not have depressive symptoms. After statistical adjustment for covariates, the relative risk of death within 364 days after birth was higher for infants of mothers with depressive symptoms compared with infants of mothers without depressive symptoms (model 2: ARR, 2.89; 95% CI, 2.36-3.54). This association was consistent across maternal race and ethnicity, educational level, insurance status, and infant preterm birth. Associations were found between maternal depressive symptoms and infant deaths with these leading causes: prematurity-related conditions (ARR, 4.07; 95% CI, 2.82-5.87), perinatal conditions (ARR, 5.12; 95% CI, 3.39-7.73), congenital malformations and chromosomal abnormalities (ARR, 3.56; 95% CI, 2.14-5.94), and sudden infant death syndrome (ARR, 2.08; 95% CI, 1.11-3.89). Conclusions and relevance In this cohort study, infants born to mothers with depressive symptoms had a higher risk of death before 1 year of age compared with infants whose mothers had no depressive symptoms. Expanding maternal depression screening and interventions for individuals with depressive symptoms is critical for improving maternal and infant health.",
+   "url": "https://europepmc.org/article/MED/42684701",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42684701",
+   "doi": "10.1001/jamanetworkopen.2026.31364",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42054280",
+   "engine": "europepmc",
+   "title": "The association between state-level negative racial sentiment and maternal hypertension in the US from 2016 to 2021: An observational study using Twitter data.",
+   "text": "Background Racial disparities in maternal hypertension (i.e., prepregnancy and gestational) due to experiences of racism may contribute to ongoing racial disparities in US birth outcomes, including low birth weight and preterm birth. Despite evidence linking racism and adverse birth outcomes, no studies have examined the plausible association between area-level negative racial sentiment and disparities in maternal hypertension. To address this gap, we used 2016-2021 US birth certificate data to examine the associations between state-level Twitter-derived negative sentiments toward racial/ethnic minorities and maternal hypertension. We further examined if these associations increased during periods of heightened racial discrimination. Methods We used 2016-2021 US natality data with geographic identifiers for pregnancy data for singleton births (n = 22,618,566) and a random sample of 1% of publicly available tweets from 2016-2021 (n = 56,400,097) using Twitter's Academic Application Programming Interface. We calculated annual state-level negative racial sentiment by averaging sentiment scores of all posts referencing a racial category. These scores, divided into quartiles, included five sentiment measures: one toward all racially minoritized groups and four race-specific (Black, Asian, Latinx, and White). We merged data for each year and used log-binomial regression to estimate prevalence rate ratios (PRRs) for prepregnancy and gestational hypertension, adjusting for individual maternal characteristics and state-level demographics. We additionally stratified analyses into time periods before and during the COVID-19 pandemic and Black Lives Matter movement (2016-2019 and 2020-2021, respectively). Results In our sample, 2.2% of individuals had prepregnancy hypertension and 7.7% had gestational hypertension. From 2016-2021, the prevalence of both types of maternal hypertension increased for individuals across all racial and ethnic groups. Individuals in states with the highest quartile of negative racial minority sentiment had a 36% higher (95% CI: 1%-83%) prevalence of prepregnancy hypertension and a 20% higher (95% CI: 0%-45%) prevalence of gestational hypertension compared to those in the lowest quartile. In 2020 and 2021, the prevalence of prepregnancy hypertension among individuals in racially minoritized groups was 51% greater (95% CI:12%-103%) in the 4th quartile compared to the 1st quartile and showed a higher magnitude of association compared to 2016-2019. In 2020-2021, among Black individuals, those in the highest quartile of anti-Black sentiment had a 31% higher (95% CI: 2%-69%) prevalence of prepregnancy hypertension, and the 19% increase in prepregnancy hypertension among Asian individuals in the highest quartile of anti-Asian sentiment was borderline significant (95% CI: 0%-44%). Patterns for gestational hypertension were not consistent across time and when examining race-specific sentiment. Conclusion Higher levels of state-level negative racial sentiment are associated with increased prevalence of prepregnancy and gestational hypertension among racially minoritized groups, and the association with prepregnancy hypertension appears to strengthen during periods of heightened racial tension and discrimination. These findings highlight the role of area-level racism as a contributor to maternal health disparities.",
+   "url": "https://europepmc.org/article/MED/42054280",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "42054280",
+   "doi": "10.1371/journal.pone.0346564",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:42596936",
+   "engine": "europepmc",
+   "title": "Targeted regulation of abortion providers and infant mortality.",
+   "text": "Introduction Abortion restrictions on pregnant people, such as those that limit gestational age or ban abortion altogether, have been associated with infant mortality, but little is known about whether laws restricting abortion providers and clinics providing abortions have similar associations. This study examines the association between laws that restrict abortion providers, known as TRAP (targeted regulations of abortion providers) laws, and infant mortality on a state level. Methods This cross-sectional analysis was performed utilizing 2016-2021 Phase 8 data from the Pregnancy Risk Assessment Monitoring System (PRAMS). PRAMS data were linked with Guttmacher Institute data about state TRAP laws from 2016 to 2021. Infant death rates were calculated using PRAMS data of self-reported infant deaths. Multivariable Poisson regression testing the association between the existence of TRAP laws in a state and infant mortality was performed, adjusting for individual-level sociodemographic factors available in PRAMS. The exposure was defined as the existence of at least one TRAP law in a state during the study period. Results Among 178,210 participants, representing a weighted population of 9,099,586 birthing people, 47.5% people lived in states ( n = 19) that had at least one TRAP law during the study period. Overall, 0.4% of participants reported an infant death. In adjusted analysis, there was a 36% greater likelihood of infant mortality (adjusted incident rate ratio [aIRR], 1.36; 95% confidence interval [CI], 1.13-1.63) in states with TRAP laws in comparison to those without TRAP laws. Conclusions TRAP laws are associated with a greater likelihood of infant mortality, even after accounting for potential individual-level confounders. Restricted access to abortion may result in people with high-risk maternal or fetal health conditions continuing pregnancy rather than receiving desired abortion services.",
+   "url": "https://europepmc.org/article/MED/42596936",
+   "year": "2026",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42596936",
+   "doi": "10.1002/pmf2.70320",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42419738",
+   "engine": "europepmc",
+   "title": "Impacts of Paid Family Leave on Perinatal Health: A Nationwide Quasi-Experimental Study.",
+   "text": "Objectives The United States remains the only high-income nation without a national paid family leave (PFL) policy. It also has persistently high maternal and infant mortality rates. Understanding PFL impacts on perinatal health is critical. We determined the impact of state PFL policies on perinatal health, with additional focus on socioeconomic disparities. Methods We analyzed live singleton births using 2016 to 2022 birth certificate data (N = 11 452 411). We conducted a quasi-experimental analysis using heterogeneity-robust differences in differences, comparing pre-post trends in a comprehensive set of perinatal outcomes in jurisdictions with (Connecticut; Washington, DC; Massachusetts; New York; and Washington) and non-South states without PFL. Analyses were additionally stratified by maternal race and ethnicity, education, insurance, and Special Supplemental Nutrition Program for Women, Infants, and Children participation and adjusted for individual- and state-level time-varying covariates. Results Hypertensive disorders of pregnancy risk decreased by 13% following PFL implementation, as did excess gestational weight gain. PFL implementation was associated with modest increases in small for gestational age (0.290 percentage points [pp]; 95% CI, -0.300 to -0.102), preterm birth (0.590 pp; 95% CI, 0.465-0.715), and lower mean birthweight (-5.205 g; 95% CI, -7.096 to -3.314). Socioeconomically disadvantaged subgroups saw higher risks of adverse birth outcomes but improved maternal outcomes. Conclusions This study adds to prior research that found that PFL is associated with improvements in parental health and breastfeeding in the United States. Our findings suggest that state PFL policies had mixed impacts on perinatal health; further investigation of policy parameters and mechanisms is warranted.",
+   "url": "https://europepmc.org/article/MED/42419738",
+   "year": "2026",
+   "journal": "Pediatrics",
+   "pmid": "42419738",
+   "doi": "10.1542/peds.2025-074791",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40802162",
+   "engine": "europepmc",
+   "title": "Examining the Role of Race in Maternal Morbidities and Adverse Infant Birth Outcomes in Florida (2004 to 2022) - A Retrospective Exploratory Analysis.",
+   "text": "Background Studies reporting maternal morbidities and adverse infant outcomes group Hispanics together without considering the implications of racial identity, particularly among Black Hispanics in the United States. Objective This study aims to examine maternal morbidity and adverse infant birth outcomes across racially and ethnically diverse groups in Florida (from 2004-2022), with particular attention to the heterogeneity within the Hispanic population. Methods We conducted a retrospective secondary analysis of Florida birth certificate data from 2004 to 2022 (N = 3,364,973), examining maternal morbidity (hypertensive disorders in pregnancy, gestational diabetes) and adverse infant outcomes (preterm birth, small or large for gestational age). Outcomes were stratified by race and ethnicity. Logistic regression models were employed to estimate crude and adjusted odds ratios while controlling for key sociodemographic covariates. Results Black Hispanic mothers had higher odds of hypertensive disorders in pregnancy, but no significant difference in gestational diabetes after considering the independent impact of race and ethnicity. Their infants had lower odds of preterm birth and small-for-gestational-age, and higher odds of large-for-gestational-age after considering the independent impact of race and ethnicity. Compared to other groups, Black Hispanics had the lowest rates of private insurance, educational attainment, and prenatal care adequacy, highlighting sociodemographic disparities alongside clinical outcomes. Conclusion Our findings highlight nuanced disparities in maternal and infant outcomes for Black Hispanics. Further investigation is essential to understand why maternal health outcomes for Black Hispanics align more closely with their Black counterparts, while infant outcomes diverge, emphasizing the need for disaggregated analyses within the Hispanic population.",
+   "url": "https://europepmc.org/article/MED/40802162",
+   "year": "2026",
+   "journal": "Journal of racial and ethnic health disparities",
+   "pmid": "40802162",
+   "doi": "10.1007/s40615-025-02599-z",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42678958",
+   "engine": "europepmc",
+   "title": "Maternal body mass index in early pregnancy and offspring mortality up to early adulthood: A nationwide cohort study.",
+   "text": "Background Obesity is increasingly common among women of childbearing age worldwide. Maternal obesity during pregnancy may have long-term implications for offspring health, but its association with offspring mortality remains not well understood. In this nationwide cohort study, we examined the associations of maternal body mass index (BMI) in early pregnancy with all-cause and cause-specific mortality in offspring. Methods and findings We included 2,606,684 live births in Sweden during 1982-2014 (except for 1990 and 1991) and followed them from birth until death, emigration from Sweden, or December 31, 2023, whichever came first. Information on maternal BMI during early pregnancy was obtained from the Medical Birth Register and was categorized as: underweight (BMI Conclusions Offspring born to mothers with overweight or obesity during early pregnancy had an increased risk of premature mortality up to early adulthood. Given the rising obesity rate in women of childbearing age, our findings underscore the need to better understand the underlying mechanisms for this association. If confirmed by further studies, these results highlight the importance of achieving a healthy maternal BMI prior to conception as a potential strategy to improve child health.",
+   "url": "https://europepmc.org/article/MED/42678958",
+   "year": "2026",
+   "journal": "PLoS medicine",
+   "pmid": "42678958",
+   "doi": "10.1371/journal.pmed.1005217",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42455798",
+   "engine": "europepmc",
+   "title": "Commonest causes of maternal mortality in Nigeria: a situational report requiring an urgent action.",
+   "text": "Abstract Maternal mortality remains a critical public health challenge in Nigeria, with rates far exceeding global targets. This narrative review correlates findings from peer-reviewed studies published between 2015 and 2025 to assess the burden, causes, and contributing factors of maternal mortality across Nigeria's six geopolitical zones. PubMed and Google Scholar were searched using predefined keywords, and studies reporting maternal mortality ratios (MMRs), causes of death, or contributing factors from Nigerian health facilities or population-based surveys were included. Hypertensive disorders of pregnancy (HDP) and obstetric hemorrhage were consistently identified as the leading direct causes of maternal death, while complications of unsafe abortion and sepsis were also prominent. Most of the non-medical contributing factors identified in this review study were poor utilization of prenatal care (PNC) services, limited access to healthcare facilities, financial constraints, and low educational attainment. Significant regional variation was observed, with facility-based MMRs ranging from 383 to 7,364 per 100,000 live births. This study emphasizes the urgent need for strengthened PNC delivery, improved emergency obstetric services, health workforce development, and targeted community health education to reduce maternal mortality in Nigeria. Lay summary Deaths from pregnancy-related causes remain a major public health concern, especially in less developed countries. Nigeria is one of the countries with high pregnancy-related deaths. A substantial number of women who become pregnant in Nigeria never make it through the pregnancy. Our study investigated pregnancy-related deaths and their responsible factors across Nigeria. We found out that most of these deaths are caused by pregnancy-related bleeding, high blood pressure, and their complications. Pregnant women who do not attend prenatal care and those with low socioeconomic status are affected the most. Understanding the causes and contributing factors behind pregnancy-related deaths can help create ways to reduce this serious public health problem.",
+   "url": "https://europepmc.org/article/MED/42455798",
+   "year": "2026",
+   "journal": "Reproduction & fertility",
+   "pmid": "42455798",
+   "doi": "10.1530/raf-25-0144",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42685582",
+   "engine": "europepmc",
+   "title": "Neonatal outcome gains from sFlt-1/PlGF testing in hypertensive disorders of pregnancy: Modeled estimates from real-world data in the US.",
+   "text": "Hypertensive disorders of pregnancy (HDP) affect the incidence of preterm birth. The sFlt-1/PlGF ratio test predicts preeclampsia progression, but its effect on neonatal outcomes is understudied. This study estimated reductions in neonatal mortality and morbidity through sFlt-1/PlGF-guided management for hospitalized patients with HDP. Using a decision-analytic model with PRAECIS and BEACON data and neonatal outcomes from a U.S. cohort of 760,000 infants, outcomes were estimated for patients with HDP at 24-35 weeks' gestation. Results indicated biomarker-guided management was associated with averting 1 death and 75 morbidity cases per 1000 preterm deliveries. sFlt-1/PlGF-guided management could reduce preterm neonatal mortality and morbidity.",
+   "url": "https://europepmc.org/article/MED/42685582",
+   "year": "2026",
+   "journal": "Pregnancy hypertension",
+   "pmid": "42685582",
+   "doi": "10.1016/j.preghy.2026.101507",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42827513",
+   "engine": "europepmc",
+   "title": "Efficacy and safety of maternal RSV vaccination against infant lower respiratory tract infections: a systematic review and meta-analysis.",
+   "text": "Background Respiratory syncytial virus (RSV) is the leading cause of infant lower respiratory tract infection (LRTI) and hospitalisation worldwide. Maternal RSV prefusion F (RSVpreF) vaccination protects infants through transplacental antibody transfer. We aimed to synthesise the efficacy, real-world effectiveness, and safety of maternal RSV vaccination for preventing infant LRTI, integrating randomised and observational evidence. Methods We searched PubMed, Embase, Scopus, and Cochrane CENTRAL (to June 2026) for randomised controlled trials (RCTs) and observational studies of maternal RSV vaccination reporting infant LRTI, hospitalisation, or maternal-infant safety. A single reviewer, with large language model-assisted verification, screened records, extracted data, and assessed risk of bias (RoB 2; Newcastle-Ottawa Scale). Randomised and observational evidence were pooled separately using random-effects models; overlapping populations were resolved based on study periods and named participating sites. Certainty was rated with GRADE (PROSPERO CRD420261400053). Results Twenty-four studies (9 RCTs enrolling approximately 18,600 pregnant women, 15 observational) were included; all 15 observational studies evaluated the licensed Pfizer vaccine (Abrysvo). Pooled vaccine effectiveness against infant RSV-associated hospitalisation was 79.7% (95% CI 73.9-84.2) within 3 months and 68.1% (57.1-76.3) through 6 months. Randomised efficacy against severe RSV-LRTI was 70% for the licensed Pfizer vaccine, closely concordant with the real-world effectiveness; efficacy against medically attended RSV-LRTI was 51.5% (36.3-63.1). Preterm birth was modestly increased in the randomised trials (Mantel-Haenszel RR 1.17, 95% CI 1.03-1.32), but the signal was not robust: it became non-significant after excluding the GSK trial (GRACE; 1.10, 0.95-1.27), and for the licensed Pfizer vaccine, the increase was small and not robustly significant (pivotal MATISSE trial 1.20, 0.98-1.46; three-trial Pfizer pool 1.21, 1.00-1.46), while observational data showed a biologically implausible protective association (0.90, 0.82-0.99), consistent with healthy vaccinee confounding. No other maternal or neonatal safety signal was identified. Certainty of evidence was moderate for effectiveness and efficacy. Conclusion Maternal RSVpreF vaccination confers substantial, generalisable protection against infant RSV disease, with randomised and real-world evidence in close agreement. For the licensed Pfizer vaccine administered within its approved 32-36-week window, no robustly significant increase in preterm birth is established, supporting its continued programmatic use alongside ongoing post-marketing surveillance. Systematic review registration Unique Identifier: CRD420261400053 https://www.crd.york.ac.uk/PROSPERO/view/CRD420261400053.",
+   "url": "https://europepmc.org/article/MED/42827513",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "42827513",
+   "doi": "10.3389/fpubh.2026.1935421",
+   "pub_types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "systematic-review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42624778",
+   "engine": "europepmc",
+   "title": "Maternal Hypertension, Diabetes, and Preterm Birth Risk Among Infants With Trisomy 21 in Texas, 1999-2018.",
+   "text": "Background The preterm birth rate among infants with trisomy 21 is more than twice the rate among the general population. Maternal hypertension and diabetes are established risk factors for preterm birth in the general population; however, their impact on pregnancies of infants with trisomy 21 is unknown. This study aimed to evaluate the association between maternal hypertensive disorders/diabetes and preterm birth among infants with trisomy 21. Methods We utilized data from the Texas Birth Defects Registry for deliveries between 1999 and 2018 (n = 9355). We conducted Poisson regression to estimate crude and adjusted risk ratios for preterm birth associated with any maternal hypertension and any diabetes, and their subtypes (pregestational, gestational). We also evaluated the risk associated with exposure to both (co-occurring) conditions compared to neither. Stratified analyses were conducted by racial/ethnic subgroups, preterm subtypes ( Results We found that maternal hypertension and diabetes were associated with 50% and 21% higher risk for preterm birth, respectively, while the presence of both conditions versus neither was associated with a 71% higher risk. The association with hypertension was much stronger for delivery at Conclusions Our findings shed light on the role of maternal hypertension and diabetes in preterm birth risk among infants with trisomy 21, particularly when both conditions co-occur and for extremely to very preterm birth.",
+   "url": "https://europepmc.org/article/MED/42624778",
+   "year": "2026",
+   "journal": "Birth defects research",
+   "pmid": "42624778",
+   "doi": "10.1002/bdr2.70107",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42731727",
+   "engine": "europepmc",
+   "title": "Perinatal outcomes in individuals with co-occurring anxiety and/or depression and substance use in pregnancy.",
+   "text": "Background The prevalence of substance use and mental health disorders is rising in pregnancy, however there is a paucity of evidence of how co-occurring diagnoses affect maternal and neonatal wellbeing. Objective To examine the association between co-occurring anxiety and/or depression and substance use in pregnancy and adverse perinatal outcomes. Study design This is a retrospective cohort study analyzing linked vital statistics and hospital discharge data from all births in California between 2008 and 2020. Individuals with anxiety/depression and co-occurring substance use disorders were identified using International Classification of Disease (ICD-9-CM and ICD-10-CM) codes. Statistical analysis was performed using Chi-square tests and multivariable Poisson regression models. Results A total of 139,563 pregnant individuals with anxiety/depression met inclusion criteria, 12,235 (8.8%) had co-occurring substance use. Individuals with anxiety/depression and stimulant or polysubstance use had increased risk of adverse maternal outcomes compared to those with anxiety/depression alone. Individuals with anxiety/depression and stimulant use had the highest risk of hypertensive disorder (adjusted risk ratio [aRR]=1.65, 99.5% confidence interval [CI] 1.31, 2.07) and severe maternal morbidity (aRR=2.06, 99.5% CI 1.38, 3.09). Co-occurring anxiety/depression and substance use also negatively impacted neonatal outcomes. Anxiety/depression and opioid use was associated with an increased risk of preterm birth Conclusion Substance use during pregnancy, especially stimulant or polysubstance use, in individuals with anxiety/depression compared to those with anxiety/depression alone was associated with worse maternal and neonatal outcomes that varied depending on the type of substance. These findings highlight areas to target counseling and intervention to mitigate perinatal morbidity.",
+   "url": "https://europepmc.org/article/MED/42731727",
+   "year": "2026",
+   "journal": "American journal of obstetrics & gynecology MFM",
+   "pmid": "42731727",
+   "doi": "10.1016/j.ajogmf.2026.102116",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42750010",
+   "engine": "europepmc",
+   "title": "Neonatal outcomes of hypertensive pregnancy subtypes in very preterm infants: a multicenter cohort study.",
+   "text": "Background To evaluate whether distinct subtypes of hypertensive disorders of pregnancy (HDP), chronic hypertension (CH), pregnancy-specific hypertensive disorders (PSHD), and superimposed preeclampsia (CH + PE), are associated with differential neonatal outcomes in very preterm infants, independent of gestational age and perinatal confounders. Methods We conducted a multicenter retrospective cohort study using prospectively collected data from the Brazilian Neonatal Research Network, including infants with birthweights 401-1500 g and gestational age 22 + 0 to 32 + 6 weeks (2013-2020). Infants were classified according to maternal hypertensive status. Primary outcomes included major neonatal morbidities and in-hospital mortality. Associations were assessed using Poisson regression with robust variance, adjusting for gestational age, birthweight, sex, antenatal corticosteroids, and perinatal variables. Analyses were stratified by gestational age (≤ 28 and > 28 weeks). Results Among 9,689 infants, 4,011 (41.4%) were exposed to HDP. PSHD and CH + PE were associated with higher risks of respiratory distress syndrome and surfactant use across models. CH + PE was additionally associated with higher mortality, particularly in infants ≤ 28 weeks. In contrast, CH was associated with lower observed risks of late-onset sepsis and, among infants > 28 weeks, severe intraventricular hemorrhage. Several crude associations were attenuated after adjustment, highlighting the confounding effect of gestational age. Conclusions HDP subtypes were associated with distinct neonatal outcome profiles. PSHD and CH + PE were associated with higher risks of respiratory morbidity and mortality, whereas CH showed a more neutral profile and lower observed risks for selected outcomes. These findings support subtype-specific risk stratification in very preterm infants.",
+   "url": "https://europepmc.org/article/MED/42750010",
+   "year": "2026",
+   "journal": "BMC pediatrics",
+   "pmid": "42750010",
+   "doi": "10.1186/s12887-026-07455-5",
+   "pub_types": [
+    "research-article",
+    "Multicenter Study",
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:42245520",
+   "engine": "europepmc",
+   "title": "Hypertensive disorders of pregnancy (HDP) mortality in the United States: a CDC WONDER population analysis, 1999-2023.",
+   "text": "Introduction Hypertensive disorders of pregnancy (HDP) are a leading cause of maternal morbidity and mortality in the United States (US), yet national trends across demographic groups are not well characterized. Methods This population-based retrospective study analyzed HDP-related maternal mortality from 1999 to 2023 using the Centers for Disease Control and Prevention, Wide-Ranging Online Data for Epidemiologic Research (CDC WONDER). Age-adjusted mortality rates (AAMRs) were calculated using the 2000 US standard population, and trends were evaluated using Joinpoint regression to calculate Annual Percent Change (APC) and Average Annual Percent Change (AAPC) for different demographic groups. Results From 1999 to 2023, 1,851 HDP-related deaths occurred. While the AAMR remained stable at 0.10 deaths per 100,000 people, Joinpoint analysis identified a significant upward trend (AAPC 0.89*). AAMR for Non-Hispanic (NH) Black females was 4-5 times higher than the rate for NH White females and increased throughout the study period. Meanwhile, AAMR for NH White women showed no statistically significant overall trend. Age-stratified analysis demonstrated declining mortality among women aged 25-34 (AAPC -1.24*) and a non-significant upward trend in mortality among women aged 35-44 (AAPC 0.24), with rates between the two groups converging from approximately 2018 onwards. Geographic analysis indicated the highest HDP-related mortality burden in the South census region and no significant changes in urban populations. Discussion These findings emphasize persistent disparities and the need for equitable access to obstetric and cardiovascular care, as well as improved peri-and postpartum monitoring to reduce preventable maternal deaths. However, these findings should be interpreted in the context of limitations inherent to the use of a single database (CDC WONDER), which may be affected by incomplete reporting in death certificate data.",
+   "url": "https://europepmc.org/article/MED/42245520",
+   "year": "2026",
+   "journal": "Frontiers in reproductive health",
+   "pmid": "42245520",
+   "doi": "10.3389/frph.2026.1816821",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41601466",
+   "engine": "europepmc",
+   "title": "Adverse pregnancy and infant outcomes by COVID-19 infection status before and during pregnancy.",
+   "text": "Introduction To examine the association between pre-pregnancy and gestational COVID-19 infection by trimester with adverse pregnancy and infant outcomes. Methods A retrospective cohort study was conducted to evaluate singleton live births and fetal deaths among pregnant women in South Carolina (SC) from January 2020 through December 2022. Birth certificate and COVID-19 diagnosis data obtained from the SC Department of Health and Environmental Control were linked to inpatient hospital discharge and emergency department records and Medicaid eligibility files from the SC Revenue and Fiscal Affairs Office. Log-binomial and modified Poisson models were used in matched and unmatched analyses to estimate risk ratios (RRs) for maternal and infant outcomes associated with COVID-19 infection pre-pregnancy, during the first/second trimester, and during the third trimester. Results Of 145,028 pregnancies, first infection with COVID-19 occurred for 7.5% before pregnancy, 5.5% during the first/second trimester, and 3.4% during the third trimester. In matched analyses following adjustment for sociodemographic, clinical, and behavioral factors, COVID-19 infection pre-pregnancy increased the risk for hypertensive disorders of pregnancy (HDP) (RR = 1.07, 95% CI: 1.03-1.14), preeclampsia/eclampsia (RR = 1.09, 95% CI: 1.01-1.17), and cesarean delivery (RR = 1.06, 95% CI: 1.00-1.11). COVID-19 infection during the first/second trimester increased the risk for preeclampsia/eclampsia (RR = 1.10, 95% CI: 1.00-1.20) as well as placental abruption (RR = 1.15, 95% CI: 1.01-1.30) and severe maternal morbidity (SMM) with (RR = 1.60, 95% CI: 1.32-1.93) and without transfusion (RR = 1.91, 95% CI: 1.52-2.40) after full adjustment. COVID-19 during the third trimester increased the risk for preeclampsia/eclampsia (RR = 1.15, 95% CI: 1.02-1.29), placenta abruption (RR = 1.38, 95% CI: 1.15-1.66), postpartum hemorrhage (RR = 1.24, 95% CI: 1.02-1.51), and SMM with (RR = 2.07, 95% CI: 1.65-2.59) and without transfusion (RR = 2.56, 95% CI: 1.98-3.35) after full adjustment. Conclusion This study demonstrated that COVID-19 infection during pregnancy and more notably before pregnancy was significantly associated with multiple adverse pregnancy events, after controlling for pertinent sociodemographic, clinical, and behavioral factors. Keypoints While prior studies have examined potential risks associated with COVID-19 infection during pregnancy, our study is one of the first to investigate potential risks associated with COVID-19 prior to pregnancy. We report significantly increased risk of hypertensive disorders of pregnancy (HDP), specifically preeclampsia/eclampsia, among pregnant women who had COVID-19 infection prior to pregnancy compared to those without COVID-19 in a statewide matched analyses after adjustment for covariates.COVID-19 infection during the first or second trimester was associated with increased risk for preeclampsia/eclampsia, placental abruption, and severe maternal morbidity (SMM) relative to those with no history of COVID-19.COVID-19 infection during the third trimester was associated with increased risk of preeclampsia/eclampsia, placental abruption, postpartum hemorrhage, and SMM (both including and excluding transfusion).",
+   "url": "https://europepmc.org/article/MED/41601466",
+   "year": "2025",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "41601466",
+   "doi": "10.1002/pmf2.70051",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "doi:10.1101/2025.09.11.25335605",
+   "engine": "europepmc",
+   "title": "Maternal & Infant Health Benefits of a Nicotine Product Standard in the United States",
+   "text": "Importance Cigarette smoking during pregnancy increases the risks of miscarriage, ectopic pregnancy, placental complications, hypertensive disorders of pregnancy, and infant mortality. Reducing smoking in pregnancy remains a pressing public health priority. Objective To project the impact of a proposed nicotine product standard on maternal complications and infant mortality using the Smoking, E-cigarette use, and Pregnancy (SEP) microsimulation model. Design, Settings, and Participants Individual-level, annual‐cycle microsimulation of U.S. females of reproductive age that tracks smoking, vaping, pregnancy, and pregnancy outcomes was constructed. Model inputs were drawn from national surveillance and vital statistics, including National Health Interview Survey (NHIS) for general population, Behavioral Risk Factor Surveillance System (BRFSS) (2016–2023) for smoking/vaping among pregnant women and NVSS Natality/Linked Birth–Infant Death files for late-pregnancy morbidities and infant mortality. Policy effects on tobacco and e-cig usage transitions are based on FDA’s expert-elicitation and used to simulate outcomes under status quo vs. the new policy from 2027-2100. Exposure Smoking and vaping. Main Outcome(s) Maternal outcomes during pregnancy (ectopic pregnancy, miscarriage, placenta previa, placental abruption, hypertensive disorders of pregnancy/pre-eclampsia, eclampsia), infant mortality, pregnancy-related costs, and maternal Quality Adjusted Life Years (QALYs). Results Under the nicotine product standard (policy start 2027), smoking in pregnancy falls sharply from 6.0% in 2027 to 1.2% by 2040. These behavioral shifts translate into large perinatal gains through 2100: approximately 167,000 ectopic pregnancies, 950,000 miscarriages, 15,000 placenta previa, 62,000 placental abruptions, 167,000 hypertensive disorders of pregnancy/pre-eclampsia, 9,000 eclampsia cases, and 64,000 infant deaths are averted cumulatively. Maternal health improves as well, with 103,000 pregnancy QALYs gained. Health system spending falls despite conservative costing, with $4.9 billion in pregnancy-related medical costs avoided. Across uncertainty bounds, direction and magnitude of benefit remain favorable for all maternal morbidities and infant deaths, indicating that new policy yields substantial and durable health gains alongside meaningful cost offsets. Conclusions A proposed nicotine product standard is projected to improve maternal and infant outcomes and yield sizable pregnancy-related health gains and cost offsets. The SEP model complements prior tobacco policy evaluation frameworks while focusing on maternal and infant health.",
+   "url": "https://europepmc.org/article/PPR/PPR1083871",
+   "year": "2025",
+   "journal": "medRxiv",
+   "pmid": null,
+   "doi": "10.1101/2025.09.11.25335605",
+   "pub_types": [
+    "Preprint"
+   ]
+  },
+  {
+   "id": "pmid:40585732",
+   "engine": "europepmc",
+   "title": "A Comprehensive Review of Current Advancements in the Diagnosis, Treatment, and Long-Term Implications of Hypertensive Disorders of Pregnancy.",
+   "text": "This narrative review aims to analyze the existing data on the diagnosis, risk factors, treatment, prevention, and long-term implications of hypertension in pregnancy. An extensive search was conducted using the PubMed database to identify relevant studies from the past 10 years. These studies indicate that hypertension during pregnancy is a leading cause of maternal and infant mortality in the United States. Early identification of high-risk individuals, along with improved prenatal screening and early intervention strategies, has been shown to enhance maternal care. Home blood pressure monitoring (HBPM) is a simple and reliable method for measuring an individual's blood pressure (BP). Hypertensive disorders of pregnancy can be predicted using biomarkers such as alpha-fetoprotein, free beta-human chorionic gonadotropin (hCG), and D-dimer in blood samples. Additionally, the soluble fms-like tyrosine kinase 1-to-placental growth factor (sFLT-1/PLGF) ratio is a key biomarker for diagnosing early- and late-onset preeclampsia. The administration of antihypertensive medications for mild-to-moderate hypertension is beneficial in preventing adverse maternal and fetal outcomes. First-line (such as labetalol) and second-line (including nifedipine, methyldopa, and hydrochlorothiazides) drugs are commonly used. Aspirin may be used prophylactically in cases of chronic hypertension to prevent preeclampsia. In addition to this, planned delivery at 38 weeks of gestation has been associated with a reduction in adverse outcomes for both mother and fetus. Regular BP monitoring, smoking cessation, and adherence to a healthy diet and lifestyle can help reduce the long-term complications of hypertension during pregnancy.",
+   "url": "https://europepmc.org/article/MED/40585732",
+   "year": "2025",
+   "journal": "Cureus",
+   "pmid": "40585732",
+   "doi": "10.7759/cureus.85025",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42640527",
+   "engine": "europepmc",
+   "title": "Association between High-Risk Pregnancy History and High-Efficacy Postpartum Contraception Use in North Carolina.",
+   "text": "Objective To evaluate factors associated with postpartum use of high-efficacy contraception among postpartum individuals in North Carolina and to assess whether a history of high-risk pregnancy was associated with increased use of WHO Tier 1 contraceptive methods. Study design North Carolina Pregnancy Risk Assessment Monitoring System (PRAMS) data from 2012 to 2020 were analyzed. The analytic sample included 6,993 postpartum respondents. A composite high-risk pregnancy history index was created using self-reported and birth certificate variables including preterm birth, low birth weight, obesity, hypertension, diabetes, depression, and inadequate prenatal care. Multivariable logistic regression was used to evaluate factors associated with postpartum use of WHO Tier 1 contraception. Results A cumulative sample of 13,866 postpartum persons were selected and invited to complete the survey; 6,993 responded and were considered participants. History of high-risk pregnancy was associated with slightly increased odds of postpartum Tier 1 contraception use (aOR 1.18, 95% CI 1.00-1.39, p Conclusion In this North Carolina population, high-risk pregnancy history was only modestly associated with postpartum use of high-efficacy contraception. Other findings of this study suggest that high efficacy postpartum contraception use is influenced by demographic, reproductive, and healthcare interaction factors beyond pregnancy risk status alone. Interventions focused on equitable, patient-centered counseling and access to postpartum contraception may improve reproductive planning among patients with high-risk pregnancies who desire pregnancy spacing or prevention.",
+   "url": "https://europepmc.org/article/MED/42640527",
+   "year": "2026",
+   "journal": "Maternal and child health journal",
+   "pmid": "42640527",
+   "doi": "10.1007/s10995-026-04297-6",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38470708",
+   "engine": "europepmc",
+   "title": "The Association of Hypertensive Disorders of Pregnancy with Infant Mortality, Preterm Delivery, and Small for Gestational Age.",
+   "text": "Gestational hypertension, preeclampsia, eclampsia, and chronic hypertension (CHTN) are associated with adverse infant outcomes and disproportionately affect minoritized race/ethnicity groups. We evaluated the relationships between hypertensive disorders of pregnancy (HDP) and/or CHTN with infant mortality, preterm delivery (PTD), and small for gestational age (SGA) in a statewide cohort with a diverse racial/ethnic population. All live, singleton deliveries in South Carolina (2004-2016) to mothers aged 12-49 were evaluated for adverse outcomes: infant mortality, PTD (20 to less than <37 weeks) and SGA (<10th birthweight-for-gestational-age percentile). Logistic regression models adjusted for sociodemographic, behavioral, and clinical characteristics. In 666,905 deliveries, mothers had superimposed preeclampsia (HDP + CHTN; 1.0%), HDP alone (8.0%), CHTN alone (1.8%), or no hypertension (89.1%). Infant mortality risk was significantly higher in deliveries to women with superimposed preeclampsia, HDP, and CHTN compared with no hypertension (relative risk [RR] = 1.79, 1.39, and 1.48, respectively). After accounting for differing risk by race/ethnicity, deliveries to women with HDP and/or CHTN were more likely to result in PTD (RRs ranged from 3.14 to 5.25) or SGA (RRs ranged from 1.67 to 3.64). As CHTN, HDP and superimposed preeclampsia confer higher risk of adverse outcomes, prevention efforts should involve encouraging and supporting mothers in mitigating modifiable cardiovascular risk factors.",
+   "url": "https://europepmc.org/article/MED/38470708",
+   "year": "2024",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "38470708",
+   "doi": "10.3390/healthcare12050597",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

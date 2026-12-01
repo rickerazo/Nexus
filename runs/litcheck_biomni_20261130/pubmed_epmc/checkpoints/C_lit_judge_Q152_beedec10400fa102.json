@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Major modifiable risk factors include maternal and paternal smoking, drug use, alcohol use, and insufficient prenatal care.",
+   "bears_on": "Review of over 85 case-control and cohort studies identifying insufficient prenatal care as a SIDS risk factor"
+  },
+  {
+   "record_id": "pmid:2084033",
+   "quote": "A significant inverse relationship was observed for number of prenatal visits and risk of SIDS",
+   "bears_on": "Timing and number of prenatal visits associated with SIDS after adjusting for SES, gestational age and birthweight"
+  },
+  {
+   "record_id": "pmid:2722353",
+   "quote": "Maternal smoking, maternal anaemia during pregnancy, and lack of early prenatal care were all positively associated with SIDS.",
+   "bears_on": "Large US cohort showing lack of early prenatal care linked to SIDS"
+  },
+  {
+   "record_id": "pmid:34956982",
+   "quote": "Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age, low prenatal care",
+   "bears_on": "Population-based North Carolina linked data showing low prenatal care independently associated with SIDS"
+  },
+  {
+   "record_id": "pmid:25689231",
+   "quote": "delayed prenatal care were also significantly associated with higher risk of SIDS",
+   "bears_on": "California population-based case-control study confirming delayed prenatal care as a SIDS risk factor"
+  },
+  {
+   "record_id": "pmid:21314944",
+   "quote": "Fifteen studies had adequate internal validity: of these, only one was considered to demonstrate a beneficial effect on an outcome of interest.",
+   "bears_on": "Systematic review of antenatal care programmes for disadvantaged women in high-income countries; outcomes included infant mortality and SIDS"
+  }
+ ],
+ "what_is_known": "Multiple case-control and cohort studies and reviews consistently find that late, inadequate or absent prenatal care is associated with higher SIDS/SUID risk, even after adjusting for socioeconomic factors and birth characteristics. Two smaller US analyses (a matched Hispanic sample in Kansas and a 1995 Kentucky cohort) found no clear link with SIDS specifically.",
+ "what_remains_open": ""
+}

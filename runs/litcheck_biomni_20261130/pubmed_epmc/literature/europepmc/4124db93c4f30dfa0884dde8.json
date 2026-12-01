@@ -1,0 +1,316 @@
+{
+ "engine": "europepmc",
+ "query": "(\"barriers to care\" OR \"healthcare access\" OR \"inadequate prenatal care\" OR \"late prenatal care\") AND (SUID OR \"sudden unexpected infant death\" OR SIDS OR \"infant mortality\") AND (\"PRAMS\" OR \"case-control\" OR cohort OR \"risk factors\")",
+ "retrieved_at": "2026-12-01T02:15:54.460791Z",
+ "total": 4835,
+ "results": [
+  {
+   "id": "pmid:40522659",
+   "engine": "europepmc",
+   "title": "Sudden Unexpected Infant Death Rates and Social Determinants of Health Among Hispanic Infants.",
+   "text": "Importance Sudden unexpected infant death (SUID) is the leading cause of postneonatal mortality, with disparities attributed to social determinants of health (SDOH). SUID in the Hispanic population has received limited attention, despite the fact that one-fourth of US children are Hispanic. Objective To compare SUID rates and risk factors among Hispanic and non-Hispanic infants, and associated interactions among SUID, SDOH, and acculturation. Design, setting, and participants This US nationwide retrospective cohort study used US National Center for Health Statistics (NCHS) linked birth and infant death data, and Pregnancy Risk Assessment Monitoring System (PRAMS) data from 1996 to 2017. All live births (NCHS) or participants (PRAMS) with documented maternal ethnicity were included. Data were analyzed from February to October 2024. Exposure Maternal Hispanic ethnicity. Main outcomes and measures The primary outcome was postneonatal SUID occurring at age 28 to 364 days, as designated by International Classification of Diseases, Ninth Revision codes 798, 799, and 913 (1996-1999), and International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes R95, R99, and W75 (2000-2017). Odds ratios (ORs) were calculated by exposure, and adjusted ORs controlled for risk factors in a multivariable model. Maternal nativity variables associated with race, poverty, local SUID rates, and region of origin were investigated. Subgroup analysis explored the relative association of Hispanic ethnicity with SUID risk factors. Maternally reported risk factors were compared according to Hispanic ethnicity. Results Among 88 067 608 live births (median [IQR] maternal age, 27 [22-32] years; median [IQR] gestational age, 39 [38-40] weeks) and 54 828 SUID deaths, there were 7173 SUID deaths among 19 887 156 Hispanic infants. The SUID rate was lower for Hispanic infants (0.36 deaths per 1000 live births) than for non-Hispanic infants (0.70 deaths per 1000 live births), across essentially all factors analyzed. Overall, Hispanic infants had 33% lower odds of SUID than non-Hispanic infants (adjusted OR, 0.67; 95% CI, 0.65-0.69). Infants of non-US-born Hispanic mothers had lower SUID rates, regardless of race, county-level poverty, local SUID rates, or Hispanic region of origin, except Puerto Rican infants. Altered associations with detrimental and protective factors were found, despite a mixed picture of risk. Conclusions and relevance In this cohort study of SUID in infants born from 1996 to 2017, Hispanic infants had lower SUID rates than non-Hispanic infants, despite adverse SDOH. Risk factors operated differently in Hispanic infants, challenging current conceptualizations of risk. Understanding how risk operates in Hispanic populations can help to better address the mortality burden of SUID.",
+   "url": "https://europepmc.org/article/MED/40522659",
+   "year": "2025",
+   "journal": "JAMA network open",
+   "pmid": "40522659",
+   "doi": "10.1001/jamanetworkopen.2025.15986",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42718795",
+   "engine": "europepmc",
+   "title": "Diagnostic challenges in infant death associated with maternal cocaine abuse during pregnancy and lactation: a forensic case report and review of the literature.",
+   "text": "Introduction Maternal cocaine abuse during pregnancy and lactation represents a critical public health crisis. Recent 2024-2025 data indicate approximately 4.3 million users in the United States and 2.7 million young adults in Europe. While epidemiological evidence suggests an independent association between prenatal cocaine exposure and Sudden Infant Death Syndrome (SIDS), forensic interpretation remains complex due to the lack of validated toxicological thresholds for the pediatric population. Method We report the case of a 36-day-old infant who died suddenly and unexpectedly. Post-mortem investigations were performed to differentiate between SIDS and toxicological intoxication. Forensic hair analysis confirmed chronic cocaine exposure, occurring both in utero and via lactation. A systematic review of the literature was conducted in accordance with the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines. The search focused on fetal and infant fatalities associated with maternal cocaine consumption to identify recurrent toxicological patterns. Results The systematic review identified seven key studies describing neonatal deaths linked to maternal cocaine use. A significant discrepancy was observed between adult post-mortem concentrations, ranging from 900 ng/mL in cardiac-related deaths to over 19,000 ng/mL in acute intoxications, and neonatal levels, which showed mean concentrations of 39 ng/mL, though extreme cases have reached 4.8 mg/dL. This variability underscores the difficulty in establishing a lethal range for infants. Conclusion The findings highlight a critical gap in forensic pathology and toxicology. There is an urgent need for systematic data collection during autopsies to establish standardized reference intervals. Improving these datasets is essential for forensic pathologists to accurately distinguish between incidental exposure and cocaine-induced fatality in pediatric cases.",
+   "url": "https://europepmc.org/article/MED/42718795",
+   "year": "2026",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "42718795",
+   "doi": "10.3389/fped.2026.1854801",
+   "pub_types": [
+    "Systematic Review",
+    "systematic-review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42640527",
+   "engine": "europepmc",
+   "title": "Association between High-Risk Pregnancy History and High-Efficacy Postpartum Contraception Use in North Carolina.",
+   "text": "Objective To evaluate factors associated with postpartum use of high-efficacy contraception among postpartum individuals in North Carolina and to assess whether a history of high-risk pregnancy was associated with increased use of WHO Tier 1 contraceptive methods. Study design North Carolina Pregnancy Risk Assessment Monitoring System (PRAMS) data from 2012 to 2020 were analyzed. The analytic sample included 6,993 postpartum respondents. A composite high-risk pregnancy history index was created using self-reported and birth certificate variables including preterm birth, low birth weight, obesity, hypertension, diabetes, depression, and inadequate prenatal care. Multivariable logistic regression was used to evaluate factors associated with postpartum use of WHO Tier 1 contraception. Results A cumulative sample of 13,866 postpartum persons were selected and invited to complete the survey; 6,993 responded and were considered participants. History of high-risk pregnancy was associated with slightly increased odds of postpartum Tier 1 contraception use (aOR 1.18, 95% CI 1.00-1.39, p Conclusion In this North Carolina population, high-risk pregnancy history was only modestly associated with postpartum use of high-efficacy contraception. Other findings of this study suggest that high efficacy postpartum contraception use is influenced by demographic, reproductive, and healthcare interaction factors beyond pregnancy risk status alone. Interventions focused on equitable, patient-centered counseling and access to postpartum contraception may improve reproductive planning among patients with high-risk pregnancies who desire pregnancy spacing or prevention.",
+   "url": "https://europepmc.org/article/MED/42640527",
+   "year": "2026",
+   "journal": "Maternal and child health journal",
+   "pmid": "42640527",
+   "doi": "10.1007/s10995-026-04297-6",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42549357",
+   "engine": "europepmc",
+   "title": "Reconsidering the Complex Role of Inflammation in Sudden Infant Death Syndrome.",
+   "text": "Within sudden infant death syndrome (SIDS) reside several primary phenomena. These include a state of immune immaturity, susceptibility to infection, and an inflammatory state. Most SIDS risk factors increase the risk of infection (prematurity, lack of breastfeeding, low or absent transplacental antibody, ethnicity, genetics, specific gene polymorphisms associated with susceptibility to infection, poverty, etc.). Most SIDS cases display evidence of an inflammatory state (raised inflammatory markers and inflammatory cytokines). The pattern of inflammation is very similar to that observed following vaccination. The complex relationship between reactogenicity and immunogenicity is examined. Under certain circumstances, reactogenicity can cause immune paralysis and may leave a vulnerable infant open to infection and systemic inflammatory response syndrome, leading to shock. This mechanism is explored in this rapid review in the context of the aetiopathogenesis of SIDS.",
+   "url": "https://europepmc.org/article/MED/42549357",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42549357",
+   "doi": "10.7759/cureus.112019",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39325450",
+   "engine": "europepmc",
+   "title": "Rates of Sudden Unexpected Infant Death Before and During the COVID-19 Pandemic.",
+   "text": "Importance Infection has been postulated as a driver in the sudden infant death syndrome (SIDS) cascade. Epidemiologic patterns of infection, including respiratory syncytial virus and influenza, were altered during the COVID-19 pandemic. Comparing month-to-month variation in both sudden unexpected infant death (SUID) and SIDS rates before and during the pandemic offers an opportunity to generate and expand existing hypotheses regarding seasonal infections and SUID and SIDS. Objective To compare prepandemic and intrapandemic rates of SUID and SIDS, assessing for monthly variation. Design, setting, and participants This cross-sectional study assessed US mortality data provided by the Centers for Disease Control and Prevention for January 1, 2018, through December 31, 2021. Events with International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes for SIDS (R95), unknown (R99), and accidental suffocation and strangulation in bed (W75) causes of death were examined. The data analysis was performed between November 2, 2023, and June 2, 2024. Exposure COVID-19 pandemic. Main outcomes and measures The primary and secondary outcomes were the monthly rates of SUID and SIDS during the COVID-19 pandemic (March 1, 2020, to December 31, 2021) compared with the prepandemic period (March 1, 2018, to December 31, 2019) as measured using generalized linear mixed-effects models. Seasonal trends in RSV and influenza rates were also examined. Results There were 14 308 SUID cases from January 1, 2018, to December 31, 2021 (42% female infants). Compared with the prepandemic period, the risk of SUID increased during the intrapandemic period (intensity ratio [IR], 1.06; 95% CI, 1.05-1.07). Monthly assessments revealed an increased risk of SUID beyond the prepandemic baseline starting in July 2020, with a pronounced epidemiologic shift from June to December 2021 (ranging from 10% to 14%). Rates of SIDS were elevated throughout the intrapandemic period compared with the prepandemic baseline, with the greatest increase in July 2021 (IR, 1.18; 95% CI, 1.13-1.22) and August 2021 (IR, 1.17; 95% CI, 1.13-1.22). Seasonal shifts in RSV hospitalizations correlated with monthly changes in SUID observed during 2021. Conclusions and relevance This cross-sectional study found increased rates of both SUID and SIDS during the COVID-19 pandemic, with a significant shift in epidemiology from the prepandemic period noted in June to December 2021. These findings support the hypothesis that off-season resurgences in endemic infectious pathogens may be associated with SUID rates, with RSV rates in the US closely approximating this shift. Further investigation into the role of infection in SUID and SIDS is needed.",
+   "url": "https://europepmc.org/article/MED/39325450",
+   "year": "2024",
+   "journal": "JAMA network open",
+   "pmid": "39325450",
+   "doi": "10.1001/jamanetworkopen.2024.35722",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39548269",
+   "engine": "europepmc",
+   "title": "Prenatal homelessness, food insecurity, and unemployment and adverse infant outcomes in a California cohort, 2007-2020.",
+   "text": "Objectives Characterize the relationship between infant outcomes and prenatal homelessness, food insecurity and unemployment. Study design California live births between 22- and 44-weeks' gestation comprised 6,089,327 pregnancies (2007-2020). Data were collected from linked Vital Statistics and hospital discharge records. Prenatal homelessness, food insecurity, and unemployment were classified as health-related social needs (HRSN) using International Classification of Disease codes in delivery records. Risk ratios for preterm birth, low birthweight, small for gestational age, neonatal intensive care unit admission, emergency department admission, rehospitalization, and death were estimated using log-linear Poisson regression adjusted for birthing person race, payer, and education. Results 65.7 per 100,000 births had HRSN. These infants had a higher risk of preterm birth (aRR 2.7), low birthweight (aRR 2.7), SGA (aRR 1.5), NICU admission (aRR 3.5), and death (aRR 3.0). Conclusions HRSN increase the risk of infant morbidity and mortality but remain underreported in administrative records, making definitive conclusions difficult.",
+   "url": "https://europepmc.org/article/MED/39548269",
+   "year": "2025",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "39548269",
+   "doi": "10.1038/s41372-024-02161-5",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42560597",
+   "engine": "europepmc",
+   "title": "Associations Between Virtual Prenatal Care Utilization, Social Determinants of Health, and Stressful Life Events: A Multistate Analysis of U.S. Women, 2020-2021.",
+   "text": "Objectives To examine associations between virtual prenatal care utilization, social determinants of health, and stressful life events. Methods We analyzed cross-sectional pooled survey data (N = 11,966) from phase 8 of the Pregnancy Risk Assessment Monitoring System for women who gave birth in 2020 or 2021 and received prenatal care. Results A third (35%) of women utilized virtual rather than in-person-only prenatal care. Adjusted odds of receiving any virtual prenatal care were greater for women who identified as Asian (aOR = 1.23; 95% CI[1.01, 1.51]) or Hispanic (aOR = 1.61; 95% CI[1.37, 1.88]), and for those who experienced homelessness (aOR = 1.90; 95% CI[1.27, 2.84]) or job loss (aOR = 1.25; 95% CI[1.04, 1.51]). Adjusted odds were lower for women who did not have a bachelor's degree, had previously given birth, had no insurance pre-pregnancy (aOR = 0.69; 95% CI[0.56, 0.85]), were rural residents (aOR = 0.51; 95% CI[0.41, 0.63]), had been exposed to incarceration (aOR = 0.49; 95% CI[0.30, 0.79]), and had given birth in 2021 (aOR = 0.77; 95% CI[0.69, 0.86]). Conclusions Social determinants of health and stressful life events are not uniformly associated with greater or lesser odds of utilizing virtual prenatal care.",
+   "url": "https://europepmc.org/article/MED/42560597",
+   "year": "2026",
+   "journal": "Maternal and child health journal",
+   "pmid": "42560597",
+   "doi": "10.1007/s10995-026-04289-6",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43048274",
+   "engine": "europepmc",
+   "title": "Association between Prepregnancy Obesity and Adverse Birth Outcomes among Mississippi Women.",
+   "text": "Background Prepregnancy obesity is associated with increased risk of adverse maternal and neonatal outcomes, including preterm birth and cesarean delivery. However, limited evidence exists from Mississippi-specific populations despite the state's high burden of obesity and adverse birth outcomes. Objective This study examined the association between prepregnancy obesity and adverse birth outcomes, including cesarean delivery and preterm birth, among Mississippi women. Methods We conducted a cross-sectional study using data from the Mississippi Pregnancy Risk Assessment Monitoring System, 2016-2022. The exposure was prepregnancy obesity (BMI ≥30.0 kg/m 2 ), and the outcomes were cesarean delivery and preterm birth. Multivariable logistic regression analyses estimated the crude ratios (ORs) and adjusted odds ratios (AORs) with 95% confidence intervals (CIs), adjusting for covariates. Results This study showed that among Mississippi women with live births (7,016), 51.6% were primarily White, and 53.4% were unmarried. About 57.3% had higher school education, 42.0% earned ≤$20,000 annually, and 77.5% had insurance before pregnancy. There was a statistically significant association between prepregnancy obesity and cesarean delivery in all the models. Mississippi women with prepregnancy obesity had higher odds of cesarean delivery (AOR = 2.09; 95% CI: 1.86 - 2.42) compared to women without obesity, after adjusting for covariates. Although prepregnancy obesity was associated with preterm birth in the unadjusted analyses (OR = 1.29; 95% CI: 1.11 - 1.51), but the association was not statistically significant after adjusting for covariates (AOR = 1.10; 95% CI: 0.93 - 1.31). Conclusion Prepregnancy obesity is an independent predictor of cesarean delivery among women in Mississippi. These findings may inform public health practitioners and policymakers in developing interventions that promote preconception weight screening and obesity prevention.",
+   "url": "https://europepmc.org/article/MED/43048274",
+   "year": "2026",
+   "journal": "Open journal of obstetrics and gynecology",
+   "pmid": "43048274",
+   "doi": "10.4236/ojog.2026.1610141",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40791266",
+   "engine": "europepmc",
+   "title": "Association between infant mortality and community social vulnerability in the USA: a cross-sectional study.",
+   "text": "Introduction Infant mortality rates in the USA demonstrate significant disparities among marginalised racial and ethnic groups. The Centers for Disease Control and Prevention and Agency for Toxic Substances and Disease Registry Social Vulnerability Index (SVI) represents a novel metric to identify patients with increased social vulnerability who may be at risk for worse health outcomes. The objective of this study was to examine the association between county-level SVI and infant mortality rates. Methods We conducted a retrospective cross-sectional study using the 2018 National Center for Health Statistics Restricted Vitals Statistics birth cohort linked files. We used multivariable negative binomial regression with the county-level count of infant mortality as the dependent variable and SVI as the independent variable and adjusted for maternal factors (proportion of women in each county with each of the following characteristics: aged Results There were 3 791 712 infants in the study. Increased social vulnerability, measured by higher county-level SVI score, was associated with increasing infant mortality; quintile 2: adjusted incidence rate ratio (aIRR) 1.07 (95% CI 1.01 to 1.13); quintile 3: 1.11 (1.02 to 1.20); quintile 4: 1.14 (1.03 to 1.28); quintile 5: 1.21 (1.05 to 1.40). Being unmarried (aIRR 1.09 (1.01 to 1.13)), smoking (aIRR 1.05 (1.01 to 1.10)) and having inadequate prenatal care (aIRR 1.09 (1.01 to 1.16)) were also associated with increased infant mortality. Conclusions County-level infant mortality was associated with increasing levels of social vulnerability in a stepwise fashion.",
+   "url": "https://europepmc.org/article/MED/40791266",
+   "year": "2025",
+   "journal": "BMJ public health",
+   "pmid": "40791266",
+   "doi": "10.1136/bmjph-2025-002835",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39216622",
+   "engine": "europepmc",
+   "title": "County-Level Structural Vulnerabilities in Maternal Health and Geographic Variation in Infant Mortality.",
+   "text": "Objective To evaluate whether community factors that differentially affect the health of pregnant people contribute to geographic differences in infant mortality across the US. Study design This retrospective cohort study sought to characterize the association of a novel composite measure of county-level maternal structural vulnerabilities, the Maternal Vulnerability Index (MVI), with risk of infant death. We evaluated 11 456 232 singleton infants born at 22 0 of 7 through 44 6 of 7 weeks' gestation from 2012 to 2014. Using county-level MVI, which ranges from 0 to 100, multivariable mixed effects logistic regression models quantified associations per 20-point increment in MVI, with odds of death clustered at the county level and adjusted for state, maternal, and infant covariates. Secondary analyses stratified by the social, physical, and health exposures that comprise the overall MVI score. Outcome was also stratified by cause of death. Results Rates of death were higher among infants from counties with the greatest maternal vulnerability (0.62% in highest quintile vs 0.32% in lowest quintile, [P Conclusions Community-level social, physical, and healthcare determinants indicative of maternal vulnerability may explain some of the geographic variation in infant death, regardless of cause of death. Interventions targeted to county-specific maternal vulnerabilities may reduce infant mortality.",
+   "url": "https://europepmc.org/article/MED/39216622",
+   "year": "2025",
+   "journal": "The Journal of pediatrics",
+   "pmid": "39216622",
+   "doi": "10.1016/j.jpeds.2024.114274",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:42985001",
+   "engine": "europepmc",
+   "title": "Structural Social Determinants of Health Affecting Afghan Migrant Women's Access to Reproductive Health Services: A Scoping Review.",
+   "text": "Background Health is vital for migrants and host countries, supporting human rights and sustainable development. With rising migration of Afghan women, tackling barriers to reproductive health services is critical. This scoping review synthesizes evidence on structural social determinants of health (SSDH) that affect Afghan migrant women's access to reproductive health services. Methods Using PRISMA guidelines and Arksey and O'Malley's framework with the PCC model (Population: Afghan migrant women of reproductive age; Concept: structural social determinants of health-influenced reproductive health access; Context: host countries), we searched Web of Science, Scopus, PubMed, and Google Scholar for studies from January 2000 to March 2025. Reference lists were screened. Eligible studies were empirical, quantitative, or mixed-methods, in English only. Results From 1,170 records, 18 studies were included. SSDH which influences access fell into six domains: Macroeconomic Policies, Social Policy, Social Class, Public Policy, Governance, and Culture & Social Norms. Key barriers included economic hardship, lack of insurance, undocumented status, low health literacy, and cultural-linguistic challenges, limiting service access. The identified sexual and reproductive health outcomes were identified in various domains, including maternal and perinatal outcomes, reproductive health service utilization, and other reproductive health outcomes, including mental health and awareness. Conclusion This review demonstrates that Afghan migrant women's reproductive health access is shaped by intersecting structural determinants that collectively generate compounded health inequities. Improving this requires upstream structural reforms encompassing legal protection, health system integration, and cultural sensitivity, rather than service-oriented approaches alone. Policies that ignore these SSDH will remain ineffective.",
+   "url": "https://europepmc.org/article/MED/42985001",
+   "year": "2026",
+   "journal": "International journal of community based nursing and midwifery",
+   "pmid": "42985001",
+   "doi": "10.30476/ijcbnm.2026.107378.2828",
+   "pub_types": [
+    "Scoping Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40787009",
+   "engine": "europepmc",
+   "title": "Global, regional, and national burden of sudden infant death syndrome and the impact of COVID-19: a trend and health inequality analysis based on the global burden of disease study 2021.",
+   "text": "Background Current sudden infant death syndrome (SIDS) epidemiological patterns and COVID-19 impacts remain uncertain. We therefore conducted this global, regional, and national epidemiological study using data from the Global Burden of Disease Study (GBD) 2021. Methods This study analyzed GBD-based population data on SIDS disability-adjusted life years (DALYs). Age-standardized DALY rates (ASDR; per 100,000 population) with 95% uncertainty intervals (UIs) were calculated for 204 countries and territories, stratified by age, location, and socio-demographic index (SDI). Results In 2021, the ASDR of SIDS accounted for 44.16 (95% UI: 25.70-59.26) per 100,000 population globally, which was a 58.97% decrease from 1990. The low and low-middle SDI quintiles exhibited a disproportionately higher disease burden of SIDS among the five SDI quintiles in 2021. Higher sociodemographic status showed an inverse association with SIDS burden, with high-SDI countries demonstrating a greater reduction compared to low-SDI counterparts from 1990 to 2021 based on age-period-cohort analysis. Although the global burden of SIDS had maintained a sustained downward trend prior to the pandemic, COVID-19 disruptions may have attenuated mitigation progress, with trend analysis suggesting a possible plateau in SIDS burden during this period rather than continued decline. Study findings indicate that although the global incidence of SIDS has shown a steady decline, persistent regional disparities underscore long-standing public health challenges. Conclusion The burden of SIDS-related DALYs remains substantial, and its post-pandemic evolution trends necessitate dynamic tracking through robust epidemiological surveillance systems.",
+   "url": "https://europepmc.org/article/MED/40787009",
+   "year": "2025",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "40787009",
+   "doi": "10.3389/fped.2025.1623238",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41049795",
+   "engine": "europepmc",
+   "title": "Transportation Barriers to Prenatal Care Among Black/African Americans: A Scoping Review.",
+   "text": "Background Reliable transportation is key to prenatal care (PNC) access and continuity. Disruptions in care due to transportation barriers may increase the risk of poor perinatal outcomes, especially among Black/African Americans. Objective The objective of this review was to synthesize evidence on transportation barriers that Black/African Americans face and how this affects access and continued use of PNC. Methods We conducted a literature search of articles published between 2012 and 2024 across six major databases, including PubMed, Web of Science, Scopus, EBSCO, PsycINFO, and CINAHL Complete, to identify relevant studies from April 24 to June 3, 2024. Results Out of 240 records retrieved, 9 studies were included in this review. The findings are aligned with three major themes related to transportation barriers: initiation of PNC, continuity of PNC, and utilization of PNC. Seven studies indicated that the lack of access to reliable transportation contributed to delayed initiation of PNC, missed or cancelled appointments, and the need to reschedule appointments. Two studies found either a weak or no association between transportation and poor PNC attendance and utilization. Conclusions Given the substantial gaps in the existing literature, further research is essential to fully understand the impact of transportation barriers on PNC among Black/African American populations.",
+   "url": "https://europepmc.org/article/MED/41049795",
+   "year": "2025",
+   "journal": "Public health challenges",
+   "pmid": "41049795",
+   "doi": "10.1002/puh2.70128",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41694518",
+   "engine": "europepmc",
+   "title": "How AI can be used to promote public and population health.",
+   "text": "Here, we summarize the work that Microsoft's philanthropic Artificial Intelligence (AI) for Good Lab has completed in the realm of promoting public and population health. In particular, after providing examples of how the AI for Good Lab has articulated the value of using AI to improve public and population health, we provide examples and references of the work demonstrating how the Lab has: applied Artificial Intelligence (AI) to improve maternal, fetal, and infant health; leveraged large language models to improve population health; and applied AI to improve rural health and healthcare. We also summarize what we have learned through our work, finding that: getting the question right and ensuring the limitations of any analysis are understood is important; collaboration across public, private, and educational institutions with subject matter experts will be the most effective and efficient way to harness this new technology; and that focusing on metrics that reflect health, and not just the accuracy of the model, is the most impactful way to improve the health of populations, worldwide.",
+   "url": "https://europepmc.org/article/MED/41694518",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "41694518",
+   "doi": "10.3389/fpubh.2026.1773572",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41095498",
+   "engine": "europepmc",
+   "title": "The Role of Prenatal Care in Fetal and Infant Development in Brazil: A Narrative Review.",
+   "text": "Background/Objectives: In Brazil, nearly universal access to prenatal care coexists with ongoing negative fetal and infant outcomes. This review explores how the adequacy of prenatal care affects maternal, fetal, and child health, and highlights recurring gaps in service delivery. Methods: A narrative review of Brazilian studies published between 2018 and 2024 was conducted through the Virtual Health Library and PubMed. The initial search (July 2024) was updated in February 2025, and two reviewers independently screened and extracted data, synthesizing clinical outcomes from the findings. Results: A total of thirty-six studies were included in the review. Inadequate prenatal care was consistently linked to higher rates of infant and neonatal mortality, prematurity, low birth weight, congenital syphilis, and neonatal near misses. The studies indicated that counting visits alone does not adequately reflect the quality of care: when evaluated against the Prenatal and Birth Humanization Program (PHPN), most studies met only one of the eight minimum criteria. Common shortcomings included late initiation of care, incomplete diagnostic testing, fragmented follow-up, and insufficient treatment for partners regarding sexually transmitted infections. Conclusions: Adverse outcomes persist in Brazil not due to a lack of access, but rather due to deficiencies in the content and continuity of prenatal care. To improve perinatal outcomes, it is essential to strengthen care through standardized, multidimensional indicators and integrated strategies that combine clinical, educational, and psychosocial support.",
+   "url": "https://europepmc.org/article/MED/41095498",
+   "year": "2025",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "41095498",
+   "doi": "10.3390/healthcare13192414",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41430168",
+   "engine": "europepmc",
+   "title": "Infant emergency department visits, readmission, and mortality by maternal anxiety disorder during pregnancy occurring with and without other mental health conditions: a retrospective cohort study.",
+   "text": "BACKGROUND: While a link between maternal anxiety diagnoses and adverse maternal and infant outcomes has been reported, there is a paucity of data regarding infant outcomes through the first year of life in those born to individuals with anxiety only and anxiety comorbid with other mental health conditions. METHOD: The sample included 5,836,541 singleton liveborn infants in California from 2007–2020. Anxiety with and without depression or a non-depression mental health condition during pregnancy were identified from ICD codes from hospital discharge records. Adverse infant outcomes evaluated included emergency department (ED) visit, readmission, or death in the first year of life. Log-linear regression was used to calculate the crude (cRR) and adjusted (aRR) relative risk and 95% confidence interval (CI) of each outcome by mental health condition grouping. To fully consider the potential influence of co-variants, we examined four different adjusted risk calculations. Patterns of comorbidity and infant outcomes were also examined within payer for birth (as an indicator of income) and racial/ethnic groupings. RESULTS: Infants of birthing people diagnosed with anxiety alone or anxiety and depression had reduced ED visits (cRRs 0.93 and 0.85, respectively) and readmissions (cRRs 0.85 and 0.83) but an increased risk of death (cRRs 1.40 and 1.75) compared to those without any mental health condition. Infants of people with diagnoses of anxiety and other non-depression conditions during pregnancy faced higher risks across all metrics (ED visits and readmissions cRRs 1.14–1.20, death cRRs 2.07–3.81). Observed were often tempered in fully adjusted models. CONCLUSIONS: Maternal anxiety diagnosis during pregnancy was associated with an elevated risk of infant death and was exacerbated by the presence of another mental health condition. These relationships were not explained by the presence of other related risks. These findings underscore the need for interventions for birthing people with anxiety, and particularly for those with comorbid mental health conditions.",
+   "url": "https://europepmc.org/article/MED/41430168",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41430168",
+   "doi": "10.1186/s12884-025-08603-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36195459",
+   "engine": "europepmc",
+   "title": "Sudden unexpected infant death risk profiles in the first month of life.",
+   "text": "Background Limited improvement in current SUID rates requires further identification of its characteristics, including age-specific risk patterns. Objective Compare SUID risk factors in the first week versus the remainder in the first month of life. Design/methods We compared maternal and infant data from New Jersey databases for SUID from 2000 to 2015 in infants ≥ 34 weeks GA in the two groups. Results In the period studied, 123 died in the first 27 days, 24 before seven. Deaths in the first week had a higher percentage of mothers with post-High School education (OR 3.50, CI: 1.38-8.87) and a primary Cesarean section delivery (OR 4.0, CI: 1.39-11.49), and a smaller percentage with inadequate prenatal care (OR 0.36, CI: 0.14, 0.94). A smaller percentage of first-week deaths had mothers who smoked during pregnancy or identified as Black, non-Hispanic, but these findings did not reach significance ( p p Conclusions SUID in the first week and the first month of life is rare. However, despite a limited sample size, data suggest that even within the first month of life, there are differences in risk patterns for SUID based on age at death. Age-specific profiles may lead to new hypotheses regarding causality and more refined risk-reduction guidelines and warrant further study.",
+   "url": "https://europepmc.org/article/MED/36195459",
+   "year": "2022",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "36195459",
+   "doi": "10.1080/14767058.2022.2128662",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42656538",
+   "engine": "europepmc",
+   "title": "Gestational age, birthweight, and maternal factors associated with neonatal mortality in the United States.",
+   "text": "Background Neonatal mortality remains a key indicator of maternal and infant health and continues to show substantial variation across demographic and clinical groups in the United States. A clearer understanding of nonlinear associations and effect modification may help characterize epidemiologic patterns of neonatal mortality and inform perinatal prevention efforts. Methods We conducted a population-based retrospective cohort study using the U.S. Linked Birth-Infant Death Database from 2015 to 2020. Neonatal mortality was defined as death occurring from day 0 through day 27 after live birth, inclusive. The study included 22,184,639 live births, among which 77,523 neonatal deaths were identified. Multivariable logistic regression was used to estimate adjusted odds ratios and 95% confidence intervals. Restricted cubic splines were used to characterize nonlinear associations, and subgroup analyses were conducted to evaluate potential effect heterogeneity. Results Among 22,184,639 live births, 77,523 neonatal deaths occurred, corresponding to a neonatal mortality rate of 0.35%. Preterm birth was strongly associated with neonatal mortality (aOR, 4.81; 95% CI, 4.62-5.04), as was low birthweight (aOR, 5.21; 95% CI, 5.04-5.45). Late or absent prenatal care was associated with higher odds of neonatal mortality (aOR, 1.70; 95% CI, 1.60-1.82), as were non-Hispanic Black race/ethnicity (aOR, 1.45; 95% CI, 1.38-1.53), maternal smoking (aOR, 1.35; 95% CI, 1.28-1.43), hypertensive disorders of pregnancy (aOR, 1.22; 95% CI, 1.15-1.31), and male infant sex (aOR, 1.12; 95% CI, 1.08-1.16). Restricted cubic spline analyses showed nonlinear associations for both gestational age and birthweight, with the lowest mortality odds near 39-40 weeks and approximately 3,200-3,600 g. Conclusion In this nationwide observational cohort, gestational age, birthweight, and several maternal and infant characteristics were associated with neonatal mortality. The identified nonlinear patterns and subgroup differences may help characterize population-level mortality gradients and identify groups with comparatively elevated risk, although causal inferences cannot be made.",
+   "url": "https://europepmc.org/article/MED/42656538",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "42656538",
+   "doi": "10.3389/fpubh.2026.1840829",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42384716",
+   "engine": "europepmc",
+   "title": "Time-series prediction of adverse birth outcomes in the U.S. using multilayer perceptron neural networks.",
+   "text": "Adverse birth outcomes (ABOs), including preterm birth, low birth weight, low Apgar scores, and neonatal mortality, remain major public health challenges in the United States and disproportionately affect racial, socioeconomic, and demographic subgroups. A time-series multilayer perceptron (MLP) neural network was developed to predict ABOs and identify populations with elevated risk using U.S. Vital Statistics Natality Birth Data from 2009 to 2023, covering 57.9 million births. Unlike standard methods such as ARIMA, the MLP model captures nonlinear relationships among predictors and learns seasonal patterns directly from the data. Key predictors included maternal age, body mass index, adequacy of prenatal care, education, race/ethnicity, and short interpregnancy intervals. Monthly aggregated ABO rates were modeled using data from January 2009 to December 2022 (168 monthly observations), while data from 2023 (12 monthly observations) were reserved as an independent holdout test set. Predictive performance on the holdout set was assessed using root mean square error (RMSE = 0.181), and forecasts were projected through 2030. Between 2009 and 2023, ABO prevalence increased from 14.9% to 15.5%, with Black and American Indian/Alaska Native mothers consistently exhibiting the highest rates. Pregnancy-related medical conditions, advanced maternal age, underweight status, low educational attainment, and short birth intervals were among the variables most strongly associated with model predictions. Projections suggest continued increases in ABO risk among underweight mothers and American Indian/Alaska Native populations. Performance was lower for smaller or structurally disadvantaged subgroups, highlighting challenges in predicting outcomes for high-risk populations. These findings demonstrate that time-series MLP models can support forecasting of adverse birth outcomes and help identify groups experiencing elevated risk. Predictive models may support public health surveillance, maternal health planning, and resource allocation, although forecasts should be interpreted cautiously and are not intended for individual-level clinical decision-making.",
+   "url": "https://europepmc.org/article/MED/42384716",
+   "year": "2026",
+   "journal": "PLOS digital health",
+   "pmid": "42384716",
+   "doi": "10.1371/journal.pdig.0001515",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35620144",
+   "engine": "europepmc",
+   "title": "Maternal Smoking, Alcohol and Recreational Drug Use and the Risk of SIDS Among a US Urban Black Population.",
+   "text": "Background Rates of sudden infant death syndrome (SIDS) are twice as high among Black infants compared to white infants in the US. While the contribution of sleep environment factors to this disparity is known, little is known about the risk of SIDS among Black infants in relation to maternal prenatal smoking, alcohol and drug use as well as infant smoke exposure. Objective To assess the contribution of maternal substance use during pregnancy and the potential interactions with infant bedsharing in a high-risk, urban Black population. Methods The Chicago Infant Mortality Study (CIMS) collected data on 195 Black infants who died of SIDS and 195 controls matched on race, age and birthweight. Risk of SIDS was calculated for maternal smoking, alcohol and drug use, adjusting for potential confounding variables and other risk factors for SIDS. Interactions between these substance use variables and bedsharing were also calculated. Results Infants were more likely to die from SIDS if the mother smoked during pregnancy (aOR 3.90, 95% CI 1.37-3.30) and post-pregnancy (aOR 2.49, 95% CI 1.49-4.19). There was a dose response seen between amount smoked during pregnancy and risk of SIDS. Use of alcohol (aOR 2.89, 95% CI 1.29-6.99), cocaine (aOR 4.78, 95% CI 2.45-9.82) and marijuana (aOR 2.76, 95% CI 1.28-5.93) were associated with increased risk of SIDS. In the final, multivariable model controlling for sociodemographic factors and covariates, maternal smoking (aOR 3.03, 95% CI 1.03-8.88) and cocaine use (aOR 4.65, 95% CI 1.02-21.3) during pregnancy remained significant. There were significant, positive interactions between bedsharing and maternal smoking during pregnancy and post-pregnancy, alcohol use and cocaine use. Conclusion Maternal use of tobacco, alcohol and cocaine during pregnancy is associated with significantly increased risk of SIDS in a Black, urban population. Reducing substance use and eliminating disparities in SIDS, sudden unexpected infant death (SUID) (also known as sudden unexpected death in infancy or SUDI) and infant mortality need to involve more than individual level education, but instead will require a comprehensive examination of the role of social determinants of health as well as a multi-pronged approach to address both maternal and infant health and wellbeing.",
+   "url": "https://europepmc.org/article/MED/35620144",
+   "year": "2022",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "35620144",
+   "doi": "10.3389/fped.2022.809966",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:25447630",
+   "quote": "Risk factors included maternal age <20 years, black, non-Hispanic race, smoking, increasing parity, inadequate prenatal care, prematurity and growth restriction.",
+   "bears_on": "US population cohort of 37 million births: inadequate prenatal care is associated with higher SIDS risk after adjustment"
+  },
+  {
+   "record_id": "pmid:15051553",
+   "quote": "more of them smoked during pregnancy and did not attend prenatal care",
+   "bears_on": "National nested case-control study: not attending prenatal care is associated with SIDS"
+  },
+  {
+   "record_id": "pmid:2084033",
+   "quote": "A significant inverse relationship was observed for number of prenatal visits and risk of SIDS; a significant direct relationship was observed between trimester prenatal care initiated and risk of SIDS.",
+   "bears_on": "Timing and amount of prenatal care are tied to SIDS risk after adjusting for SES, birthweight and gestational age"
+  },
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Major modifiable risk factors include maternal and paternal smoking, drug use, alcohol use, and insufficient prenatal care.",
+   "bears_on": "Review of over 85 studies names insufficient prenatal care as a modifiable SIDS risk factor"
+  },
+  {
+   "record_id": "pmid:11743500",
+   "quote": "received limited prenatal care (OR 1.5 rose to 2.5)",
+   "bears_on": "Washington State case-control study: limited prenatal care is associated with SIDS, and the association grew stronger after the sleep-position campaign"
+  },
+  {
+   "record_id": "pmid:2362874",
+   "quote": "Low maternal education and late or no prenatal care were strongly related to SUID in both races.",
+   "bears_on": "Late or no prenatal care is associated with SUID (the broader outcome) in American Indian and White infants"
+  }
+ ],
+ "what_is_known": "Large US birth cohorts, national and state case-control studies, and several reviews consistently find that inadequate, late or absent prenatal care is independently associated with higher SIDS/SUID risk. The AAP risk-reduction guidelines also list prenatal care as a protective factor.",
+ "what_remains_open": ""
+}

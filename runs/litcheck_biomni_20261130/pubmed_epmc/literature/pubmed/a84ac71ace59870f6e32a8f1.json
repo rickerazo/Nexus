@@ -1,0 +1,292 @@
+{
+ "engine": "pubmed",
+ "query": "(trends[tiab] OR \"Medicaid expansion\"[tiab]) AND (\"Medicaid coverage\"[tiab] OR \"insurance coverage\"[tiab] OR uninsured[tiab] OR \"insurance churn\"[tiab]) AND (preconception[tiab] OR prenatal[tiab] OR postpartum[tiab] OR perinatal[tiab]) AND (2012[dp] : 2024[dp])",
+ "retrieved_at": "2026-12-01T01:50:15.460433Z",
+ "total": 63,
+ "results": [
+  {
+   "id": "pmid:36844171",
+   "engine": "pubmed",
+   "title": "Medicaid expansion in Oregon and postpartum healthcare among people with and without prenatal substance use disorder.",
+   "text": "People with a maternal substance use disorder (SUD) may experience a lack of access to necessary healthcare and more specifically, postpartum healthcare. It is not known whether increased insurance coverage introduced by Medicaid expansion has improved postpartum healthcare utilization among this population. Oregon 2008-2016 birth certificates and Medicaid claims were used to examine whether continuous insurance enrollment and postpartum healthcare utilization increased post-Medicaid expansion in a population with and without SUD (n = 9,337). International Classification of Diseases codes were used to identify deliveries, SUD, and postpartum healthcare. Univariable and multivariable generalized linear regression with standard errors clustered by individual were used to estimate the association between Medicaid expansion and postpartum healthcare utilization, stratified by maternal SUD. Among the 10.3% with SUD, expansion was not associated with increased continuous enrollment or postpartum healthcare utilization. Among those without SUD, post-expansion deliveries were associated with increased continuous enrollment (+105.0 days; 95% CI=96.9-113.2), total (+4.4; 95% CI=2.9-6.0), postpartum (+0.3; 95% CI=0.2-0.4), inpatient (+0.9; 95% CI=0.7-1.1), outpatient (+2.3; 95% CI=1.4-3.3), office (+0.9; 95% CI=0.2-1.6), and emergency department (+0.3; 95% CI=0.1-0.5) visits. Among deliveries to postpartum people with SUD, 27.2% had opioid use disorder (OUD); expansion was associated with increased OUD medication use (12.0% vs 18.3%) and number of fills (6.7 vs 16.6). Medicaid expansion in Oregon was only associated with increased Medicaid-financed healthcare utilization for postpartum people without SUD, with the exception of those with OUD, demonstrating the need for assessing various strategies to improve postpartum healthcare utilization.",
+   "url": "",
+   "year": "2022",
+   "journal": "Drug and alcohol dependence reports",
+   "pmid": "36844171",
+   "doi": "10.1089/JWH.2018.7568",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35977301",
+   "engine": "pubmed",
+   "title": "Association of Medicaid Expansion in Arkansas With Postpartum Coverage, Outpatient Care, and Racial Disparities.",
+   "text": "Non-Hispanic Black individuals are disproportionally covered by Medicaid during pregnancy and, compared with non-Hispanic White individuals, have higher rates of postpartum coverage loss and mortality. Expanded Medicaid coverage under the Affordable Care Act may have increased continuity of coverage and access to care in the critical postpartum period in expansion states. To examine the association of Medicaid expansion in Arkansas with continuous postpartum coverage, postpartum health care use, and change in racial disparities in the study outcomes. This cohort study with a difference-in-differences analysis compared persons with Medicaid and commercially financed childbirth, stratified by race, using Arkansas' All-Payer Claims Database for persons with a childbirth between 2013 and 2015. Race and ethnicity from birth certificate data were classified as Hispanic, non-Hispanic Black (hereafter Black), non-Hispanic White (hereafter White), and other (including Asian, Native American or Alaska Native, and Pacific Islander) or unknown race. Data were analyzed between June 2020 and August 2021. Medicaid-paid childbirth after January 1, 2014. Continuous health insurance coverage and the number of outpatient visits during the first 6 months postpartum. A total of 60 990 childbirths (mean [SD] age of birthing person, 27 [5.3] years; 67% White, 22% Black, and 7% Hispanic) were included, among which 72.3% were paid for by Medicaid and 27.7% were paid for by a commercial payer. Medicaid expansion in Arkansas was associated with a 27.8 (95% CI, 26.1-29.5) percentage point increase in continuous insurance coverage and an increase in outpatient visits of 0.9 (95% CI, 0.7-1.1) during the first 6 months postpartum, representing relative increases of 54.9% and 75.0%, respectively. Racial disparities in postpartum coverage decreased from 6.3 (95% CI, 3.9-8.7) percentage points before expansion to -2.0 (95% CI, -2.8 to -1.2) percentage points after expansion. However, disparities in outpatient care between Black and White individuals persisted after Medicaid expansion (preexpansion difference, 0.4 [95% CI, 0.2-0.6] visits; postexpansion difference, 0.5 [95% CI, 0.4-0.6] visits). In this cohort study with a difference-in-differences analysis of 60 990 childbirths, Medicaid expansion was associated with higher rates of postpartum coverage and outpatient visits and lower racial and ethnic disparities in postpartum coverage. However, disparities in outpatient visits between Black and White individuals were unchanged. Additional policy approaches are needed to reduce racial and ethnic disparities in postpartum care.",
+   "url": "",
+   "year": "2021",
+   "journal": "JAMA health forum",
+   "pmid": "35977301",
+   "doi": "10.1377/hlthaff.2015.1612",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:32958368",
+   "engine": "pubmed",
+   "title": "Postpartum Medicaid Coverage and Contraceptive Use Before and After Ohio's Medicaid Expansion Under the Affordable Care Act.",
+   "text": "Ensuring that women with Medicaid-covered births retain coverage beyond 60 days postpartum can help women to receive care that will improve their health outcomes. Little is known about the extent to which the Affordable Care Act (ACA) Medicaid expansion has allowed for longer postpartum coverage as more women entering Medicaid under a pregnancy eligibility category could now become income eligible. This study investigates whether Ohio's Medicaid expansion increased continuous enrollment and use of covered services postpartum, including postpartum visit attendance, receipt of contraceptive counseling, and use of contraceptive methods. We used Ohio's linked Medicaid claims and vital records data to derive a study cohort whose prepregnancy and 6-month postpartum period occurred fully in either before (January 2011 to June 2013) or after (November 2014 to December 2015) the ACA Medicaid expansion implementation period (N = 170,787 after exclusions). We categorized women in this cohort according to whether they were pregnancy eligible (the treatment group) or income eligible (the comparison group) as they entered Medicaid and used multivariate logistic regression to test for differences in the association of the ACA expansion with their postpartum enrollment in Medicaid and use of services. Women who entered Ohio Medicaid in the pregnancy eligible category had a 7.7 percentage point increase in the probability of remaining continuously enrolled 6 months postpartum relative to those entering as income eligible. Income eligible women had approximately a 5.0 percentage point increased likelihood of both a postpartum visit and use of long-acting reversible contraceptives. Pregnancy-eligible women had a significant but smaller (approximately 2 percentage point) increase in the likelihood of long-acting reversible contraceptive use. Ohio's ACA Medicaid expansion was associated with a significant increase in the probability of women's continuous enrollment in Medicaid and use of long-acting reversible contraceptives through 6 months postpartum. Together, these changes translate into decreased risks of unintended pregnancy and short interpregnancy intervals.",
+   "url": "",
+   "year": "2020",
+   "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+   "pmid": "32958368",
+   "doi": "10.1016/j.whi.2020.08.006",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32111417",
+   "engine": "pubmed",
+   "title": "Adoption of Medicaid Expansion Is Associated with Lower Maternal Mortality.",
+   "text": "This study explores the effect of Medicaid expansion under the Affordable Care Act on the maternal mortality ratio in the United States. A difference-in-differences research design was used to analyze the effect of Medicaid expansion on maternal mortality. Maternal mortality was defined with and without late maternal deaths, to substantiate the contribution of increased preconception and postpartum insurance coverage. To examine whether there was a racial difference in the effects of Medicaid expansion, models were stratified by the woman's race/ethnicity for non-Hispanic Black women, non-Hispanic White women, and Hispanic women. Medicaid expansion was significantly associated with lower maternal mortality by 7.01 maternal deaths per 100,000 live births (p = .002) relative to nonexpansion states. When maternal mortality definitions excluded late maternal deaths, Medicaid expansion was significantly associated with a decrease in maternal mortality per 100,000 live births by 6.65 (p = .004) relative to nonexpansion states. Medicaid expansion effects were concentrated among non-Hispanic Black mothers, suggesting that expansion could be contributing to decreasing racial disparities in maternal mortality. Although maternal mortality overall continues to increase in the United States, the maternal mortality ratio among Medicaid expansion states has increased much less compared with nonexpansion states. These results suggest that Medicaid expansion could be contributing to a relative decrease in the maternal mortality ratio in the United States. The decrease in the maternal mortality ratio is greater when maternal mortality estimates include late maternal deaths, suggesting that sustained insurance coverage after childbirth as well as improved preconception coverage could be contributing to decreasing maternal mortality.",
+   "url": "",
+   "year": "2020",
+   "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+   "pmid": "32111417",
+   "doi": "10.1016/j.whi.2020.01.005",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35249171",
+   "engine": "pubmed",
+   "title": "Coverage Effects of the ACA's Medicaid Expansion on Adult Reproductive-Aged Women, Postpartum Mothers, and Mothers with Older Children.",
+   "text": "We estimate the effect of the Affordable Care Act's (ACA) Medicaid expansions on Medicaid coverage of reproductive-aged women at varying childbearing stages. Using data from the American Community Survey (ACS) (n = 1,977,098) and a difference-in-differences approach, we compare Medicaid coverage among low-income adult women without children, postpartum mothers, and mothers of children older than one year in expansion states to non-expansion states, before and after the expansions. The ACA's Medicaid expansion increased Medicaid coverage among adult women with incomes between 101 and 200% of the federal poverty line (FPL) without children by 10.7 percentage points (54 percent, p < 0.01). Coverage of mothers with children older than one year increased by 9.5 percentage points (34 percent, p < 0.01). Coverage of mothers with infants rose by 7.9 percentage points (21 percent, p < 0.01). Within the population of adult reproductive-aged women, we find a \"fanning out\" of effects from the ACA's Medicaid expansions. Childless women experience the largest gains in coverage while mothers of infants experience the smallest gains; mothers of children greater than one year old fall in the middle. These results are consistent with ACA gains being the smallest among the groups least targeted by the ACA, but also show substantial gains (one fifth) even among postpartum mothers.",
+   "url": "",
+   "year": "2022",
+   "journal": "Maternal and child health journal",
+   "pmid": "35249171",
+   "doi": "10.1111/1475-6773.12711",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37266938",
+   "engine": "pubmed",
+   "title": "Health Insurance Coverage and Postpartum Outcomes in the US: A Systematic Review.",
+   "text": "Approximately half of postpartum individuals in the US do not receive any routine postpartum health care. Currently, federal Medicaid coverage for pregnant individuals lapses after the last day of the month in which the 60th postpartum day occurs, which limits longer-term postpartum care. To assess whether health insurance coverage extension or improvements in access to health care are associated with postpartum health care utilization and maternal outcomes within 1 year post partum. Medline, Embase, CENTRAL, CINAHL, and ClinicalTrials.gov were searched for US-based studies from inception to November 16, 2022. The reference lists of relevant systematic reviews were scanned for potentially eligible studies. Risk of bias was assessed using questions from the Cochrane Risk of Bias tool and the Risk of Bias in Nonrandomized Studies of Interventions tool. Strength of evidence (SoE) was assessed using the Agency for Healthcare Research and Quality Methods Guide. A total of 25 973 citations were screened and 28 mostly moderate-risk-of-bias nonrandomized studies were included (3 423 781 participants) that addressed insurance type (4 studies), policy changes that made insurance more comprehensive (13 studies), policy changes that made insurance less comprehensive (2 studies), and Medicaid expansion (9 studies). Findings with moderate SoE suggested that more comprehensive association was likely associated with greater attendance at postpartum visits. Findings with low SoE indicated a possible association between more comprehensive insurance and fewer preventable readmissions and emergency department visits. The findings of this systematic review suggest that evidence evaluating insurance coverage and postpartum visit attendance and unplanned care utilization is, at best, of moderate SoE. Future research should evaluate clinical outcomes associated with more comprehensive insurance coverage.",
+   "url": "",
+   "year": "2023",
+   "journal": "JAMA network open",
+   "pmid": "37266938",
+   "doi": "10.1377/hlthaff.2022.00819",
+   "pub_types": [
+    "Systematic Review",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:41001595",
+   "engine": "pubmed",
+   "title": "Association of Insurance Changes With Postpartum Prescription Contraception Uptake.",
+   "text": "To assess the association between postpartum insurance churn and postpartum contraception, with specific attention to race, ethnicity, language, and Medicaid expansion status. We conducted a retrospective cohort study with Pregnancy Risk Assessment Monitoring System survey data (2012-2020) from 42 states. Insurance status, assessed more than 2 months after childbirth, was categorized as continuous insurance, insurance loss, discontinuous Medicaid-to-private, discontinuous private-to-Medicaid, continuous uninsurance, and gain of insurance. We used logistic regression to estimate odds ratios with 95% CIs for insurance status and use of prescription contraception methods, compared with nonprescription and no method, and adjusted for age, race and ethnicity, language, marital status, percent of federal poverty level, education, and birth year. We considered the interaction between state Medicaid expansion and insurance status and stratified analyses by race, ethnicity, and language. Of 223,430 respondents, 78.9% held continuous insurance from childbirth to more than 2 months postpartum and 10.2% lost insurance. Compared with continuous insurance, the adjusted odds ratio (95% CI) for prescription postpartum contraception was 0.74 (0.71-0.78) for insurance loss, 0.90 (0.84-0.97) for discontinuous private-to-Medicaid, and 1.04 (0.98-1.10) for discontinuous Medicaid-to-private. There was no evidence for an interaction between living in states with Medicaid expansion and insurance status. Of respondents without Medicaid expansion, 14.0% (95% CI, 13.6-14.3) experienced insurance loss compared with 6.8% (95% CI, 6.6-7.0) with Medicaid expansion. There was a significant interaction between insurance discontinuity and race, ethnicity, and language. Nearly half of the Hispanic Spanish-language respondents (47.5%) experienced insurance loss postpartum. Insurance loss more than 2 months postpartum was associated with decreased odds of prescription contraception. Populations that experience higher rates of insurance loss include respondents in states without Medicaid expansion and Hispanic Spanish-language respondents. Medicaid and insurance policies have important roles in enabling coverage for contraceptive access across racial and ethnic groups during the postpartum period.",
+   "url": "",
+   "year": "2024",
+   "journal": "O&G open",
+   "pmid": "41001595",
+   "doi": "10.1001/jamahealthforum.2021.4167",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38244182",
+   "engine": "pubmed",
+   "title": "Medicaid Expansion and Perinatal Health Outcomes: A Quasi-Experimental Study.",
+   "text": "There has been little evidence of the impact of preventive services during pregnancy covered under the Affordable Care Act (ACA) on birthing parent and infant outcomes. To address this gap, this study examines the association between Medicaid expansion under the ACA and birthing parent and infant outcomes of low-income pregnant people. This study used individual-level data from the 2004-2017 annual waves of the Pregnancy Risk Assessment Monitoring System (PRAMS). PRAMS is a surveillance project of the Centers for Disease Control and Prevention and health departments that annually includes a representative sample of 1,300 to 3,400 births per state, selected from birth certificates. Birthing parents' outcomes of interest included timing of prenatal care, gestational diabetes, hypertensive disorders of pregnancy, cigarette smoking during pregnancy, and postpartum care. Infant outcomes included initiation and duration of breastfeeding, preterm birth, and birth weight. The association between ACA Medicaid expansion and the birthing parent and infant outcomes were examined using difference-in-differences estimation. There was no association between Medicaid expansion and the outcomes examined after correcting for multiple testing. This finding was robust to several sensitivity analyses. Study findings suggest that expanded access to more complete insurance benefits with limited cost-sharing for pregnant people, a group that already had high rates of insurance coverage, did not impact the birthing parents' and infant health outcomes examined.",
+   "url": "",
+   "year": "2024",
+   "journal": "Maternal and child health journal",
+   "pmid": "38244182",
+   "doi": "10.1146/annurev-publhealth-040617-013507",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36826827",
+   "engine": "pubmed",
+   "title": "Association of Medicaid Expansion With Postpartum Depression Treatment in Arkansas.",
+   "text": "Postpartum depression affects approximately 1 in every 8 postpartum individuals in the US. Antidepressant medication can effectively treat postpartum depression. However, gaps in postpartum insurance coverage after the end of Medicaid pregnancy coverage at 60 days postpartum may limit treatment uptake and decrease continuity of postpartum depression treatment. To examine the association of Medicaid expansion in Arkansas with postpartum antidepressant prescription fills and antidepressant continuation and supply during the first 6 months postpartum. Cohort study with a difference-in-differences analysis comparing persons with Medicaid and commercially financed childbirth using Arkansas' All-Payer Claims Database (2013-2016). Analysis was completed between July 2021 and June 2022. Medicaid-paid childbirth after January 1, 2014. Antidepressant medication prescription fills and the number of days of antidepressant supply in the early (first 60 days after childbirth) and the late (61 days to 6 months after childbirth) postpartum periods. In this cohort study with a difference-in-differences analysis of 60 990 childbirths (mean [SD] birthing parent's age, 27 [5.3] years; 22% Black, 7% Hispanic, 67% White individuals), 72% of births were paid for by Medicaid and 28% were paid for by a commercial payer. Before expansion, 4.2% of people with a Medicaid-paid birth filled an antidepressant prescription in the later postpartum period. Medicaid expansion was associated with a 4.6 percentage point (95% CI, 2.9-6.3) increase in the likelihood, or a relative change of 110%, in this outcome. Before expansion, among people with postpartum depression in the early postpartum period with a Medicaid-paid birth, 32.7% filled an antidepressant prescription in the later postpartum period, and had an average of 23 days of antidepressant prescription supply during the later postpartum period. Among people with early postpartum depression, Medicaid expansion increased the continuity of antidepressant treatment by 20.5 percentage points (95% CI, 14.1-26.9) and the number of days with antidepressant supply in the later postpartum period by 14.1 days (95% CI, 7.2-20.9). Medicaid expansion in Arkansas was associated with an increase in postpartum antidepressant prescription fills, and an increase in antidepressant treatment continuity and medication supply in the period after Medicaid pregnancy-related eligibility ended.",
+   "url": "",
+   "year": "2023",
+   "journal": "JAMA health forum",
+   "pmid": "36826827",
+   "doi": "10.1038/s41372-021-01299-w",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:35709731",
+   "engine": "pubmed",
+   "title": "Differences in Perinatal Outcomes among Rural Women by County Composition.",
+   "text": "We compared differences in perinatal outcomes among rural and nonrural women, stratified by maternal race/ethnicity. We also examined differences between majority minority rural counties with majority White rural counties. We conducted a retrospective cohort study with 2015 national vital statistics birth certificate data. Maternal county of residence was identified, and counties with <50,000 people were designated as rural. We compared adverse perinatal outcomes between rural and nonrural residents, stratified by race/ethnicity. Adverse perinatal outcomes included primary term cesarean, preterm birth (PTB) <37 and <32 weeks, neonatal intensive care unit (NICU) admissions, infant death, small for gestational age, and Apgar's scores <7 and <3 at 5minutes. Majority-minority rural counties were defined as counties having <50% White women. We compared perinatal outcomes among this cohort to those of women from majority White rural counties. Bivariate analysis and multivariable logistic regression were performed. Within the entire cohort, rural residents were more likely to be younger (age ≥35 years, 10.1 vs. 16.8%; p<0.001), Medicaid beneficiaries (50.3 vs. 44.1%; p<0.001), and uninsured (6.6 vs. 4.2%; p<0.001), and less likely to be married (57.4 vs. 60.20%; p<0.001). Rural residence was associated with Apgar's score <7 (adjusted odds ratio [aOR]=2.04; 95% confidence interval [CI]: 1.64-2.54) and <3 (aOR=1.90; 95% CI: 1.04-3.48) among Asian women. Rural residence was also associated with PTB <37 weeks among Black (aOR=1.09; 95% CI: 1.06-1.13) and Asian women (aOR=1.16; 95% CI: 1.03-1.31). When compared with majority White rural county of residence, majority-minority rural county of residence was associated with the adverse perinatal outcomes studied. We observed increased rates of adverse perinatal outcomes among rural women. These trends persisted in majority-minority rural. Additional study is needed to find actionable targets for improving outcomes for rural women. · Rural county of residence was associated with lower socioeconomic markers.. · Perinatal outcomes were worse among women from rural counties.. · Differences in perinatal outcomes exist among rural women by race/ethnicity..",
+   "url": "",
+   "year": "2024",
+   "journal": "American journal of perinatology",
+   "pmid": "35709731",
+   "doi": "10.1055/a-1878-0204",
+   "pub_types": [
+    "Journal Article",
+    "Comparative Study"
+   ]
+  },
+  {
+   "id": "pmid:36735410",
+   "engine": "pubmed",
+   "title": "Rural and Urban Differences in Insurance Coverage at Prepregnancy, Birth, and Postpartum.",
+   "text": "To measure insurance coverage at prepregnancy, birth, and postpartum, and insurance coverage continuity across these periods among rural and urban U.S. residents. We performed a pooled, cross-sectional analysis of survey data from 154,992 postpartum individuals in 43 states and two jurisdictions that participated in the 2016-2019 PRAMS (Pregnancy Risk Assessment Monitoring System). We calculated unadjusted estimates of insurance coverage (Medicaid, commercial, or uninsured) during three periods (prepregnancy, birth, and postpartum), as well as insurance continuity across these periods among rural and urban U.S. residents. We conducted subgroup analyses to compare uninsurance rates among rural and urban residents by sociodemographic and clinical characteristics. We used logistic regression models to generate adjusted odds ratios (aORs) for each comparison. Rural residents experienced greater odds of uninsurance in each period and continuous uninsurance across all three periods, compared with their urban counterparts. Uninsurance was higher among rural residents compared with urban residents during prepregnancy (15.4% vs 12.1%; aOR 1.19, 95% CI 1.11-1.28], at birth (4.6% vs 2.8%; aOR 1.60, 95% CI 1.41-1.82), and postpartum (12.7% vs 9.8%, aOR 1.27, 95% CI 1.17-1.38]. In each period, rural residents who were non-Hispanic White, married, and with intended pregnancies experienced greater adjusted odds of uninsurance compared with their urban counterparts. Rural-urban differences in uninsurance persisted across both Medicaid expansion and non-expansion states, and among those with varying levels of education and income. Rural inequities in perinatal coverage were experienced by Hispanic, English-speaking, and Indigenous individuals during prepregnancy and at birth. Perinatal uninsurance disproportionately affects rural residents, compared with urban residents, in the 43 states examined. Differential insurance coverage may have important implications for addressing rural-urban inequities in maternity care access and maternal health.",
+   "url": "",
+   "year": "2023",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "36735410",
+   "doi": "10.1097/AOG.0000000000003647",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:31905073",
+   "engine": "pubmed",
+   "title": "Effects Of Medicaid Expansion On Postpartum Coverage And Outpatient Utilization.",
+   "text": "Timely postpartum care is associated with lower maternal morbidity and mortality, yet fewer than half of Medicaid beneficiaries attend a postpartum visit. Medicaid enrollees are at higher risk of postpartum disruptions in insurance because pregnancy-related Medicaid eligibility ends sixty days after delivery. We used Medicaid claims data for 2013-15 from Colorado, which expanded Medicaid under the Affordable Care Act, and Utah, which did not. We found that after expansion, new mothers in Utah experienced higher rates of Medicaid coverage loss and accessed fewer Medicaid-financed outpatient visits during the six months postpartum, relative to their counterparts in Colorado. The effects of Medicaid expansion on postpartum Medicaid enrollment and outpatient utilization were largest among women who experienced significant maternal morbidity at delivery. These findings provide evidence that expansion may promote the stability of postpartum coverage and increase the use of postpartum outpatient care in the Medicaid program.",
+   "url": "",
+   "year": "2020",
+   "journal": "Health affairs (Project Hope)",
+   "pmid": "31905073",
+   "doi": "10.1377/hblog20180917.317923/full/",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:34982621",
+   "engine": "pubmed",
+   "title": "The ACA Medicaid Expansion And Perinatal Insurance, Health Care Use, And Health Outcomes: A Systematic Review.",
+   "text": "The Affordable Care Act (ACA) Medicaid expansion increased Medicaid eligibility for low-income adults regardless of their pregnancy or parental status. Variation in states' adoption of this expansion created a natural experiment to study the effects of expanding public insurance on insurance coverage, health care use, and health outcomes during preconception, pregnancy, and postpartum. We conducted a systematic review of relevant literature on this topic, analyzing twenty-four studies published between January 2014 and April 2021. We found that the ACA Medicaid expansion increased preconception and postpartum Medicaid coverage with corresponding declines in uninsurance, private insurance coverage, and insurance churn. There was limited evidence that Medicaid expansion increased perinatal health care use or improved infant birth outcomes overall, although some studies reported reduced racial and ethnic disparities in rates of prenatal and postpartum visit attendance, maternal mortality, low birthweight, and preterm births. Stronger data collection on preconception and postpartum outcomes with sufficient sample sizes to stratify by race and ethnicity is needed to assess the full impact of the ACA and emerging Medicaid policy changes, such as the postpartum Medicaid extension.",
+   "url": "",
+   "year": "2022",
+   "journal": "Health affairs (Project Hope)",
+   "pmid": "34982621",
+   "doi": "10.1377/hlthaff.2021.01150",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:34606358",
+   "engine": "pubmed",
+   "title": "Medicaid Expansion Associated With Some Improvements In Perinatal Mental Health.",
+   "text": "Poor perinatal mental health is a common pregnancy-related morbidity with potentially serious impacts that extend beyond the individual to their family. A possible contributing factor to poor perinatal mental health is discontinuity in health insurance coverage, which is particularly important among low-income people. We examined impacts of Medicaid expansion on prepregnancy depression screening and self-reported depression and postpartum depressive symptoms and well-being among low-income people giving birth. Medicaid expansion was associated with a 16 percent decline in self-reported prepregnancy depression but was not associated with postpartum depressive symptoms or well-being. Associations between Medicaid expansion and prepregnancy mental health measures increased with time since expansion. Expanding health insurance coverage to low-income people before pregnancy may improve perinatal mental health.",
+   "url": "",
+   "year": "2021",
+   "journal": "Health affairs (Project Hope)",
+   "pmid": "34606358",
+   "doi": "10.1377/hlthaff.2021.00776",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:38563909",
+   "engine": "pubmed",
+   "title": "Racial and Socioeconomic Disparities in Preconception Health Risk Factors and Access to Care.",
+   "text": "Background: Black birthing people have significantly higher risks of maternal mortality and morbidity compared with White people. Preconception chronic conditions increase the risk of adverse pregnancy outcomes, yet little is known about disparities in preconception health. This study applies an intersectional framework to examine the simultaneous contributions of racial marginalization and economic deprivation in determining disparities in preconception risk factors and access to care. Methods: Using data from the Pregnancy Risk Assessment Monitoring System, 2016-2020 (N = 123,697), we evaluated disparities by race and income in self-reported preconception hypertension, diabetes, obesity, depression, and smoking, as well as preconception insurance coverage and utilization of health care. We estimated linear regression models and calculated predicted probabilities. Results: Black respondents experienced higher probabilities of preconception obesity and high blood pressure at every income level compared with White respondents. Higher income did not attenuate the probability of obesity for Black respondents (linear trend p = 0.21), as it did for White respondents (p < 0.001). Conversely, while White respondents with low income were at higher risk of preconception depression and smoking than their Black counterparts, higher income was strongly associated with reduced risk, with significantly steeper reductions for White compared with Black respondents (difference in trends p < 0.001 for both risk factors). White respondents had higher probabilities of utilizing preconception care across all income levels, despite similar probabilities of insurance coverage. Conclusions: Higher income does not protect against the risk of preconception obesity and other preconception risk factors for Black birthing people as it does for White birthing people. Results point to the need to consider multiple forms of intersecting structural factors in policy and intervention research to improve preconception and maternal health.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "38563909",
+   "doi": "10.1016/j.semperi.2022.151661",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:38376840",
+   "engine": "pubmed",
+   "title": "Diagnosis of Perinatal Mental Health Conditions Following Medicaid Expansion to Include Low-Income Immigrants.",
+   "text": "For some low-income people, access to care during pregnancy is not guaranteed through Medicaid, based on their immigration status. While states have the option to extend Emergency Medicaid coverage for prenatal and postpartum care, many states have not expanded coverage. To determine whether receipt of first prenatal care services and subsequently receipt of postpartum care through extensions of Emergency Medicaid coverage were associated with increases in diagnosis and treatment of perinatal mental health conditions. This cohort study used linked Medicaid claims and birth certificate data from 2010 to 2020 with a difference-in-difference design to compare the rollout of first prenatal care coverage in 2013 and then postpartum services in Oregon in 2018 with a comparison state, South Carolina, which did not cover prenatal or postpartum care as part of Emergency Medicaid and only covered emergent conditions and obstetric hospital admissions. Medicaid claims and birth certificate data were linked by Medicaid identification number prior to receipt by the study team. Participants included recipients of Emergency Medicaid who gave birth in Oregon or South Carolina. Data were analyzed from April 1 to October 15, 2023. Medicaid coverage of prenatal care and Medicaid coverage of postpartum care. The main outcome was the diagnosis of a perinatal mental health condition within 60 days postpartum. Secondary outcomes included treatment of a mood disorder with medication or talk therapy. The study sample included 43 889 births to Emergency Medicaid recipients who were mainly aged 20 to 34 years (32 895 individuals [75.0%]), multiparous (33 887 individuals [77.2%]), and living in metropolitan areas (32 464 individuals [74.0%]). Following Oregon's policy change to offer prenatal coverage to pregnant individuals through Emergency Medicaid, there was a significant increase in diagnosis frequency (4.1 [95% CI, 1.7-6.5] percentage points) and a significant difference between states in treatment for perinatal mental health conditions (27.3 [95% CI, 13.2-41.4] percentage points). Postpartum Medicaid coverage (in addition to prenatal Medicaid coverage) was associated with an increase of 2.6 (95% CI, 0.6-4.6) percentage points in any mental health condition being diagnosed, but there was no statistically significant difference in receipt of mental health treatment. These findings suggest that changing Emergency Medicaid policy to include coverage for prenatal and 60 days of postpartum care for immigrants is foundational to improving maternal mental health. Expanded postpartum coverage length, or culturally competent interventions, may be needed to optimize receipt of postpartum treatment.",
+   "url": "",
+   "year": "2024",
+   "journal": "JAMA network open",
+   "pmid": "38376840",
+   "doi": "10.1542/peds.2005-2948",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:35132151",
+   "engine": "pubmed",
+   "title": "Medicaid and moms: the potential impact of extending medicaid coverage to mothers for 1 year after delivery.",
+   "text": "The American Rescue Plan provides a pathway for states to expand postpartum Medicaid coverage for low-income mothers through 12 months after delivery. Data suggests that extension of post-partum Medicaid coverage should improve access to outpatient health care services, increase healthcare utilization, improve chronic disease management for at-risk mothers, and reduce disparities in care for racial/ethnic groups over-represented in Medicaid. Opportunities to provide increased preventive care for perinatal mood disorders and smoking cessation also exist. Further, this policy may reduce the burden of late maternal mortality. While improved access to contraceptive service postpartum provides a potential mechanism by which birth outcomes may improve, the effect of this policy on NICU admission, low birth weight (LBW) infants, and preterm birth is unknown. We discuss possible birth, infant and maternal health outcomes which may result from this expansion, drawing on data from the 2010 Medicaid Expansion via the Affordable Care Act.",
+   "url": "",
+   "year": "2022",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "35132151",
+   "doi": "10.1038/s41372-021-01299-w",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:37330007",
+   "engine": "pubmed",
+   "title": "Medicaid expansion and risk of eclampsia.",
+   "text": "Eclampsia is an indicator of severe maternal morbidity and can be prevented through increased prenatal care access and early prenatal care utilization. The 2014 Medicaid expansion under the Patient Protection and Affordable Care Act allowed states to expand Medicaid coverage to nonelderly adults with incomes up to 138% of the federal poverty level. Its implementation has led to a significant increase in prenatal care access and utilization. This study aimed to assess the association of Medicaid expansion under the Affordable Care Act with eclampsia incidence. This natural experiment study was based on US birth certificate data from January 2010 to December 2018 in 16 states that expanded Medicaid in January 2014 and in 13 states that did not expand Medicaid during the study period. The outcome was eclampsia incidence, the intervention was the implementation of the Medicaid expansion, and the exposure was state expansion status. Using the interrupted time series method, we compared temporal trends in the incidence of eclampsia before and after the intervention in expansion vs non-expansion states with adjustments for patient and hospital county characteristics. Of the 21,570,021 birth certificates analyzed, 11,433,862 (53.0%) were in expansion states and 12,035,159 (55.8%) were in the postintervention period. The diagnosis of eclampsia was recorded in 42,677 birth certificates or 19.8 per 10,000 (95% confidence interval, 19.6-20.0). The incidence of eclampsia was higher for Black people (29.1 per 10,000) than for White (20.7 per 10,000), Hispanic (15.3 per 10,000), and birthing people of other race and ethnicity (15.4 per 10,000). In the expansion states, the incidence of eclampsia increased during the preintervention period and decreased during the postintervention period; in the nonexpansion states, a reverse pattern was observed. A statistically significant difference was observed between expansion and nonexpansion states in temporal trends between the pre- and postintervention periods, with an overall 1.6% decrease (95% confidence interval, 1.3-1.9) in the incidence of eclampsia in expansion states compared with nonexpansion states. The results were consistent in subgroup analyses according to maternal race and ethnicity, education level (less than high school or high school and higher), parity (nulliparous or parous), delivery mode (vaginal or cesarean delivery), and poverty in the residence county (high or low). Implementation of the Affordable Care Act Medicaid expansion was associated with a small statistically significant reduction in the incidence of eclampsia. Its clinical significance and cost-effectiveness remain to be determined.",
+   "url": "",
+   "year": "2023",
+   "journal": "American journal of obstetrics & gynecology MFM",
+   "pmid": "37330007",
+   "doi": "10.1016/j.ajogmf.2023.101054",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:30399105",
+   "engine": "pubmed",
+   "title": "Preconception Coverage Before and After the Affordable Care Act Medicaid Expansions.",
+   "text": "To estimate the effects of the Affordable Care Act Medicaid expansion provision that was largely implemented in 2014 on preconception insurance coverage among low-income women. We used a quasiexperimental, difference-in-difference design to compare changes in preconception insurance coverage among low-income women living in expansion compared with nonexpansion states before and after the Medicaid expansions. Women with family incomes 138% the federal poverty level or less who participated in the Pregnancy Risk Assessment Monitoring System from 2009 to 2015 from states that did or did not expand their Medicaid programs on January 1, 2014, were included. The exposure of interest was the state Medicaid expansion. The primary outcome was insurance status 1 month before conception. We conducted additional subgroup and sensitivity analyses to test the assumptions of the model and the robustness of the findings. The study sample included 30,495 women from eight states that expanded Medicaid under the Affordable Care Act and 26,561 patients from seven states in that did not. The rate of preconception Medicaid coverage was 30.8% prepolicy and 35.6% postpolicy in nonexpansion states and 43.2% prepolicy and 56.8% postpolicy in expansion states. There was a significantly greater increase in Medicaid coverage in expansion states after the policy implementation (adjusted difference-in-difference estimate +8.6% points, 95% CI 1.1-16.0). Rates of preconception uninsurance were 44.2% prepolicy and 34.3% postpolicy in nonexpansion states and 37.4% prepolicy and 23.5% postpolicy in expansion states. There was no significant difference in the changes in uninsurance between the two groups in the postpolicy period (adjusted difference-in-difference estimate -4.1, 95% CI -11.1 to 2.9). Non-Medicaid insurance coverage was 25.3% prepolicy and 30.5% postpolicy in nonexpansion states and 19.4% prepolicy and 19.7% postpolicy in expansion states. Relative to nonexpansion states, there was a significant decrease in non-Medicaid coverage in the expansion states in the postpolicy period (adjusted difference-in-difference estimate -4.7, 95% CI -8.3 to -1.1). The results were robust to alternate model specifications and study period definitions. Medicaid expansion was associated with increased enrollment in Medicaid before pregnancy among low-income women; however, there were no changes in the rates of uninsurance. Additional years of postpolicy data are needed to fully assess the effects of the policy change.",
+   "url": "",
+   "year": "2018",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "30399105",
+   "doi": "10.1097/AOG.0000000000002972",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

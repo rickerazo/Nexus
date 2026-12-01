@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "maternal age",
+  "teenage mother",
+  "young maternal age",
+  "adolescent pregnancy",
+  "advanced maternal age"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "SIDS",
+  "sudden infant death",
+  "sudden infant death syndrome"
+ ],
+ "pubmed": [
+  "(\"maternal age\"[MeSH Terms] OR \"maternal age\"[tiab]) AND (\"Sudden Infant Death\"[MeSH Terms] OR \"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+  "(\"maternal age\"[tiab] OR \"teenage mother\"[tiab] OR \"teenage mothers\"[tiab] OR \"young maternal age\"[tiab] OR \"adolescent pregnancy\"[tiab] OR \"Pregnancy in Adolescence\"[MeSH Terms]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab]) AND (\"risk factors\"[MeSH Terms] OR \"risk factor\"[tiab] OR \"case-control\"[tiab] OR cohort[tiab])",
+  "(\"maternal age\"[tiab] OR \"advanced maternal age\"[tiab] OR \"teenage mother\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (\"Infant Mortality\"[MeSH Terms] OR incidence[tiab] OR trends[tiab] OR \"birth cohort\"[tiab] OR \"linked birth\"[tiab])",
+  "(\"maternal age\"[tiab] OR \"teenage mother\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[pt])"
+ ],
+ "web": [
+  "does maternal age affect risk of SIDS sudden infant death",
+  "teenage mother risk of sudden unexpected infant death SUID"
+ ]
+}

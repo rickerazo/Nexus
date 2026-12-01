@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(breastfeeding OR \"breast feeding\"[tiab] OR \"formula feeding\"[tiab] OR \"bottle feeding\"[tiab]) AND (SIDS OR \"sudden infant death\"[tiab]) AND (meta-analysis[pt] OR systematic review[tiab])",
+ "retrieved_at": "2026-12-01T01:43:15.333298Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

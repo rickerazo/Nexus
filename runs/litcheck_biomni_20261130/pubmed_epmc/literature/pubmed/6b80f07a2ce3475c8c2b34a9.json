@@ -1,0 +1,53 @@
+{
+ "engine": "pubmed",
+ "query": "(\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab] OR \"maternal weight gain\"[tiab] OR \"Gestational Weight Gain\"[Mesh]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death syndrome\"[tiab] OR SIDS[tiab] OR \"sudden infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+ "retrieved_at": "2026-12-01T01:58:15.053437Z",
+ "total": 3,
+ "results": [
+  {
+   "id": "pmid:20111658",
+   "engine": "pubmed",
+   "title": "The risks of not breastfeeding for mothers and infants.",
+   "text": "Health outcomes in developed countries differ substantially for mothers and infants who formula feed compared with those who breastfeed. For infants, not being breastfed is associated with an increased incidence of infectious morbidity, as well as elevated risks of childhood obesity, type 1 and type 2 diabetes, leukemia, and sudden infant death syndrome. For mothers, failure to breastfeed is associated with an increased incidence of premenopausal breast cancer, ovarian cancer, retained gestational weight gain, type 2 diabetes, myocardial infarction, and the metabolic syndrome. Obstetricians are uniquely positioned to counsel mothers about the health impact of breastfeeding and to ensure that mothers and infants receive appropriate, evidence-based care, starting at birth.",
+   "url": "",
+   "year": "2009",
+   "journal": "Reviews in obstetrics & gynecology",
+   "pmid": "20111658",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:22249230",
+   "engine": "pubmed",
+   "title": "Maternal and infant factors associated with neonatal adiposity: results from the Tasmanian Infant Health Survey (TIHS).",
+   "text": "To examine the maternal and neonatal factors associated with offspring adiposity and the role of birth and placental weight as potential mediators in such associations. The Tasmanian Infant Health Survey was a prospective cohort study conducted between 1988 and 1995 in Australia to investigate the cause of Sudden Infant Death Syndrome. This large infant cohort provides measurement of skinfolds on 7945 mothers and their offspring. Participants included singletons born ≥37 weeks gestation who were at high risk of sudden infant death syndrome identified through a composite score that included birth weight, maternal age, neonatal gender, season of birth, duration of second-stage labor and intention to breastfeed. Neonatal adiposity was assessed from skinfold measurements of the subscapular (SSF) and triceps folds (TSF) taken at birth. Maternal early-pregnancy body mass index (BMI) was calculated from self-reported height and weight. Neonatal data were extracted from birth records. Data relating to other environmental exposures were obtained from questionnaires administered when neonates were ∼4-days old. In multivariable models, higher maternal adiposity, increasing maternal age, gestation age, delivery by Caesarian section and female gender were associated with larger SSF independent of placental and birth weight (P<0.001). Maternal age and delivery by Caesarian section were significantly associated with larger TSF, whereas gestational age and male gender were associated with thinner TSF independent of placental and birth weight. Higher early-pregnancy BMI, maternal weight gain, maternal age, parity and gestational age were significantly associated with larger placental and birth weight. Smoking during pregnancy was associated with smaller birth weight but not with placental weight. In addition to birth weight, maternal adiposity and placental weight were important additional factors associated with neonatal adiposity.",
+   "url": "",
+   "year": "2012",
+   "journal": "International journal of obesity (2005)",
+   "pmid": "22249230",
+   "doi": "10.1038/ijo.2011.261",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:11175637",
+   "engine": "pubmed",
+   "title": "The relation between newborn hemoglobin F fractions and risk factors for sudden infant death syndrome.",
+   "text": "The aims of this study were to determine and compare fetal hemoglobin (HbF) fractions at birth in newborns exposed and not exposed to selected factors that have been reported to increase the risk of sudden infant death syndrome (SIDS). Previous studies have implicated HbF in the etiology of SIDS by finding higher fractions in infants dying from SIDS compared to age-matched control infants. We performed a cross-sectional study using high-performance liquid chromatography to measure HbF fractions in newborn cord blood samples. Exposure to selected risk factors for SIDS was assessed through review of medical records. Six hundred thirty-three infants born at Via Christi Regional Medical Center-St Francis Campus, Wichita, Kan, from February 28 through August 5, 1997. Hemoglobin F fractions at birth were compared in newborns exposed and not exposed to selected risk factors associated with increased incidence of SIDS. Mean HbF fractions were significantly higher in preterm newborns of mothers who smoked and in term newborns with intrauterine growth restriction, pregnancy weight gain less than or equal to 9 kg, and pregnancy complications associated with reduced placental blood flow. An elevated newborn HbF fraction, defined as 77% or greater, was significantly associated with maternal smoking, maternal anemia, intrauterine growth restriction, and pregnancy complications associated with reduced placental blood flow. This study suggests a possible mechanism (HbF) by which previously identified factors may increase the risk of SIDS.",
+   "url": "",
+   "year": "2001",
+   "journal": "Archives of pathology & laboratory medicine",
+   "pmid": "11175637",
+   "doi": "10.5858/2001-125-0211-TRBNHF",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  }
+ ],
+ "note": ""
+}

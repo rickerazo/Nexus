@@ -1,0 +1,312 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal education\" OR \"educational attainment\" OR \"socioeconomic status\") AND (\"sudden infant death\" OR SIDS OR SUID OR \"sudden unexpected infant death\" OR \"Sudden Infant Death\")",
+ "retrieved_at": "2026-12-01T02:11:05.251924Z",
+ "total": 23133,
+ "results": [
+  {
+   "id": "pmid:42850656",
+   "engine": "europepmc",
+   "title": "Layered risk factors for sudden unexpected infant death.",
+   "text": "Background Sudden Unexpected Infant Death occurs about once a week in Cook County, Illinois, the second largest county in the United States, where SUID disproportionately affects families from high hardship communities. The Cook County SUID Case Registry was established in 2019 to collect, analyze, and disseminate data to advance SUID prevention. Methods Cook County SUID Case Registry data from 2019 to 2023 were analyzed for descriptive characteristics including infant age, race, ethnicity, gestational age, birth weight, maternal age, prenatal/household smoke exposure, and sleep environment hazards. Case reviews (including narrative review) identified patterns of risk which were quantified to provide proportions of SUID that occurred among families with histories of domestic violence, substance use, and among families whose infant died when they were away from their usual home (\"temporary stays\"). SUID that occurred among preterm infants during temporary stays were further analyzed to detail risk among this population. Results From 2019 to 2023, 208 sleep-related infant deaths occurred in Cook County, Illinois. These deaths peaked at 1-2 months of age. The rate among non-Hispanic Black and Hispanic infants was 14 and 2.3 times that of white infants respectively. Most sleep-related infant deaths involved unsafe sleep situations including a sleep surface other than a crib/bassinet [175/208 (84%)], surface sharing [135/206 (66%)], and soft bedding in the sleep environment [190/205 (93%)]. Families whose infants died experienced social challenges including histories of domestic violence [32/182 (18%)], maternal substance use [53/185 (29%)] and temporary stays outside of the usual home [34/208 (16%)]. Preterm infants who died during temporary stays [12/34 (35%)] had multiple sleep environment hazards [non-supine sleep (4/12, 33%), non-approved sleep surface (12/12,100%), surface sharing (10/11, 91%), soft bedding (12/12,100%)] and social challenges [histories of domestic violence (3/12, 25%), maternal substance use (5/12, 42%) and child welfare involvement (9/12, 75%)]. Conclusion SUID in Cook County is closely tied to complex social issues and high hardship resulting in layered risk for vulnerable infants. Future work is needed to better understand how these challenges translate into unsafe sleep situations. Preventing SUID connected to these issues necessitates approaches that engage and equip families alongside trusted partners within communities most impacted by sleep-related infant death.",
+   "url": "https://europepmc.org/article/MED/42850656",
+   "year": "2026",
+   "journal": "Injury epidemiology",
+   "pmid": "42850656",
+   "doi": "10.1186/s40621-026-00726-w",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42110082",
+   "engine": "europepmc",
+   "title": "Racial and Socioeconomic Disparities in Sudden Unexpected Infant Death in the United States: A Population-Based Analysis Using Linked Birth-Infant Death Data.",
+   "text": "Background Sudden unexpected infant death (SUID) remains an important contributor to infant mortality in the United States. Previous national surveillance reports have documented differences in mortality across racial, socioeconomic, and birth-related characteristics. Continued examination of these patterns using national vital statistics data is important for understanding population-level disparities and informing prevention strategies. Objective To quantify disparities in SUID in the United States through 2023 by examining social determinants, including race, ethnicity, and maternal education, alongside clinical characteristics such as birth weight and gestational age. Methods A descriptive cross-sectional study was conducted using the Linked Birth Infant Death dataset accessed through the CDC Wide-Ranging Online Data for Epidemiologic Research system. The study included aggregated national data from 2007 to 2023, representing 66,381,536 live births and 61,594 SUIDs. Maternal age, maternal education, maternal race and ethnicity, birth weight, and gestational age were examined. Mortality rates were calculated as deaths per 1,000 live births within each category. Results: Higher mortality rates were observed among infants born to younger mothers and mothers with lower educational attainment. Mortality also varied across racial and ethnic groups, with higher rates among infants born to non-Hispanic Black mothers. Birth-related characteristics showed similar patterns, with higher rates among infants with low birth weight and earlier gestational age. Conclusion This study highlights persistent disparities in SUID across maternal demographic and birth-related characteristics in the United States. Continued public health efforts focused on safe sleep education, maternal health, and targeted prevention strategies may help address these disparities.",
+   "url": "https://europepmc.org/article/MED/42110082",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42110082",
+   "doi": "10.7759/cureus.106686",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42606723",
+   "engine": "europepmc",
+   "title": "A narrative review of sudden infant death syndrome: pathophysiology, risk factors, and prevention.",
+   "text": "Despite increasing public awareness and clinical advances, sudden infant death syndrome (SIDS) continues to account for a substantial proportion of these deaths, largely due to limited mechanistic understanding. This knowledge gap underscores the need for in-depth investigation and population-specific prevention strategies. In this review, we synthesize current knowledge and recent advances in SIDS epidemiology, key demographic and clinical characteristics, and underlying pathophysiology. We discuss intrinsic and extrinsic risk factors within the triple-risk model, including brainstem and autonomic dysfunction, disordered arousal and cardiorespiratory control, susceptibility to lethal arrhythmias, and the contribution of infectious and inflammatory pathways. Finally, we provide an overview of evidence-based preventive measures and highlight future research directions for SIDS. Conclusion Although substantial investigation is still required to elucidate the mechanisms underlying SIDS, the incidence may be reduced through the mitigation of both extrinsic and intrinsic risk factors. What is known • SIDS accounts for a substantial proportion of postneonatal mortality. • A triple-risk model of SIDS. What is new • New evidence of extrinsic and intrinsic risk factors associated with SIDS. • We propose preventive strategies for SIDS.",
+   "url": "https://europepmc.org/article/MED/42606723",
+   "year": "2026",
+   "journal": "European journal of pediatrics",
+   "pmid": "42606723",
+   "doi": "10.1007/s00431-026-07301-x",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42549357",
+   "engine": "europepmc",
+   "title": "Reconsidering the Complex Role of Inflammation in Sudden Infant Death Syndrome.",
+   "text": "Within sudden infant death syndrome (SIDS) reside several primary phenomena. These include a state of immune immaturity, susceptibility to infection, and an inflammatory state. Most SIDS risk factors increase the risk of infection (prematurity, lack of breastfeeding, low or absent transplacental antibody, ethnicity, genetics, specific gene polymorphisms associated with susceptibility to infection, poverty, etc.). Most SIDS cases display evidence of an inflammatory state (raised inflammatory markers and inflammatory cytokines). The pattern of inflammation is very similar to that observed following vaccination. The complex relationship between reactogenicity and immunogenicity is examined. Under certain circumstances, reactogenicity can cause immune paralysis and may leave a vulnerable infant open to infection and systemic inflammatory response syndrome, leading to shock. This mechanism is explored in this rapid review in the context of the aetiopathogenesis of SIDS.",
+   "url": "https://europepmc.org/article/MED/42549357",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42549357",
+   "doi": "10.7759/cureus.112019",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42952128",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence Around the Time of Pregnancy and Infant Safe Sleep Practices.",
+   "text": "Does intimate partner violence (IPV) before or during pregnancy increase the likelihood of unsafe infant sleep practices (surface sharing and non-supine positioning) among women with a recent live birth? The sample included 213,556 women with a recent live birth participating in the 2016 to 2022 Pregnancy Risk Assessment Monitoring System (PRAMS) from 41 U.S. jurisdictions. We analyzed PRAMS data to estimate the prevalence of physical IPV 12 months before or during pregnancy and infant sleep practices (i.e., surface sharing and supine positioning) by demographic characteristics. We calculated adjusted odds ratios (aORs) to examine associations between physical IPV and infant sleep practices. Overall, 3.2% (95% confidence interval [CI] [3.1, 3.3]) of women reported physical IPV in the 12 months before or during pregnancy. Experiences of physical IPV in the 12 months before or during pregnancy were significantly associated with an increased likelihood of reporting surface sharing in the 2 weeks before survey administration and those who had experienced physical IPV had 20% higher odds of putting their infant in a non-supine sleep position compared to those who had not experienced IPV (aOR = 1.2, 95% CI [1.1, 1.4]). Physical IPV before or during pregnancy may be an important risk factor for unsafe infant sleep practices. Attention to IPV as a potential barrier to safe infant sleep practices may be an important consideration for perinatal care and support.",
+   "url": "https://europepmc.org/article/MED/42952128",
+   "year": "2026",
+   "journal": "Journal of interpersonal violence",
+   "pmid": "42952128",
+   "doi": "10.1177/08862605261494596",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42771344",
+   "engine": "europepmc",
+   "title": "Decomposition of Black and White Infant Mortality Rates.",
+   "text": "Importance The infant mortality rate (IMR) of the non-Hispanic Black population in the US remains more than twice that of the non-Hispanic White population. Understanding this disparity in terms of differences in gestational age distribution, mortality risk within gestational age categories, and specific causes of death is essential for targeting interventions. Objective To decompose the Black and White infant mortality gap into gestational age composition and mortality risk components and to identify the causes of death that may be factors in recent changes. Design, setting, and participants This cross-sectional study analyzed Period Linked Birth/Infant Death Records from the US National Center for Health Statistics from January 1, 2003, through December 31, 2024. Participants included all live births to non-Hispanic Black mothers and non-Hispanic White mothers with known gestational age and plausible birth weight for gestational age. Exposures Maternal race and ethnicity of non-Hispanic Black or non-Hispanic White. Main outcomes and measures The primary measures were the composition effect (differences in gestational age distribution) and rate effect (differences in within-gestational age mortality) from a Kitagawa decomposition of the mortality difference between infants born to Black and to White mothers, overall and by specific cause of death. Results There were 57 870 726 live births and 336 384 infant deaths in the non-Hispanic Black (141 651 [38.7%] of all deaths) and non-Hispanic White (224 733 [61.2%] of all deaths) populations between 2003 and 2024. The Black IMR declined from 13.2 (95% CI, 12.9-13.5) to 10.7 (95% CI, 10.5-11.0) deaths per 1000 live births between 2003 and 2024, while the White IMR declined from 5.6 (95% CI, 5.5-5.7) to 4.3 (95% CI, 4.2-4.4) deaths per 1000 live births. The absolute gap decreased from 7.7 to 6.0 deaths per 1000 live births between 2003 and 2019, but then increased to 6.4 (95% CI, 6.1-6.8) deaths per 1000 live births. The gestational age composition effect accounted for a majority of the difference across study years, but the rate effect increased as a share of the gap from 21% (95% CI, 18%-24%) in 2003 to 32% (95% CI, 28%-35%) in 2024. Between 2020 and 2024, the share of sudden unexpected infant death (SUID) to the gap showed the largest increase of any single cause (0.18 deaths per 1000 live births; SUID gap in 2024, 1.56 [95% CI, 1.42-1.71] deaths per 1000 live births). Conclusions and relevance In this cross-sectional study of IMRs, gestational age composition differences accounted for the largest share of the Black and White infant mortality gap. However, the increased share of the mortality risk component over time underscores the need for targeted interventions beyond preterm birth prevention.",
+   "url": "https://europepmc.org/article/MED/42771344",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42771344",
+   "doi": "10.1001/jamanetworkopen.2026.35321",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-11265282/v1",
+   "engine": "europepmc",
+   "title": "Predicting and Analyzing Factors Influencing Breastfeeding Practices in Ethiopia Using Ensemble Machine Learning Algorithms",
+   "text": "Abstract Background This explores the prediction of breastfeeding practices in Ethiopia using Ensemble machine learning algorithms. Exclusive breastfeeding is crucial for infant health and well-being, and understanding the factors influencing breastfeeding behaviors is vital for public health interventions. In Ethiopia, approximately one-third of infants are introduced to solid or liquid foods before the recommended six months of exclusive breastfeeding. Research shows that sub-optimal breastfeeding practices contribute to a significant percentage (24.0% − 27.0%) of infant deaths in Ethiopia and extend globally, with two-thirds of child deaths worldwide attributed to inadequate exclusive breastfeeding practices [9]. Therefore, this study aims to predict and identify factors associated with breastfeeding practices among Ethiopian children. A child who does not get proper breastfeeding has higher risks of health issues and several diseases such as Respiratory Infections, Allergies, Cognitive Development, Chronic Diseases, and sudden infant death syndrome (SIDS). generally, sub-optimal breastfeeding practices contribute to infant morbidity and mortality rates in Ethiopia [2]. Therefore, we need research and interventions to promote and support breastfeeding in our country people. Methods We collected data for the research from the Ethiopian Demographic and Health Survey (EDHS). The survey interviewed 23007 women of reproductive age between 15–49. Detailed information was collected on respondents’ background characteristics, marriage, maternal demographics, socioeconomic status, health indicators, cultural influences, preceding birth interval (months), succeeding birth interval (months), Education level, etc. The study discusses different types of ensemble learning techniques, such as bagging, boosting, and stacking, including algorithms like the Bagging Meta-Estimator, Random Forest, Gradient Boosting, Ada-boost, K Neighbors Classifier, Logistic Regression, and Cat-boost and using metrics such as accuracy, precision, recalls, and F1-score for performance evaluated. Results The Bagging Meta-Estimator Algorithm appears to be the best-performing model, with the highest Cross-Validation Accuracy of (97.30%) and strong overall performance metrics and Random Forest, Gradient Boosting, Ada-boost, K Neighbors Classifier, Logistic Regression, and Cat-boost appears 96.23%, 95.93%, 95%, 95%, 91.89% and 96.25% respectively. Conclusion This study highlights the effectiveness of ensemble machine learning algorithms in predicting and analyzing factors affecting breastfeeding practices in Ethiopia. Utilizing a comprehensive dataset from the Ethiopian Demographic and Health Survey (EDHS), various ensemble learning techniques such as bagging, boosting, and stacking were applied to identify the most accurate predictive models. The findings reveal that ensemble methods significantly outperform traditional statistical models and simpler machine learning approaches in terms of prediction accuracy and robustness.",
+   "url": "https://europepmc.org/article/PPR/PPR1374627",
+   "year": "2026",
+   "journal": "Research Square",
+   "pmid": null,
+   "doi": "10.21203/rs.3.rs-11265282/v1",
+   "pub_types": [
+    "Preprint"
+   ]
+  },
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "doi:10.21203/rs.3.rs-9350673/v1",
+   "engine": "europepmc",
+   "title": "National Patterns of SIDS Mortality: A CDC WONDER Population Analysis of Demographic and Geographic Disparities From 1999-2023",
+   "text": "Abstract Background: Sudden infant death syndrome (SIDS) is one of the major contributors to infant mortality in the United States (U.S.). Although the exact causes of SIDS have yet to be discovered, there are hypothesized contributors including maternal smoking, prematurity, and socioeconomic status. This study aims to identify the greatest changes in SIDS mortality rates using temporal trends. Understanding how demographic and geographic variables influence SIDS mortality is essential for identifying at-risk populations and developing targeted public health interventions aimed at education and prevention of infant deaths. Body: This is a retrospective analysis of the CDC WONDER Database from 1999–2023. Centers for Disease Control and Prevention Wide-ranging Online Data for Epidemiologic Research (CDC WONDER) was used to identify SIDS-related deaths occurring within the U.S.. Records for infants aged Conclusion: SIDS mortality in the U.S. has declined overall from 1999–2019 with a recent rise from 2019 to 2023. Despite these gains, substantial racial and geographic disparities persist, with Black infants and rural communities experiencing disproportionately higher mortality rates. The recent and sustained increases in mortality, however, temporally align with the ongoing residual effects of the COVID-19 pandemic.",
+   "url": "https://europepmc.org/article/PPR/PPR1188775",
+   "year": "2026",
+   "journal": "Research Square",
+   "pmid": null,
+   "doi": "10.21203/rs.3.rs-9350673/v1",
+   "pub_types": [
+    "Preprint"
+   ]
+  },
+  {
+   "id": "pmid:40566040",
+   "engine": "europepmc",
+   "title": "Awareness Regarding an Infant's Sleep Environment and Safe Sleep Practices Among Polish Caregivers: A Cross-Sectional Survey.",
+   "text": "Background: Effective prevention of SIDS/SUID requires a multidimensional approach. It is essential to provide targeted support for marginalized families, improve access to healthcare services, and implement policies aimed at reducing social and economic inequalities. The parallel effective way to reduce the risk of sudden unexpected infant death is through increased awareness of proper infant care. Despite the guidelines available in many countries, the risk of infant death from non-medical causes is still reported. The aim of the study was to assess awareness regarding an infant's sleep environment and safe sleep practices among Polish caregivers. Methods: The survey was conducted among 451 mothers of infants under 18 months of age. The survey questionnaire was prepared, which consisted of single- and multiple-choice questions with closed and open answers assessing safe sleep practices. Results: Analysis of the survey responses showed that most mothers in the sample (88.9%) were aware that the supine position is the safest. According to the survey, 74.5% of respondents believed that infants should not sleep in the same bed as parents or siblings. In addition, 78.3% of those women stated that infants should sleep separately in their own bed. Despite this knowledge, almost 37.76% of female respondents still put their infants to sleep in their parents' bed. As many as 98.4% of respondents knew that any items should not be placed in an infant's crib. Despite this knowledge, a third of respondents still placed additional items in their baby's crib. In the study 90.7% of women believed that breastfeeding should begin within the first hour after birth. Conclusions: Knowledge of safe sleep recommendations, including sleep environment, sleep position, and spatial organization, does not always translate into proper caregiving practices. Understanding caregivers' motivations and how they perceive medical information is critical to effective prevention of infant sleep safety.",
+   "url": "https://europepmc.org/article/MED/40566040",
+   "year": "2025",
+   "journal": "Journal of clinical medicine",
+   "pmid": "40566040",
+   "doi": "10.3390/jcm14124295",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40976581",
+   "engine": "europepmc",
+   "title": "Patterns of Infant Sleep and Care Practices: 2016-2020.",
+   "text": "Objective The American Academy of Pediatrics (AAP) publishes evidence-based infant sleep recommendations to prevent sudden unexpected infant death (SUID). We defined common patterns of infant sleep and care practices in Illinois and assessed variation in patterns across demographic characteristics. Methods We measured maternal report of AAP recommended practices in the 2016-2020 Illinois Pregnancy Risk Assessment Monitoring System, including breastfeeding greater than or equal to 8 weeks; no maternal smoking; and 4 aspects of the sleep environment for infant sleeping on back, on an approved surface, without items in sleep area, and without bed sharing. We applied nonhierarchical cluster analysis, coupled with knowledge of AAP recommendations, to define 6 mutually exclusive patterns of infant sleep and care practices. We produced weighted prevalence estimates for each individual practice and pattern and examined differences by maternal race and ethnicity, age, parity, education, and socioeconomic status using χ2 tests. Results Prevalence estimates for individual practices ranged from 49.6% for infants sleeping without items in sleep area to 90.8% for not smoking. When examining patterns, only 19.3% of new mothers reported all 6 recommended practices; this pattern varied significantly across all demographics examined. The prevalence of the other 5 patterns were as follows: 8.1% following all 4 sleep environment practices, 28.1% bed sharing and breastfeeding, 11.7% bed sharing and no breastfeeding, 25.1% no bed sharing and back sleep positioning, and 7.8% no bed sharing and no back sleep positioning. Conclusion Examining common patterns of infant sleep and care practices provides improved understanding of how infant sleep recommendations are followed and may inform intervention strategies.",
+   "url": "https://europepmc.org/article/MED/40976581",
+   "year": "2025",
+   "journal": "Pediatrics",
+   "pmid": "40976581",
+   "doi": "10.1542/peds.2024-068557",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41357802",
+   "engine": "europepmc",
+   "title": "Risk and protective factors for sudden infant death syndrome (SIDS) in low-resource communities in Kolkata India: a mixed methods exploratory study of semi-structured interviews and survey data.",
+   "text": "Sudden Unexpected Infant Death (SUID), Sudden Infant Death Syndrome (SIDS) and infant sleep practices are widely documented and studied in high-resource countries. Knowledge of SUID/SIDS occurrence, risk factors and protective factors in low or middle-resource countries such as India is lacking. This was an exploratory study using a mixed methods (qualitative and quantitative) approach to better understand infant sleep practices and the various factors that may influence them amongst caregivers in 5 low-income communities in Kolkata, India. Twenty-eight and 22 caregivers of infants Pratit International , a locally based NGO dedicated to providing comprehensive health care to disenfranchised communities in Kolkata. Analysis of qualitative and quantitative data found that infant caregivers frequently described risk factors (e.g., bedsharing, soft sleep surface, infant sleep position, objects in sleep area, environmental smoke exposure, low rates of pacifier use) and protective factors (e.g., breastfeeding, routine immunization/prenatal care, low rates of caregiver substance use) that have been associated with SIDS in high resource communities. Qualitative data revealed that certain caregivers' reasons for infant sleep position were rooted in cultural beliefs. Prenatal and postnatal sleep education given by a healthcare professional were limited and awareness of safer sleep advice in the community was low. These study findings suggest the need to provide safer sleep education resources in a culturally appropriate manner and can help guide future research on potential interventions such as the baby box.",
+   "url": "https://europepmc.org/article/MED/41357802",
+   "year": "2025",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "41357802",
+   "doi": "10.3389/fped.2025.1652669",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39325450",
+   "engine": "europepmc",
+   "title": "Rates of Sudden Unexpected Infant Death Before and During the COVID-19 Pandemic.",
+   "text": "Importance Infection has been postulated as a driver in the sudden infant death syndrome (SIDS) cascade. Epidemiologic patterns of infection, including respiratory syncytial virus and influenza, were altered during the COVID-19 pandemic. Comparing month-to-month variation in both sudden unexpected infant death (SUID) and SIDS rates before and during the pandemic offers an opportunity to generate and expand existing hypotheses regarding seasonal infections and SUID and SIDS. Objective To compare prepandemic and intrapandemic rates of SUID and SIDS, assessing for monthly variation. Design, setting, and participants This cross-sectional study assessed US mortality data provided by the Centers for Disease Control and Prevention for January 1, 2018, through December 31, 2021. Events with International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes for SIDS (R95), unknown (R99), and accidental suffocation and strangulation in bed (W75) causes of death were examined. The data analysis was performed between November 2, 2023, and June 2, 2024. Exposure COVID-19 pandemic. Main outcomes and measures The primary and secondary outcomes were the monthly rates of SUID and SIDS during the COVID-19 pandemic (March 1, 2020, to December 31, 2021) compared with the prepandemic period (March 1, 2018, to December 31, 2019) as measured using generalized linear mixed-effects models. Seasonal trends in RSV and influenza rates were also examined. Results There were 14 308 SUID cases from January 1, 2018, to December 31, 2021 (42% female infants). Compared with the prepandemic period, the risk of SUID increased during the intrapandemic period (intensity ratio [IR], 1.06; 95% CI, 1.05-1.07). Monthly assessments revealed an increased risk of SUID beyond the prepandemic baseline starting in July 2020, with a pronounced epidemiologic shift from June to December 2021 (ranging from 10% to 14%). Rates of SIDS were elevated throughout the intrapandemic period compared with the prepandemic baseline, with the greatest increase in July 2021 (IR, 1.18; 95% CI, 1.13-1.22) and August 2021 (IR, 1.17; 95% CI, 1.13-1.22). Seasonal shifts in RSV hospitalizations correlated with monthly changes in SUID observed during 2021. Conclusions and relevance This cross-sectional study found increased rates of both SUID and SIDS during the COVID-19 pandemic, with a significant shift in epidemiology from the prepandemic period noted in June to December 2021. These findings support the hypothesis that off-season resurgences in endemic infectious pathogens may be associated with SUID rates, with RSV rates in the US closely approximating this shift. Further investigation into the role of infection in SUID and SIDS is needed.",
+   "url": "https://europepmc.org/article/MED/39325450",
+   "year": "2024",
+   "journal": "JAMA network open",
+   "pmid": "39325450",
+   "doi": "10.1001/jamanetworkopen.2024.35722",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42923640",
+   "engine": "europepmc",
+   "title": "The impact of group prenatal care on breastfeeding: A planned secondary analysis of the CRADLE randomized controlled trial.",
+   "text": "Background Despite providing both maternal and neonatal benefits, breastfeeding rates remain lower than goal targets. Prior observational studies suggest group prenatal care (GPNC) increases breastfeeding initiation compared to individual prenatal care (IPNC), but few randomized controlled trials (RCTs) have examined how GPNC impacts breastfeeding knowledge and self-efficacy. We aimed to determine if participating in GPNC impacts breastfeeding knowledge, breastfeeding self-efficacy, and breastfeeding prevalence postpartum. Materials and methods This is a planned secondary analysis of the Centering and Racial Disparities (CRADLE) RCT comparing the impact of GPNC versus IPNC on preterm birth. The CRADLE trial enrolled 2350 participants and randomized them to GPNC or IPNC. Eligibility requirements included age of 14-45 years, singleton pregnancy, entering prenatal care before 21 weeks' gestation, and low-risk pregnancy by institutional standards. Questionnaires assessed breastfeeding knowledge (adapted from the Infant Feeding Practices II Survey) and self-efficacy (adapted from Wells' 20-item Prenatal Breast-feeding Self-Efficacy Scale). A per-compliance approach was used, including participants who attended at least five sessions in their assigned group. The primary outcome was breastfeeding at hospital discharge. Secondary outcomes were breastfeeding knowledge, breastfeeding self-efficacy, and breastfeeding prevalence at the postpartum visit. Chi-square, Students' t -test, and multivariable logistic regression were applied. Additionally, a sensitivity analysis was conducted among nulliparous participants. Results Of the 2350 participants in the CRADLE study, 1561 were included in this secondary analysis. Participants self-identified as Black (38.3%), Hispanic (24.2%), White (36.2%), or another race and ethnicity (1.3%), and the majority were multiparous. GPNC participants reported higher rates of breastfeeding at hospital discharge compared to IPNC (72.8% IPNC vs. 78.2% GPNC; adjusted odds ratio [aOR], 1.32; 95% confidence interval [CI], 1.02-1.72). GPNC participants also had greater breastfeeding knowledge, scoring higher on the composite knowledge questionnaire (score 18.5, standard deviation [SD] 4.3) compared to IPNC participants (score 17.5, SD 4.4; p Conclusion GPNC increased breastfeeding knowledge and breastfeeding at hospital discharge but not breastfeeding at the postpartum visit. These findings suggest that education alone may be insufficient to create long-lasting changes in breastfeeding behavior.",
+   "url": "https://europepmc.org/article/MED/42923640",
+   "year": "2026",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42923640",
+   "doi": "10.1002/pmf2.70492",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40129514",
+   "engine": "europepmc",
+   "title": "The Changing Epidemiology of Sudden Infant Death Syndrome: A 15-Year Overview Comparing Italian and European Data.",
+   "text": "Background and aims Sudden Infant Death Syndrome (SIDS) represents a prominent cause of infant death in many countries. Epidemiological data has been variable over time because the related International Classification of Diseases (ICD) code is not consistent throughout countries and has changed over the years. The prevalence of SIDS is unclear, with estimates that do not reflect the number of patients who actually died from SIDS. This paper aims to assess the trend of SIDS in Italy and Europe during 2011-2018, and factors contributing to epidemiological data. Data for Italy were also integrated with an individual-level analysis over the period 2003-2018. Methods A two-pronged analysis was performed starting from the Italian National Institute of Statistics and experimental data. The individual characteristics of SIDS infants were detailed in association with biomedical, socioeconomic, and cultural variables. Results Total infant mortality has been continuously declining in Italy, from 4.15‰ in 2003 to 3.05‰ in 2018 (-26.5%) with rates significantly lower than the European average in the same period (mean Italy 3.05‰ vs. mean Europe 4.11‰). Considering only SIDS, the 28 European countries show an average value of 0.15/1000 deaths/births (2011-2018), with a decreasing temporal trend. Italy displays an average rate 75% lower (0.04/1000 births). The seasonality of the syndrome highlights a prevalence during cold months (60.7%) and no evidence of a significant effect of mother's age at birth was found. The mean age at death is prevalent in the postneonatal period. No statistically significant effects on Italian SIDS mortality have been found regarding economical, educational, and cultural aspects related to the care of infants. Conclusion The data suggest a likely effect of different ways of classification of SIDS-related deaths, although a different approach to the prevention campaigns could be responsible for data variability among countries. Results also suggest an urgent need to get insight into previously unexplored aspects, such as neuroanatomical, genetic, metabolic, and proteomic aspects, focusing especially on high-risk groups to further clarify the etiopathogenesis of this syndrome.",
+   "url": "https://europepmc.org/article/MED/40129514",
+   "year": "2025",
+   "journal": "Health science reports",
+   "pmid": "40129514",
+   "doi": "10.1002/hsr2.70599",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42004829",
+   "engine": "europepmc",
+   "title": "Magnitude of Premature Mortality From Sudden Infant Death Syndrome in Ethiopia, From 1990 to 2023.",
+   "text": "This study aimed to determine the magnitude of premature mortality from sudden infant death syndrome (SIDS) in Ethiopia. The Global Burden of Disease data used to estimate the Years of life lost (YLLs) attributed to SIDS. The finding indicated 3153 YLLs rate per 100 000 infants (95% UI: 1569, 5206) attributed to SIDS, with 4278 YLLs per 100 000 males (UI: 2005, 7929) and 1972 YLLs per 100 000 females (UI: 774, 4406). The rate was higher in the first 5 months of life [5861 per 100 000 infants (UI: 2922, 9606)]. Lower than the national rate was estimated in Addis Ababa [1299 YLLs per 100 000 neonates (UI: 618, 2260)]. In conclusion higher YLL rate attributed by SIDS was found at the national and sub-national level, with infants in the first 5 months of life were disproportionately affected.",
+   "url": "https://europepmc.org/article/MED/42004829",
+   "year": "2026",
+   "journal": "Sage open pediatrics",
+   "pmid": "42004829",
+   "doi": "10.1177/30502225261435035",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40566082",
+   "engine": "europepmc",
+   "title": "A Narrative Overview of Fatal Myocarditis in Infant with Focus on Sudden Unexpected Death and Forensic Implications.",
+   "text": "Myocarditis, an inflammatory disease of the myocardium, is increasingly recognized as a potential contributor to sudden infant death syndrome (SIDS), though often underdiagnosed. This study reviews the current literature on the association between myocarditis and sudden death in infants, with a focus on autopsy and histopathological findings. A comprehensive search of the PubMed database yielded 64 studies published between 1960 and 2024; after applying specific inclusion criteria-such as patient age (0-6 years), presence of autopsy data, and forensic investigation-40 studies were analyzed in detail. The review identified myocarditis-especially lymphocytic-as an underrecognized but critical cause of sudden death in infants and children. Histological, molecular, and immunohistochemical findings highlighted viral infections, immune dysregulation, and structural anomalies as frequent etiological factors. Several SIDS cases were reclassified as myocarditis upon in-depth examination. These findings underscore the value of standardized autopsy protocols and integrated diagnostic approaches. Advanced postmortem diagnostic techniques, including polymerase chain reaction (PCR) and immunohistochemistry, have enhanced the detection of viral myocarditis. In addition, structural cardiac anomalies, such as cardiomyopathies and coronary abnormalities, may co-exist and contribute to sudden cardiac death. These findings emphasize the need for standardized autopsy protocols and the integration of molecular diagnostics in forensic investigations of SIDS. Further research is essential to improve early detection, refine diagnostic criteria, and develop preventive strategies to reduce the incidence of sudden infant death related to myocarditis.",
+   "url": "https://europepmc.org/article/MED/40566082",
+   "year": "2025",
+   "journal": "Journal of clinical medicine",
+   "pmid": "40566082",
+   "doi": "10.3390/jcm14124340",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39633624",
+   "engine": "europepmc",
+   "title": "Assessing universal considerations in infant mortality across the globe: A descriptive observational study of sudden infant death syndrome knowledge and reduction coverage on YouTube.",
+   "text": "Background Sudden unexpected infant death (SUID) remains one of the leading causes of infant mortality worldwide and is largely driven by sudden infant death syndrome (SIDS). Although SIDS has received coverage and examination of content spanning Instagram, Facebook, and Twitter across the published academic literature, there is no study to date that has examined SIDS related content on YouTube. Methods This descriptive observational study was conducted from December 2023 through January 2024 and sought to describe the sources, formats and content covered across the 100 widely viewed videos pertaining to SIDS on YouTube. Results The majority of the videos published were by organizations (N=64) including healthcare systems, the American Academy of Pediatrics (AAP) and police departments. Several of the widely viewed SIDS-related content was disseminated by professionals (N=42). Multiple videos presented content on the symptomology pertaining to SIDS as well as contributing environmental risk factors. A wide range of resources were depicted as SIDS reduction measures. Notably, there was substantial emphasis on SIDS reduction postnatally across the widely viewed videos. There was limited representation of content on SIDS awareness and reduction outside of the United States. Conclusion Clinical, public health, and organizational implications and recommendations are presented to inform future targets for intervention that can harness findings from this study on widely covered and uncovered content to address the totality of risk factors for SIDS. Future directions in health promotion across the SIDS reduction landscape are also reviewed to account for digital spaces globally, thereby contributing towards reducing infant mortality worldwide.",
+   "url": "https://europepmc.org/article/MED/39633624",
+   "year": "2024",
+   "journal": "Health promotion perspectives",
+   "pmid": "39633624",
+   "doi": "10.34172/hpp.43055",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41632766",
+   "engine": "europepmc",
+   "title": "Maternal knowledge and practice of safe infant sleep position in South Ethiopia: Implications for preventing sleep-related infant deaths.",
+   "text": "Background Safe infant sleep position practice is crucial for infants from birth to 12 months of age. One of the most important interventions in infancy is choosing the right sleeping position for the baby. The unsafe position of the child while sleeping is associated with sudden infant death Syndrome. However, little is known about the safe infant sleep position practice in Ethiopia. Therefore, this study aimed to assess safe infant sleep position practices among mothers attending child health care services in the Wolaita Zone public hospitals, South Ethiopia, 2024. Methods The study included 569 mothers with infants attending child health care services in public hospitals in the Wolaita Zone. Participants were selected using a systematic sampling method, and data was collected through structured questionnaires administered via interviews. The collected data was checked for completeness, coded, and entered into EpiData version 4.6. Analysis was conducted using the social science statistical package. Descriptive statistics were used to summarize the data, and results were presented through narratives, tables, and figures. Binary logistic regression analysis was employed to identify explanatory variables associated with safe infant sleep position practices. A p-value of ≤0.05 was considered statistically significant. Results A total of 569 study participants were included in this study with a response rate of 99.1%. The safe infant sleeping position practice (back to sleep) in this study was 42.7% [95% CI (38.6%, 46.8)]. Maternal occupation, parity, source information about sleep position, and good knowledge of safe sleep position practice were significantly associated by (AOR = 3.49; 95% CI (1.81, 6.76)), (AOR = 0.39; 95% CI (0.21, 0.74)), (AOR = 4.64; 95% CI (1.77, 12.18)), and (AOR = 2.04; 95% CI (1.22, 3.40)) respectively. Conclusion The study found that over half of participants did not practice safe infant sleeping positions. Factors such as maternal occupation, parity, information sources, and knowledge significantly influenced safe sleep practices. Targeted health education-particularly through antenatal and postnatal care services, as well as community-based awareness campaigns-is recommended to improve maternal knowledge and reduce sleep-related infant deaths.",
+   "url": "https://europepmc.org/article/MED/41632766",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41632766",
+   "doi": "10.1371/journal.pone.0339408",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40787009",
+   "engine": "europepmc",
+   "title": "Global, regional, and national burden of sudden infant death syndrome and the impact of COVID-19: a trend and health inequality analysis based on the global burden of disease study 2021.",
+   "text": "Background Current sudden infant death syndrome (SIDS) epidemiological patterns and COVID-19 impacts remain uncertain. We therefore conducted this global, regional, and national epidemiological study using data from the Global Burden of Disease Study (GBD) 2021. Methods This study analyzed GBD-based population data on SIDS disability-adjusted life years (DALYs). Age-standardized DALY rates (ASDR; per 100,000 population) with 95% uncertainty intervals (UIs) were calculated for 204 countries and territories, stratified by age, location, and socio-demographic index (SDI). Results In 2021, the ASDR of SIDS accounted for 44.16 (95% UI: 25.70-59.26) per 100,000 population globally, which was a 58.97% decrease from 1990. The low and low-middle SDI quintiles exhibited a disproportionately higher disease burden of SIDS among the five SDI quintiles in 2021. Higher sociodemographic status showed an inverse association with SIDS burden, with high-SDI countries demonstrating a greater reduction compared to low-SDI counterparts from 1990 to 2021 based on age-period-cohort analysis. Although the global burden of SIDS had maintained a sustained downward trend prior to the pandemic, COVID-19 disruptions may have attenuated mitigation progress, with trend analysis suggesting a possible plateau in SIDS burden during this period rather than continued decline. Study findings indicate that although the global incidence of SIDS has shown a steady decline, persistent regional disparities underscore long-standing public health challenges. Conclusion The burden of SIDS-related DALYs remains substantial, and its post-pandemic evolution trends necessitate dynamic tracking through robust epidemiological surveillance systems.",
+   "url": "https://europepmc.org/article/MED/40787009",
+   "year": "2025",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "40787009",
+   "doi": "10.3389/fped.2025.1623238",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

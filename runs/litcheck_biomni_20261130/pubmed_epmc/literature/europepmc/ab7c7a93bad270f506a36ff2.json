@@ -1,0 +1,320 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal hypertension\" OR \"chronic hypertension\" OR \"pre-pregnancy hypertension\" OR \"prepregnancy hypertension\" OR \"hypertensive disorders of pregnancy\" OR \"Hypertension, Pregnancy-Induced\") AND (\"sudden infant death\" OR SIDS OR SUID OR \"sudden unexpected infant death\" OR \"Sudden Infant Death\")",
+ "retrieved_at": "2026-12-01T02:04:32.277737Z",
+ "total": 1404,
+ "results": [
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42684701",
+   "engine": "europepmc",
+   "title": "Perinatal Depression and Infant Mortality.",
+   "text": "Importance Perinatal depression is the most common maternal morbidity, but few US studies have examined whether perinatal depression is associated with infant mortality. Objectives To examine the association between maternal depressive symptoms and infant mortality, assess heterogeneity by maternal and infant demographic and socioeconomic characteristics and risk factors, and explore heterogeneity across leading causes of infant mortality. Design, setting, and participants This population-based retrospective cohort study used birth records from 2016 to 2020 linked to death records from 2016 to 2021 in New Jersey, which mandates screening for depressive symptoms in the immediate postpartum period. The cohort included singleton infants born in New Jersey between 2016 and 2020. Statistical analysis was performed between October 2025 and June 2026. Exposures Edinburgh Postnatal Depression Scale score of 10 or higher, which indicated maternal depressive symptoms. Main outcomes and measures The primary outcome was infant death within 364 days after birth. Adjusted relative risk (ARR) of infant death was estimated using log-link generalized linear models. Results Among the 414 890 infants (212 760 males [51.3%]) with complete data included in the analysis, 413 984 (99.8%) did not die and 906 (0.2%) died. Their mothers had a mean (SD) age of 30.5 (5.7) years, and 63.0% were born in the US, 60.0% were privately insured, and 70.6% completed high school or college. The infant mortality rate was 7.2 per 1000 births for infants whose mothers had depressive symptoms and 2.0 per 1000 births for infants whose mothers did not have depressive symptoms. After statistical adjustment for covariates, the relative risk of death within 364 days after birth was higher for infants of mothers with depressive symptoms compared with infants of mothers without depressive symptoms (model 2: ARR, 2.89; 95% CI, 2.36-3.54). This association was consistent across maternal race and ethnicity, educational level, insurance status, and infant preterm birth. Associations were found between maternal depressive symptoms and infant deaths with these leading causes: prematurity-related conditions (ARR, 4.07; 95% CI, 2.82-5.87), perinatal conditions (ARR, 5.12; 95% CI, 3.39-7.73), congenital malformations and chromosomal abnormalities (ARR, 3.56; 95% CI, 2.14-5.94), and sudden infant death syndrome (ARR, 2.08; 95% CI, 1.11-3.89). Conclusions and relevance In this cohort study, infants born to mothers with depressive symptoms had a higher risk of death before 1 year of age compared with infants whose mothers had no depressive symptoms. Expanding maternal depression screening and interventions for individuals with depressive symptoms is critical for improving maternal and infant health.",
+   "url": "https://europepmc.org/article/MED/42684701",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42684701",
+   "doi": "10.1001/jamanetworkopen.2026.31364",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42054280",
+   "engine": "europepmc",
+   "title": "The association between state-level negative racial sentiment and maternal hypertension in the US from 2016 to 2021: An observational study using Twitter data.",
+   "text": "Background Racial disparities in maternal hypertension (i.e., prepregnancy and gestational) due to experiences of racism may contribute to ongoing racial disparities in US birth outcomes, including low birth weight and preterm birth. Despite evidence linking racism and adverse birth outcomes, no studies have examined the plausible association between area-level negative racial sentiment and disparities in maternal hypertension. To address this gap, we used 2016-2021 US birth certificate data to examine the associations between state-level Twitter-derived negative sentiments toward racial/ethnic minorities and maternal hypertension. We further examined if these associations increased during periods of heightened racial discrimination. Methods We used 2016-2021 US natality data with geographic identifiers for pregnancy data for singleton births (n = 22,618,566) and a random sample of 1% of publicly available tweets from 2016-2021 (n = 56,400,097) using Twitter's Academic Application Programming Interface. We calculated annual state-level negative racial sentiment by averaging sentiment scores of all posts referencing a racial category. These scores, divided into quartiles, included five sentiment measures: one toward all racially minoritized groups and four race-specific (Black, Asian, Latinx, and White). We merged data for each year and used log-binomial regression to estimate prevalence rate ratios (PRRs) for prepregnancy and gestational hypertension, adjusting for individual maternal characteristics and state-level demographics. We additionally stratified analyses into time periods before and during the COVID-19 pandemic and Black Lives Matter movement (2016-2019 and 2020-2021, respectively). Results In our sample, 2.2% of individuals had prepregnancy hypertension and 7.7% had gestational hypertension. From 2016-2021, the prevalence of both types of maternal hypertension increased for individuals across all racial and ethnic groups. Individuals in states with the highest quartile of negative racial minority sentiment had a 36% higher (95% CI: 1%-83%) prevalence of prepregnancy hypertension and a 20% higher (95% CI: 0%-45%) prevalence of gestational hypertension compared to those in the lowest quartile. In 2020 and 2021, the prevalence of prepregnancy hypertension among individuals in racially minoritized groups was 51% greater (95% CI:12%-103%) in the 4th quartile compared to the 1st quartile and showed a higher magnitude of association compared to 2016-2019. In 2020-2021, among Black individuals, those in the highest quartile of anti-Black sentiment had a 31% higher (95% CI: 2%-69%) prevalence of prepregnancy hypertension, and the 19% increase in prepregnancy hypertension among Asian individuals in the highest quartile of anti-Asian sentiment was borderline significant (95% CI: 0%-44%). Patterns for gestational hypertension were not consistent across time and when examining race-specific sentiment. Conclusion Higher levels of state-level negative racial sentiment are associated with increased prevalence of prepregnancy and gestational hypertension among racially minoritized groups, and the association with prepregnancy hypertension appears to strengthen during periods of heightened racial tension and discrimination. These findings highlight the role of area-level racism as a contributor to maternal health disparities.",
+   "url": "https://europepmc.org/article/MED/42054280",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "42054280",
+   "doi": "10.1371/journal.pone.0346564",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:42947952",
+   "engine": "europepmc",
+   "title": "A mobile health-assisted cardiovascular follow-up after pregnancy complications (MumCare): protocol for a randomized controlled trial.",
+   "text": "Objective A history of hypertensive disorders of pregnancy and/or gestational diabetes is associated with increased risk of long-term maternal cardiovascular (CV) disease. Despite recommendations for preventive strategies, few women receive CV follow-up postpartum. We have developed a personalized digital mobile Health companion, the MumCare (Mum's cardiovascular health for life) application, aiming at improving control of modifiable risk factors for CV disease and to bridge hospital and community health services. This paper describes the protocol for a MumCare randomized controlled trial in Norway. Methods Study participation is offered to women at Oslo University Hospital with a diagnosis of hypertensive disorders of pregnancy and/or gestational diabetes. Following informed consent (either during pregnancy or within 4 weeks postpartum), a block randomization process assigns participants to one of two groups (access to the Mum Care app or not). The app provides educational material, allows women to track modifiable risk factors, and prompts feedback to registered blood pressures. It also prompts the women to book the nationally recommended follow-up at their general practitioner's at 3-4 and 12 months postpartum. The primary study objective is to assess the effect of MumCare application access on 1-year follow-up rate with a general practitioner. Secondary objectives are to assess group differences at 14 months postpartum regarding: 1) satisfaction with the postpartum mHealth-assisted technology, 2) self-management evaluation, general self-efficacy; and at 14-18 months: 3) modifiable risk factors for CV disease (including hypertension, dyslipidemia, blood sugar control, smoking, weight and physical activity), CV non-invasive hemodynamics and CV-related biomarkers. Discussion This randomized controlled trial tests the effect of a mobile Health-assisted follow-up of modifiable risk factors after pregnancy complications associated with premature CV disease in women. A study limitation is a risk of underrepresentation of recently immigrated women due to the restricted language options offered in the app. Study protocols registration NCT05835596.",
+   "url": "https://europepmc.org/article/MED/42947952",
+   "year": "2026",
+   "journal": "Frontiers in global women's health",
+   "pmid": "42947952",
+   "doi": "10.3389/fgwh.2026.1889953",
+   "pub_types": [
+    "methods-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42923640",
+   "engine": "europepmc",
+   "title": "The impact of group prenatal care on breastfeeding: A planned secondary analysis of the CRADLE randomized controlled trial.",
+   "text": "Background Despite providing both maternal and neonatal benefits, breastfeeding rates remain lower than goal targets. Prior observational studies suggest group prenatal care (GPNC) increases breastfeeding initiation compared to individual prenatal care (IPNC), but few randomized controlled trials (RCTs) have examined how GPNC impacts breastfeeding knowledge and self-efficacy. We aimed to determine if participating in GPNC impacts breastfeeding knowledge, breastfeeding self-efficacy, and breastfeeding prevalence postpartum. Materials and methods This is a planned secondary analysis of the Centering and Racial Disparities (CRADLE) RCT comparing the impact of GPNC versus IPNC on preterm birth. The CRADLE trial enrolled 2350 participants and randomized them to GPNC or IPNC. Eligibility requirements included age of 14-45 years, singleton pregnancy, entering prenatal care before 21 weeks' gestation, and low-risk pregnancy by institutional standards. Questionnaires assessed breastfeeding knowledge (adapted from the Infant Feeding Practices II Survey) and self-efficacy (adapted from Wells' 20-item Prenatal Breast-feeding Self-Efficacy Scale). A per-compliance approach was used, including participants who attended at least five sessions in their assigned group. The primary outcome was breastfeeding at hospital discharge. Secondary outcomes were breastfeeding knowledge, breastfeeding self-efficacy, and breastfeeding prevalence at the postpartum visit. Chi-square, Students' t -test, and multivariable logistic regression were applied. Additionally, a sensitivity analysis was conducted among nulliparous participants. Results Of the 2350 participants in the CRADLE study, 1561 were included in this secondary analysis. Participants self-identified as Black (38.3%), Hispanic (24.2%), White (36.2%), or another race and ethnicity (1.3%), and the majority were multiparous. GPNC participants reported higher rates of breastfeeding at hospital discharge compared to IPNC (72.8% IPNC vs. 78.2% GPNC; adjusted odds ratio [aOR], 1.32; 95% confidence interval [CI], 1.02-1.72). GPNC participants also had greater breastfeeding knowledge, scoring higher on the composite knowledge questionnaire (score 18.5, standard deviation [SD] 4.3) compared to IPNC participants (score 17.5, SD 4.4; p Conclusion GPNC increased breastfeeding knowledge and breastfeeding at hospital discharge but not breastfeeding at the postpartum visit. These findings suggest that education alone may be insufficient to create long-lasting changes in breastfeeding behavior.",
+   "url": "https://europepmc.org/article/MED/42923640",
+   "year": "2026",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42923640",
+   "doi": "10.1002/pmf2.70492",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40754214",
+   "engine": "europepmc",
+   "title": "Associations of breastfeeding with maternal and child health outcomes: umbrella review.",
+   "text": "Background Breastfeeding (BF) has been reported to be beneficial for both mothers and their offspring, but the evidence for these associations has not been systematically evaluated. Objectives This umbrella review aims to assess the credibility of existing evidence regarding the associations between BF and health outcomes in mothers and offspring. Methods For each health outcome, evidence levels were determined using reanalyzed random-effects estimates, between-study heterogeneity, 95% predictive intervals, publication bias, small-study effects, and excess significance bias. Methodological quality was assessed by A Measurement Tool to Assess Systematic Reviews 2, and evidence credibility was graded with the Grading of Recommendations, Assessment, Development, and Evaluation (GRADE). Results Overall, 192 meta-analyses from 62 articles were included. Among maternal outcomes, 3 meta-analyses (3/65, 4.6%) were considered to provide convincing evidence that BF reduced risks of ovarian cancer [odds ratio (OR) range: 0.70-0.78] and hypertension (OR range: 0.89-0.93). For short-term offspring outcomes, 5 meta-analyses (5/114, 4.4%) were considered to provide convincing evidence that exclusive BF or ever BF was associated with lower risks of sudden infant death syndrome [OR: 0.63; 95% confidence interval (CI): 0.54, 0.73] and allergic rhinitis (OR: 0.61; 95% CI: 0.54, 0.70), alongside improved physical fitness (standing long jump, standardized mean differences: 0.20-0.27). Early BF initiation ( Conclusions Our findings support the benefits of BF for mothers and their offspring, underscoring the importance of promoting BF practices to improve maternal and child health outcomes. This trial was registered at PROSPERO as CRD42023447328 (https://www.crd.york.ac.uk/prospero/display_record.php?ID=CRD42023447328).",
+   "url": "https://europepmc.org/article/MED/40754214",
+   "year": "2025",
+   "journal": "The American journal of clinical nutrition",
+   "pmid": "40754214",
+   "doi": "10.1016/j.ajcnut.2025.07.027",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39595681",
+   "engine": "europepmc",
+   "title": "A Case for a Maternal Culturally Tailored Smoking Cessation Research Agenda.",
+   "text": "Background/objectives Despite national efforts, smoking rates during pregnancy remain high among certain demographics, particularly American Indian/Alaska Native and younger women. This study examines the causal link between maternal smoking, maternal and fetal mortality, and social determinants of health, highlighting disparities faced by Black, Indigenous, and People of Color (BIPOC) and American Indian/Alaskan Native (AIAN) pregnant persons. Methods Data from various sources, including national reports and committee findings, were analyzed to assess trends in maternal smoking, mortality rates, and associated factors. While smoking rates among all groups have declined, disparities persist. Young women, BIPOC, and American Indian/Alaska Native women, and those with lower educational attainment, have higher smoking rates. Black women exhibit significantly higher maternal mortality rates, often linked to cardiac/coronary conditions. Stress, exacerbated by social determinants of health like poverty and housing insecurity, emerges as a key factor driving smoking behavior, particularly among African Americans. The leading causes of pregnancy-related deaths vary by race and ethnicity, with preventability noted in 80% of cases. Perinatal exposure to cigarette smoking is also identified as a leading cause of poor infant health outcomes, emphasizing the importance of addressing smoking behavior during and after pregnancy. Results This report advocates for a comprehensive approach to reducing maternal and fetal mortality rates, with a focus on adapting existing smoking cessation programs to adopt culturally tailored agendas in order to address social and political determinants of health as well as behavioral drivers of tobacco use among pregnant persons.",
+   "url": "https://europepmc.org/article/MED/39595681",
+   "year": "2024",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "39595681",
+   "doi": "10.3390/ijerph21111414",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42784097",
+   "engine": "europepmc",
+   "title": "The Impact of Climate Change on Pregnant Women's Health: A Scoping Review of Reviews.",
+   "text": "Background/Objectives : Records through early 2026 mark 2025 as the warmest year in over 170 years. Pregnant women are among the populations most vulnerable to climate change. The objective of this study was to conduct a review that synthesizes existing knowledge on how the different dimensions of climate change are affecting the vulnerable population of pregnant women. Methods : A scoping review of reviews (PROSPERO: CRD420261400815) was conducted in the Health Sciences databases: PubMed, SCOPUS, PsycInfo, CINAHL and WOS, with no time or language restriction until February 2026. A qualitative synthesis was carried out on data extracted from the different reviews, and a frequency mapping of reported maternal and perinatal outcomes was performed. The methodological quality of the individual reviews included in this review was evaluated using the CASPe tool. Results : Air pollution primarily links to developmental issues and gestational hypertension (four reviews), while extreme heat was most frequently reported in relation to preterm birth (eight reviews). Natural disasters mostly compromise maternal mental health (five reviews), vector-borne diseases were most frequently associated with perinatal complications like low birth weight and preterm delivery (three reviews), and chemical exposure is chiefly associated with gestational diabetes (two reviews). Conclusions : Given all the maternal and perinatal outcomes reported in relation to climate change, healthcare professionals play a key role in advising pregnant women on their actual and perceived knowledge, risk perception, affective evaluation, self-efficacy, intention to adopt protective behaviors, and subsequent information-seeking behavior.",
+   "url": "https://europepmc.org/article/MED/42784097",
+   "year": "2026",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "pmid": "42784097",
+   "doi": "10.3390/nursrep16090332",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40572764",
+   "engine": "europepmc",
+   "title": "Neonates at Risk: Understanding the Impact of High-Risk Pregnancies on Neonatal Health.",
+   "text": "High-risk pregnancies (HRPs) constitute a significant global health issue due to their strong association with increased maternal and neonatal morbidity and mortality. Although pregnancy is generally characterized by positive expectations, the presence of maternal comorbidities, gestational complications, or adverse socioeconomic and environmental conditions can markedly elevate the probability of unfavorable outcomes. HRPs contribute disproportionately to complications such as preterm birth, fetal growth restriction, low birth weight, and congenital anomalies, which are key determinants of neonatal mortality and long-term developmental and health challenges. A broad spectrum of risk factors as well as insufficient prenatal care, underscores the complex nature of HRPs. These conditions necessitate a multidisciplinary management approach encompassing early risk identification, continuous monitoring, and individualized interventions. The neonatal prognosis in such contexts is strongly influenced by gestational age at delivery, birth weight, the standard of neonatal care, and the underlying etiological factors driving preterm or complicated deliveries. Preventive strategies including comprehensive prenatal screening, systematic antenatal follow-up, and timely referral to specialized perinatal care centers are essential for reducing the burden of HRPs. Furthermore, addressing social determinants of health-such as low socioeconomic status and limited access to healthcare-is critical for optimizing maternal and neonatal outcomes. This review consolidates current evidence on the epidemiology, etiological factors, and clinical implications of high-risk pregnancies, emphasizing the necessity of an integrative, preventive, and multidisciplinary framework to mitigate adverse neonatal outcomes and improve long-term health trajectories.",
+   "url": "https://europepmc.org/article/MED/40572764",
+   "year": "2025",
+   "journal": "Medicina (Kaunas, Lithuania)",
+   "pmid": "40572764",
+   "doi": "10.3390/medicina61061077",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41633278",
+   "engine": "europepmc",
+   "title": "COVID-19 vaccination during or just prior to pregnancy and hypertensive disorders of pregnancy.",
+   "text": "Hypertensive disorders of pregnancy (HDP) are leading causes of maternal and fetal morbidity/mortality. To identify potential safety concerns, we evaluated whether COVID-19 vaccination during pregnancy or within 30 days of last menstrual period was associated with self-reported HDP. We also evaluated HDP risk associated with COVID-19 illness during pregnancy. We conducted a matched cohort study using data from the Centers for Disease Control and Prevention's COVID-19 Vaccine Pregnancy Registry (C19VPR; vaccinated) and Pregnancy Risk Assessment Monitoring System (PRAMS; unvaccinated). Participants included nulliparous women with singleton pregnancies ending in livebirth (C19VPR, December 2020-March 2022; PRAMS, 2019-2021). Participants were matched by age group, race/ethnicity, and gestational age at delivery. We estimated relative risk (RR) for self-reported HDP by vaccination status using Poisson regression, adjusting for confounders. We tested for effect modification by vaccine manufacturer and vaccination timing (<20 or ≥ 20 weeks' gestation). Among matched pairs with data on self-reported COVID-19 illness in pregnancy, we estimated risk of HDP by illness status. Of 8030 eligible C19VPR participants, 8024 (99.9%) were matched to a PRAMS participant. Most C19VPR participants delivered in 2021 (98.9%); PRAMS participants delivered predominantly in 2020 (54.5%) and 2019 (17.4%). Adjusted RR for HDP was 1.24 (95% confidence interval [CI]: 1.08, 1.43) among C19VPR versus PRAMS participants. We observed no effect modification. Results of an analysis restricted to matched pairs who delivered in 2021 (n = 2231) were similar. Among matched pairs (n = 4039) with data on COVID-19 illness in pregnancy, adjusted RR for HDP was 1.28 (95%CI: 1.02, 1.60) for those reporting illness compared with no illness. Risk of HDP was higher among COVID-19 vaccinated compared to unvaccinated women; however, the two groups were sampled from different cohorts. Risk was similar to those who reported COVID-19 illness. Given cohort differences, the associations observed cannot be considered causal; updated assessments of HDP risks after illness and vaccination would be useful.",
+   "url": "https://europepmc.org/article/MED/41633278",
+   "year": "2026",
+   "journal": "Vaccine",
+   "pmid": "41633278",
+   "doi": "10.1016/j.vaccine.2026.128268",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40067413",
+   "engine": "europepmc",
+   "title": "Breastfeeding and Maternal and Child Cardiometabolic Outcomes 10-14 Years after Delivery.",
+   "text": "Background: Breastfeeding can improve long-term maternal and child cardiometabolic outcomes, but many of the cardiometabolic outcomes remain understudied. Objective: To examine the association between breastfeeding and maternal and child cardiometabolic outcomes 10-14 years after delivery. Study Design: A secondary analysis of the prospective Hyperglycemia and Adverse Pregnancy Outcome Follow-Up Study (2013-2016). The exposure was any breastfeeding. The primary outcomes were maternal and child disorders of glucose metabolism assessed separately and defined as one of the following: prediabetes (impaired fasting glucose [100-125 mg/dL] or impaired glucose tolerance [2-hour plasma glucose of 140-199 mg/dL]) or type 2 diabetes mellitus. Secondary outcomes included maternal and child hypertension and dyslipidemia (low-density lipoprotein ≥103 mg/dL, total cholesterol ≥200 mg/dL, or triglycerides ≥200 mg/dL), and child adiposity (body fat percentage >85th). Multivariate logistic regression was used to examine the association between breastfeeding and maternal and child cardiometabolic outcomes. Results: Of 4,685 assessed maternal-child dyads, 79.7% reported breastfeeding. The risk of maternal disorders of glucose metabolism did not differ by breastfeeding status (24.1% versus 24.5% with versus without breastfeeding, adjusted relative risk [aRR] 1.00, 95% confidence interval [CI] 0.88-1.14). The risk of childhood disorders of glucose metabolism was lower with breastfeeding (10.7% versus 13.7%, aRR: 0.76, 95% CI: 0.63-0.92). With regard to secondary outcomes, mothers who breastfed had a lower rate of dyslipidemia (29.4% versus 32.8%, aRR: 0.88, 95% CI: 0.80-0.98). Offspring that were breastfed had lower rates of child adiposity (13.6% versus 17.5%, aRR: 0.82, 95% CI: 0.70-0.96). There was no difference in the rate of maternal hypertension by breastfeeding status. In the subgroup of mothers with gestational diabetes, breastfeeding was associated with a lower risk of child hypertension (aRR: 0.66, 95% CI: 0.45-0.99) and a lower risk of child adiposity measured by skinfold sum > 85th percentile (aRR: 0.67, 95% CI: 0.49-0.92). Conclusions: In an international prospective cohort, breastfeeding was associated with a reduced risk of maternal hypercholesterolemia and disorders of glucose metabolism and adiposity in the offspring.",
+   "url": "https://europepmc.org/article/MED/40067413",
+   "year": "2025",
+   "journal": "Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine",
+   "pmid": "40067413",
+   "doi": "10.1089/bfm.2024.0397",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:42757709",
+   "engine": "europepmc",
+   "title": "Incidence and risk factors for postpartum infections: A Norwegian cohort study, 2012-2020.",
+   "text": "Introduction Few epidemiological studies have examined postpartum infections in the Nordic countries. This study aimed to assess the incidence and risk factors for postpartum infections in Norway. Material and methods We conducted a historical cohort study including all deliveries in Norway from 2012 to 2020, using linked nationwide data from the Medical Birth Registry of Norway, the Norwegian Patient Registry, and Statistics Norway. We defined two outcomes: endometritis/puerperal sepsis (O85, International Classification of Diseases 10th version (ICD-10); the code does not differentiate between endometritis and puerperal sepsis, and endometritis predominates) and other postpartum infections (O86, ICD-10). Associations were estimated as relative risks (RR) with 95% confidence intervals (CI) using log-binomial regression. Results Among 516 874 deliveries, we identified 5942 cases (1.15%) of endometritis/puerperal sepsis (O85) and 8833 (1.71%) of other postpartum infections (O86). The incidence of endometritis/puerperal sepsis increased over time from 0.93% in 2012 to 1.38% in 2020 (test for trend, p O85 2.8; 95% CI 2.6-3.0/aRR O86 5.1; 95% CI 4.8-5.5) and postpartum hemorrhage (aRR O85 3.2; 2.9-3.4/aRR O86 2.0; 1.9-2.2). Risk factors not directly related to delivery, such as multifetal gestation, obesity, nulliparity and maternal single status, were also associated with both outcomes (aRRs in the range of 1.2-2.5). Chorioamnionitis lies on the same infectious continuum as postpartum endometritis and is treated with intrapartum antibiotics, usually discontinued after delivery unless persisting signs of infection. We found a strong association between chorioamnionitis/intrapartum infection and postpartum infections (aRR O85 5.7; 5.1-6.4/aRR O86 3.2; 2.9-3.6). Alongside the strong associations with postpartum infections, we also observed an increasing incidence over time in chorioamnionitis/intrapartum infection (p Conclusions Postpartum infections are common, and the incidence of endometritis/puerperal sepsis is increasing. For all postpartum infections, delivery-related factors demonstrate the strongest associations. Postpartum hemorrhage and chorioamnionitis/intrapartum infection may represent key targets for prevention/prevention of progression. Revision of the coding system is necessary to enable differentiation between puerperal sepsis and endometritis for better surveillance.",
+   "url": "https://europepmc.org/article/MED/42757709",
+   "year": "2026",
+   "journal": "Acta obstetricia et gynecologica Scandinavica",
+   "pmid": "42757709",
+   "doi": "10.1111/aogs.70355",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41795095",
+   "engine": "europepmc",
+   "title": "Perinatal outcomes of pregnant adolescents in rural Japan: a retrospective cohort study at a comprehensive perinatal center.",
+   "text": "BACKGROUND: Globally, even within developed nations, specific regions exhibit disproportionately high rates of adolescent pregnancy that require comprehensive perinatal medical care, including social interventions. We aimed to compare perinatal outcomes between pregnant adolescents and pregnant adults in rural Japan. METHODS: We conducted a retrospective cohort study of pregnant women between 2014 and 2025, categorizing participants into two groups based on maternal age: pregnant adolescents (< 20 years) and adults (20–34 years). Adjusted odds ratios (aORs) were calculated using logistic regression analysis. RESULTS: Of the 3157 singleton pregnant women identified, 142 (4.5%) were adolescents and 3015 (95.5%) were adults. Adolescent pregnancy was significantly associated with nulliparity (p < .001), shorter stature (p < .001), lower pre-pregnancy body weight (p < .001), lower body weight at delivery (p < .001), and lower pre-pregnancy body mass index (p = .0065). Adolescents were also more likely to smoke during pregnancy (p = .041), and to undergo pregnancy termination before 22 weeks of gestation (p < .001). Multivariable analysis revealed that the adolescent group had significantly higher risks for fetal growth restriction (aOR, 1.82; 95% confidence interval [CI], 1.00–3.30), preterm delivery (aOR, 1.86; 95% CI, 1.02–3.37), low birth weight (aOR, 1.51; 95% CI, 1.04–2.19), low Apgar score at 5 min (aOR, 4.21; 95% CI, 2.09–8.48), and admission to the neonatal intensive care unit (aOR, 1.46; 95% CI, 1.02–2.08). Conversely, the incidences of gestational diabetes mellitus (aOR, 0.50; 95% CI, 0.30–0.86), and cesarean delivery (aOR, 0.48; 95% CI, 0.33–0.69) were significantly lower in the adolescent group than those in the adult group. CONCLUSION: We found that adolescent pregnancy in rural Japan was associated with important adverse perinatal outcomes, including preterm delivery, low birth weight, low Apgar scores at 5 min, and neonatal intensive care unit admission. The present findings underscore the importance of providing targeted perinatal support and specialized obstetric care for pregnant adolescents to mitigate these risks.",
+   "url": "https://europepmc.org/article/MED/41795095",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41795095",
+   "doi": "10.1186/s12884-026-08895-8",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41601466",
+   "engine": "europepmc",
+   "title": "Adverse pregnancy and infant outcomes by COVID-19 infection status before and during pregnancy.",
+   "text": "Introduction To examine the association between pre-pregnancy and gestational COVID-19 infection by trimester with adverse pregnancy and infant outcomes. Methods A retrospective cohort study was conducted to evaluate singleton live births and fetal deaths among pregnant women in South Carolina (SC) from January 2020 through December 2022. Birth certificate and COVID-19 diagnosis data obtained from the SC Department of Health and Environmental Control were linked to inpatient hospital discharge and emergency department records and Medicaid eligibility files from the SC Revenue and Fiscal Affairs Office. Log-binomial and modified Poisson models were used in matched and unmatched analyses to estimate risk ratios (RRs) for maternal and infant outcomes associated with COVID-19 infection pre-pregnancy, during the first/second trimester, and during the third trimester. Results Of 145,028 pregnancies, first infection with COVID-19 occurred for 7.5% before pregnancy, 5.5% during the first/second trimester, and 3.4% during the third trimester. In matched analyses following adjustment for sociodemographic, clinical, and behavioral factors, COVID-19 infection pre-pregnancy increased the risk for hypertensive disorders of pregnancy (HDP) (RR = 1.07, 95% CI: 1.03-1.14), preeclampsia/eclampsia (RR = 1.09, 95% CI: 1.01-1.17), and cesarean delivery (RR = 1.06, 95% CI: 1.00-1.11). COVID-19 infection during the first/second trimester increased the risk for preeclampsia/eclampsia (RR = 1.10, 95% CI: 1.00-1.20) as well as placental abruption (RR = 1.15, 95% CI: 1.01-1.30) and severe maternal morbidity (SMM) with (RR = 1.60, 95% CI: 1.32-1.93) and without transfusion (RR = 1.91, 95% CI: 1.52-2.40) after full adjustment. COVID-19 during the third trimester increased the risk for preeclampsia/eclampsia (RR = 1.15, 95% CI: 1.02-1.29), placenta abruption (RR = 1.38, 95% CI: 1.15-1.66), postpartum hemorrhage (RR = 1.24, 95% CI: 1.02-1.51), and SMM with (RR = 2.07, 95% CI: 1.65-2.59) and without transfusion (RR = 2.56, 95% CI: 1.98-3.35) after full adjustment. Conclusion This study demonstrated that COVID-19 infection during pregnancy and more notably before pregnancy was significantly associated with multiple adverse pregnancy events, after controlling for pertinent sociodemographic, clinical, and behavioral factors. Keypoints While prior studies have examined potential risks associated with COVID-19 infection during pregnancy, our study is one of the first to investigate potential risks associated with COVID-19 prior to pregnancy. We report significantly increased risk of hypertensive disorders of pregnancy (HDP), specifically preeclampsia/eclampsia, among pregnant women who had COVID-19 infection prior to pregnancy compared to those without COVID-19 in a statewide matched analyses after adjustment for covariates.COVID-19 infection during the first or second trimester was associated with increased risk for preeclampsia/eclampsia, placental abruption, and severe maternal morbidity (SMM) relative to those with no history of COVID-19.COVID-19 infection during the third trimester was associated with increased risk of preeclampsia/eclampsia, placental abruption, postpartum hemorrhage, and SMM (both including and excluding transfusion).",
+   "url": "https://europepmc.org/article/MED/41601466",
+   "year": "2025",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "41601466",
+   "doi": "10.1002/pmf2.70051",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42659593",
+   "engine": "europepmc",
+   "title": "Pregnancy Outcomes in Individuals With Long COVID.",
+   "text": "Objective To evaluate whether there is an association between a maternal classification of Long COVID and adverse pregnancy outcomes. Methods RECOVER (Researching COVID to Enhance Recovery)-Adult is a multicenter prospective longitudinal cohort study of adults with and without prior severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) infection enrolled from October 2021 to January 2024. This analysis included participants with a SARS-CoV-2 infection and at least one symptom survey for classification of Long COVID status recorded before or during pregnancy. Participants were classified as either likely having Long COVID (LCRI [Long COVID Research Index] score of 11 or higher) or as having Long COVID-indeterminate (LCRI score 0-10), with comparisons made between groups. The primary outcome was preterm birth before 37 weeks of gestation. Secondary outcomes included hypertensive disorders of pregnancy, cesarean delivery, neonatal intensive care admission, and small-for-gestational-age birth weight (below the 10th percentile). Propensity score methods with full matching were used to balance differences in baseline characteristics in estimating an average treatment effect, with a sensitivity analysis estimating the average treatment effect among the treated. Results Among 603 participants, 118 (19.6%) were classified as likely having Long COVID before or during pregnancy. Participants classified as likely having Long COVID were more likely to have specific adverse social determinants of health (difficulty covering expenses and paying bills, food insecurity, missed care because of cost, medical discrimination) and had higher prepregnancy body mass index (BMI) than those who were classified as having Long COVID-indeterminate. In the primary average treatment effect analysis, there was no association between likely Long COVID and preterm delivery (adjusted outcome rate 8.1% exposed vs 9.6% unexposed, absolute risk reduction [ARR] 0.82, 95% CI, 0.36-1.90) or secondary outcomes. In average treatment effect among the treated sensitivity analyses, likely Long COVID was similarly not associated with preterm delivery (ARR 1.11, 95% CI, 0.60-2.06) but was associated with an increased risk of hypertensive disorders of pregnancy (adjusted outcome rate 39.0% exposed vs 25.9% unexposed, ARR 1.51, 95% CI, 1.12-2.03) but not with other secondary outcomes. Conclusion A classification of likely Long COVID was not significantly associated with preterm birth or several other adverse pregnancy outcomes. However, the association with hypertensive disorders of pregnancy in the average treatment effect among the treated analysis highlights the need for further research.",
+   "url": "https://europepmc.org/article/MED/42659593",
+   "year": "2026",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "42659593",
+   "doi": "10.1097/aog.0000000000006410",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41001607",
+   "engine": "europepmc",
+   "title": "Optimizing Delivery Timing in Pregnant Patients With Chronic Hypertension at Term.",
+   "text": "Objective To estimate the optimal timing of delivery among pregnant patients with chronic hypertension at term. Methods We performed a population-based retrospective cohort study including all nonanomalous singleton term (37-42 weeks of gestation) births in the United States from 2014 to 2018 among patients with chronic hypertension, excluding those with superimposed preeclampsia, eclampsia, and pregestational diabetes. The rates of stillbirth, infant death (within 1 year of life), and neonatal morbidity were compared at each week of term pregnancy. Neonatal morbidity was defined as a composite of neonatal intensive care unit admission, ventilation for 6 hours or longer, low 5-minute Apgar score (3 or lower), and seizures. To estimate the optimal delivery timing among pregnant patients with chronic hypertension, the risk of delivery at each week (ie, the rate of infant death or neonatal morbidity) was compared with the risk of expectant management (ie, the rate of stillbirth over that week plus rate of infant death or neonatal morbidity in the subsequent week) for an additional week. Subgroup analyses were performed for pregnancies complicated by fetal growth restriction and among non-Hispanic Black patients with chronic hypertension. Results Among pregnant patients with chronic hypertension at term (N=227,977), the rate of stillbirth (per 10,000 ongoing pregnancies) overall increased with gestational age and was lowest at 38 weeks (6.5, 95% CI, 5.4-7.7). The rates of infant death and neonatal morbidity were lowest at 40 weeks (18.0/10,000 live births, 95% CI, 13.7-23.6) and 39 weeks (637/10,000 live births, 95% CI, 619-654), respectively. The risk of delivery (per 10,000 pregnancies) was higher at 38 weeks of gestation (815, 95% CI, 793-836) compared with the composite risk of expectant management for an additional week (657.7, 95% CI, 640-676); however, at 39 weeks, the risk of delivery was lower (651, 95% CI, 633-670) compared with the composite risk of expectant management for an additional week (750, 95% CI, 720-781). Conclusion Among patients with chronic hypertension, delivery at 39 weeks of gestation provides the optimal balance between absolute rates of infant death or neonatal morbidity and stillbirth. This finding is consistent for non-Hispanic Black patients with chronic hypertension and for those pregnancies complicated by fetal growth restriction. This is consistent with current practice guidelines.",
+   "url": "https://europepmc.org/article/MED/41001607",
+   "year": "2024",
+   "journal": "O&G open",
+   "pmid": "41001607",
+   "doi": "10.1097/og9.0000000000000050",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42145904",
+   "engine": "europepmc",
+   "title": "Co-creation of a mobile health program (MumCare) for preventing maternal cardiovascular disease after pregnancy complications.",
+   "text": "Objective Epidemiological studies show an increased risk for premature maternal cardiovascular disease in women after pregnancy complications, like preeclampsia, gestational hypertension and gestational diabetes mellitus. Our goal was to create a novel \"digital companion\" for women with such pregnancy complications, in the format of a mobile health-assisted user-centered follow-up software application (app). Methods A cardiovascular postpartum follow-up program was developed as a digital companion, including a new mobile application (app), which is based on Norwegian obstetric and international guidelines. The MumCare app was developed through a co-creation process that included users, stakeholders, and clinical experts. Five qualitative interviews and 10 qualitative co-creative user testing interviews were conducted throughout the development stages to improve the perceived usefulness of the companion. The objective of the present study was to analyze the iterative co-creation process including users, stakeholders and clinical experts. Results Phase 1 involved developing the companion within an interdisciplinary expert group through an iterative process in close dialogue with users. Explorative user interviews in Phase 2 ( n = 5) supported the translation of guidelines into a structured app format, visualized as MumCare sketches for design, functionality and user communication. During Phase 3, the app sketches were revised in collaboration with users, in application interviews ( n = 7). During Phase 4, the programmed prototype was refined through feedback from pilot users ( n = 3). The user groups highlighted several app benefits, including a follow-up system of personal modifiable risk factors, a user-friendly system for tracking blood pressure over time, with individualized feedback and prompts. The use of non-ambiguous language and symbols was appreciated among users, who also contributed new content items to the app. Conclusion User-centered co-creation improved several important features during the companion development process. The MumCare app is being tested in a prospective randomized controlled clinical trial that started in June 2024. Clinical trial registration Clinicaltrials.gov reg., identifier NCT05835596.",
+   "url": "https://europepmc.org/article/MED/42145904",
+   "year": "2026",
+   "journal": "Frontiers in global women's health",
+   "pmid": "42145904",
+   "doi": "10.3389/fgwh.2026.1717203",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42587764",
+   "engine": "europepmc",
+   "title": "Molecular Determinants of Unexplained Stillbirth: Genetic, Immune-Mediated, and Pharmacogenomic Contributors.",
+   "text": "Intrauterine fetal death, also termed stillbirth, remains a major clinical challenge, with a substantial proportion of cases unresolved despite standard postmortem evaluation, limiting effective risk stratification and prevention. This structured narrative review synthesizes evidence from genetic, immune-mediated, and pharmacogenetic studies to summarize possible contributors to stillbirth with potential application in precision-oriented diagnostics and prevention of unexplained stillbirth. Integration of cytogenetic and sequencing approaches enhances detection of clinically relevant abnormalities in previously unexplained cases, while exome sequencing reveals additional molecular diagnoses beyond conventional chromosomal analyses. Genetic contributors include chromosomal abnormalities and a wide spectrum of heterogeneous monogenic disorders affecting cardiac electrophysiology, neuromuscular function, metabolic homeostasis, and early developmental processes. Immune-mediated placental dysfunction, particularly obstetric antiphospholipid syndrome, emerges as a clinically actionable mechanism characterized by vascular and inflammatory injury and associated angiogenic imbalance. Emerging pharmacogenetic evidence indicates that genetic variability in drug metabolism and receptor signaling may influence therapeutic response in placenta-mediated complications. Collectively, these findings support an integrated, mechanism-based framework combining genomic, immune, and pharmacogenetic data with phenotypic characterization to advance etiologic resolution, improve recurrence risk assessment, and enable precision-based diagnostic and preventive strategies in stillbirth.",
+   "url": "https://europepmc.org/article/MED/42587764",
+   "year": "2026",
+   "journal": "Cells",
+   "pmid": "42587764",
+   "doi": "10.3390/cells15151354",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40726590",
+   "engine": "europepmc",
+   "title": "The HOME (home monitoring of high-risk pregnancies) study: a study protocol for an observational study of a telemedicine-assisted follow-up at home vs. hospitalization.",
+   "text": "Background Pregnancies at high risk for adverse health outcomes for mother and offspring often require long-term antenatal hospitalization and/or frequent outpatient visits. We have developed a telemonitoring home care service for high-risk pregnancies that has been integrated into the Electronic Patient Journal System of our department. We will compare clinical safety, patient-reported outcome measures, and use of healthcare resources compared to standard practice for hospital admissions and/or outpatient visits. Method The home monitoring of high-risk pregnancies study is an ongoing observational study. Eligible women with a pregnancy requiring intensified obstetric follow-up (e.g., preterm premature rupture of membranes, hypertensive disorders of pregnancy, or a previous adverse obstetric outcome) are offered study inclusion to either standard care at the hospital or the home telemonitoring group, depending on available home monitoring equipment. Pregnant women included for home monitoring will be telemonitored according to relevant clinical practice for inpatients, including the use of cardiotocography, blood pressure monitoring, C-reactive protein, and temperature measurement, and they will provide self-registration of relevant clinical symptoms. A telecare patient communication system will prompt rapid contact with the hospital in the case of unfavorable registered clinical parameters or subjective symptoms. The home telemonitored women will attend hospital visits for fetal ultrasound assessment at individually assigned intervals. Patients undergoing in-hospital care will serve as the control group in this study and receive standard care. The primary outcome is a composite of severe maternal and perinatal adverse outcomes (sepsis, eclampsia, cerebral hemorrhage, acute respiratory distress syndrome, liver rupture, pulmonary embolism, amniotic fluid embolism, hemolysis, elevated liver enzymes, low platelets, HELLP without hemolysis, and disseminated intravascular coagulation), including fetal or neonatal mortality, maternal mortality, and signs of severe organ damage. Secondary outcomes include other adverse maternal and fetal/neonatal health outcomes, patient-reported outcomes, and economic cost analyses. Discussion The implementation of a home care service for women with high-risk pregnancies requiring intensified surveillance is expected to be equally safe and more comfortable and convenient for the women, with lower economic costs. Clinical trial registration Clinicaltrial.gov, NCT05763069.",
+   "url": "https://europepmc.org/article/MED/40726590",
+   "year": "2025",
+   "journal": "Frontiers in global women's health",
+   "pmid": "40726590",
+   "doi": "10.3389/fgwh.2025.1599153",
+   "pub_types": [
+    "methods-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40091042",
+   "engine": "europepmc",
+   "title": "Comparison of the short-term neonatal outcomes of preterm neonates before and after the launch of human milk bank in Iran: a retrospective descriptive study.",
+   "text": "Background Preterm delivery continues to be a major concern in the global health system. Where accessible, mother's milk is the optimal option for neonate nutrition. In recent years, donor milk as the best substitute for mother's milk where this is not available has become a popular option. The safest method to obtain this milk is from human milk banks. Thus, this study aims to compare the short-term outcomes of preterm neonates pre- and post-launch of human milk bank in Iran. Methods This is a retrospective descriptive study conducted over two time periods pre- and post-launch of the human milk bank at Shahid Akbar Abadi Hospital in Tehran. 580 neonates were included in the study during the pre-launch period from November 2018 to June 2019. In the post-launch period, 580 neonates were also included in the study from April 2021 to November 2021. Individual data were gathered using a maternal and neonatal form. Data on outcomes were collected in a neonatal outcomes form, including necrotizing enterocolitis, late onset sepsis, mortality, feeding intolerance, time of initiating supplementary nutrition, and discharge date. In all statistical tests, P Results The results showed that the NEC frequency in neonates pre- and post-launch period was not statistically significant (12 vs. 6, P = 0.11). Sepsis occurred in 90 cases of neonates pre-launch and the figure was diminished to 80 neonates post-launch. Sepsis (90 vs. 80, P = 0.02) and feeding intolerance (420 vs. 402, P = 0.01) were significantly different in post-launch period. The mortality rate was significantly reduced after the launch of human milk bank (P = 0.002, 44 vs. 18). The number of neonates who received supplementary nutrition earlier than 30 days was significantly higher post-launch period (420 vs. 460, P = 0.003). In addition, the number of neonates discharged from the hospital post-launch increased significantly (407 vs. 460, P = 0.001). Conclusions Comparing neonatal outcomes showed that sepsis, feeding intolerance, mortality, and the neonates achieving supplementary nutrition earlier than 30 days and being discharged were reduced in post-launch period. Considering the significant outcomes of launching a human milk bank, it is recommended to have milk banks in hospitals with neonatal intensive care units (NICU).",
+   "url": "https://europepmc.org/article/MED/40091042",
+   "year": "2025",
+   "journal": "BMC pediatrics",
+   "pmid": "40091042",
+   "doi": "10.1186/s12887-025-05535-6",
+   "pub_types": [
+    "Comparative Study",
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

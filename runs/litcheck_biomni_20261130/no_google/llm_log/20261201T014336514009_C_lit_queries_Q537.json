@@ -1,0 +1,20 @@
+{
+  "stage": "C_lit_queries_Q537",
+  "prompt": "c_lit_queries",
+  "system": "You are a research librarian. Before a proposed research question reaches the investigators, you search the literature to find out whether it is already answered. Write the searches a careful reviewer would run to find the studies, reviews and public health guidance that would answer it.\nRules:\n- `exposure_terms`: 1-6 words or short phrases that name the exposure, risk factor or comparison of the question (synonyms included). `outcome_terms`: 1-6 that name its outcome (synonyms and abbreviations included).\n- `pubmed`: 2-4 PubMed queries. Use the field's standard vocabulary, synonyms joined by OR, AND between concepts, quotes for phrases. One query must target the core association alone (exposure AND outcome), without the question's specific angle: if that association is established, the reviews that say so must be found. Others may add the angle (subgroup, time axis, data source, design).\n- `web`: 2 plain-language searches a curious non-specialist would type into a web search engine.\n- Every query must contain at least one of the exposure terms and at least one of the outcome terms, written the same way.\n- Do not search for variable codes or dataset names unless the question is about the dataset itself.",
+  "transcript": [
+    {
+      "attempt": 1,
+      "user": "Proposed research question:\nThe proportion of SUID cases among infants born to mothers with different pre-pregnancy health behaviors and conditions varies.\n\nContext (how it was proposed):\n- Rationale: This study design uses the case series (ncfrp_v51) for numerator, population reference (prams_p7_arf, prams_p8_arf) for exposure prevalence, and denominator source (cdc_natl15) to estimate live births stratified by maternal pre-pregnancy health behaviors. The design can identify associations but cannot establish causation or fully control for confounding variables.\n- Design: -",
+      "response": "{\"exposure_terms\": [\"pre-pregnancy\", \"maternal smoking\", \"maternal obesity\", \"pregestational diabetes\", \"maternal health behaviors\", \"prepregnancy BMI\"], \"outcome_terms\": [\"SUID\", \"sudden unexpected infant death\", \"sudden infant death\", \"SIDS\"], \"pubmed\": [\"(\\\"maternal smoking\\\" OR \\\"maternal obesity\\\" OR \\\"prepregnancy BMI\\\" OR \\\"pregestational diabetes\\\" OR \\\"pre-pregnancy\\\") AND (\\\"sudden unexpected infant death\\\" OR \\\"sudden infant death\\\" OR SUID OR SIDS)\", \"(\\\"pre-pregnancy\\\"[tiab] OR prepregnancy[tiab] OR preconception[tiab]) AND (smoking OR obesity OR \\\"body mass index\\\" OR diabetes OR hypertension OR depression OR alcohol) AND (\\\"sudden unexpected infant death\\\" OR SUID OR \\\"sudden infant death\\\" OR SIDS)\", \"(\\\"maternal smoking\\\" OR \\\"pre-pregnancy\\\" OR \\\"maternal obesity\\\") AND (\\\"sudden unexpected infant death\\\" OR SUID OR SIDS) AND (\\\"population attributable\\\" OR \\\"birth cohort\\\" OR \\\"linked birth/infant death\\\" OR \\\"PRAMS\\\" OR \\\"Pregnancy Risk Assessment Monitoring System\\\")\", \"(\\\"maternal health behaviors\\\" OR \\\"maternal smoking\\\" OR \\\"pregestational diabetes\\\") AND (\\\"sudden unexpected infant death\\\" OR SUID) AND (\\\"child death review\\\" OR \\\"case registry\\\" OR surveillance)\"], \"web\": [\"does mom's pre-pregnancy smoking or obesity raise risk of sudden infant death SIDS\", \"maternal pre-pregnancy health and sudden unexpected infant death SUID risk\"]}",
+      "usage": {
+        "prompt_tokens": 2311,
+        "completion_tokens": 749,
+        "duration_ms": 6825,
+        "served_model": "claude-opus-5-5",
+        "cost_usd_list_price": 0.0247805
+      },
+      "problems": []
+    }
+  ]
+}

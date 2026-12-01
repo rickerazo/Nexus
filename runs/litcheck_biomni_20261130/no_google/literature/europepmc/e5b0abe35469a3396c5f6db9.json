@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"questionnaire\"[tiab] OR \"question wording\"[tiab] OR \"birth certificate\"[tiab] OR \"survey phase\"[tiab]) AND (\"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab] OR \"maternal smoking\"[tiab]) AND (prevalence[tiab] OR validity[tiab] OR agreement[tiab] OR comparison[tiab])",
+ "retrieved_at": "2026-12-01T01:51:00.052306Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

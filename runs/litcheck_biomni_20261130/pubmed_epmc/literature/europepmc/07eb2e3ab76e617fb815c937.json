@@ -1,0 +1,316 @@
+{
+ "engine": "europepmc",
+ "query": "(rural OR urban OR county) AND (SUID OR \"sudden unexpected infant death\" OR \"sudden infant death syndrome\") AND (socioeconomic OR poverty OR deprivation OR environment*)",
+ "retrieved_at": "2026-12-01T02:14:48.329276Z",
+ "total": 66121,
+ "results": [
+  {
+   "id": "pmid:42850656",
+   "engine": "europepmc",
+   "title": "Layered risk factors for sudden unexpected infant death.",
+   "text": "Background Sudden Unexpected Infant Death occurs about once a week in Cook County, Illinois, the second largest county in the United States, where SUID disproportionately affects families from high hardship communities. The Cook County SUID Case Registry was established in 2019 to collect, analyze, and disseminate data to advance SUID prevention. Methods Cook County SUID Case Registry data from 2019 to 2023 were analyzed for descriptive characteristics including infant age, race, ethnicity, gestational age, birth weight, maternal age, prenatal/household smoke exposure, and sleep environment hazards. Case reviews (including narrative review) identified patterns of risk which were quantified to provide proportions of SUID that occurred among families with histories of domestic violence, substance use, and among families whose infant died when they were away from their usual home (\"temporary stays\"). SUID that occurred among preterm infants during temporary stays were further analyzed to detail risk among this population. Results From 2019 to 2023, 208 sleep-related infant deaths occurred in Cook County, Illinois. These deaths peaked at 1-2 months of age. The rate among non-Hispanic Black and Hispanic infants was 14 and 2.3 times that of white infants respectively. Most sleep-related infant deaths involved unsafe sleep situations including a sleep surface other than a crib/bassinet [175/208 (84%)], surface sharing [135/206 (66%)], and soft bedding in the sleep environment [190/205 (93%)]. Families whose infants died experienced social challenges including histories of domestic violence [32/182 (18%)], maternal substance use [53/185 (29%)] and temporary stays outside of the usual home [34/208 (16%)]. Preterm infants who died during temporary stays [12/34 (35%)] had multiple sleep environment hazards [non-supine sleep (4/12, 33%), non-approved sleep surface (12/12,100%), surface sharing (10/11, 91%), soft bedding (12/12,100%)] and social challenges [histories of domestic violence (3/12, 25%), maternal substance use (5/12, 42%) and child welfare involvement (9/12, 75%)]. Conclusion SUID in Cook County is closely tied to complex social issues and high hardship resulting in layered risk for vulnerable infants. Future work is needed to better understand how these challenges translate into unsafe sleep situations. Preventing SUID connected to these issues necessitates approaches that engage and equip families alongside trusted partners within communities most impacted by sleep-related infant death.",
+   "url": "https://europepmc.org/article/MED/42850656",
+   "year": "2026",
+   "journal": "Injury epidemiology",
+   "pmid": "42850656",
+   "doi": "10.1186/s40621-026-00726-w",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42721075",
+   "engine": "europepmc",
+   "title": "Characteristics of Sudden Unexpected Infant Deaths - United States, 2020-2024.",
+   "text": "Sudden unexpected infant death (SUID) accounts for approximately 3,400 deaths among infants aged <1 year in the United States annually. To reduce SUID risk, the American Academy of Pediatrics recommends that infants be placed to sleep supine on a flat, firm, nonshared surface, without soft bedding. SUID vital statistics data do not include details on sleep environment and other contextual factors that are critical for SUID surveillance and prevention. CDC's SUID and Sudden Death in the Young Case Registry (case registry) helps fill this gap. The case registry, a multijurisdictional, population-based active surveillance system, builds on child death review programs, compiling detailed information on deaths in persons aged 0-18 years from multiple data sources. CDC analyzed 2020-2024 case registry data to describe 1) SUID by sociodemographic and sleep environment characteristics, 2) the case registry classification algorithm SUID categories, and 3) death investigation components. Among the 4,861 SUIDs included in this analysis, most decedents were aged 0-3 months, male, Black or African American or White, born full-term, and insured by Medicaid. Unsafe sleep factors were present in at least three fourths of SUIDs. Almost all infants had an autopsy and death investigation, although completed components varied. This newly reported, detailed case registry information can be used by public health professionals and clinicians to improve death investigations, increase understanding of etiologies and risk factors, and enhance focused prevention efforts to reduce SUIDs.",
+   "url": "https://europepmc.org/article/MED/42721075",
+   "year": "2026",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "42721075",
+   "doi": "10.15585/mmwr.mm7535a1",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42565431",
+   "engine": "europepmc",
+   "title": "Present or absent: risks and protective factors of sudden infant death syndrome (SIDS) in the Zambian context.",
+   "text": "Background Despite a reduction in sudden unexplained infant death (SUID) in high-income countries, the incidence of SUID and the prevalence of its risk and protective factors remain poorly understood in Zambia due to limited research. We aimed to describe the infant sleep positions and sleep environments in an urban Zambian population to gain a better understanding of modifiable risk factors for SUID. Methods We used antenatal, birth, and postnatal data from the Zambian Infant Cohort Study, a prospective birth cohort, to describe infant sleep practices in Chawama, a densely populated peri-urban community in Lusaka, Zambia. In addition to the longitudinal cohort data, we collected cross-sectional data on infant sleep practices and environmental risk factors associated with SUID during the 20-week study visit using a structured questionnaire. Results We collected data from 596 caregivers and 605 infants. Overall, sudden infant death syndrome accounted for 8.3% (n/N = 3/36) of deceased infants. However, given the limited number of cases, this estimate should be interpreted with caution. Only 6.4% of caregivers attained an education beyond secondary school, and a significant proportion of infants (20.2%) had low birth weights, with 10.7% of infants confirmed by ultrasound as preterm. Furthermore, 96.5% of infants were placed to sleep on their side or in a prone position, and 98.2% of infants shared a sleep surface with their caregiver. Breastfeeding, a protective factor, reduced from 99.2% on day six to 43.1 at the 24-week visit. Conclusions Both modifiable (bed-sharing and prone sleep position) and non-modifiable risk factors (low birthweight and prematurity) of SUID are prevalent in this low socioeconomic setting in Zambia. Public health strategies to prevent SUID need to be innovative and culturally congruent in addressing modifiable risks in settings where there is a lack of space.",
+   "url": "https://europepmc.org/article/MED/42565431",
+   "year": "2026",
+   "journal": "Journal of global health",
+   "pmid": "42565431",
+   "doi": "10.7189/jogh.16.04273",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42952128",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence Around the Time of Pregnancy and Infant Safe Sleep Practices.",
+   "text": "Does intimate partner violence (IPV) before or during pregnancy increase the likelihood of unsafe infant sleep practices (surface sharing and non-supine positioning) among women with a recent live birth? The sample included 213,556 women with a recent live birth participating in the 2016 to 2022 Pregnancy Risk Assessment Monitoring System (PRAMS) from 41 U.S. jurisdictions. We analyzed PRAMS data to estimate the prevalence of physical IPV 12 months before or during pregnancy and infant sleep practices (i.e., surface sharing and supine positioning) by demographic characteristics. We calculated adjusted odds ratios (aORs) to examine associations between physical IPV and infant sleep practices. Overall, 3.2% (95% confidence interval [CI] [3.1, 3.3]) of women reported physical IPV in the 12 months before or during pregnancy. Experiences of physical IPV in the 12 months before or during pregnancy were significantly associated with an increased likelihood of reporting surface sharing in the 2 weeks before survey administration and those who had experienced physical IPV had 20% higher odds of putting their infant in a non-supine sleep position compared to those who had not experienced IPV (aOR = 1.2, 95% CI [1.1, 1.4]). Physical IPV before or during pregnancy may be an important risk factor for unsafe infant sleep practices. Attention to IPV as a potential barrier to safe infant sleep practices may be an important consideration for perinatal care and support.",
+   "url": "https://europepmc.org/article/MED/42952128",
+   "year": "2026",
+   "journal": "Journal of interpersonal violence",
+   "pmid": "42952128",
+   "doi": "10.1177/08862605261494596",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40522659",
+   "engine": "europepmc",
+   "title": "Sudden Unexpected Infant Death Rates and Social Determinants of Health Among Hispanic Infants.",
+   "text": "Importance Sudden unexpected infant death (SUID) is the leading cause of postneonatal mortality, with disparities attributed to social determinants of health (SDOH). SUID in the Hispanic population has received limited attention, despite the fact that one-fourth of US children are Hispanic. Objective To compare SUID rates and risk factors among Hispanic and non-Hispanic infants, and associated interactions among SUID, SDOH, and acculturation. Design, setting, and participants This US nationwide retrospective cohort study used US National Center for Health Statistics (NCHS) linked birth and infant death data, and Pregnancy Risk Assessment Monitoring System (PRAMS) data from 1996 to 2017. All live births (NCHS) or participants (PRAMS) with documented maternal ethnicity were included. Data were analyzed from February to October 2024. Exposure Maternal Hispanic ethnicity. Main outcomes and measures The primary outcome was postneonatal SUID occurring at age 28 to 364 days, as designated by International Classification of Diseases, Ninth Revision codes 798, 799, and 913 (1996-1999), and International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes R95, R99, and W75 (2000-2017). Odds ratios (ORs) were calculated by exposure, and adjusted ORs controlled for risk factors in a multivariable model. Maternal nativity variables associated with race, poverty, local SUID rates, and region of origin were investigated. Subgroup analysis explored the relative association of Hispanic ethnicity with SUID risk factors. Maternally reported risk factors were compared according to Hispanic ethnicity. Results Among 88 067 608 live births (median [IQR] maternal age, 27 [22-32] years; median [IQR] gestational age, 39 [38-40] weeks) and 54 828 SUID deaths, there were 7173 SUID deaths among 19 887 156 Hispanic infants. The SUID rate was lower for Hispanic infants (0.36 deaths per 1000 live births) than for non-Hispanic infants (0.70 deaths per 1000 live births), across essentially all factors analyzed. Overall, Hispanic infants had 33% lower odds of SUID than non-Hispanic infants (adjusted OR, 0.67; 95% CI, 0.65-0.69). Infants of non-US-born Hispanic mothers had lower SUID rates, regardless of race, county-level poverty, local SUID rates, or Hispanic region of origin, except Puerto Rican infants. Altered associations with detrimental and protective factors were found, despite a mixed picture of risk. Conclusions and relevance In this cohort study of SUID in infants born from 1996 to 2017, Hispanic infants had lower SUID rates than non-Hispanic infants, despite adverse SDOH. Risk factors operated differently in Hispanic infants, challenging current conceptualizations of risk. Understanding how risk operates in Hispanic populations can help to better address the mortality burden of SUID.",
+   "url": "https://europepmc.org/article/MED/40522659",
+   "year": "2025",
+   "journal": "JAMA network open",
+   "pmid": "40522659",
+   "doi": "10.1001/jamanetworkopen.2025.15986",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41330602",
+   "engine": "europepmc",
+   "title": "Improving compliance with safe sleep practices among Black/African American infants discharged from a level III NICU: a quality improvement initiative.",
+   "text": "Introduction Sudden unexpected infant death (SUID) remains a leading cause of infant mortality in the USA, disproportionately affecting Black/African American infants. In Cook County, Illinois, Black/African American infants had SUID rates 14 times higher than non-Hispanic white infants between 2020 and 2021. Despite widespread safe sleep education, racial disparities persist. Our Specific, Measurable, Acheivable, Relevant, and Time-Bound (SMART) aim was to increase safe sleep compliance among mothers of Black/African American infants discharged from our neonatal intensive care unit (NICU) by 5% over 12 months by providing targeted, equitable and culturally sensitive education, measured using an adapted validated safe sleep survey. Methods This project, conducted in a level III NICU at the University of Illinois Hospital in Chicago began planning in May 2023. Baseline data were collected (November 2023-February 2024) via caregiver surveys and chart reviews. Plan-Do-Study-Act (PDSA) cycles (March-November 2024) introduced interventions like the 'Alone-Back-Crib' (ABC) Safe Sleep handouts on SUID disparities, staff education, and short videos. Compliance was assessed postdischarge through surveys and clinic questionnaires, with preintervention and postintervention data analysed using χ² and t-tests. A control chart (p-chart) tracked process changes. Results Among 248 infants (70 baseline, 178 intervention), mean safe sleep compliance increased from 96% to 97% (p=0.26). Reports of infants 'never' sleeping alone in a crib declined from 11.4% to 3.9% (p=0.01). Caregivers valued enhanced messaging on SUID disparities. Conclusions Despite high baseline compliance, culturally tailored education reinforced safe sleep practices. While overall adherence changed minimally, increased awareness and behavioural shifts highlight the need for sustained interventions, community engagement, implicit bias training and systemic strategies to reduce racial disparities in SUID.",
+   "url": "https://europepmc.org/article/MED/41330602",
+   "year": "2025",
+   "journal": "BMJ open quality",
+   "pmid": "41330602",
+   "doi": "10.1136/bmjoq-2025-003592",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42118540",
+   "engine": "europepmc",
+   "title": "Sleep-Related Infant Deaths in Japan.",
+   "text": "",
+   "url": "https://europepmc.org/article/MED/42118540",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42118540",
+   "doi": "10.1001/jamanetworkopen.2026.12038",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39166449",
+   "engine": "europepmc",
+   "title": "Using Social Vulnerability Indices to Predict Priority Areas for Prevention of Sudden Unexpected Infant Death in Cook County, IL: Cross-Sectional Study.",
+   "text": "Background The incidence of sudden unexpected infant death (SUID) in the United States has persisted at roughly the same level since the mid-2000s, despite intensive prevention efforts around safe sleep. Disparities in outcomes across racial and socioeconomic lines also persist. These disparities are reflected in the spatial distribution of cases across neighborhoods. Strategies for prevention should be targeted precisely in space and time to further reduce SUID and correct disparities. Objective We sought to aid neighborhood-level prevention efforts by characterizing communities where SUID occurred in Cook County, IL, from 2015 to 2019 and predicting where it would occur in 2021-2025 using a semiautomated, reproducible workflow based on open-source software and data. Methods This cross-sectional retrospective study queried geocoded medical examiner data from 2015-2019 to identify SUID cases in Cook County, IL, and aggregated them to \"communities\" as the unit of analysis. We compared demographic factors in communities affected by SUID versus those unaffected using Wilcoxon rank sum statistical testing. We used social vulnerability indicators from 2014 to train a negative binomial prediction model for SUID case counts in each given community for 2015-2019. We applied indicators from 2020 to the trained model to make predictions for 2021-2025. Results Validation of our query of medical examiner data produced 325 finalized cases with a sensitivity of 95% (95% CI 93%-97%) and a specificity of 98% (95% CI 94%-100%). Case counts at the community level ranged from a minimum of 0 to a maximum of 17. A map of SUID case counts showed clusters of communities in the south and west regions of the county. All communities with the highest case counts were located within Chicago city limits. Communities affected by SUID exhibited lower median proportions of non-Hispanic White residents at 17% versus 60% (P Conclusions Sharp racial and socioeconomic disparities in SUID incidence persisted within Cook County from 2015 to 2019. Our predictive model and maps identify precise regions within the county for local health departments to target for intervention. Other jurisdictions can adapt our coding workflows and data sources to predict which of their own communities will be most affected by SUID.",
+   "url": "https://europepmc.org/article/MED/39166449",
+   "year": "2024",
+   "journal": "JMIR public health and surveillance",
+   "pmid": "39166449",
+   "doi": "10.2196/48825",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43061512",
+   "engine": "europepmc",
+   "title": "Covid and the coalfield: Impact of SARS-CoV-2 on the coalfield communities of Wales (United Kingdom) and Kentucky (United States).",
+   "text": "There is growing evidence that de-industrialising communities have poorer health outcomes. This effect is observed in all members of the community, not just those directly employed in the declining industry. We investigate impact of the COVID-19 pandemic on coal mining communities and consider findings in the context of future pandemic preparedness. We calculate cumulative confirmed SARS-CoV-2 infection, COVID-19 hospitalisation and mortality proportions for small areas in Wales and Kentucky, two geographical regions with strong coal mining heritage. We grouped small areas by mining history and compared median proportions inside and outside the coalfield. Using generalised linear regression we examined the risk of poor COVID-19 outcomes in those living in a mining community, taking into account proportion of the population aged over 65 years, having a long-term limiting illness, income deprivation and, for Kentucky, identifying as being in a racial or ethnic group other than White alone. Communities in Wales with a history of coal mining after 1960 had higher proportions of confirmed SARS-CoV-2 infection, hospitalisation and death. Those living in Kentucky's coal mining counties had higher proportions of confirmed cases and deaths. We conclude that coalfield communities have been particularly severely affected by the COVID-19 pandemic. The reasons for this are likely complex, but this health inequality should be addressed in preparation for the next pandemic.",
+   "url": "https://europepmc.org/article/MED/43061512",
+   "year": "2026",
+   "journal": "Global epidemiology",
+   "pmid": "43061512",
+   "doi": "10.1016/j.gloepi.2026.100294",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41758359",
+   "engine": "europepmc",
+   "title": "Infant Sleep Behavior Practices and Knowledge of Fathers: An Exploratory and Descriptive Study.",
+   "text": "Sudden unexpected infant death (SUID) is a term for any sudden death occurring under 1 year of age. SIDS (sudden infant death syndrome) is the sudden death of an infant that is unexplained after an investigation and often occurs during sleep or in the infant sleep area. In Indianapolis, 130 infants died in 2022 before their first birthday, and 17% were from SUIDs. Fathers' understanding of infant safe-sleep knowledge and behaviors is mostly unknown. This study aims to describe fathers' infant safe-sleep knowledge and behaviors. Study participants were recruited via promotional flyers from 2019 to 2024. Volunteers completed a survey on their infant safe-sleep knowledge and behaviors. Responses were entered via secure, web-based data-collection tool either directly by QR code accessible survey or manually by the research team. Frequency and comparative analyses were performed, and results described. Eighty-five fathers completed the survey. The lowest reported knowledge for safe-sleep practices was for breastfeeding, and wearable blankets being protective against SUID. A smaller percentage of fathers reported their baby never slept in the same bed as someone else and similarly reported never placing their baby to sleep in an adult bed. Fewer fathers correctly reported practicing room-sharing and pacifier usage. Interactive learning geared toward male caregivers on AAP recommendations for preventing sleep-related deaths is key. Focusing efforts with fathers on the risk of soft bedding, benefit of breastfeeding, pacifier usage, and room-sharing will be important to lowering SUID rates and helping men in their role as fathers.",
+   "url": "https://europepmc.org/article/MED/41758359",
+   "year": "2026",
+   "journal": "American journal of men's health",
+   "pmid": "41758359",
+   "doi": "10.1177/15579883261427173",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "url:europepmc/PMC/PMC13674965",
+   "engine": "europepmc",
+   "title": "Mortality dynamics of West Nile virus and Lyme disease in the United States : Temporal, spatial, and socioeconomic dimensions (2003–2021)",
+   "text": "",
+   "url": "https://europepmc.org/article/PMC/PMC13674965",
+   "year": "2026",
+   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
+   "pmid": null,
+   "doi": null,
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42582613",
+   "engine": "europepmc",
+   "title": "Reimagining Safe Sleep: Using Participant-Generated Photography and Community Insight to Address Infant Mortality Inequities in New York City.",
+   "text": "Background Sleep-related infant deaths disproportionately affect Black non-Hispanic families in New York City, representing a critical perinatal health equity issue. Traditional safe sleep messaging can fail to reflect the lived realities of structurally marginalized communities, creating disconnects between clinical recommendations and caregiving practices. Objective To demonstrate how participant-generated photography can reimagine perinatal care by centering Black maternal knowledge in infant safety interventions. Methods We conducted photo-elicitation interviews with 30 Black non-Hispanic mothers of infants aged n = 86 images), which were then used to elicit in-depth interviews exploring decision-making processes and lived experiences. Selected photographs and quotes were incorporated as role-playing scenarios in training sessions with infant home-visiting staff. Results Nearly all photographs depicted sleep environments with multiple risk factors according to traditional guidelines; however, participants demonstrated sophisticated reasoning rooted in love, survival, and contextual safety. Key themes included: (1) multiple caregivers and sleep locations reflecting housing instability and extended family networks; (2) daytime and unplanned sleep driven by work schedules and practical constraints; and (3) knowledge-practice disconnects, where mothers understood clinical recommendations but adapted them to structural realities. When used in staff training, 97% of 165 home visitors and health care staff found these authentic images to be helpful for identifying real-world risks. Conclusions Participant-generated visual methods can transform perinatal care by revealing wisdom embedded in marginalized communities' caregiving practices. Rather than viewing deviations as \"non-compliance,\" this approach illuminates how structural inequities shape infant care and points toward more equitable, community-informed interventions.",
+   "url": "https://europepmc.org/article/MED/42582613",
+   "year": "2026",
+   "journal": "Health equity",
+   "pmid": "42582613",
+   "doi": "10.1177/24731242261475105",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42510138",
+   "engine": "europepmc",
+   "title": "When Usability Isn't Enough: Understanding Rural Challenges in Respiratory Virus Test Interpretation.",
+   "text": "Background/Objectives : This study aimed to evaluate the usability and comprehension of at-home respiratory diagnostic tests for COVID-19 and influenza among rural and urban populations in Georgia. It sought to identify disparities in test interpretation and outcomes that could inform public health interventions tailored to underserved communities. Methods : Participants with respiratory symptoms ( N = 592) were enrolled through community events in three rural Georgia counties ( N = 188) and urban clinics in Atlanta ( N = 404). Structured usability assessments and RT-PCR-confirmed diagnostic testing were conducted. Demographic, clinical, and survey data were analyzed using t -tests, z-tests, and Fisher's exact tests to compare rural and urban participants. Results : Rural participants were older and more likely to be White. Urban participants had significantly higher infection positivity rates for COVID-19 (18.5% vs. 10.2%) and Flu A (29.2% vs. 1.8%). While overall usability ratings were high across both groups (>94%), rural participants had significantly lower odds of identifying invalid test results and were more likely to continue using tests after procedural errors. Conclusions : Despite strong usability ratings, diagnostic test comprehension differed by geography. Rural participants demonstrated notable gaps in recognizing invalid results, underscoring the need for targeted educational strategies and simplified instructions to ensure equitable test interpretation and public health response.",
+   "url": "https://europepmc.org/article/MED/42510138",
+   "year": "2026",
+   "journal": "Diagnostics (Basel, Switzerland)",
+   "pmid": "42510138",
+   "doi": "10.3390/diagnostics16142275",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42409377",
+   "engine": "europepmc",
+   "title": "A Resource to Understand and Prevent Sudden Unexpected Infant Deaths.",
+   "text": "",
+   "url": "https://europepmc.org/article/MED/42409377",
+   "year": "2026",
+   "journal": "Pediatrics",
+   "pmid": "42409377",
+   "doi": "10.1542/peds.2025-075460",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39168593",
+   "engine": "europepmc",
+   "title": "Tobacco retailer density and its association with birth outcomes in the USA: 2000-2016.",
+   "text": "Introduction Significant progress has been made in reducing maternal exposure to tobacco smoke and subsequent adverse birth outcomes, however, reductions may require strategies that reduce the availability of tobacco retailers. In this study, we investigated the relationship between tobacco retailer density and birth outcomes across the USA and predicted the potential impact of a tobacco retailer density cap on these outcomes. Methods Annual US county (n=3105), rates of preterm birth, low birth weight, small-for-gestational age, all-cause infant mortality and sudden infant death syndrome (SIDS) were calculated using National Vital Statistics System data. Tobacco retailers were identified from the National Establishment Time-Series Database. We used Poisson regression to estimate the effect of capping retailer density at 1.4 retailers per 1000 population, controlling for county demographics and air pollution, using propensity score weighting. Results Tobacco retailer density was positively associated with most adverse birth outcomes. We estimate that a nationwide cap on tobacco retailer density, implemented in 2016, would have resulted in a reduction of 4275 (95% CI 2210 to 6392) preterm births, 6096 (95% CI 4421 to 7806) small-for-gestational-age births, 3483 (95% CI 2615 to 4378) low birthweight births, 538 (95% CI 345 to 733) all-cause infant deaths and 107 (95% CI 55 to 158) SIDS deaths in that year. Conclusion Higher rates of adverse birth outcomes were seen in counties with high tobacco retailer density compared with those with low density. These results provide further support for regulating tobacco retail density to reduce adverse health outcomes associated with tobacco use.",
+   "url": "https://europepmc.org/article/MED/39168593",
+   "year": "2025",
+   "journal": "Tobacco control",
+   "pmid": "39168593",
+   "doi": "10.1136/tc-2024-058779",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:40617291",
+   "engine": "europepmc",
+   "title": "Social Factors Associated with Sudden Unexpected Infant Death.",
+   "text": "Objectives To characterize social factors associated with sudden unexpected infant death (SUID), we examined distribution of social factors across infant race, ethnicity, cause of death (medical, injury-related, unknown) and investigator-derived death grouping utilizing a multi-jurisdictional case registry. Methods Retrospective analysis of Centers for Disease Control and Prevention SUID and Sudden Death in the Young Case Registry for infant deaths occurring 2015-2020, including child death review team-compiled clinical and investigative information. Results Of 2212 infants who experienced SUID, social factors including caregiver criminal history, substance use, and intimate partner violence were associated with lower odds of medical cause of death versus other causes. Over one-third (n = 226, 36%) of infants with injury-related deaths had caregivers with substance use concerns; caregiver substance use was common among SUID overall (n = 753, 34%). Utilizing an investigator-derived schema, both injury-related deaths and undetermined deaths were grouped together and social factors compared across that cohort versus deaths from medical causes; no statistically significant differences in social factors were identified across groups. Conclusion Utilizing a multi-jurisdictional registry, relationships between social factors and cause of death among infants experiencing SUID were identified; social factors (caregiver criminal history, substance use, intimate partner violence) were associated with lower odds of medical cause of death versus other causes. Distribution of social factors among infants experiencing SUID may contribute to emerging disparities and requires further study; efforts are needed to improve social factor data quality. SUID prevention efforts should address impact of social factors on fatality vulnerability and advocacy for social policy change.",
+   "url": "https://europepmc.org/article/MED/40617291",
+   "year": "2025",
+   "journal": "Academic pediatrics",
+   "pmid": "40617291",
+   "doi": "10.1016/j.acap.2025.102883",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42490082",
+   "engine": "europepmc",
+   "title": "Safe Sleep Video Intervention via Text Messaging to Low-Income Families: The SMARTER Randomized Clinical Trial.",
+   "text": "Importance Although safe sleep practices reduce the risk of sudden unexpected infant death, US rates of adherence remain low, particularly among low-income families. Objective To evaluate the effectiveness of prenatal and postnatal text-delivered video safe sleep interventions for Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) participants. Design, setting, and participants Unblinded 4-group randomized clinical trial of pregnant mothers recruited May 2022 through December 2024 at WIC and Federally Qualified Health Centers in 18 states, with 2 stages of randomization (at 34 weeks' gestation and at delivery) to safe sleep or control interventions. Interventions Short educational videos promoting safe sleep (intervention) or breastfeeding (control) were delivered via text messages in the prenatal period from 34 weeks' gestation, the postnatal period until 60 days after birth, or both. Main outcomes and measures Primary outcomes were maternal report of 4 infant sleep practices (usual supine sleep position, usual room sharing without bed-sharing, soft bedding nonuse, any pacifier use) at 60 or more days after birth. Secondary outcomes included exclusive supine position and room sharing without bed-sharing (collected at ≥60 days), prenatal planned exclusive supine position and room sharing without bed-sharing (reported at 36 weeks' gestation), and time-to-initial-report of nonexclusive supine, nonexclusive room sharing without bedsharing, and soft bedding use (collected through weekly text queries). Results Of 1790 participants (86%) randomized, 1383 (77%) completed the 60+-day survey and were included in the analysis. Of these, 818 (59.1%) were aged 24 to 34 years; 323 (23.4%) were Black, 325 (23.5%) Hispanic, and 598 (43.2%) White. Participants were assigned to prenatal and postnatal intervention (n = 337), prenatal intervention alone (n = 344), postnatal intervention alone (n = 334), or control (n = 348); 12% of all participants received the intervention in Spanish. Among the primary outcomes, depending on the group, 87.6% to 92.2% of mothers reported usual supine position, 83.8% to 89.5% of mothers reported usual room sharing without bed-sharing, 75.6% to 84.5% reported no soft bedding use, and 72.5% to 76.0% reported pacifier use. There were no significant differences among groups for the primary outcomes. Among the 7 secondary outcomes, reported exclusive supine positioning at 60 days was higher among participants receiving the prenatal intervention than among controls (240/343 [70.6%] vs 212/348 [60.9%]; adjusted risk difference, 9.7% [95% CI, 3.8%-15.0%]). Conclusions and relevance A text-delivered video intervention to promote safe sleep practices among low-income families in the prenatal and postnatal periods did not have significant effects on the primary outcomes. Trial registration ClinicalTrials.gov Identifier: NCT04387552.",
+   "url": "https://europepmc.org/article/MED/42490082",
+   "year": "2026",
+   "journal": "JAMA",
+   "pmid": "42490082",
+   "doi": "10.1001/jama.2026.9119",
+   "pub_types": [
+    "research-article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41963875",
+   "engine": "europepmc",
+   "title": "Socioeconomic determinants of COVID-19 incidence in a German rural area.",
+   "text": "INTRODUCTION: This study examines the relationship between local-level socioeconomic factors and the incidence of COVID-19 infections in rural Germany. It does so by analyzing small spatial units (i.e. municipalities in the district of Bad Kreuznach, Rhineland-Palatinate), thereby addressing the research gap in the context of rural areas. By examining localized dynamics, the study sheds light on the socioeconomic determinants. METHODS: An anonymized dataset of all reported COVID-19 cases of unvaccinated persons with confirmed SARS-CoV-2 infection in the rural district of Bad Kreuznach between 03/04/2020 and 01/06/2021 was analyzed using a negative binomial generalized linear model. The following socioeconomic factors were considered: GISD employment subscore, income tax per resident (at municipality and municipal association levels), population density, number of residents, presence of a hospital, and regional population potential. RESULTS: A statistically significant influence of the variable income tax per capita was found at both the municipal level (coefficient − 1.072; p = 0.0224) and at the municipal association level (coefficient 2.914; p = 0.0033). A significant correlation was also found with the presence of a hospital (coefficient 0.773; p = 0.0091). Excluding the city of Bad Kreuznach did not change the main results. DISCUSSION: In rural areas, the influence of socioeconomic factors was less pronounced than in studies of metropolitan regions and larger spatial units. In this study, only income tax per capita and the presence of a hospital were statistically significant, which may have been affected by unobserved confounders. Further research on smaller spatial units is needed to better understand the local impacts of socioeconomic factors and support targeted public health policy decisions.",
+   "url": "https://europepmc.org/article/MED/41963875",
+   "year": "2026",
+   "journal": "BMC public health",
+   "pmid": "41963875",
+   "doi": "10.1186/s12889-026-27285-5",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42706486",
+   "engine": "europepmc",
+   "title": "Short-Term Effect of Air Pollutants on Sudden Unexpected Death in Infancy: A Case-Crossover Study Based on the French National Registry.",
+   "text": "Background Sudden unexpected death in infancy (SUDI) remains poorly understood, and the potential contribution of air pollution exposure is largely unexplored. Given its known impact on infant health, air pollution may influence the risk of SUDI, particularly through short-term effects. Objectives We aimed to evaluate the short-term effect of exposure to ambient air pollutants on SUDI in France. Methods Using data from the French national SUDI registry (2015-2022) and modelled air pollution data, we assigned daily concentrations of particulate matter (PM 10 and PM 2.5 , μg/m 3 ), nitrogen dioxide (NO 2 , μg/m 3 ) and ozone (O 3 , μg/m 3 ) at each infant's residence. We conducted a time-stratified case-crossover analysis comparing single- and multi-pollutant exposure on the day of death with matched control days, considering lagged effects up to 6 days. Odds ratios (ORs) and 95% confidence intervals (CIs) were estimated using conditional logistic regression, adjusted for public holiday, influenza-like syndrome and daily mean temperature. We assessed the potential effect of several effect modifiers, such as biological sex, age at death, season, urban or rural residence, social deprivation and sleeping position at discovery. Results A total of 1078 SUDI cases were included. Exposure to PM was consistently associated with higher odds of SUDI, with a lag effect of 3 to 5 days before death and during the last week of life. NO 2 exposure presented a trend of association. Higher effects were observed for PM and NO 2 with cumulative exposure, especially for PM and consistent with the multi-pollutant model. We observed seasonal heterogeneity, with higher ORs in the spring for PM and O 3 . Conclusions Our findings support a plausible short-term trigger effect of air pollution on SUDI. These results highlight the need to integrate environmental determinants, particularly for NO 2 and PM, into SUDI prevention strategies.",
+   "url": "https://europepmc.org/article/MED/42706486",
+   "year": "2026",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "42706486",
+   "doi": "10.1111/ppe.70196",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40988070",
+   "engine": "europepmc",
+   "title": "Cradle to grave: how social vulnerability correlates with leading causes of injury-related mortality among children and youth.",
+   "text": "Background A higher degree of social vulnerability is associated with greater overall injury risk. However, the overlap of social vulnerability with various injury modalities for mortality has been less explored. Methods We conducted a cross-sectional study utilizing Georgia death certificates from 2011 to 2021 in youth aged 0-24 years. Mortality rates from firearms, motor vehicle collisions (MVCs), sudden unexpected infant death (SUID), poisonings, and drownings, with census-level social vulnerability index (SVI) categories were evaluated. A negative binomial regression model was created to identify relationships between injury-related cause of death and SVI. Results There were 26,362 total deaths from 2011 to 2021 among children and youth. Of these, 10,643 (40%) were due to the top five injury mechanisms causing fatalities in ages 0-24 years in Georgia over the study period. Children and youth with the least advantage in the socioeconomic and minority and language SVIs had higher rates of injury-related mortality from firearm-related deaths, MVCs, and SUID. However, poisonings were most common in the most advantaged quartiles. Differences in number of firearm-related deaths per population were largest in the minority and language status SVI theme. Conclusions Children and youth with greater social vulnerability had higher rates of injury-related mortality, except for those due to poisonings. Tailored resources for injury prevention should be focused on least advantaged communities, while poisoning prevention may be best targeted to children and youth in communities with higher SVI. In addition, the impact of systemic investments in healthcare, education, and neighborhood safety on injury-related mortality across SVIs warrants additional investigation.",
+   "url": "https://europepmc.org/article/MED/40988070",
+   "year": "2025",
+   "journal": "Injury epidemiology",
+   "pmid": "40988070",
+   "doi": "10.1186/s40621-025-00619-4",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

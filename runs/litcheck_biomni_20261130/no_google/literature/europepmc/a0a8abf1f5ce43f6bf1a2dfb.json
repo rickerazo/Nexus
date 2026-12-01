@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"prenatal care\"[tiab] OR \"antenatal care\"[tiab] OR \"Prenatal Care\"[Mesh]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+ "retrieved_at": "2026-12-01T01:45:32.135809Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

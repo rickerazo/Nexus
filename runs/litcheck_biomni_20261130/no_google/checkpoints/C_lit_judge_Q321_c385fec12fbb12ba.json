@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:28759397",
+   "quote": "SUID rates were inversely associated with GA in 2012 to 2013",
+   "bears_on": "Large US linked birth/death cohort showing SUID incidence rises as gestational age falls"
+  },
+  {
+   "record_id": "pmid:28759397",
+   "quote": "SUID rates were 2.68, 1.94, 1.46, 1.16, 0.73, and 0.51 per 1000 live births for 24 to 27, 28 to 31, 32 to 33, 34 to 36, 37 to 38, and 39 to 42 weeks' GA",
+   "bears_on": "Rates of SUID by gestational-age group"
+  },
+  {
+   "record_id": "pmid:7651779",
+   "quote": "preterm infants are at higher risk for SIDS",
+   "bears_on": "National cohort showing higher SIDS rates in preterm infants than in term infants"
+  },
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Infants at increased risk include males, premature infants, infants of low birth weight or growth-restricted infants",
+   "bears_on": "Review of more than 85 studies listing prematurity as an established SIDS risk factor"
+  },
+  {
+   "record_id": "pmid:27918760",
+   "quote": "exposure to tobacco smoke, and prematurity",
+   "bears_on": "Review naming prematurity among the known SIDS risk factors"
+  },
+  {
+   "record_id": "pmid:10835061",
+   "quote": "The rate of decline did not differ significantly across birth weight- or gestational age-specific categories.",
+   "bears_on": "SIDS rates by gestational age before and after the sleep-position recommendations"
+  }
+ ],
+ "what_is_known": "Large US linked birth/infant death cohorts (1987, 1991–1995, 2012–2013) show that the rate of sudden infant death (SIDS/SUID) rises steadily as gestational age falls. Several reviews list prematurity as an established risk factor.",
+ "what_remains_open": ""
+}

@@ -1,0 +1,326 @@
+{
+ "engine": "europepmc",
+ "query": "(\"air pollution\" OR \"particulate matter\" OR PM2.5) AND (\"postneonatal mortality\" OR \"infant mortality\" OR \"sudden infant death\" OR SIDS) AND (systematic review OR meta-analysis OR review OR cohort)",
+ "retrieved_at": "2026-12-01T02:20:47.927035Z",
+ "total": 1183,
+ "results": [
+  {
+   "id": "pmid:40300246",
+   "engine": "europepmc",
+   "title": "Long-term exposure to criteria air pollutants and infant mortality: a systematic review and meta-analysis.",
+   "text": "Aim We conducted a systematic review/meta-analysis for epidemiologic evidence of the association between long-term criteria air pollution (nitrogen dioxide (NO 2 ), sulfur dioxide (SO 2 ), coarse particulate matter (PM 10 ), fine particulate matter (PM 2.5 ), ozone (O 3 ), carbon monoxide (CO)) exposure and all-cause, respiratory, and sudden infant death syndrome (SIDS) infant mortality. Methods Studies were identified through PubMed/Web of Science databases using comprehensive search terms, then screened using predefined criteria. For studies eligible for inclusion in meta-analyses, we applied a systematic rubric for evaluating study quality across domains: participant selection, outcome, exposure, confounding, analysis, selective reporting, sensitivity, overall quality. When ≥3 eligible studies provided effect estimates, we performed meta-analyses to estimate pooled odds ratios (ORs) and 95% confidence intervals (95% CI) for air pollutants and infant mortality. Results Of the 701 initial studies, we excluded 678 studies in the abstract screening and full text screening phases, leaving 23 studies for inclusion. Four studies included extractable effect estimates for PM 10 and seven for PM 2.5 . We could not conduct meta-analyses for CO, O 3 , NO 2 , or SO 2 because each had 3 increase in PM 10 concentration was 1.04 (1.02, 1.06) for all-cause, 1.11 (1.02, 1.21) for respiratory, and 1.05 (0.98, 1.13) for SIDS infant mortality. The pooled OR for a 5-μg/m 3 increase in PM 2.5 concentration was 1.02 (0.98, 1.05) for all-cause, 0.83 (0.30, 2.27) for respiratory, and 0.97 (0.88, 1.08) for SIDS infant mortality. Conclusions Long-term exposure to PM 10 is associated with all-cause and respiratory infant mortality across studies.",
+   "url": "https://europepmc.org/article/MED/40300246",
+   "year": "2025",
+   "journal": "International journal of hygiene and environmental health",
+   "pmid": "40300246",
+   "doi": "10.1016/j.ijheh.2025.114587",
+   "pub_types": [
+    "Meta-Analysis",
+    "research-article",
+    "Systematic Review",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42784097",
+   "engine": "europepmc",
+   "title": "The Impact of Climate Change on Pregnant Women's Health: A Scoping Review of Reviews.",
+   "text": "Background/Objectives : Records through early 2026 mark 2025 as the warmest year in over 170 years. Pregnant women are among the populations most vulnerable to climate change. The objective of this study was to conduct a review that synthesizes existing knowledge on how the different dimensions of climate change are affecting the vulnerable population of pregnant women. Methods : A scoping review of reviews (PROSPERO: CRD420261400815) was conducted in the Health Sciences databases: PubMed, SCOPUS, PsycInfo, CINAHL and WOS, with no time or language restriction until February 2026. A qualitative synthesis was carried out on data extracted from the different reviews, and a frequency mapping of reported maternal and perinatal outcomes was performed. The methodological quality of the individual reviews included in this review was evaluated using the CASPe tool. Results : Air pollution primarily links to developmental issues and gestational hypertension (four reviews), while extreme heat was most frequently reported in relation to preterm birth (eight reviews). Natural disasters mostly compromise maternal mental health (five reviews), vector-borne diseases were most frequently associated with perinatal complications like low birth weight and preterm delivery (three reviews), and chemical exposure is chiefly associated with gestational diabetes (two reviews). Conclusions : Given all the maternal and perinatal outcomes reported in relation to climate change, healthcare professionals play a key role in advising pregnant women on their actual and perceived knowledge, risk perception, affective evaluation, self-efficacy, intention to adopt protective behaviors, and subsequent information-seeking behavior.",
+   "url": "https://europepmc.org/article/MED/42784097",
+   "year": "2026",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "pmid": "42784097",
+   "doi": "10.3390/nursrep16090332",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41941397",
+   "engine": "europepmc",
+   "title": "A Review of the Increasing Impact and Effects of Air Pollution Throughout Life and Before Birth.",
+   "text": "The World Health Organization (WHO) continues to declare air pollution as a public health emergency and the most significant environmental threat to human health, and as a leading cause of premature death for up to 7 million people annually. In 2021, the WHO updated the 2005 global air quality guidelines and identified the effects of the main environmental and domestic air pollutants: particulate matter of a diameter ≤10 μm (PM10) or ≤2.5 μm (PM2.5), ozone, nitrogen dioxide, and sulfur dioxide. However, an estimated 99% of the global population lives in areas where air pollution exceeds WHO air quality guidelines. Air pollution affects health throughout life and has an impact on fetal development, birth outcomes, childhood development, and chronic diseases in adults (heart disease, stroke, lung cancer, and dementia), resulting in reduced life expectancy. In May 2025, at the 78th World Health Assembly (WHA78), the WHO Member States approved a new global roadmap to address the global crisis of air pollution and the effects on health and mortality. On 1st December 2025, the European Environmental Agency (EEA) issued an updated statement following an evaluation of the effects of air pollution in the European Union (EU) Member States. This article aims to review what is currently known about the components of air pollution and their impact on human health, and to introduce recent global and European environmental and health recommendations.",
+   "url": "https://europepmc.org/article/MED/41941397",
+   "year": "2026",
+   "journal": "Medical science monitor : international medical journal of experimental and clinical research",
+   "pmid": "41941397",
+   "doi": "10.12659/msm.953109",
+   "pub_types": [
+    "research-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39168593",
+   "engine": "europepmc",
+   "title": "Tobacco retailer density and its association with birth outcomes in the USA: 2000-2016.",
+   "text": "Introduction Significant progress has been made in reducing maternal exposure to tobacco smoke and subsequent adverse birth outcomes, however, reductions may require strategies that reduce the availability of tobacco retailers. In this study, we investigated the relationship between tobacco retailer density and birth outcomes across the USA and predicted the potential impact of a tobacco retailer density cap on these outcomes. Methods Annual US county (n=3105), rates of preterm birth, low birth weight, small-for-gestational age, all-cause infant mortality and sudden infant death syndrome (SIDS) were calculated using National Vital Statistics System data. Tobacco retailers were identified from the National Establishment Time-Series Database. We used Poisson regression to estimate the effect of capping retailer density at 1.4 retailers per 1000 population, controlling for county demographics and air pollution, using propensity score weighting. Results Tobacco retailer density was positively associated with most adverse birth outcomes. We estimate that a nationwide cap on tobacco retailer density, implemented in 2016, would have resulted in a reduction of 4275 (95% CI 2210 to 6392) preterm births, 6096 (95% CI 4421 to 7806) small-for-gestational-age births, 3483 (95% CI 2615 to 4378) low birthweight births, 538 (95% CI 345 to 733) all-cause infant deaths and 107 (95% CI 55 to 158) SIDS deaths in that year. Conclusion Higher rates of adverse birth outcomes were seen in counties with high tobacco retailer density compared with those with low density. These results provide further support for regulating tobacco retail density to reduce adverse health outcomes associated with tobacco use.",
+   "url": "https://europepmc.org/article/MED/39168593",
+   "year": "2025",
+   "journal": "Tobacco control",
+   "pmid": "39168593",
+   "doi": "10.1136/tc-2024-058779",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:42040125",
+   "engine": "europepmc",
+   "title": "Estimating the environmental burden of disease in children and adolescents in Germany: limitations and possible solutions.",
+   "text": "Introduction Children and adolescents play an exceptional role in our society especially when it comes to safeguarding their health and given their higher susceptibility to environmental risk factors and ongoing physical development. Method We used data from the population-representative cross-sectional German Environmental Survey for Children and Adolescents (GerES V) and assessed the feasibility of applying the environmental burden of disease method for estimating the burden of environmental risks for children and adolescents in Germany. In this context, we highlight the challenges and discuss potential strategies how to deal with them. Results In a four steps approach encompassing exposure assessment, systematic literature search, input data search and environmental burden of disease quantification, we aimed to estimate the impact of 17 risk factors on the health of children and adolescents. Following exposure assessment, eight risk factors were excluded. For the remaining risk factors systematic literature searches were conducted, which yielded exposure-response functions for five risk factors. The subsequent burden of disease estimations for benzene, bisphenol A, particulate matter, secondhand smoke and traffic noise were not fully standardized, allowing only limited comparability. Discussion In the end, the burden of disease calculations performed varied widely for each risk factor. This variance can be attributed to diverse factors along the calculation processes, including, e.g., the absence of exposure-response functions tailored to children, insufficient exposure data, and gaps in other input data.",
+   "url": "https://europepmc.org/article/MED/42040125",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "42040125",
+   "doi": "10.3389/fpubh.2026.1796283",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41268498",
+   "engine": "europepmc",
+   "title": "Estimating the global burden of infant mortality attributable to ambient particulate pollution: Analysis using a nonlinear exposure-response function that combines multinational linear effect estimates.",
+   "text": "Fine particulate matter (PM 2.5 ) is a major contributor to infant mortality. However, the attributable global burden remains unclear due to the absence of a nonlinear exposure-response function that links all-cause infant mortality to various PM 2.5 concentrations. In this study, we systematically reviewed the literature on PM 2.5 exposure and under-five child mortality, then conducted multicenter epidemiological analyses using Demographic and Health Survey (DHS) data with fixed-effects logit regression. We integrated literature-derived estimates with local PM 2.5 -mortality associations across multiple regions. Using meta-regression, we quantified per unit exposure effects to develop a nonlinear exposure-response function, subsequently extrapolated to 189 countries (1998-2019) to estimate the global infant mortality burden attributable to PM 2.5 exposure. The results showed that prenatal exposure was more strongly associated with increased infant mortality in both linear and nonlinear analyses. The local effect of prenatal exposure was higher at the low-concentration end ( 3 ) than at the high-concentration end (>20 μg/m 3 ). The attributable deaths declined from 2.22 to 1.44 million, yet the attributable fraction rose from 32.6% to 39.3%, indicating persistent PM 2.5 risks despite child health improvements. These findings suggest that, although the improved child health partially mitigated the adverse effects of worsening air quality between 1998 and 2019, prenatal PM 2.5 exposure remained a significant risk factor.",
+   "url": "https://europepmc.org/article/MED/41268498",
+   "year": "2025",
+   "journal": "Innovation (Cambridge (Mass.))",
+   "pmid": "41268498",
+   "doi": "10.1016/j.xinn.2025.101041",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42422320",
+   "engine": "europepmc",
+   "title": "Maternal ambient air pollution exposure and risk of stillbirth in Georgia, USA.",
+   "text": "Background Evidence suggests maternal exposure to ambient air pollution increases the risk of stillbirth, but few studies conducted in the United States have evaluated temporally varying exposures or susceptibility across gestational windows. Moreover, the generalizability of existing findings is often limited by restricted geographic coverage or reliance on selected study populations. Methods Using Georgia vital records from 2005 to 2014, we conducted a matched case-control study including 8,384 stillbirths and 33,459 live birth controls matched on maternal county of residence and conception month. We used stratified Cox proportional hazards models with time-varying covariates to estimate hazard ratios (HRs) for 10 air pollutants across five exposure windows (first month, weekly, and first, second, and third trimester). Our primary analysis included all stillbirths combined, with subgroup analyses separating second- and third trimester losses. Results Stillbirths had a median gestational age of 27 weeks (interquartile range [IQR], 6.67) compared with 38 weeks for live births (IQR, 2.13). Particulate matter showed strong associations in the second trimester exposure window for all stillbirths (PM 10 : HR = 1.07; 95% confidence interval [CI] = 1.04, 1.11; PM 2.5 : HR = 1.05; 95% CI = 1.01, 1.09). This pattern was consistent for NO 2 and NH 4 , which also exhibited positive associations across early and entire pregnancy exposure windows (first month, first trimester, and weekly), with the strongest associations for the second trimester exposures. Associations were larger for second-trimester stillbirths, whereas estimates for third-trimester stillbirths were largely null or negative. Conclusions In this population-based study in Georgia, time-varying ambient air pollution exposures during pregnancy were associated with an increased risk of stillbirth, particularly for second-trimester exposures and for stillbirths occurring earlier in pregnancy. These findings highlight the importance of considering gestational timing when evaluating environmental risk factors for stillbirth.",
+   "url": "https://europepmc.org/article/MED/42422320",
+   "year": "2026",
+   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
+   "pmid": "42422320",
+   "doi": "10.1097/ee9.0000000000000505",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41216440",
+   "engine": "europepmc",
+   "title": "Global burden, inequalities, frontier dynamics, and risk factors of sudden infant death syndrome, 1990-2021: a systematic analysis from the global burden of disease study 2021.",
+   "text": "Background Sudden infant death syndrome (SIDS) remains a critical global public health threat. This study comprehensively assessed the global burden, inequalities, frontier progress, and risk factors of SIDS from 1990 to 2021. Methods Using data from the Global Burden of Disease (GBD) 2021 study, we performed a cross-sectional study to analyze the mortality and disability-adjusted life years (DALYs) of SIDS across 204 countries and regions, stratified by sex, age, and sociodemographic index (SDI). Advanced methodologies included inequality analysis, frontier analysis to identify unfulfilled improvement potential, and risk factor quantification via meta-regression. Results From 1990 to 2021, the global burden of SIDS demonstrated a substantial decline, with deaths decreasing from 75,719 to 30,608 and the mortality rate declining from 59.3 to 24.2 per 100,000 population. Males had higher mortality and DALYs rates compared to females, peaking at 51.9% in those aged 1 to 5 months. While absolute inequalities narrowed, relative disparities worsened. Frontier analysis revealed 15 high-priority countries (e.g., USA, Nigeria, India) with unfulfilled improvement potential despite socioeconomic advancement. Low birth weight and short gestation were identified as major risk factors, with the burden of SIDS attributable to these factors increasing after 2019. Conclusions Despite an overall reduction in the global burden of SIDS, it remains a significant public health challenge with pronounced gender, age, and socioeconomic inequalities. However, significant heterogeneity in diagnostic practices and a well-documented shift in death certification from SIDS to broader classifications mean our results may underestimate the true decline in sudden unexpected infant deaths. To further reduce the burden of SIDS, targeted interventions are needed, focusing on perinatal health, addressing gender and age disparities, tackling region-specific air pollution issues, and prioritizing efforts in high-burden countries.",
+   "url": "https://europepmc.org/article/MED/41216440",
+   "year": "2025",
+   "journal": "Translational pediatrics",
+   "pmid": "41216440",
+   "doi": "10.21037/tp-2025-475",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41450494",
+   "engine": "europepmc",
+   "title": "Outdoor air pollutants and asthma risk in adolescents: evidence from a systematic review and meta-analysis.",
+   "text": "Background Existing epidemiological evidence linking outdoor air pollution to asthma incidence in adolescents remains inconclusive, due to methodological heterogeneity in study design, exposure assessment, and asthma case definitions. Methods This systematic review and meta-analysis synthesized observational studies examining associations between outdoor air pollutants and adolescent asthma. Comprehensive searches of PubMed, Embase, and Scopus were conducted using Medical Subject Headings (MeSH) and free-text terms. Eligible studies reported quantitative estimates, odds ratio (OR), hazard ratio (HR), relative risk (RR), prevalence ratio (PR), incidence rate ratio (IRR), or prevalence odds ratio (POR), with corresponding 95% confidence interval (CI). Pooled estimates were calculated using inverse-variance weighted fixed- and random-effects models. Heterogeneity was assessed using Cochran's Q and I 2 statistics. Results Of 51 eligible studies, 40 were incorporated into the meta-analysis. Statistically significant associations were identified for each 10 μg/m 3 increase in nitrogen dioxide (NO₂) (adjusted odds ratio [aOR] = 1.18; 95% CI: 1.08-1.29) and ozone (O₃) (aOR = 1.01; 95% CI: 1.00-1.03), as well as per 1 ppm increase in carbon monoxide (CO) (aOR = 1.31; 95% CI: 1.08-1.53). Traffic-related air pollution (TRAP) was also significantly associated with an elevated risk (aOR = 1.15; 95% CI: 1.10-1.21). In contrast, the pooled estimate for particulate matter with diameter ≤ 2.5 micrometers (PM 2.5 ), particulate matter with diameter ≤ 10 micrometers (PM₁₀), and sulfur dioxide (SO 2 ) did not reach statistical significance, These non-significant results, however, were accompanied by considerable between-study heterogeneity ( I 2 = 32.3% for PM₂.₅, 76.5% for PM₁₀, and 53.6% for SO₂), reflecting substantial inconsistency across the included studies and precluding a definitive conclusion regarding the absence of an association. Following adjustment for potential publication bias, the association for NO₂ remained statistically significant (aOR = 1.21; 95% CI: 1.10-1.33). Conversely, the point estimate for PM 2.5 shifted toward the null and remained non-significant (aOR = 0.89; 95% CI: 0.70-1.12), while SO₂ continued to show no significant association. Conclusion This meta-analysis highlights significant associations between adolescent asthma and specific combustion-related air pollutants. Future research should prioritize standardized exposure metrics, life-course cohort designs, and multipollutant modeling to inform targeted prevention and public health strategies. Systematic review registration https://www.crd.york.ac.uk/prospero/, identifier PROSPERO database (CRD42024622246).",
+   "url": "https://europepmc.org/article/MED/41450494",
+   "year": "2025",
+   "journal": "Frontiers in public health",
+   "pmid": "41450494",
+   "doi": "10.3389/fpubh.2025.1721233",
+   "pub_types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "systematic-review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42279599",
+   "engine": "europepmc",
+   "title": "Hidden and Under-Recognized Causes of Sudden Unexpected Death in Infancy (SUDI): A Comprehensive Review of Autopsy Findings.",
+   "text": "Sudden unexpected death in infancy (SUDI) remains a major challenge in pediatric pathology and forensic medicine. Despite advances in diagnostic techniques, many cases are still classified as unexplained and labeled as sudden infant death syndrome (SIDS). Increasing evidence suggests that a proportion of these deaths may be due to \"hidden\" causes not detectable through routine post-mortem examination. A narrative review of the literature (2000-2026) was conducted using PubMed and Scopus, focusing on under-recognized causes of SUDI and their diagnostic implications. Relevant studies were selected and organized into major pathological and forensic categories. Hidden causes of SUDI include a wide spectrum of conditions. Cardiac disorders-such as myocarditis, cardiomyopathies, and inherited arrhythmogenic syndromes-are frequently implicated and may require molecular autopsy for detection. Infectious diseases, often presenting with minimal or nonspecific findings, represent another important category, particularly viral and bacterial infections. Inborn errors of metabolism, especially fatty acid oxidation defects, may lead to sudden death in the absence of specific autopsy findings, highlighting the role of biochemical analyses. Neuropathological abnormalities involving brainstem regulatory systems may contribute to impaired autonomic control. Environmental, toxicological, and medico-legal factors-including unsafe sleep conditions, toxic exposures, and inflicted injury-must also be considered. SUDI is a multifactorial entity in which many unexplained deaths may be attributable to identifiable but overlooked conditions. A standardized, multidisciplinary approach integrating autopsy, ancillary investigations, and molecular diagnostics is essential to improve diagnostic accuracy and support prevention strategies.",
+   "url": "https://europepmc.org/article/MED/42279599",
+   "year": "2026",
+   "journal": "Diagnostics (Basel, Switzerland)",
+   "pmid": "42279599",
+   "doi": "10.3390/diagnostics16111730",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41767797",
+   "engine": "europepmc",
+   "title": "Global, Regional, and National Burden Attributed to Particulate Matter Pollution, 1990-2021: A Systematic Analysis for the Global Burden of Disease Study 2021.",
+   "text": "Background: Particulate matter pollution (PMP), both ambient (APMP) and household (HPMP), significantly contributes to global health issues, affecting mortality and disability-adjusted life years (DALYs) across different populations. This study aims to analyze the temporal and spatial trends of deaths and DALYs attributable to APMP and HPMP from 1990 to 2021, stratified by age, sex, and SDI, to understand the evolving global health burden. Method: In this study, data on deaths, DALYs, and population attributable fractions due to overall PMP, APMP, and HPMP from 1990 to 2021 were obtained from the Global Burden of Disease Study 2021. The counts, rates per 100,000 population, and their estimated annual percentage changes, with 95% uncertainty intervals, were reported for each estimate. Results: This study reveals that the global PMP-attributable deaths increased, driven by the doubling of APMP-attributable deaths. Rates attributable to overall PMP and HPMP decreased with rising SDI, while APMP-attributable rates followed an inverted U-shaped pattern, from 1990 to 2021. In 2021, the highest age-specific death and DALY rates occurred in infants and the elderly, with males consistently exhibiting higher rates than females. Regionally, North Africa and the Middle East, and Oceania had the highest rates attributable to APMP and HPMP, respectively, while South Asia showed the largest increase in APMP-attributable rates. The leading PMP-attributable diseases were cardiovascular diseases, maternal and neonatal disorders, and respiratory infections. APMP primarily contributed to chronic obstructive pulmonary disease (COPD), ischemic heart disease, and stroke, while HPMP had the greatest impact on lower respiratory infections, COPD, and neonatal disorders. Conclusions: This study revealed that the burden of different PMP-attributable diseases varied by region, gender, and age. In addition, APMP-attributable deaths and DALYs doubled, with significant regional, gender, and age disparities, underscoring the need for targeted prevention and control strategies.",
+   "url": "https://europepmc.org/article/MED/41767797",
+   "year": "2026",
+   "journal": "Annals of global health",
+   "pmid": "41767797",
+   "doi": "10.5334/aogh.4965",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37459995",
+   "engine": "europepmc",
+   "title": "Short-term exposure to air pollution and infant mortality: A systematic review and meta-analysis.",
+   "text": "Background and aim Infant mortality is a widely reported indicator of population health and a leading public health concern. In this systematic review and meta-analysis, we review the available literature for epidemiologic evidence of the association between short-term air pollution exposure and infant mortality. Methods Relevant publications were identified through PubMed and Web of Science databases using comprehensive search terms and screened using predefined inclusion/exclusion criteria. We extracted data from included studies and applied a systematic rubric for evaluating study quality across domains including participant selection, outcome, exposure, confounding, analysis, selective reporting, sensitivity, and overall quality. We performed meta-analyses, using both fixed and random-effect methods, and estimated pooled odds ratios (ORs) and 95 % confidence intervals (95%CI) for pollutants (nitrogen dioxide (NO 2 ), sulfur dioxide (SO 2 ), coarse particulate matter (PM 10 ), fine particulate matter (PM 2.5 ), ozone (O 3 ), carbon monoxide (CO)) and infant mortality, neonatal mortality, or postneonatal mortality. Results Our search returned 549 studies. We excluded 490 studies in the abstract screening phase and an additional 37 studies in the full text screening phase, leaving 22 studies for inclusion. Among these 22 studies, 14 included effect estimates for PM 10 , 13 for O 3 , 11 for both NO 2 and CO, 8 for SO 2 , and 3 for PM 2.5 . We did not calculate a pooled OR for PM 2.5 due to the limited number of studies available and demonstrated heterogeneity in the effect estimates. The pooled ORs (95%CI) with the greatest magnitudes were for a 10-ppb increase in SO 2 or NO 2 concentration in the days before death (1.07 [95%CI: 1.02, 1.12], 1.04 [95%CI: 1.01, 1.08], respectively). The pooled OR for PM 10 was 1.02 (95%CI: 1.00, 1.03), and the pooled ORs for CO and O 3 were 1.01 (95%CI: 1.00, 1.02) and 0.99 (95%CI: 0.97, 1.01). Conclusions Increased exposure to SO 2 , NO 2 , PM 10 , or CO is associated with infant mortality across studies.",
+   "url": "https://europepmc.org/article/MED/37459995",
+   "year": "2023",
+   "journal": "The Science of the total environment",
+   "pmid": "37459995",
+   "doi": "10.1016/j.scitotenv.2023.165522",
+   "pub_types": [
+    "Meta-Analysis",
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42286123",
+   "engine": "europepmc",
+   "title": "Environmental roots of neonatal health: how social and structural exposures shape early-life outcomes.",
+   "text": "Neonatal health in the United States is influenced by a combination of biological, social, environmental, nutritional, and healthcare factors, with structural exposures-such as historical redlining, air pollution, and neighborhood disadvantages-associated with differences in perinatal outcomes. This review synthesizes nearly a century of multidisciplinary evidence linking adverse exposures in utero to persistent disparities in neonatal survival and neurodevelopment. We outline biological mechanisms, notably stress-mediated alterations of the fetal HPA axis and epigenetic changes, that may mediate the effects of social and environmental adversity before birth. Historical and contemporary data highlight the enduring impact of discriminatory policies on neonatal outcomes, emphasizing how structural racism and environmental injustice have been linked to higher rates of preterm birth and low birth weight. In addition, disparities in prenatal care access, food insecurity, infection, and inflammatory conditions represent important pathways through which social conditions may affect fetal growth and neonatal outcomes. Advances in exposomics and biomarker science now allow more precise measurement of early-life exposures, while place-based policy interventions, including urban greening and zoning reform, show promise in mitigating harm. Integrating these scientific and policy approaches is essential to disrupt intergenerational cycles of risk and advance perinatal equity. Bridging socioeconomics, environmental, and biological research offers a path forward to ensuring that all infants- regardless of background- have the opportunity for a healthy start. IMPACT: Review linking social and structural exposures, especially in redlining, air pollution, and environmental injustice disparities in neonatal survival and neurodevelopment. Highlights novel advances in exposomics and place-based policy interventions that target root causes and offer promising strategies to improve perinatal equity. Provides an integrated biological, clinical, and policy framework for disrupting intergenerational cycles of risk and advancing neonatal health equity.",
+   "url": "https://europepmc.org/article/MED/42286123",
+   "year": "2026",
+   "journal": "Pediatric research",
+   "pmid": "42286123",
+   "doi": "10.1038/s41390-026-05139-5",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40953917",
+   "engine": "europepmc",
+   "title": "Association between heat and air pollution (PM<sub>2.5</sub> and black carbon) exposure in pregnancy and preterm birth in low- and middle-income countries: a systematic review and meta-analysis.",
+   "text": "Background Preterm birth (PTB) is a major global health issue, causing substantial newborn morbidity and mortality. Limited literature is available on the association between prenatal exposure to heat and air pollution (particularly, particulate matter 2.5 (PM 2.5 ) and black carbon) and the risk of PTB in low- and middle-income countries (LMICs). This review attempts to integrate existing information. Methods A systematic search of numerous databases (Pubmed, Embase, Scopus and grey literature) for peer-reviewed articles published between 2010 and 2024 in LMIC was done using PM 2.5 , black carbon and ambient heat as exposures with PTB as the outcome. After screening 4524 studies, 32 were included, focusing on various exposure windows throughout pregnancy. The risk of bias assessment was done using the Non-randomised Studies of Exposures tool. Random-effects meta-analyses using the DerSimonian and Laird method were done when three or more studies were available; otherwise, a fixed-effects model was used to estimate the pooled effect sizes. Results Heat exposures were associated with elevated incidences of PTB, especially during the first and third trimesters (OR=1.29 and 1.39, respectively). PM 2.5 exposure was also similarly associated, but to a lower extent across all trimesters (OR=1.09). Black carbon exposure also depicted a similar trend, which was during the third trimester (OR=2.74). Conclusion The results point towards a consistent adverse effect on the exposures studied (PM 2.5 , black carbon, and heat). There is also a dearth of representative data from LMICs where vulnerabilities to climate change, specifically for maternal and child health, are more pronounced. Furthermore, few studies have investigated the impact of combined exposures, highlighting a critical gap in understanding the synergistic effects of these environmental factors. This emphasises the need for more geographically diverse and representative studies to permit policy framing aiming to reduce PTB incidence mediated by environmental factors. Prospero registration number The study protocol for this review was registered with PROSPERO-CRD42024563329.",
+   "url": "https://europepmc.org/article/MED/40953917",
+   "year": "2025",
+   "journal": "BMJ paediatrics open",
+   "pmid": "40953917",
+   "doi": "10.1136/bmjpo-2025-003428",
+   "pub_types": [
+    "Meta-Analysis",
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41318487",
+   "engine": "europepmc",
+   "title": "Children's environmental health, environmental justice and PM2.5 regulation in the US, 1997-2024.",
+   "text": "INTRODUCTION: Children are uniquely susceptible to air pollution. US EPA is required to set National Ambient Air Quality standards that protect susceptible populations from air pollution within an “adequate margin.” Additionally, environmental justice communities are often disproportionately exposed to air pollution, therefore children living in these communities may experience increased vulnerability. PM2.5 contributes significantly to air pollution attributable morbidity and mortality. This research analyzes each PM2.5 rulemaking starting with the first in 1997 to determine for how children and children living in environmental justice communities were considered at each stage of the rulemaking process. METHODS: We used content analysis to analyze all EPA PM 2.5 rulemakings. Publicly available rulemaking documents were searched to determine how EPA assessed the weight of evidence for Children’s Environmental Health (CEH) endpoints and how this evidence was used in later stages of rulemaking. We also analyzed EPA’s consideration of children in environmental justice analyses related to rulemaking. We used word count analysis to examine the relative emphasis on CEH and environmental justice in rulemaking over time. Finally, we examined if CEH evidenced was prioritized in EPA’s rulemaking rationales. RESULTS: The evidence base for CEH and PM 2.5 has expanded since 1997 but there are a limited number of CEH health endpoints designated as causal or likely causal in EPA’s weight of evidence assessments. CEH health effects in PM 2.5 benefits assessments have primarily been limited to respiratory effects and infant mortality. Consideration of environmental justice was limited until 2012 but expanded in 2024, however children have not been included in environmental justice health effects analyses. When CEH evidence was prioritized in rulemaking rationales, standards were strengthened. CONCLUSIONS AND RECOMMENDATIONS: We find conflicting treatment of CEH in PM 2.5 standard setting. In some rulemakings CEH was prioritized while in others it was not. There has been limited consideration of environmental justice in PM 2.5 rulemaking and no rulemaking has accounted for the potential risk of adverse health effects for children living in environmental justice communities. EPA’s strict adherence to causal criteria for CEH endpoints, which can be difficult to study, may slow the adoption of protective standards. Further, policymakers should have access to more comprehensive data and information on PM2.5’s impact on CEH. Finally, due to its importance for lifelong health, we advocate for a consistent precautionary approach to CEH in NAAQs standard setting.",
+   "url": "https://europepmc.org/article/MED/41318487",
+   "year": "2025",
+   "journal": "Environmental health : a global access science source",
+   "pmid": "41318487",
+   "doi": "10.1186/s12940-025-01247-7",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42164112",
+   "engine": "europepmc",
+   "title": "Neighborhood privilege and environmental conditions in urban parks: an analysis across the 24 most populated urban areas in the United States.",
+   "text": "Urban parks provide mental and physical health benefits by mitigating harmful environmental exposures, including heat and air pollution. Urban parks often cluster in more privileged neighborhoods. Health burdens from harmful environmental exposures are highest in less privileged ones. Using Trust for Public Land's ParkServe database of publicly accessible parks, sociodemographic data from the American Community Survey, and high-resolution satellite-imagery, we compared park size and environmental conditions by neighborhood privilege. To ascertain privilege, we calculated the combined race and income index of concentration at the extremes (ICEs) in each census tract of the 24 most populous urban areas in the United States (U.S.). We found that parks in the least privileged neighborhoods (i.e. bottom quartile of ICE) had on average 1.24 ppb higher concentrations of nitrogen dioxide (NO 2 ) and 1.00 μ g/m -3 higher fine particulate matter (PM 2.5 ) than parks in the most privileged neighborhoods (top ICE quartile). Parks in the most privileged neighborhoods were significantly larger and cooler in more than half of the included urban areas and significantly greener in over a third. Our results reveal disparities in the environmental conditions, and thus expected health benefits, between parks in the most and least privileged neighborhoods in the most populous urban areas in the U.S.",
+   "url": "https://europepmc.org/article/MED/42164112",
+   "year": "2026",
+   "journal": "Environmental research letters : ERL [Web site]",
+   "pmid": "42164112",
+   "doi": "10.1088/1748-9326/ae5e93",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41712116",
+   "engine": "europepmc",
+   "title": "Environmental Chemicals and Maternal Depression During and After Pregnancy: a Scoping Review.",
+   "text": "Purpose of review There is increasing evidence that several environmental exposures may pose a risk for depression, including maternal depression. We conducted a scoping review of epidemiological evidence regarding maternal exposure to environmental chemicals and perinatal depression. Recent findings We searched PubMed, Embase, Web of Science, Dimensions, and Scopus, and summarized the findings from 27 articles that examined environmental chemical exposures and maternal depression. Studies of ambient air pollutants (N = 11) showed exposure to NO 2 and PM 10 to be most consistently associated with antenatal or postnatal depression. Studies of endocrine-disrupting chemicals, including phthalates (n = 6), per- and polyfluoroalkyl substances (PFAS, n = 6), polybrominated diphenyl ethers (PBDE, n = 3), organophosphate esters flame retardants (OPE, n = 2), and pesticides (n = 1), reported positive links with maternal depression, particularly from exposures to phthalates and PBDE. Studies of the individual and mixture of metals (n = 3) have reported mixed results. Maternal exposures to certain airborne pollutants, and chemicals from contaminated household products and food sources, are associated with maternal depression. If these findings are confirmed, reducing environmental risks may represent a promising strategy for the primary prevention of maternal depression.",
+   "url": "https://europepmc.org/article/MED/41712116",
+   "year": "2026",
+   "journal": "Current environmental health reports",
+   "pmid": "41712116",
+   "doi": "10.1007/s40572-026-00529-7",
+   "pub_types": [
+    "Scoping Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40786155",
+   "engine": "europepmc",
+   "title": "Air pollution's toll on adverse birth outcomes: key research insights from Chinese epidemiological studies.",
+   "text": "Despite extensive global evidence linking air pollution to adverse birth outcomes, a comprehensive synthesis of China-specific epidemiological insights-particularly across its regionally diverse pollution landscapes and susceptible populations-remains limited. This systematic review integrates evidence from Chinese epidemiological and retrospective studies (2011-2023) retrieved via PubMed, Web of Science, and CNKI, to address critical gaps in contextual understanding of how air pollution uniquely impacts birth outcomes in China. We identify robust associations between exposure to pollutant and risks of miscarriage, preterm birth, low birth weight, and birth defects in Chinese cohorts, while revealing understudied areas such as ozone, heavy metals, and gene-environment interactions. Crucially, our analysis demonstrates how regional policy intervention attenuated birth risks in high-exposure zones, offering actionable models for policymakers. To resolve mechanistic uncertainties, we propose integrating machine learning and multi-omics approaches in future research. This review provides the first China-focused roadmap for optimizing environmental regulations and prenatal protections, directly informing public health strategies tailored to its demographic and pollution realities.",
+   "url": "https://europepmc.org/article/MED/40786155",
+   "year": "2025",
+   "journal": "Frontiers in public health",
+   "pmid": "40786155",
+   "doi": "10.3389/fpubh.2025.1616787",
+   "pub_types": [
+    "Systematic Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41069809",
+   "engine": "europepmc",
+   "title": "The global burden of neonatal sepsis attributable to air pollution from 1990 to 2021: findings from the global burden of disease study 2021.",
+   "text": "Background Neonatal sepsis remains a major disease threatening the lives of newborns. With the escalating global air pollution, substantial evidence indicates that air pollution is among the primary environmental threats to children's health. However, its contribution to the global burden of neonatal sepsis and other neonatal infections remains unclear. Although existing studies have established associations between air pollution and adverse neonatal outcomes, a comprehensive evaluation differentiating pollution types and accounting for socio-economic disparities across geographic regions remains lacking. This study fills this critical evidence gap. Methods Based on data from the Global Burden of Disease (GBD) Study 2021, we analyzed associations between air pollution, particulate matter pollution, household air pollution from solid fuels, and ambient particulate matter pollution and neonatal sepsis and other neonatal infections, calculating deaths, disability-adjusted life years (DALYs), and their corresponding age-standardized rates (ASRs). Subsequently, cluster analysis and decomposition analysis were conducted to identify regional patterns and quantify contributing factors. Finally, an autoregressive integrated moving average (ARIMA) model was employed to forecast the disease burden from 2022 to 2050. Result In 2021, global deaths from neonatal sepsis and related infections attributable to air pollution numbered 54,026 (95% UI: 45,371-64,084), a 23.48% decrease from 1990, with age-standardized death rates dropping 1.49% annually (EAPC = -1.49). Deaths from household solid fuel pollution fell by 30.65%, while ambient particulate matter pollution caused a 13.05% increase to 13,080 deaths. Low-SDI regions bore the highest death burden with 31,063 cases, and Western Africa showed the highest age-standardized mortality rate of 2.21. African countries like Sierra Leone ranked top globally. Male deaths and DALYs consistently exceeded female figures. Population growth was the primary driver of global burden increase, contributing 621.99% to deaths, mitigated by epidemiological improvements. Projections indicate continuous declines in air/household pollution-related deaths 2022-2050, steeper in females, while ambient particulate matter deaths may peak in 2027 before easing. Conclusion Overall, air pollution remains a significant public health challenge threatening neonatal health. Implementing targeted, geographically tailored interventions is essential to reduce disease burden resulting from air pollution.",
+   "url": "https://europepmc.org/article/MED/41069809",
+   "year": "2025",
+   "journal": "Frontiers in public health",
+   "pmid": "41069809",
+   "doi": "10.3389/fpubh.2025.1644191",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43086746",
+   "engine": "europepmc",
+   "title": "Health impacts of climate change on children and adolescents: an umbrella review.",
+   "text": "Introduction Climate change is a pressing global public health concern of the twenty-first century. Though the crisis affects everyone, its severity on children and adolescents is disproportionate. This umbrella review synthesized evidence from existing reviews on the impacts of climate change on children's and adolescents' health, identified vulnerability factors, and evaluated available public health interventions. Methods Following Arksey and O'Malley's framework and PRISMA-ScR guidelines, we conducted an umbrella review, searching five databases (PubMed, Scopus, Web of Science, ScienceDirect, JSTOR) and Google Scholar for peer-reviewed reviews published between January 2000 and December 2025. Four authors, supported by 10 graduate students, independently screened records, extracted data, and assessed quality using the AMSTAR tool. Thematic content analysis synthesized findings on climate exposures, health impacts, vulnerability factors, and interventions. Results Twelve reviews (six scoping, three systematic, and three other types of review) were included from 1,962 initial records. Climate exposures affecting children and adolescents included extreme weather events, temperature extremes, air pollution, changes in disease vectors, and indirect exposures through food and water insecurity and psychological stress. Health impacts spanned mental, physical, and developmental domains. Vulnerability factors included biological susceptibility, socioeconomic disadvantage, and geographic location. Effective interventions included educational programs, mental health support, heat action plans, early warning systems, and climate mitigation policies that yield health co-benefits through improved air quality. Conclusions Climate change poses severe, immediate threats to child and adolescent health, disproportionately affecting vulnerable populations in LMICs. Evidence shows a triple burden: biological, socioeconomic, and geographic vulnerabilities compound to create cumulative health risks. Critical research gaps remain in LMICs, slow-onset exposures, intervention effectiveness, and standardized measurement tools. Urgent action on mitigation and adaptation is essential to prevent the reversal of decades of progress in child and adolescent health.",
+   "url": "https://europepmc.org/article/MED/43086746",
+   "year": "2026",
+   "journal": "BMC public health",
+   "pmid": "43086746",
+   "doi": "10.1186/s12889-026-29270-4",
+   "pub_types": [
+    "Systematic Review",
+    "review-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

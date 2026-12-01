@@ -1,0 +1,85 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal age\"[tiab] OR \"teenage mother\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[pt])",
+ "retrieved_at": "2026-12-01T02:02:00.453315Z",
+ "total": 5,
+ "results": [
+  {
+   "id": "pmid:40827689",
+   "engine": "pubmed",
+   "title": "Maternal smoking and alcohol use in association with breastfeeding initiation, duration, and infant health - a scoping review.",
+   "text": "Excessive alcohol consumption is associated with reduced milk production, altered milk composition, and increased risk of adverse outcomes such as sudden infant death syndrome (SIDS), highlighting the importance of managing alcohol intake during breastfeeding. Additionally, maternal smoking is associated with challenges in breastfeeding initiation and an elevated risk of infant respiratory issues, with a significant proportion of women resuming smoking postpartum. The review examined the association between maternal alcohol consumption and smoking during pregnancy and postpartum with breastfeeding initiation, continuation, and infant health. A scoping review was conducted through a comprehensive search of PubMed, ScienceDirect, and Scopus for human studies on the association of alcohol consumption and smoking during breastfeeding, including articles up to April 2024. The primary focus was to examine the association with maternal alcohol use, smoking, and breastfeeding initiation and continuation. Retrospective and prospective observational studies, as well as clinical trials, were included if they assessed the association between smoking and alcohol on breastfeeding, and infant health. Alcohol consumption was not associated with breastfeeding duration. However, maternal smoking during pregnancy was associated with a shorter breastfeeding duration and an increased risk of childhood overweight up to 7 years of age. Maternal smoking was also linked to adverse mental health outcomes in offspring, including elevated levels of anxiety, depression, and neuroticism. Additionally, breastfeeding rates across different populations were also associated with socioeconomic factors, such as maternal age, educational attainment, and socioeconomic status. This study demonstrates that alcohol consumption was unrelated to breastfeeding duration. Addressing maternal smoking, alcohol use, and breastfeeding requires more than education, as sustainable behavior change is often hindered by limited resources. Public health strategies should focus on addressing socioeconomic and structural barriers while also acknowledging the diverse circumstances of individuals who may not conform to traditional expectations of pregnancy and parenting. It is Important to consider the unique needs and experiences of all individuals, respecting their autonomy and choices in the context of their health and well-being.",
+   "url": "",
+   "year": "2025",
+   "journal": "Women's health (London, England)",
+   "pmid": "40827689",
+   "doi": "10.1177/17455057251352297",
+   "pub_types": [
+    "Scoping Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:16477261",
+   "engine": "pubmed",
+   "title": "The continuing enigma of pyloric stenosis of infancy: a review.",
+   "text": "Striking features of the descriptive epidemiology of pyloric stenosis of infancy have been identified but until recently have not suggested any useful etiologic lead. The disease first received serious attention approximately 100 years ago and has since occurred throughout the Western world at a rate between 2 and 5 per thousand live births; it appears to be uncommon elsewhere. Its age distribution is essentially limited to the period between the third and eighth weeks after birth. It is 4 to 5 times more common in boys than girls. It is less common in blacks than whites in the United States and less common among Asians than whites in the United States and elsewhere. Its incidence is highest in first-born infants. Evidence on a role for maternal age is not consistent. The disease re-occurs in families with sufficient frequency to incite the interest of geneticists, although no genetic model yet proposed offers a better basis for counseling than do the empiric observations on which it is based. Monozygous twins are concordant for the disease not much more frequently than are dizygous twins, and indeed not a great deal more often than nontwin siblings, which should prompt a search for environmental explanations of the disease's familial nature. Sharp declines in the incidence of the disease in Denmark and Sweden during the 1990s led to the hypothesis that infants sleeping in the prone position-a practice discouraged with some success by Scandinavian campaigns to reduce the frequency of sudden infant death syndrome (SIDS)-may also be at increased risk of pyloric stenosis. If supported, this hypothesis may offer the first-ever possibility of reducing the frequency of this disease, as well as SIDS. If the hypothesis is not supported, the recent declines in the disease in Denmark and Sweden add another facet to its enigmatic nature.",
+   "url": "",
+   "year": "2006",
+   "journal": "Epidemiology (Cambridge, Mass.)",
+   "pmid": "16477261",
+   "doi": "10.1097/01.ede.0000192032.83843.c9",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:19862847",
+   "engine": "pubmed",
+   "title": "Position of the American Dietetic Association: promoting and supporting breastfeeding.",
+   "text": "It is the position of the American Dietetic Association that exclusive breastfeeding provides optimal nutrition and health protection for the first 6 months of life and breastfeeding with complementary foods from 6 months until at least 12 months of age is the ideal feeding pattern for infants. Breastfeeding is an important public health strategy for improving infant and child morbidity and mortality, improving maternal morbidity, and helping to control health care costs. Breastfeeding is associated with a reduced risk of otitis media, gastroenteritis, respiratory illness,sudden infant death syndrome,necrotizing enterocolitis, obesity, and hypertension. Breastfeeding is also associated with improved maternal outcomes, including a reduced risk of breast and ovarian cancer, type 2 diabetes, and postpartum depression.These reductions in acute and chronic illness help to decrease health care-related expenses and productive time lost from work. Overall breastfeeding rates are increasing, yet disparities persist based on socioeconomic status, maternal age, country of origin,and geographic location. Factors such as hospital practices, knowledge, beliefs, and attitudes of mothers and their families, and access to breastfeeding support can influence initiation, duration, and exclusivity of breastfeeding. As experts in food and nutrition throughout the life cycle, it is the responsibility of registered dietitians and dietetic technicians, registered, to promote and support breastfeeding for its short-term and long-term health benefits for both mothers and infants.",
+   "url": "",
+   "year": "2009",
+   "journal": "Journal of the American Dietetic Association",
+   "pmid": "19862847",
+   "doi": "10.1016/j.jada.2009.09.018",
+   "pub_types": [
+    "Journal Article",
+    "Practice Guideline"
+   ]
+  },
+  {
+   "id": "pmid:10419227",
+   "engine": "pubmed",
+   "title": "Optimality of the birth population reduces learning and behaviour disorders and sudden infant death after the first month.",
+   "text": "The weight distribution pattern of all births can be divided into a \"skewing to the left\" to lower weights and high neonatal mortality, a \"skewing to the right\" to higher weights (>3500g) and minimum neonatal and postneonatal mortality, and a \"symmetrical distribution\" with mortality in between. This study was initiated with the hypothesis that a deficit in newborns of more than 3500 g would adversely affect postneonatal death. Higher and rising postneonatal mortality solely attributable to sudden infant death of unknown cause (sudden infant death syndrome; SIDS) was observed in the Nordic countries with a lower proportion of heavy newborns. Minor environmental intervention almost eliminated excess mortality from this cause, supporting raised susceptibility with a depressed birthweight in postneonatal SIDS. This contrasts with classical neonatal low birthweight SIDS, which is stable despite numerous attempts at reduction, supporting a multi-factorial aetiology: low maternal age, low education, low socioeconomic status, maternal smoking, infection, etc. The postneonatal SIDS epidemic associated with a deficit in heavy newborns is thought to be a result of changing behaviour in pregnancy: moderate iatrogenic dietary restriction and young women favouring a low-calorie, low-fat diet, especially in the third trimester when the foetus is most vulnerable, which delays myelination and somatic growth and renders the infant susceptible to minor morbidity and irregularity. The timing of death and neuropathological findings suggestive of repeated hypoxic episodes in more than 80% of cases of SIDS prior to death support this theory. The similar weight distribution patterns in SIDS and all births in Denmark, the UK and the USA suggest a substantial proportion of the neonates in these countries could be growth-retarded and at risk of hypoxic episodes in infancy. A few cases, particularly males (sex-ratio = 1.7), suffer SIDS, the majority survive. Many, mostly males, present minor CNS signs and learning and behaviour problems. The male predominance accords with males more than 500 g higher optimal birthweight than females and susceptibility to a depressed weight at birth. In order to prevent postneonatal dying, SIDS and reduce learning/behaviour disorders it is necessary to raise the proportion of heavy newborns by promoting foetal growth rate equal to the maternal intrinsic rate by eating to one's appetite a balanced diet, favouring a diet high in marine fat, especially in third trimester, in order to ensure maturation of the CNS and prolong gestation, thereby increasing birthweight. Although the increased survival of some very low birthweight neonates confounds the issue, a division between SIDS in neonatal and postneonatal death is recommended in order to assess the proportion of \"avoidable infant death\" as opposed to persistent classical neonatal SIDS.",
+   "url": "",
+   "year": "1999",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992). Supplement",
+   "pmid": "10419227",
+   "doi": "10.1111/j.1651-2227.1999.tb01285.x",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:12666457",
+   "engine": "pubmed",
+   "title": "[Sudden infant death syndrome].",
+   "text": "Sudden infant death syndrome (SIDS) is a disease of unknown cause. The occurrence of SIDS is rare during the first month of life, increases to a peak between 2 and 4 months old, and then declines. The following have been consistently identified across studies as independent risk factors for SIDS: prone sleep position, sleeping on a soft surface, maternal smoking during pregnancy, young maternal age, bedsharing, prematurity and/or low birth weight, and male sex. Although the cause of the sudden infant death syndrome is multifactorial, contemporary hypotheses include defects in arousal or cardiorespiratory control. The interesting is hypothesis that prolongation of the QT interval may have a role in the pathogenesis of SIDS.",
+   "url": "",
+   "year": "2002",
+   "journal": "Polski merkuriusz lekarski : organ Polskiego Towarzystwa Lekarskiego",
+   "pmid": "12666457",
+   "doi": null,
+   "pub_types": [
+    "English Abstract",
+    "Journal Article",
+    "Review"
+   ]
+  }
+ ],
+ "note": ""
+}

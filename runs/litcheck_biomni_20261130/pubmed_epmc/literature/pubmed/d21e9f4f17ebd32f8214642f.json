@@ -1,0 +1,306 @@
+{
+ "engine": "pubmed",
+ "query": "(\"socioeconomic status\"[tiab] OR socioeconomic[tiab] OR poverty[tiab] OR income[tiab] OR deprivation[tiab] OR \"Socioeconomic Factors\"[MeSH]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab] OR \"Sudden Infant Death\"[MeSH])",
+ "retrieved_at": "2026-12-01T01:39:14.579835Z",
+ "total": 692,
+ "results": [
+  {
+   "id": "pmid:2903329",
+   "engine": "pubmed",
+   "title": "Infant mortality.",
+   "text": "",
+   "url": "",
+   "year": "1988",
+   "journal": "Lancet (London, England)",
+   "pmid": "2903329",
+   "doi": null,
+   "pub_types": [
+    "Editorial"
+   ]
+  },
+  {
+   "id": "pmid:28864275",
+   "engine": "pubmed",
+   "title": "Racial disparity in infant mortality.",
+   "text": "In the United States, African-American infants have significantly higher mortality than white infants. Previous work has identified associations between individual socioeconomic factors and select community-level factors. In this review, the authors look beyond traditional risk factors for infant mortality and examine the social context of race in this country, in an effort to understand African-American women's long-standing birth outcome disadvantage. In the process, recent insights are highlighted concerning neighborhood-level factors such as crime, segregation, built environment, and institutional racism, other likely causes for the poor outcomes of African-American infants in this country compared with infants in most other industrialized nations.",
+   "url": "",
+   "year": "2017",
+   "journal": "Seminars in perinatology",
+   "pmid": "28864275",
+   "doi": "10.1053/j.semperi.2017.07.003",
+   "pub_types": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:36511387",
+   "engine": "pubmed",
+   "title": "Regional variation in sudden unexpected death in infancy in New Zealand.",
+   "text": "To estimate the relative risk of sudden unexpected death in infancy (SUDI) by district health board (DHB) in New Zealand after adjustment for socio-economic deprivation, ethnicity and other demographic factors. We conducted a population-based cohort study using data from the Integrated Data Infrastructure, a large research database containing linked data from a range of government agencies. The study population was all live births and their mothers in New Zealand from 2012 to 2018. The exposure of interest was DHB. The outcome was SUDI. There were 418 068 live births in New Zealand from 2012 to 2018, and of these 415 401 (99.4%) had valid DHB data. There was considerable variation in the proportion of infants in each DHB living in the most deprived decile varying from 4.5% in Nelson, West Coast and Canterbury to 29.7% in Counties Manukau. There were 267 SUDI cases, giving an overall rate of 0.64/1000 live births during the study period (2012-2018). The SUDI rate varied from 1.11/1000 in Northland to 0.30/1000 in Waitemata and Auckland. Counties Manukau had the largest number of deaths (n = 54; rate = 1.08/1000). Five DHB regions had increased risk of SUDI compared to the reference group but, after adjustment, no DHB was significantly increased. This study found that there is marked variation in SUDI risk by DHB, but this is explained by socio-economic and demographic variation within DHBs. This study emphasises the importance of the contribution of social determinants of health to SUDI.",
+   "url": "",
+   "year": "2023",
+   "journal": "Journal of paediatrics and child health",
+   "pmid": "36511387",
+   "doi": "10.1111/jpc.16293",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:29030386",
+   "engine": "pubmed",
+   "title": "Physiological stability in an indigenous sleep device: a randomised controlled trial.",
+   "text": "To compare overnight oxygen saturation, heart rate and the thermal environment of infants sleeping in an indigenous sleep device (wahakura) or bassinet to identify potential risks and benefits. Randomised controlled trial. Family homes in low socio-economic areas in New Zealand. 200 mainly Māori mothers and their infants. Participants received a wahakura or bassinet from birth. Overnight oximetry, heart rate and temperature at 1 month. Intention-to-treat analysis for 83 bassinet and 84 wahakura infants showed no significant differences between groups for the mean time oxygen saturation (SpO2) was less than 94% (0.54 min, 95% CI -1.36 to 2.45) or less than 90% (0.22 min, 95% CI -0.56 to 1.00), the mean number of SpO2 dips per hour >5% (-0.19, 95% CI -3.07 to 2.69) or >10% (-0.41, 95% CI -1.63 to 0.81), mean heart rate (1.99 beats/min, 95% CI -1.02 to 4.99), or time shin temperature >36°C (risk ratio (RR): 0.63, 95% CI 0.13 to 2.99) or <34°C (RR: 0.89, 95% CI 0.61 to 1.30). A per-protocol analysis of 45 bassinet and 26 wahakura infants and an as-used analysis of 104 infants in a bassinet and 48 in a wahakura found no significant differences between groups for all outcome measures. This indigenous sleep device is at least as safe as the currently recommended bassinet, which supports its use as a sleep environment that offers an alternative way of bed-sharing. Australian New Zealand Clinical Trials Registry: ACTRN12610000993099.",
+   "url": "",
+   "year": "2018",
+   "journal": "Archives of disease in childhood",
+   "pmid": "29030386",
+   "doi": "10.1136/archdischild-2017-313512",
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:15082732",
+   "engine": "pubmed",
+   "title": "Sudden unexpected death in infancy and socioeconomic status: a systematic review.",
+   "text": "This paper aimed to systematically review observational studies documenting the relation between sudden unexpected death in infancy and socioeconomic status. A search of two electronic databases (Medline 1966 to November 2002; Embase 1981 to November 2002) yielded 52 case-control or cohort studies meeting the inclusion criteria. An increased risk of sudden unexpected death in infancy was reported in 51 studies and 32 of 33 studies reporting graded measures of socioeconomic status showed a dose-response relation of sudden death with socioeconomic status. Of the 10 studies in which adjustment was made for maternal smoking, socioeconomic status retained an independent effect on infant death in nine. The effect of socioeconomic status was also independent of birth weight in 10 of 11 studies and independent of sleeping position in two. The included studies reported a significant association of socioeconomic status with sudden unexpected death in infancy with risk of infant death increasing with greater exposure to adverse social circumstances. The findings support a significant role for adverse social circumstances in the pathways to sudden unexpected death in infancy.",
+   "url": "",
+   "year": "2004",
+   "journal": "Journal of epidemiology and community health",
+   "pmid": "15082732",
+   "doi": "10.1136/jech.2003.011551",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:30807848",
+   "engine": "pubmed",
+   "title": "Mothers' Perceptions of the Cardboard Box as a Potential Sleep Space.",
+   "text": "Due to increasing popularity, our hospital began considering distributing cardboard boxes combined with safe sleep education to new mothers. As a first step in studying the impact of this intervention on bedsharing in our community, we sought to understand mothers' perceptions of the cardboard box. We recruited primarily low-income, English- or Spanish-speaking mothers of infants aged 2 to 16 weeks during routine primary care visits. Participants responding to a cross-sectional survey about infant sleep practices were invited to participate in in-depth interviews about the cardboard box. We used a grounded theory approach and the constant comparative method until saturation was reached. Of 120 participants in the survey, 50 (42%) participated in the qualitative study. Participants were mothers of infants aged ≤4 weeks (46%), 4 to 8 weeks (32%), and 16 weeks (22%). Of 50 participants, 52% said they would use the cardboard box for their infant to sleep in, if provided, compared with 42% who said they would not and 6% were unsure. Three themes emerged from the data: (1) safety of the cardboard box; (2) appearance, and (3) variation in planned use. Some participants planned to place the cardboard box in their bed. Participants in our study were divided about whether they would use the cardboard box for their infant to sleep in. If distributed, hospital staff should advise families to not place the cardboard box in their bed. Next steps include determining bedsharing frequency among parents who choose to use the cardboard box for their infant.",
+   "url": "",
+   "year": "2019",
+   "journal": "Academic pediatrics",
+   "pmid": "30807848",
+   "doi": "10.1016/j.acap.2019.02.007",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:15319145",
+   "engine": "pubmed",
+   "title": "New data on the importance of gestational Mg deficiency.",
+   "text": "Chronic primary Mg deficiency is frequent. Around 20% of the population consumes less than two-thirds of the RDA for Mg, in both genders and in women particularly: for example, in France, 23% of women and 18% of men. Primary Mg deficiency may occur in fertile women. Gestational Mg deficiency is able to induce maternal, fetal, and pediatric consequences which might last throughout life. Experimental studies of gestational Mg deficiency show that Mg deficiency during pregnancy may have marked effects on the processes of parturition and of postuterine involution. It may interfere with fetal growth and development from teratogenic effects to morbidity: i.e. hematological effects and disturbances in temperature regulation. Clinical studies on the consequences of maternal primary Mg deficiency in women have been insufficiently investigated. To check the validity of the role of this frequent gestational Mg deficiency, the protocol of a long term multicentric placebo controlled prospective study on the effects of maternal nutritional Mg supplementation on lethality and morbidity in fetus, neonates, infants, children and adults should be carried out not only during pregnancy and the first year of life, but throughout life. Two clinical forms of chronic gestational Mg deficiency in women have been stressed: Premature labor when chronic maternal Mg deficiency is involved in uterine hyperexcitability, Sudden Infant Death Syndrome (SIDS) when it is caused by either simple Mg deficiency or various forms of Mg depletion. Nutritional Mg treatment of premature labor. If gestational Mg deficiency is the only cause for uterine overactivity, nutritional Mg supplementation constitutes the etiopathogenic atoxic tocolytic treatment. But although it is an adjuvant factor in premature labor, it is only a useful accessory treatment, devoid of toxicity but which increases the effectiveness and safety of the associated tocolytic drugs such as beta-2 mimetics. SIDS due to gestational Mg deficit: Mg deficiency or various forms of Mg depletion. SIDS may be caused by the fetal consequences of maternal Mg deficiency through an impaired control of Brown Adipose Tissue (BAT) thermoregulation, mechanisms leading to a modified temperature set point. SIDS may result from dysthermias: hypo- or hyperthermic forms. A possible prevention could rest on simple maternal nutritional Mg supplementation. Various stresses in pregnant women or in the infant may transform a simple Mg deficiency into Mg depletion: stress in baby care such as bedding in prone position, environmental factors such as parental smoking, but the role of chronopathological stress particularly appears to be too often neglected as it constitutes a clinical form of primary hypofunction of the biological clock [with its anatomical and clinical stigma such as reduced production of melatonin (MT) and of its urinary metabolite: 6 Sulfatoxy-Melatonin (6 SMT)]. SIDS might be linked to an impaired maturation of both the photoneuroendocrine system and BAT. A preventive treatment of this form of SIDS should associate atoxic nutritional Mg therapy for pregnant women with total light deprivation at night for the infant. The place of Mg therapy for the infant and of MT, L Tryptophan and taurine is uncertain for the moment.",
+   "url": "",
+   "year": "2004",
+   "journal": "Magnesium research",
+   "pmid": "15319145",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:31636142",
+   "engine": "pubmed",
+   "title": "Prevalence and Factors Associated With Safe Infant Sleep Practices.",
+   "text": "To examine prevalence of safe infant sleep practices and variation by sociodemographic, behavioral, and health care characteristics, including provider advice. Using 2016 Pregnancy Risk Assessment Monitoring System data from 29 states, we examined maternal report of 4 safe sleep practices indicating how their infant usually slept: (1) back sleep position, (2) separate approved sleep surface, (3) room-sharing without bed-sharing, and (4) no soft objects or loose bedding as well as receipt of health care provider advice corresponding to each sleep practice. Most mothers reported usually placing their infants to sleep on their backs (78.0%), followed by room-sharing without bed-sharing (57.1%). Fewer reported avoiding soft bedding (42.4%) and using a separate approved sleep surface (31.8%). Reported receipt of provider advice ranged from 48.8% (room-sharing without bed-sharing) to 92.6% (back sleep position). Differences by sociodemographic, behavioral, and health care characteristics were larger for safe sleep practices (∼10-20 percentage points) than receipt of advice (∼5-10 percentage points). Receipt of provider advice was associated with increased use of safe sleep practices, ranging from 12% for room-sharing without bed-sharing (adjusted prevalence ratio: 1.12; 95% confidence interval: 1.09-1.16) to 28% for back sleep position (adjusted prevalence ratio: 1.28; 95% confidence interval: 1.21-1.35). State-level differences in safe sleep practices spanned 20 to 25 percentage points and did not change substantially after adjustment for available characteristics. Safe infant sleep practices, especially those other than back sleep position, are suboptimal, with demographic and state-level differences indicating improvement opportunities. Receipt of provider advice is an important modifiable factor to improve infant sleep practices.",
+   "url": "",
+   "year": "2019",
+   "journal": "Pediatrics",
+   "pmid": "31636142",
+   "doi": "10.1001/jamapediatrics.2019.1687",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38538469",
+   "engine": "pubmed",
+   "title": "Risk factors for unexpected infant death among very premature infants in France.",
+   "text": "Prematurity is one of the risk factors for sudden unexpected infant death (SUID), a phenomenon that remains poorly explained. The analysis of specific factors associated with SUID among very premature infants (VPI) was performed through a retrospective review of data collected in the French SUID registry from May 2015 to December 2018. The factors associated with SUID among VPI were compared with those observed among full-term infants (FTI). Results are expressed as means (standard deviation [SD]) or medians (interquartile range [IQR)]. During the study period, 719 cases of SUID were included in the registry, 36 (incidence: 0.60 ‰) of which involved VPI (gestational age: 29.2 [2] weeks, 1157 [364]) g] and 313 (0.18 ‰) involved FTI (gestational age: 40 [0.8] weeks, 3298 [452] g). The infants' postnatal age at the time of death was similar in the two groups: 15.5 (12.2-21.8) vs. 14.5 (7.1-23.4) weeks. We observed low breastfeeding rates and a high proportion of fathers with no occupation or unemployment status among the VPI compared to the FTI group (31% vs. 55 %, p = 0.01 and 32% vs. 13 %, p = 0.05, respectively). Among the VPI, only 52 % were in supine position, and 29 % were lying prone at the time of the SUID (compared to 63 % and 17 %, respectively, in the FTI group). This study confirms prematurity as a risk factor for SUID with no difference in the SUID-specific risk factors studied except for breastfeeding and socioeconomic status of the fathers. VPI and FTI died at similar chronological ages with a high proportion of infants dying in prone position. These results argue for reinforcement of prevention strategies in cases of prematurity.",
+   "url": "",
+   "year": "2024",
+   "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+   "pmid": "38538469",
+   "doi": "10.1016/j.arcped.2023.12.003",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29289380",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome, attention-deficit/hyperactivity disorder and vaccines: Longitudinal population analyses.",
+   "text": "Concerns about a potential link between sudden infant death syndrome (SIDS), attention deficit and hyperactivity disorder (ADHD) and vaccination are unsupported by longitudinal evidence. The analyses employed a multivariate mixed-effects model analyzing data from the National Immunization Survey, School Vaccination Assessment Reports, National Vital Statistics and National Children's Health Survey. We found that state-level childhood vaccine uptake for age appropriate vaccines was neither associated with the decline in the incidence of SIDS nor rise in the prevalence of ADHD. Our findings provide current and evidence-based information to assist providers counseling vaccine-hesitant parents.",
+   "url": "",
+   "year": "2018",
+   "journal": "Vaccine",
+   "pmid": "29289380",
+   "doi": "10.1016/j.vaccine.2017.12.065",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:16785462",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome.",
+   "text": "Sudden infant death syndrome (SIDS) continues to be the most common cause of postneonatal infant death. SIDS is a complex, multifactorial disorder, the cause of which is still not fully understood. However, much is known now about environmental risk factors, some of which are modifiable. These include maternal and antenatal risk factors such as smoking during pregnancy, as well as infant-related risk factors such as non-supine sleeping position and soft bedding. Emerging evidence also substantiates an expanding number of genetic risk factors. Interactions between environmental and genetic risk factors may be of critical importance in determining an infant's actual risk of SIDS. Although no practical way exists to identify which infants will die of SIDS, nor is there a safe and proven prevention strategy even if identification were feasible, reducing exposure to modifiable risk factors has helped to lower the incidence of SIDS. Current challenges include wider dissemination of guidelines to all people who care for infants, dissemination of guidelines in culturally appropriate ways, and surveillance of SIDS trends and other outcomes associated with implementation of these guidelines.",
+   "url": "",
+   "year": "2006",
+   "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+   "pmid": "16785462",
+   "doi": "10.1503/cmaj.051671",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:30136404",
+   "engine": "pubmed",
+   "title": "Sudden infant death and social justice: A syndemics approach.",
+   "text": "Sudden unexpected infant death (SUID) and sudden infant death syndrome (SIDS) prevention has focused on modifying individual behavioural risk factors, especially bedsharing. Yet these deaths are most common among poor and marginalized people in wealthy countries, including U.S. Blacks, American Indians/Alaskan Natives, New Zealand Māori, Australian Aborigines, indigenous Canadians, and low-income British people. The United States now has the world's highest prevalence of SUID/SIDS, where even Whites' SIDS prevalence now approaches that of the Māori. Using public databases and the literature, we examine SUID/SIDS prevalence and the following risk factors in selected world populations: maternal smoking, preterm birth, alcohol use, poor prenatal care, sleep position, bedsharing, and formula feeding. Our findings suggest that risk factors cluster in high-prevalence populations, many are linked to poverty and discrimination and have independent effects on perinatal outcomes. Moreover, populations with the world's lowest rates of SUID/SIDS have low income-inequality or high relative wealth, yet have high to moderate rates of bedsharing. Employing syndemics theory, we suggest that disproportionately high prevalence of SUID/SIDS is primarily the result of socially driven, co-occurring epidemics that may act synergistically to amplify risk. SUID must be examined through the lens of structural inequity and the legacy of historical trauma. Emphasis on bedsharing may divert attention from risk reduction from structural interventions, breastfeeding, prenatal care, and tobacco cessation. Medical organizations play an important role in advocating for policies that address the root causes of infant mortality via poverty and discrimination interventions, tobacco control, and culturally appropriate support to families.",
+   "url": "",
+   "year": "2019",
+   "journal": "Maternal & child nutrition",
+   "pmid": "30136404",
+   "doi": "10.1016/j.legalmed.2012.10.007",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32304589",
+   "engine": "pubmed",
+   "title": "Factors associated with age of death in sudden unexpected infant death.",
+   "text": "This study aimed to systematically analyse the pregnancy, birth and demographic-related factors associated with age of death in sudden unexpected infant death (SUID). Data were analysed from the Centers for Disease Control and Prevention's Cohort Linked Birth/Infant Death data set (2011-2013; 11 737 930 live births). SUID was defined as deaths from sudden infant death syndrome, ill-defined causes, or accidental suffocation and strangulation in bed. There were 9668 SUID cases (7-364 days; gestation >28 weeks; 0.82/1000 live births). The odds of death at different ages were compared to determine which variables significantly affect the SUID age of death. Forty-three features indicated a significant change in age of death with two main patterns: (a) younger chronologic age at death was associated with maternal smoking and factors associated with lower socio-economic status, and (b) older age was associated with low birthweight, prematurity and admission to the neonatal intensive care unit. However, when age was corrected for gestation, these factors were associated with younger age. Factors that varied with age of death are well-documented risk factors for SUID. The majority of these risk factors were associated with younger age at death after allowing for gestational age at birth.",
+   "url": "",
+   "year": "2021",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+   "pmid": "32304589",
+   "doi": "10.1111/apa.15308",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:34787305",
+   "engine": "pubmed",
+   "title": "The Epidemic of Despair and Infant Mortality: A Research Note.",
+   "text": "This research note documents that progress against infant mortality in the United States has stalled in the twenty-first century among infants born to White non-Hispanic women without a bachelor's degree. In contrast, the mortality rate fell considerably among infants born to White non-Hispanic women with a bachelor's degree, Black non-Hispanic women across levels of education, and Hispanic women with a bachelor's degree. The decline in infant mortality for Hispanic women without a bachelor's degree was small, but still greater than the decline for White non-Hispanic women without a bachelor's after adjusting for changes in the distribution of maternal age within groups. I also document a marked difference in trends for sudden unexpected infant death (SUID) rates by maternal education. The SUID rate increased among those born to women without a bachelor's degree across racial and ethnic groups, while declining or staying constant for those born to women with a bachelor's degree. The lack of progress against infant mortality for White non-Hispanic women without a bachelor's degree was driven by a relatively large increase in SUID rates, coupled with relatively slow progress against other types of infant mortality.",
+   "url": "",
+   "year": "2022",
+   "journal": "Demography",
+   "pmid": "34787305",
+   "doi": "10.1215/00703370-9621725",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:2868174",
+   "engine": "pubmed",
+   "title": "Families in which two or more cot deaths have occurred.",
+   "text": "A survey of twelve families with 2 or more cot deaths showed that in two families the deaths were completely unexplained; in three the babies had a probably familial developmental disorder; in two the care of the infants was seriously at fault and could have contributed to death; and in five filicide was probable. 3 of the mothers in the last group were psychologically ill. Detailed pathological and psychosocial investigations are needed in dealing with these deaths and in planning the care of future children.",
+   "url": "",
+   "year": "1986",
+   "journal": "Lancet (London, England)",
+   "pmid": "2868174",
+   "doi": "10.1016/s0140-6736(86)90839-1",
+   "pub_types": [
+    "Case Reports",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:25654612",
+   "engine": "pubmed",
+   "title": "Vital signs: disparities in nonsmokers' exposure to secondhand smoke--United States, 1999-2012.",
+   "text": "Exposure to secondhand smoke (SHS) from burning tobacco products causes sudden infant death syndrome (SIDS), respiratory infections, ear infections, and asthma attacks in infants and children, and coronary heart disease, stroke, and lung cancer in adult nonsmokers. No risk-free level of SHS exposure exists. SHS exposure causes more than 41,000 deaths among nonsmoking adults and 400 deaths in infants each year, and approximately $5.6 billion annually in lost productivity. Although population exposure to SHS has declined over the past 2 decades, many nonsmokers remain exposed to SHS in workplaces, public places, homes, and vehicles.",
+   "url": "",
+   "year": "2015",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "25654612",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:19962020",
+   "engine": "pubmed",
+   "title": "Indigenous newborn care.",
+   "text": "Infant mortality and morbidity disparities occur between non-Indigenous and Indigenous populations of Australia, Canada, New Zealand, and the United States. Neonatal mortality is due to high-risk births, which vary according to prevalence of the maternal risk factors of smoking, alcohol consumption, infection, and disorders of nutritional status, whereas postneonatal mortality is predominantly influenced by environmental factors. Aside from changing socioeconomic conditions, a continuum of maternal and child health care is likely to be the most effective measure in reducing these health disparities.",
+   "url": "",
+   "year": "2009",
+   "journal": "Pediatric clinics of North America",
+   "pmid": "19962020",
+   "doi": "10.1016/j.pcl.2009.09.009",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:32344849",
+   "engine": "pubmed",
+   "title": "Mother-Infant Co-Sleeping and Maternally Reported Infant Breathing Distress in the UK Millennium Cohort.",
+   "text": "Mother-infant co-sleeping or bed sharing is discouraged by health organisations due to evidence that it is associated with unexplained sudden infant death. On the other hand, there is evidence that it should theoretically be beneficial for infants. One line of this evidence concerns breathing regulation, which at night is influenced by the rocking movement of the mother's chest as she breathes. Here, the hypothesis that mother-infant co-sleeping will be associated with a lower probability of infant breathing distress is tested in the UK Millennium Cohort Study (n = 18,552 infants). Maternal, infant, family, and socio-economic covariates were included in logistic regression analysis, and in a machine learning algorithm (Random Forest) to make full use of the number of variables available in the birth cohort study data. Results from logistic regression analysis showed that co-sleeping was associated with a reduced risk of breathing difficulties (OR = 0.69, p = 0.027). The Random Forest algorithm placed high importance on socio-economic aspects of infant environment, and indicated that a number of maternal, child, and environmental variables predicted breathing distress. Co-sleeping by itself was not high in the Random Forest variable importance ranking. Together, the results suggest that co-sleeping may be associated with a modest reduction in risk of infant breathing difficulties.",
+   "url": "",
+   "year": "2020",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "32344849",
+   "doi": "10.1214/ss/1009213726",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36658521",
+   "engine": "pubmed",
+   "title": "The provision of the baby box was associated with safe sleep practices in a low-resource community: a randomized control trial in Ecuador.",
+   "text": "Sudden Unexpected Infant Deaths (SUID) can occur between 1 month and 1 year of age and are inequitably distributed with a greater burden in populations with numerous health disparities. Modifying the infant sleep environment to promote safe sleep is the most effective risk reduction strategy to reduce SUID. The provision of baby boxes with a mattress and infant supplies has been part of a larger anti-poverty social justice maternity package for decades in Finland. While infant mortality rates have generally improved after the maternity package was introduced, little is known about whether the provision of the baby box increased safe sleep practices. The purpose of the study was to evaluate whether the provision of a Finnish-style baby box reinforced safe infant sleep practice in the home in a low-resource community in Ecuador. In this longitudinal randomized controlled trial all participants received the same safe sleep education in their third trimester of pregnancy (n = 100). This was followed by randomization into two groups; the control received a diaper bag and newborn gifts, and the intervention group received a baby box and the same gifts at each timepoint. Four infant sleep practices (room sharing, bed sharing/co-sleeping, position, and soft items in the sleep environment) were assessed at 1 month and 1 months post-delivery during a home visit where safe sleep education was also reinforced with both groups. Those in the baby box group were 2.5 times more likely to report safe sleep practices compared with mothers in the diaper bag group at 1 month (odds ratio [OR] = 2.45 and 95% confidence interval [CI]: 1.03-5.86; χ2 = 4.1, p = .043). The group difference was also present at 6-months post-birth: those in the baby box group were 2.9 times more likely to report safe sleep practices compared with those in the diaper bag group (OR = 2.86 and 95% CI: 1.16-7.05; χ2 = 5.2, p = .022). While not all participants used the box regularly, the mothers who received the box were more likely to practice safe sleep at 1 month and 6 months. This suggests the baby box may have served as an important prompt towards safer infant sleep practice. (Clinical Trial Registry, per clinicaltrials.gov : not applicable under 42 CFR 11.22(b) as the study Facility Location was not in the United States (took place in Ecuador), does not involve FDA IND or IDE, and does not involve a drug, biological or device product that is manufactured in and exported from the US for study in another country. The University of San Francisco Quito, Research Ethics Committee in Human Beings approved the study, #2017- 127 M. The University of Kentucky Office of Research Integrity also approved the study, IRB # 42965).",
+   "url": "",
+   "year": "2023",
+   "journal": "BMC pediatrics",
+   "pmid": "36658521",
+   "doi": "10.1157/13116704",
+   "pub_types": [
+    "Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:11172974",
+   "engine": "pubmed",
+   "title": "Infant stress and sleep deprivation as an aetiological basis for the sudden infant death syndrome.",
+   "text": "SIDS is almost invariably sleep-related. Viable syndrome aetiology must be compatible with its many epidemiologically diverse risk factors, each of which directly or indirectly associates with the creation of psychological and/or physiological infant stress, and the subsequent disruption of normal, contented sleep. During essential deep 'rebound' recovery sleep, arousal ability and upper airway muscle tone decrease further to that in normal sleep, with subsequent upper airway obstruction. When stress impact causes sufficient sleep disruption and physiological fatigue, a failure to arouse and so restore sufficient tone to overcome such obstruction results in sudden, unexpected death. SIDS has therefore many causes which share a final lethal mechanical pathway. Evidence is presented for obstructive apnoea during sleep as being the primary syndrome death mode, for sleep disruption, reduced arousal ability, and infant stress in SIDS, and for risk factor association with the creation of this stress. Specific infant vulnerability in the first 6 months of life to stress predominantly related to total dependency on a carer for gratification of need, and to obstructive sleep apnoea due to normal anatomical, physical, and respiratory immaturity, including rapid physiological fatigue, and peaks in sleep and thermal stress vulnerability, are discussed. Further reasons for the limited age period of SIDS, and for reduced neonatal risk, are given. Prone sleeping risk can relate to positional airway obstruction during normal sleep without prior infant stress. Much of SIDS aetiology appears to concern factors related to socio-economic deprivation and subsequent sub-optimal infant care.",
+   "url": "",
+   "year": "2001",
+   "journal": "Early human development",
+   "pmid": "11172974",
+   "doi": "10.1016/s0378-3782(00)00127-4",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  }
+ ],
+ "note": ""
+}

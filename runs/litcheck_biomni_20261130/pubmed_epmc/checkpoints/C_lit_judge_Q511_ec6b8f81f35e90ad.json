@@ -1,0 +1,32 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:34869115",
+   "quote": "For infants <4 months, the risk for SUDI was higher when bed-sharing (aOR = 3.3)",
+   "bears_on": "Bed-sharing risk for SUDI differs by infant (chronological) age"
+  },
+  {
+   "record_id": "pmid:21075317",
+   "quote": "The deleterious effect of bed sharing was more pronounced with a soft sleep surface, pillow use, maternal smoking, and younger infant age.",
+   "bears_on": "Bed-sharing effect is modified by infant age"
+  },
+  {
+   "record_id": "pmid:16243855",
+   "quote": "Age of death for bed-sharing and sofa-sharing infants (12.8 and 8.3 weeks, respectively) was less than for infants not sharing a sleep surface",
+   "bears_on": "Bed-sharing SIDS deaths happen at younger ages"
+  },
+  {
+   "record_id": "pmid:15914498",
+   "quote": "This effect was more than multiplicative for those infants placed to sleep on their side or who shared the bed with parents who habitually smoked",
+   "bears_on": "Bed-sharing risk is stronger among preterm or low-birth-weight infants (gestational-age angle)"
+  },
+  {
+   "record_id": "pmid:7651779",
+   "quote": "to determine if the postconceptional age of SIDS deaths varies by gestational age at birth",
+   "bears_on": "Postconceptional age as a time axis for SIDS, but not split by bed sharing"
+  }
+ ],
+ "what_is_known": "Case-control studies agree that bed sharing raises SIDS/SUDI risk more in younger infants (for example, under 4 months). Bed sharing with a parent who smokes carries extra risk for preterm or low-birth-weight infants. Separately, a US birth-cohort study found that preterm infants die of SIDS at an earlier postconceptional age than term infants, though it did not look at bed sharing.",
+ "what_remains_open": "None of the retrieved studies measures bed-sharing risk across postconceptional-age windows, which would combine gestational age at birth with postnatal age. All of them use chronological age or gestational-age groups instead. So it is still unknown whether bed-sharing risk peaks at the same postconceptional-age window for preterm and term infants."
+}

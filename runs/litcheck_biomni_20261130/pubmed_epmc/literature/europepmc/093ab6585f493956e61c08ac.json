@@ -1,0 +1,310 @@
+{
+ "engine": "europepmc",
+ "query": "(\"Medicaid expansion\" OR \"Affordable Care Act\" OR \"Patient Protection and Affordable Care Act\") AND (\"insurance coverage\" OR \"Medicaid coverage\" OR uninsured OR \"Insurance Coverage\") AND (pregnan* OR prenatal OR postpartum OR perinatal OR \"Pregnant People\")",
+ "retrieved_at": "2026-12-01T02:12:07.427918Z",
+ "total": 2944,
+ "results": [
+  {
+   "id": "pmid:42628648",
+   "engine": "europepmc",
+   "title": "Severe maternal morbidity differences by state Medicaid expansion and abortion coverage: a retrospective cohort study of a national database, 2014 to 2021.",
+   "text": "Background Medicaid is the largest single payor of perinatal care, and the extent of Medicaid coverage for pregnancy services, including abortion care, varies state by state. Examining how these variations in Medicaid coverage are correlated with perinatal outcomes is critical to understanding the impact of public health policies on maternal health. Objective To compare the rates of severe maternal morbidity state-by-state stratified by whether (1) Medicaid was expanded under the Affordable Care Act and (2) state Medicaid coverage of abortion care beyond Hyde requirements was provided. We hypothesized that states with more expansive coverage in either category would have lower rates of severe maternal morbidity. Study design This was a retrospective cohort study using state-level severe maternal morbidity rates (reported per 10,000 in-hospital deliveries) from 2014 through 2021. Severe maternal morbidity data were obtained from the publicly available Healthcare Cost and Utilization Project Fast Stats dataset. Kaiser Family Foundation data were used to classify states according to whether or not they expanded Medicaid coverage or provided state Medicaid coverage of abortion care. We used a negative binomial generalized linear mode to analyze severe maternal morbidity as a function of Medicaid expansion or abortion care coverage beyond Hyde requirements, including state and year as covariates. Results The rate of severe maternal morbidity was significantly lower in states that expanded Medicaid than in those that did not (HR 0.91, 95% CI 0.85-0.97). Among the states that expanded Medicaid, the rate of severe maternal morbidity was lower in states that also provided state Medicaid abortion coverage than in those that did not (HR 0.92, 95% CI 0.86-0.99). Conclusion The rate of severe maternal morbidity was significantly lower in states that expanded Medicaid under the Affordable Care Act than in states that did not. Among states that expanded Medicaid, those that also provided state Medicaid abortion coverage had significantly lower rates of severe maternal morbidity than those that did not. These findings add to growing evidence that Medicaid and abortion care coverage affect maternal health outcomes.",
+   "url": "https://europepmc.org/article/MED/42628648",
+   "year": "2026",
+   "journal": "American journal of obstetrics & gynecology MFM",
+   "pmid": "42628648",
+   "doi": "10.1016/j.ajogmf.2026.102103",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42659592",
+   "engine": "europepmc",
+   "title": "Medicaid Expansion and Severe Maternal Morbidity During Delivery Hospitalizations.",
+   "text": "Objective To examine the association between the Affordable Care Act (ACA) Medicaid expansion and severe maternal morbidity (SMM) during delivery hospitalization. Methods This was a retrospective, repeated cross-sectional study using data from the Healthcare Cost and Utilization Project, Agency for Healthcare Research and Quality. All delivery hospitalizations from 2010 to 2018 were analyzed; of the 26 U.S. states included, 16 expanded Medicaid in January 2014 and 10 did not. The primary outcome was the SMM rate, as defined by Centers for Disease Control and Prevention criteria, exclusive of blood transfusion. We used a quasi-experimental design to compare changes in the SMM rate from preexpansion (2010-2013) to postexpansion (2015-2018) in states that expanded Medicaid compared with those that did not. Generalized synthetic control models were used to estimate the adjusted average treatment effect on the treated. Results The study sample included 11.98 million delivery hospitalizations; among those hospitalized, 82,903 (69.2/10,000) experienced SMM. The ACA Medicaid expansion was associated with a 5.2% (95% CI, 2.1-8.2) increase in the proportion of delivery hospitalizations paid for by Medicaid, but not with any statistically significant change in the SMM rate (0.02%; 95% CI, -0.01 to 0.04). Results were consistent in the subgroup analyses by maternal race and ethnicity and in sensitivity analyses. Conclusion Expanded access to public health insurance was not associated with a reduction in SMM during delivery hospitalizations. Additional clinical and policy interventions may be required to improve maternal health outcomes.",
+   "url": "https://europepmc.org/article/MED/42659592",
+   "year": "2026",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "42659592",
+   "doi": "10.1097/aog.0000000000006415",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42025249",
+   "engine": "europepmc",
+   "title": "Medicaid Expansion and Severe Maternal Morbidity.",
+   "text": "Objective To evaluate whether there is an association between state-level Medicaid expansion and severe maternal morbidity (SMM) among Medicaid enrollees who delivered between 2010 and 2018. Methods This is a secondary analysis of Medicaid claims that uses national Medicaid analytic files. We included Medicaid enrollees with delivery hospitalizations between 2010 and 2018 in all states that expanded Medicaid under the Affordable Care Act (ACA) by July 2016. The primary outcome was SMM, defined using the Centers for Disease Control and Prevention's validated list of 21 indicators. The primary exposure was whether the enrollee's state of residence had expanded Medicaid 21 months before their delivery under the ACA, to allow for 1 year of expansion before a 9-month pregnancy. We also included analyses that allowed for a 9-month lag after expansion so that Medicaid expansion was in place at the start of a pregnancy. We calculated annual rates of SMM by Medicaid expansion status and analyzed trends across time. We used logistic regression to estimate the association between timing of deliveries relative to Medicaid expansion and SMM at the delivery encounter. Results Data for 6,976,586 individuals were available for analysis in 30 of the 31 states that expanded Medicaid by July 2016. Rates of SMM trended downward after Medicaid expansion in these states. Individuals who delivered at least 21 months after state Medicaid expansions were significantly less likely to experience SMM relative to those who delivered before Medicaid expansion (including blood transfusion: odds ratio [OR] 0.79; 95% CI, 0.68-0.90; excluding blood transfusion: OR 0.76; 95% CI, 0.65-0.88). Conclusion Medicaid expansion was associated with decreased odds of SMM.",
+   "url": "https://europepmc.org/article/MED/42025249",
+   "year": "2026",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "42025249",
+   "doi": "10.1097/aog.0000000000006303",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42774999",
+   "engine": "europepmc",
+   "title": "Marketplace coverage during pregnancy: what can we learn from state-level variation?",
+   "text": "Introduction Little is known about the role of the Affordable Care Act Marketplaces in providing health insurance coverage for pregnant women. Methods Using PRAMS survey data from 2018-2019 from 36 states and Washington, DC, we estimated the percentage of women with a pregnancy resulting in live birth who had Marketplace coverage during pregnancy, overall, by state, by federal poverty level (FPL) categories, and by state-based vs federal Marketplace status. We also describe the preconception and postpartum insurance status and sociodemographic and health characteristics of pregnant Marketplace enrollees. Results Overall, 4.9% of women who had a live birth had Marketplace coverage during pregnancy in 2018-2019. This percentage varied by state (1.6% in Iowa to 13.1% in Maryland) and was significantly higher in state-based Marketplaces vs federally-run/facilitated Marketplaces (8.0% vs 3.5%) and among premium subsidy-eligible women (ie, Conclusion Marketplace coverage is a small, but important coverage source for women who had a live birth, insuring 1 in 20 women in our sample. The extent to which pandemic-era and recent policies affected Marketplace coverage of this population merits further investigation.",
+   "url": "https://europepmc.org/article/MED/42774999",
+   "year": "2026",
+   "journal": "Health affairs scholar",
+   "pmid": "42774999",
+   "doi": "10.1093/haschl/qxag233",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41698447",
+   "engine": "europepmc",
+   "title": "Racial Inequities in Postpartum Coverage During Medicaid Continuous Coverage: Evidence From Affordable Care Act Expansion Versus Nonexpansion States.",
+   "text": "Introduction Extending pregnancy Medicaid coverage to 12 months after delivery is a key strategy to reduce maternal morbidity and mortality and may be most impactful among states that did not expand Medicaid as part of the Affordable Care Act. The continuous Medicaid coverage provision enacted at the onset of the COVID-19 pandemic provides a natural experiment to test the impact of postpartum Medicaid extension policies. Methods A cross-sectional pre-post design was used to estimate changes in postpartum insurance after the introduction of continuous Medicaid coverage. Using 2016-2023 American Community Survey data, non-Hispanic Black and non-Hispanic White respondents aged 19-50 years who gave birth in the previous 12 months were included (N=157,016). Postpartum insurance was categorized as Medicaid, private, or uninsured. Linear regression models compared expansion with nonexpansion states within Black and White respondents for each year before and after continuous coverage, with 2019 as the reference year. Covariate-adjusted regressions included respondents' age, employment status, and household income. Results Prepandemic uninsurance rates among Black women were 16.5% in nonexpansion states and 6.4% in expansion states, and among White women, they were 11.1% and 5.4%, respectively. Among Black women, uninsurance decreased after continuous coverage in nonexpansion states only. For example, in 2023, Black postpartum uninsurance decreased in nonexpansion states by 5.2 percentage points more (95% CI= -8.9, -1.5) than in expansion states; this was driven by a 3.9 percentage points larger gain in Medicaid in nonexpansion states than in expansion states (95% CI= -1.8, 9.6). Among White women, uninsurance decreases in 2021-2023 were also larger in nonexpansion states but were driven by gains in private insurance. As a result, Black-White disparities in postpartum uninsurance remained unchanged. Conclusions Postpartum uninsurance decreased among Black women in nonexpansion states after continuous coverage, but racial inequities persisted.",
+   "url": "https://europepmc.org/article/MED/41698447",
+   "year": "2026",
+   "journal": "American journal of preventive medicine",
+   "pmid": "41698447",
+   "doi": "10.1016/j.amepre.2026.108320",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41329885",
+   "engine": "europepmc",
+   "title": "New York's Basic Health Program Increased Subsidized Insurance Coverage From Preconception To The Postpartum Period.",
+   "text": "Prepregnancy access to care and continuous health insurance coverage from preconception to postpartum are modifiable drivers of maternal health. The Basic Health Program (BHP) provision of the Affordable Care Act (ACA) allows states to provide low-income people with earnings above the Medicaid income threshold with insurance coverage that is more affordable than Marketplace plans. This study used data from the Pregnancy Risk Assessment Monitoring System from the period 2015-20 and a difference-in-differences design to evaluate the impact of New York's BHP on two insurance outcomes: preconception coverage through New York's state BHP or Marketplace and continuous publicly subsidized coverage during and after pregnancy following prepregnancy BHP or Marketplace coverage. Compared with coverage in comparison states with no BHP, New York's BHP increased preconception BHP and Marketplace coverage by 8.8 percentage points and increased continuous publicly subsidized coverage pre- to postpregnancy by 6.9 percentage points. The BHP was not associated with a change in preconception uninsurance. The BHP could be an important state-level policy to improve coverage affordability and stability from preconception to the postpartum period, especially given the present uncertainty of federal funding for Medicaid and Marketplace coverage.",
+   "url": "https://europepmc.org/article/MED/41329885",
+   "year": "2025",
+   "journal": "Health affairs (Project Hope)",
+   "pmid": "41329885",
+   "doi": "10.1377/hlthaff.2025.00773",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:41635169",
+   "engine": "europepmc",
+   "title": "Medicaid Expansion and Rural-Urban Disparities in Postpartum Medicaid Coverage.",
+   "text": "Objective Rural residents experience higher rates of postpartum uninsurance than their urban counterparts, contributing to rural-urban disparities in maternal health outcomes. We examined how Medicaid expansion under the Affordable Care Act affected rural-urban disparities in the rates of postpartum health insurance coverage among low-income women. Methods We used nationally representative data from the 2010-2012 and 2015-2019 American Community Survey to compare rates of postpartum health insurance coverage among low-income women in states that expanded Medicaid and states that did not expand Medicaid (difference-in-differences analysis). We analyzed changes in disparities in postpartum health insurance coverage between women living in rural areas and women living in urban areas (difference-in-difference-in-differences analysis). Results Women living in rural areas had the greatest increases in postpartum health insurance coverage, with a 17.0 percentage-point increase in states that expanded Medicaid (95% CI, 13.9-20.2) and an 11.5 percentage-point increase in states that did not expand Medicaid (95% CI, 9.2-13.8). Any postpartum health insurance coverage among rural residents relative to urban residents increased by 4.8 percentage points (95% CI, 2.0-7.7) in states that expanded Medicaid compared with states that did not. We observed similar trends for Medicaid postpartum health insurance coverage specifically. Conclusions Rural women had greater increases in postpartum health insurance coverage relative to urban women following Medicaid expansion, thereby reducing geographic disparities in health insurance coverage during the postpartum period. Future research should focus on whether disproportionate gains in health insurance coverage for rural communities led to increased access to care during the postpartum period.",
+   "url": "https://europepmc.org/article/MED/41635169",
+   "year": "2026",
+   "journal": "Public health reports (Washington, D.C. : 1974)",
+   "pmid": "41635169",
+   "doi": "10.1177/00333549251403896",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42213013",
+   "engine": "europepmc",
+   "title": "Association of Continuous Medicaid Eligibility With Postpartum Coverage and Opioid Use Disorder Treatment.",
+   "text": "Introduction Over three quarters of pregnant people with opioid use disorder are enrolled in Medicaid at delivery, but pregnancy-related Medicaid eligibility has historically ended 60 days postpartum, leading to periods without insurance and decreased access to health care during the first year postpartum. The Families First Coronavirus Response Act, passed in March 2020, prevented states from disenrolling Medicaid enrollees, including postpartum enrollees, during the COVID-19 Public Health Emergency. Methods A difference-in-difference model was used to compare the continuity of coverage among postpartum persons with opioid use disorder in Medicaid versus commercial insurance before and after the Families First Coronavirus Response Act . A segmented regression model was used to assess medication for opioid use disorder retention (at 6 and 12 months) among those with Medicaid at delivery before (2016-2019) versus after Families First Coronavirus Response Act (2020-2022). Results Among deliveries from 2016 to 2022, 1,435 (10.2%) were enrolled in commercial insurance, and 12,567 (89.8%) were in Medicaid. In the pre-Families First Coronavirus Response Act period, 60.0% of commercially insured and 63.5% of Medicaid-insured deliveries remained enrolled through 12-months postpartum. In adjusted analyses, the Families First Coronavirus Response Act was associated with a 23.2 percentage-point (95% CI=17.6%, 28.8%) increase in 12-month continuous Medicaid coverage compared with that among commercially insured individuals. Among Medicaid enrollees, medication for opioid use disorder retention increased by 14.4 (95% CI=8.2, 20.6) and 16.3 (95% CI=10.1, 22.5) percentage points (level change) in 6- and 12-month medication for opioid use disorder retention, respectively, after the Families First Coronavirus Response Act. Conclusions In this observational study, the Families First Coronavirus Response Act was associated with increased health insurance stability and improved medication for opioid use disorder retention among postpartum Medicaid beneficiaries with opioid use disorder. These findings suggest that postpartum Medicaid extensions, implemented in 49 states and Washington, DC, could help increase insurance coverage stability and medication for opioid use disorder use for this high-risk population.",
+   "url": "https://europepmc.org/article/MED/42213013",
+   "year": "2026",
+   "journal": "American journal of preventive medicine",
+   "pmid": "42213013",
+   "doi": "10.1016/j.amepre.2026.108392",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41873952",
+   "engine": "europepmc",
+   "title": "Postpartum Insurance Rates Among Citizens Versus Noncitizens During the COVID-19 Public Health Emergency.",
+   "text": "Objective To estimate the effect of Medicaid continuous coverage provision (CCP) during the COVID-19 public health emergency on postpartum insurance for low-income noncitizen immigrants compared to citizens, and to assess whether state use of the from-conception-to-the-end-of-pregnancy (FCEP) policy, which excluded many immigrants from postpartum coverage, modified this effect. Study setting and design This study used a quasi-experimental design (difference-in-differences, or DID) to compare the insurance coverage gains between low-income postpartum noncitizens and citizens, using 2019 as the reference year. We further applied a triple difference (DDD) approach to assess the effect of the FCEP-only coverage policy, hypothesizing that noncitizens in states using FCEP as the sole pathway would experience smaller gains than in other states using various pathways to cover pregnant noncitizens otherwise ineligible. Data sources and analytic sample Using the 2016-2022 American Community Survey individual-level data, we identified 61,572 low-income citizens (weighted N = 7,553,823) and 10,444 low-income noncitizens (weighted N = 1,487,373), with 8 FCEP-only states and 23 other states with various pathways. Principal findings During the study period, the average postpartum uninsurance rate was 44.6% for noncitizens and 14.0% for citizens, while Medicaid coverage was 34.5% for noncitizens and 57.5% for citizens. Medicaid gains among noncitizens were statistically similar to gains among citizens in 2021 compared to 2019 in both FCEP-only states (DID = 2.3 percentage points [pp], 95% CI: -13.3, 8.7) and states with various pathways (DID = 4.6 pp, 95% CI: -1.2, 10.4), but these trends did not persist in 2022. We found no differences in insurance coverage gains among noncitizens between FCEP-only and states with various pathways. Conclusions Findings suggest that the CCP did not substantially reduce postpartum coverage inequities for noncitizen immigrants in either FCEP-only states or states with various pathways. Postpartum coverage inequities persisted under the CCPs, leaving many noncitizens uninsured.",
+   "url": "https://europepmc.org/article/MED/41873952",
+   "year": "2026",
+   "journal": "Health services research",
+   "pmid": "41873952",
+   "doi": "10.1111/1475-6773.70105",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42272228",
+   "engine": "europepmc",
+   "title": "State Choices, Unequal Access: Policies Shaping Reproductive Health Care Across the United States.",
+   "text": "Policy Points State policies and programs play an outsized role in shaping availability and access to sexual and reproductive health services across the nation. This has a major impact on women's access to contraception, abortion, and maternity services. In particular, state decisions about health care Medicaid coverage and payment, professional credentialing, reproductive rights, and regulatory policy all affect whether access to sexual and reproductive health services is broadened or constrained and ultimately whether low-income women will be able to access the broad range of services they need. Beyond coverage and payment, examples of recent state policies impacting reproductive health care include telehealth provision of abortion, pharmacists' prescribing authority, and efforts related to maternal health care quality improvement and oversight. Context Access to sexual and reproductive health care varies widely by geography, and state-level policies play a major role in establishing the contours that govern the coverage, provision, availability, and costs of services. The role of state-level policies has been amplified in the wake of the 2022 Supreme Court ruling in Dobbs v. Jackson Women's Health Organization, which eliminated the federal right to abortion care allowing states to set their own policies to ban or protect abortion. Additionally, states play a major role in shaping Medicaid policies that affect access to contraception and maternity care. This Perspective examines the many ways that state policy choices affects access to three interrelated areas of reproductive health care: contraception, abortion, and maternity care. Methods State policy actions and decisions are at the core of reproductive health coverage and access. They are shaped by funding decisions, eligibility, and coverage polices established by the legislative and administrative bodies. This includes state policies related to contraceptive coverage and rights, Medicaid eligibility, telehealth and pharmacy access, scope of Medicaid and private insurance coverage, and efforts related to quality improvement and oversight. Findings Affordability, availability, and coverage are still barriers to sexual and reproductive health services in many parts of the nation. Several states have intentionally erected barriers to abortion care, but structural challenges also affect contraception and maternity care access. Financing and regulatory policies treat contraception, abortion, and maternity care as distinct domains, but they are inextricably linked and many women often seek these services from the same clinicians. State level policies related to health coverage, reimbursement levels, workforce supply, and quality of care all overlap and affect the care that women receive and their experiences with the health care system. Conclusions State policymakers play an outsize role in developing and implementing approaches to address their resident's reproductive health needs. The implementation of Medicaid work requirements and other federal cuts to health spending in the next several years is expected to lead to a major increase in people becoming uninsured at the same time that the reproductive health care safety-net faces financial uncertainty. States that take a coordinated, systems-level approach to health care can strengthen access, improve care delivery, and better meet patients' reproductive health care needs.",
+   "url": "https://europepmc.org/article/MED/42272228",
+   "year": "2026",
+   "journal": "The Milbank quarterly",
+   "pmid": "42272228",
+   "doi": "10.1111/1468-0009.70099",
+   "pub_types": [
+    "other",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41387035",
+   "engine": "europepmc",
+   "title": "Delivering health insurance coverage for babies: A primer on Medicaid for perinatal care providers.",
+   "text": "Perinatal health outcomes directly relate to insurance coverage. The Medicaid program is the single largest health insurer of children, providing coverage to almost half of births nationally. Organized as a federal-state partnership, Medicaid allows states to modify minimum standards of eligibility and coverage created by the federal government. The dual funding structure of Medicaid, however, exposes the program to national and local politics, often placing funding in jeopardy. This paper reviews the history, basic design and scope of Medicaid coverage for infants and birthing people. It introduces policy tools such as waivers and amendments used by states to alter their programs and reviews funding threats that may reduce benefits. Recent history related to the impact of the Affordable Care Act and its effect on the number of insured individuals will be discussed as well as 2025 changes to Medicaid funding. Ultimately, physician advocacy is required to ensure Medicaid continues to protect families.",
+   "url": "https://europepmc.org/article/MED/41387035",
+   "year": "2026",
+   "journal": "Seminars in perinatology",
+   "pmid": "41387035",
+   "doi": "10.1016/j.semperi.2025.152193",
+   "pub_types": [
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42551444",
+   "engine": "europepmc",
+   "title": "Health Insurance Type and Lung Cancer Stage Shift Following Coverage of Screening.",
+   "text": "Objective To examine the role of insurance coverage of lung cancer screening in driving shifts in lung cancer stage at diagnosis. Study setting and design We performed difference-in-differences (DID) analyses to compare changes in the proportion of early-stage lung cancer diagnosis between pre-coverage (2007-2014) and post-coverage (2015-2019) periods across insurance groups. Data sources and analytic sample Using the National Cancer Institute's Surveillance, Epidemiology, and End Results database, we identified patients with non-small cell lung cancer aged 55-77 years and diagnosed between 2007 and 2019. Health insurance at diagnosis was categorized as private, Medicare (fee-for-service [FFS], FFS with supplemental private coverage, FFS with Medicaid, and Medicare Advantage with and without Medicaid), Medicaid (FFS and managed care), military health plans, and uninsured. Principal findings Among 227,112 patients, 63,676 (28.04%) had private insurance, 130,770 (57.58%) Medicare, 14,982 (6.60%) Medicaid, 5941 (2.62%) military health insurance, and 11,743 (5.17%) were uninsured. Compared with uninsured patients, a significantly greater increase in the proportion of early-stage lung cancer diagnosis between pre-coverage and post-coverage periods was observed among Medicaid patients (DID = 2.88 percentage points [ppt], 95% CI 0.73-5.02 ppt), but not patients with private insurance, Medicare, or military health insurance. Among Medicaid beneficiaries, those in managed care showed a significantly greater shift compared with those in FFS during 4-5 years post-coverage (DID = 8.22 ppt, 95% CI 4.51-11.93 ppt). Among Medicare FFS beneficiaries, dual enrollment in Medicaid was associated with a significantly smaller increase in the proportion of early-stage diagnosis compared with FFS-only enrollment during 4-5 years post-coverage (DID = -4.40 ppt, 95% CI [-6.40]-[-2.40] ppt). Conclusions The results suggest that beneficial stage shifts following the recommendation for lung cancer screening varied by health insurance status and type. Addressing patient, provider, and system-level barriers to lung cancer screening and downstream care is essential to translate lung cancer screening coverage into earlier-stage diagnosis.",
+   "url": "https://europepmc.org/article/MED/42551444",
+   "year": "2026",
+   "journal": "Health services research",
+   "pmid": "42551444",
+   "doi": "10.1111/1475-6773.70154",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41129465",
+   "engine": "europepmc",
+   "title": "Intended vs. Actual Access to Care: Impact of Healthcare Consolidation on Maternal and Neonatal Outcomes.",
+   "text": "Introduction The Affordable Care Act was intended principally to increase healthcare insurance coverage to uninsured Americans. Ostensibly, 40 million people obtained coverage. However, American maternal mortality has significantly worsened. The overall health curve in conservative leaning states is shifted downward in comparison to liberal ones including COVID mortality, maternal mortality, neonatal mortality, life expectancy, heart disease, pulmonary, and diabetic deaths, obesity, smoking, suicides, and alcohol related auto deaths. Here, we focus on insurance coverage issues related to those outcomes and market alterations produced by Affordable Care Act (ACA) legislation and regulatory actions that may or may not have had unintended consequences. Methods Using authoritative national public databases, we analyzed 18 health status metrics in the context of Managed Care Organizations market consolidation and Accountable Care Organizations penetration fueled by the Medicaid expansion. We ranked states from best statistics to worst incorporating 10 measures of health access including: hospital beds, patients without examination for over a year, and incidence of maternity care deserts. Results There is considerable variation in the USA for both healthcare status and access. Our data show these are highly correlated (r2 = 0.47, p Conclusions Hospital and clinic realignments created under the ACA appear to have worsened the healthcare of women and children in the USA, particularly for patients of color. Healthcare status and access to services are highly correlated. States allocating more resources for healthcare have better outcomes. Monopoly exemptions under ACA are temporally and statistically correlated with worsening of maternal outcomes across all geographic regions where control and consolidation was permitted or encouraged. Maternity care deserts have significantly disadvantaged women of color and working-class families in rural and urban zones. Further exacerbating the problem is the reduction of physician independence both within and outside of hospital systems.",
+   "url": "https://europepmc.org/article/MED/41129465",
+   "year": "2026",
+   "journal": "Fetal diagnosis and therapy",
+   "pmid": "41129465",
+   "doi": "10.1159/000549187",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40081762",
+   "engine": "europepmc",
+   "title": "Reduced odds of severe maternal morbidity associated with the US Affordable Care Act dependent coverage provision.",
+   "text": "Background Continuous perinatal health insurance coverage is a policy intervention that may help reduce severe maternal morbidity (SMM) and racial and ethnic disparities in SMM in the United States. The Affordable Care Act Dependent Coverage Provision (DCP) allowed young adults to remain on their parent's private health insurance plan until their 26 th birthday but its effectiveness in reducing SMM has not been evaluated. Objective To assess the association of the DCP with SMM during delivery hospitalization. Study design Difference-in-differences analysis of US delivery hospitalizations from January 2006 to September 2015, stratified according to maternal race and ethnicity. The outcome was SMM exclusive of blood transfusion only, as defined by the Centers for Disease Control and Prevention criteria. The exposure was maternal age categorized into 21 to 25 years (covered by the DCP) and 27 to 31 years (not covered the DCP). The intervention was the DCP categorized into pre- and post-DCP periods (January 2006-September 2010 and October 2010-September 2015, respectively). Results Of the 4,007,937 delivery hospitalizations in the sample, 22,540 (56.2 per 10,000) recorded SMM. For birthing people aged 21 to 25 years (covered by the DCP), the mean SMM rate was 48.9 per 10,000 during the pre-DCP period and 58.2 per 10,000 during the post-DCP period (crude difference: 9.3 per 10,000). For birthing people aged 27 to 31 years (not covered the DCP), the mean SMM rate was 53.4 per 10,000 during the pre-DCP period and 63.6 per 10,000 during the post-DCP period (crude difference: 10.2 per 10,000). Implementation of DCP was associated with a 1.2% (95% CI: -3.6, 1.3) relative decrease in the mean SMM rate (adjusted odds ratio (aOR): 0.988; 95% CI: 0.964, 1.013). For non-Hispanic White people, the DCP was associated with a 10.7% (95% CI: 7.1, 14.2) relative decrease in the mean SMM rate (aOR: 0.893; 95% CI: 0.858, 0.929). The DCP was associated with an increase in the proportion of privately insured (aOR: 1.225; 95% CI: 1.220, 1.231), a decrease in the proportion of Medicaid beneficiaries (aOR: 0.853; 95% CI: 0.849, 0.856), and a decrease in the proportion of uninsured (aOR: 0.807; 95% CI: 0.798, 0.816). Conclusions Maternal health benefit of the DCP appears to be limited to non-Hispanic White birthing people.",
+   "url": "https://europepmc.org/article/MED/40081762",
+   "year": "2025",
+   "journal": "American journal of obstetrics & gynecology MFM",
+   "pmid": "40081762",
+   "doi": "10.1016/j.ajogmf.2025.101668",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42110288",
+   "engine": "europepmc",
+   "title": "Addressing the U.S. maternal health crisis: a systematic review of healthcare access barriers, disparate outcomes, and effective interventions.",
+   "text": "Background The United States faces a profound maternal health crisis despite its global economic standing, with maternal mortality rates significantly higher than other high-income countries and stark disparities across racial and ethnic lines. This systematic literature review aims to synthesize current evidence on barriers to maternal healthcare access, resulting health outcomes, and effective interventions for reducing disparities. Methods Following PRISMA guidelines, a comprehensive search was conducted across PubMed, Web of Science, and ProQuest for literature published January 2000 and December 2024. The initial search yielded 122,756 records, which were narrowed to 44 studies for final synthesis after applying inclusion/exclusion criteria. Thematic analysis identified patterns related to barriers, outcomes, and interventions in maternal healthcare. Results The systematic search identified 44 studies for synthesis. Analysis revealed five major barrier categories affecting maternal healthcare access: financial (24 references), systematic (34 references), educational (6 references), geographical (17 references), and comorbidity-related (1 reference). These barriers contributed to concerning disparities in maternal health outcomes, with Black women experiencing mortality rates 3-4 times higher than White women. Promising interventions included safety net providers (such as community health centers, mental health teams), culturally sensitive approaches, healthcare workers (doulas, translators), predictive models, special initiatives, and policy changes (Medicaid expansion, telehealth). Conclusion Addressing the U.S. maternal health crisis requires coordinated action targeting multifaceted barriers and implementing evidence-based interventions. Recommendations include expanding Medicaid coverage beyond the current postpartum limit, implementing approaches addressing social determinants of health, integrating diverse healthcare workers into maternal care teams, and prioritizing culturally sensitive, patient-informed care while actively addressing systematic barriers, particularly racism and discrimination.",
+   "url": "https://europepmc.org/article/MED/42110288",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "42110288",
+   "doi": "10.3389/fpubh.2026.1814063",
+   "pub_types": [
+    "Systematic Review",
+    "systematic-review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41758525",
+   "engine": "europepmc",
+   "title": "Medicaid Continuous Coverage Requirement and Postpartum Hospitalization.",
+   "text": "Importance In 2020, all US states adopted the Families First Coronavirus Response Act Medicaid continuous coverage requirement (CCR), which prevented disenrollment from Medicaid. This policy effectively extended pregnancy-related Medicaid eligibility beyond the previous end date of 60 days post partum. Objective To determine whether the CCR was associated with a change in postpartum hospitalization rates for mothers covered by Medicaid during their delivery. Design, setting, and participants This cohort study was conducted from December 2023 to March 2025 at all nonfederal acute care hospitals in 20 states using data from the Healthcare Cost and Utilization Project's State Inpatient Databases from 2018 through 2021. Participants included mothers aged 18 to 55 years who had Medicaid-paid deliveries (based on the primary expected payer) from January 2018 to June 2021; they were followed up for 180 days post partum. Exposures State-level postpartum uninsured rate among mothers with Medicaid-paid deliveries that occurred from 2018 to 2019 (before the CCR was implemented in 2020). Residency in states with an uninsured rate above the median was considered to be high exposure (ie, a greater share of the state population had the potential to benefit from the CCR) and residency in states with a preperiod uninsured rate below the median was considered low exposure. Main outcomes and measures Probability of a mother being hospitalized 1 to 60 days post partum (covered under previous Medicaid eligibility rules) and 61 to 180 days post partum (newly covered under the CCR). Results A total of 2 024 214 mothers (mean age, 27.5 [95% CI, 27.5-27.5] years) with Medicaid-paid deliveries were identified. The sample included 550 881 deliveries by Hispanic mothers (27.2%), 490 586 deliveries by non-Hispanic Black mothers (24.2%), 744 945 deliveries by non-Hispanic White mothers (36.8%), 200 639 deliveries by mothers of other races and ethnicities (9.9%), and 37 163 deliveries by mothers with missing race and ethnicity data (1.8%). Among the full sample, 931 452 mothers (mean age, 27.1 [95% CI, 27.71-27.2] years) resided in high-exposure states and 1 092 762 mothers (mean age, 27.8 [95% CI, 27.8-27.8] years) resided in low-exposure states. In adjusted difference-in-differences models, the rate of hospitalization per 1000 Medicaid-paid deliveries at 61 to 180 days post partum decreased (adjusted β coefficient, -1.4; 95% CI, -2.5 to -0.3) in high-exposure states compared with low-exposure states, a 10.9% decrease relative to the preperiod mean (12.9; 95% CI, 12.6 to 13.2) in high-exposure states. The analogous estimate for the hospitalization rates 1 to 60 days post partum was not statistically significant (-0.7 [95% CI, -2.0 to 0.5] per 1000 Medicaid-paid deliveries). Conclusions and relevance Findings of this study suggest that residency in high-exposure states was associated with a reduction in hospitalizations for mothers 61 to 180 days post partum (the period newly covered by extended Medicaid coverage). Extended Medicaid coverage may help to improve postpartum health and reduce adverse events among mothers with low income.",
+   "url": "https://europepmc.org/article/MED/41758525",
+   "year": "2026",
+   "journal": "JAMA health forum",
+   "pmid": "41758525",
+   "doi": "10.1001/jamahealthforum.2025.6872",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42721192",
+   "engine": "europepmc",
+   "title": "Interventions facilitating access to perinatal care for migrant women without medical insurance: a scoping review.",
+   "text": "Introduction Poor antenatal monitoring is associated with higher rates of maternal complications at delivery and serious threats to neonatal well-being. This scoping review intended to explore existing interventions and policies addressing access to perinatal care among pregnant migrant women without medical insurance (PMWMI). Additionally, it will highlight the strengths and weaknesses of these interventions, as well as their associated costs. Materials and methods Using the Arksey and O'Malley (2005) framework - selected for its structured and widely used approach to mapping the breadth and nature of available evidence -, an electronic search was conducted across 11 databases for studies published between 2000 and 2025 in English or French. Grey literature was also examined. A total of 14 studies were included: 4 from Canada, 8 from the United States, 1 from Iran, and 1 from Thailand. Results The gaps created by policy changes, such as the reduction of services, create a misleading perception of economic efficiency. While short-term savings may be evident, they often lead to greater expenses in the medium to long term. In a federal system of government, the financial burden is shifted to the states (or provinces), which are compelled to address the resulting shortfall. The findings indicate that these changes appear to be politically motivated rather than economically beneficial. Conclusion This scoping review highlighted interventions that facilitate access to perinatal care for migrant women without medical insurance. As the first of its kind, the findings reveal significant policy shifts that jeopardize the health benefits of undocumented immigrants and asylum seekers, contributing to profound health disparities. Further, these individuals may forgo necessary medical treatment, preventive care, and routine check-ups due to fear of detection and deportation.",
+   "url": "https://europepmc.org/article/MED/42721192",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "42721192",
+   "doi": "10.1371/journal.pone.0357487",
+   "pub_types": [
+    "Scoping Review",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43061024",
+   "engine": "europepmc",
+   "title": "Age-based Medicaid coverage disruptions for young adults: interactions between Supplemental Security Income and Medicaid.",
+   "text": "Introduction Medicaid coverage disruptions during the transition to adulthood have negative health consequences. However, more evidence is needed on the magnitude and timing of these disruptions, and how these disruptions interact with eligibility decisions in linked programs like Supplemental Security Income (SSI). Methods Using 2015-2020 Medicaid claims data, we estimated the probability of coverage disruptions throughout the transition to adulthood, focusing on age-based thresholds for adult Medicaid and SSI eligibility criteria. We analyzed results separately for individuals eligible for Medicaid on the basis of low income versus SSI receipt. Results For income-eligible enrollees, the probability of disruptions reached 32.7% at the age 19 threshold for adult Medicaid eligibility criteria, a 412% increase from the month prior. For SSI-eligible enrollees, the probability of disruption increased to 2.7% during the SSI Age 18 Redetermination period, an increase of 325% from pre-18 levels, while the spike at the age 19 threshold was comparatively modest. Male, racial and ethnic minority, and non-expansion state enrollees had higher probabilities of disruptions at age-based thresholds. Conclusion Policies to reduce disruptions around age-based thresholds for Medicaid and SSI eligibility could support continuous health insurance coverage and improve health outcomes for young adults.",
+   "url": "https://europepmc.org/article/MED/43061024",
+   "year": "2026",
+   "journal": "Health affairs scholar",
+   "pmid": "43061024",
+   "doi": "10.1093/haschl/qxag305",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42406948",
+   "engine": "europepmc",
+   "title": "The role of nonfinancial factors in the Congressional Budget Office's health insurance coverage projections.",
+   "text": "Nonfinancial factors play an important role in people's coverage decisions as premiums, cost sharing, and other factors that determine the financial value of health insurance cannot fully explain patterns in take-up rates. The Congressional Budget Office (CBO) is tasked with estimating the budgetary and coverage effects of policy and economic changes that affect health insurance markets, which includes considering the interactions between nonfinancial factors and policy design. The agency groups the nonfinancial factors it considers into three categories: ease of enrollment, awareness, and attitudes. Many recent policies have affected nonfinancial factors related to the take-up of Medicaid and marketplace insurance, such as the introduction of work requirements for Medicaid and access to zero-premium marketplace plans. This article explains how nonfinancial factors are handled and incorporated into CBO's baseline health insurance projections and cost estimates, highlights the recent literature on the effect of these nonfinancial factors on insurance take-up decisions, and suggests future areas of research.",
+   "url": "https://europepmc.org/article/MED/42406948",
+   "year": "2026",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "pmid": "42406948",
+   "doi": "10.1073/pnas.2525991123",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42228794",
+   "engine": "europepmc",
+   "title": "Conditional Medicaid Expansion and Mental Health Outcomes in Georgia.",
+   "text": "Importance The continuous Medicaid enrollment provision adopted during the COVID-19 pandemic ended in March 2023, after which approximately 24 million individuals were disenrolled. This unwinding was associated with worsening mental and behavioral health, an urgent public health concern in the US. On July 1, 2023, Georgia implemented Pathways to Coverage, a limited Medicaid expansion program that conditions eligibility on meeting monthly work or community engagement requirements. Objective To evaluate changes in mental health outcomes following implementation of Georgia's Pathways to Coverage program. Design, setting, and participants This cross-sectional study with a difference-in-differences design used survey data from the national Behavioral Risk Factor Surveillance System. The analysis compared the survey responses of adults residing in Georgia with those of adults residing in neighboring non-Medicaid expansion states (Alabama, Mississippi, Tennessee, and South Carolina). The sample included adults aged 18 to 64 years with household income at or below 100% of the federal poverty level. The preintervention period spanned January 2, 2017, through March 28, 2023, and the postintervention period spanned July 11, 2023, through December 31, 2024. To account for potential confounding related to the end of pandemic-era continuous enrollment, observations from March 29 through July 10, 2023, were excluded. Exposure Implementation of Georgia's Pathways to Coverage Medicaid expansion program. Main outcomes and measures Self-reported number of days in the past 30 days when mental health was not good and self-report of ever having been told that one had a depressive disorder. Results The analytic sample ranged from 7071 to 7259 observations, depending on the outcome, with a total of 8138 observations in all 5 states. The mean respondent age was 46.4 years (95% CI, 46.1-46.7 years). Most respondents (6155 of 8084 [76.1%]) were single, and 1756 (21.6%) resided in Georgia. Among income-eligible adults, implementation of Pathways to Coverage was associated with an increase of 4.0 days per month (95% CI, 2.0-6.0 days per month; P Conclusions and relevance In this difference-in-differences analysis of national surveillance data, Georgia's Pathways to Coverage program was associated with worsening mental health among low-income adults. These findings suggest that conditioning Medicaid eligibility on work or community engagement requirements may create additional barriers to coverage and mental health care access, with potential implications for population health and equity.",
+   "url": "https://europepmc.org/article/MED/42228794",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42228794",
+   "doi": "10.1001/jamanetworkopen.2026.13934",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

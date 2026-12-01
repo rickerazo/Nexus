@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:7651779",
+   "quote": "The SIDS rates by gestational age categories of 24 to 28 weeks, 29 to 32 weeks, 33 to 36 weeks, and 37 or more weeks were 3.52, 3.01, 2.27, and 1.06 deaths/1000 live births, respectively.",
+   "bears_on": "National US linked birth/infant death cohort: SIDS incidence goes up as gestational age goes down, so prematurity directly affects incidence."
+  },
+  {
+   "record_id": "pmid:7651779",
+   "quote": "preterm infants are at higher risk for SIDS",
+   "bears_on": "The study's own conclusion on the core association."
+  },
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Infants at increased risk include males, premature infants, infants of low birth weight or growth-restricted infants, and infants in multiple gestations.",
+   "bears_on": "Review of over 85 case-control and cohort studies names prematurity as an established SIDS risk factor."
+  },
+  {
+   "record_id": "pmid:42963031",
+   "quote": "supporting epidemiological evidence that premature infants have a substantially increased risk of sudden unexpected infant death (SUID) during the first year of life",
+   "bears_on": "Applies the association specifically to SUID, not only SIDS."
+  },
+  {
+   "record_id": "pmid:34535023",
+   "quote": "Risk factors include prematurity, male gender, bottle-feeding, prone sleeping position, overheating",
+   "bears_on": "Prematurity listed as an accepted risk factor for SUDI/SIDS (citing Carpenter et al., Lancet 2004)."
+  },
+  {
+   "record_id": "pmid:40929069",
+   "quote": "We found a brainstem serotonin defect in SIDS infants, that is strongly driven by preterm birth",
+   "bears_on": "Offers a biological mechanism that links prematurity to SIDS risk."
+  }
+ ],
+ "what_is_known": "Population-based cohort data show that SIDS/SUID rates rise steadily as gestational age at birth falls (about 3.5 vs 1.1 per 1000 live births for 24–28 weeks vs term). Reviews consistently treat prematurity as an established, independent risk factor, and mechanistic work points to brainstem and respiratory-control immaturity.",
+ "what_remains_open": ""
+}

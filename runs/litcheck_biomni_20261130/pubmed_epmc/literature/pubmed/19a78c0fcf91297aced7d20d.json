@@ -1,0 +1,291 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal education\"[tiab] OR Medicaid[tiab] OR \"socioeconomic status\"[tiab] OR poverty[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (\"neighborhood\"[tiab] OR \"area-level\"[tiab] OR disparities[tiab] OR race[tiab] OR ethnicity[tiab])",
+ "retrieved_at": "2026-12-01T01:49:27.165453Z",
+ "total": 39,
+ "results": [
+  {
+   "id": "pmid:36283440",
+   "engine": "pubmed",
+   "title": "Air pollution, climate conditions and risk of hospital admissions for psychotic disorders in U.S. residents.",
+   "text": "The physical environmental risk factors for psychotic disorders are poorly understood. This study aimed to examine the associations between exposure to ambient air pollution, climate measures and risk of hospitalization for psychotic disorders and uncover potential disparities by demographic, community factors. Using Health Cost and Utilization Project (HCUP) State Inpatient Databases (SIDs), we applied zero-inflated negative binomial regression to obtain relative risks of hospitalization due to psychotic disorders associated with increases in residential exposure to ambient air pollution (fine particulate matter, PM2.5; nitrogen dioxide, NO2), temperature and cumulative precipitation. The analysis covered all-age residents in eight U.S. states over the period of 2002-2016. We additionally investigated modification by age, sex and area-level poverty, percent of blacks and Hispanics. Over the study period and among the covered areas, we identified 1,211,100 admissions due to psychotic disorders. For each interquartile (IQR) increase in exposure to PM2.5 and NO2, we observed a relative risk (RR) of 1.11 (95% confidence interval (CI) = 1.09, 1.13) and 1.27 (95% CI = 1.24, 1.31), respectively. For each 1 °C increase of temperature, the RR was 1.03 (95% CI = 1.03, 1.04). Males were more affected by NO2. Older age residents (≥30 yrs) were more sensitive to PM2.5 and temperature. Population living in economically disadvantaged areas were more affected by air pollution. The study suggests that living in areas with higher levels of air pollutants and ambient temperature could contribute to additional risk of inpatient care for individuals with psychotic disorders.",
+   "url": "",
+   "year": "2023",
+   "journal": "Environmental research",
+   "pmid": "36283440",
+   "doi": "10.3334/ORNLDAAC/1852",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:36658521",
+   "engine": "pubmed",
+   "title": "The provision of the baby box was associated with safe sleep practices in a low-resource community: a randomized control trial in Ecuador.",
+   "text": "Sudden Unexpected Infant Deaths (SUID) can occur between 1 month and 1 year of age and are inequitably distributed with a greater burden in populations with numerous health disparities. Modifying the infant sleep environment to promote safe sleep is the most effective risk reduction strategy to reduce SUID. The provision of baby boxes with a mattress and infant supplies has been part of a larger anti-poverty social justice maternity package for decades in Finland. While infant mortality rates have generally improved after the maternity package was introduced, little is known about whether the provision of the baby box increased safe sleep practices. The purpose of the study was to evaluate whether the provision of a Finnish-style baby box reinforced safe infant sleep practice in the home in a low-resource community in Ecuador. In this longitudinal randomized controlled trial all participants received the same safe sleep education in their third trimester of pregnancy (n = 100). This was followed by randomization into two groups; the control received a diaper bag and newborn gifts, and the intervention group received a baby box and the same gifts at each timepoint. Four infant sleep practices (room sharing, bed sharing/co-sleeping, position, and soft items in the sleep environment) were assessed at 1 month and 1 months post-delivery during a home visit where safe sleep education was also reinforced with both groups. Those in the baby box group were 2.5 times more likely to report safe sleep practices compared with mothers in the diaper bag group at 1 month (odds ratio [OR] = 2.45 and 95% confidence interval [CI]: 1.03-5.86; χ2 = 4.1, p = .043). The group difference was also present at 6-months post-birth: those in the baby box group were 2.9 times more likely to report safe sleep practices compared with those in the diaper bag group (OR = 2.86 and 95% CI: 1.16-7.05; χ2 = 5.2, p = .022). While not all participants used the box regularly, the mothers who received the box were more likely to practice safe sleep at 1 month and 6 months. This suggests the baby box may have served as an important prompt towards safer infant sleep practice. (Clinical Trial Registry, per clinicaltrials.gov : not applicable under 42 CFR 11.22(b) as the study Facility Location was not in the United States (took place in Ecuador), does not involve FDA IND or IDE, and does not involve a drug, biological or device product that is manufactured in and exported from the US for study in another country. The University of San Francisco Quito, Research Ethics Committee in Human Beings approved the study, #2017- 127 M. The University of Kentucky Office of Research Integrity also approved the study, IRB # 42965).",
+   "url": "",
+   "year": "2023",
+   "journal": "BMC pediatrics",
+   "pmid": "36658521",
+   "doi": "10.1157/13116704",
+   "pub_types": [
+    "Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:34956982",
+   "engine": "pubmed",
+   "title": "Risk Factors for Sudden Infant Death in North Carolina.",
+   "text": "Background: Sudden infant death syndrome (SIDS) is the sudden, unexplained death of infants <1 year old. SIDS remains a leading cause of death in US infants. We aim to identify associations between SIDS and race/ethnicity, birth weight/gestational age, and socioeconomic/environmental factors in North Carolina (NC) to help identify infants at risk for SIDS. Methods and Results: In this IRB-approved study, infant mortality 2007-2016 and death certificate-linked natality 2007-2014 were obtained from the NC Department of Health and Human Services. General, NC natality statistics 2007-2016 were obtained from CDC Wonder. Association between SIDS/total infant death and covariates (below) were calculated. Total infant mortality decreased 2007-2016 by an average of 14 deaths/100,000 live births per year, while SIDS incidence remained constant. Risk ratios of SIDS/total infant deaths, standardized to Non-Hispanic White, were 1.76/2.41 for Non-Hispanic Black and 0.49/0.97 for Hispanic infants. Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age, low prenatal care, gestational age <39 weeks, birthweight <2500 g, low maternal education, and maternal tobacco use (p < 0.01). Maternal previous children now deceased also trended toward association with increased SIDS risk. Conclusions: A thorough SIDS risk assessment should include maternal, socioeconomic, and environmental risk factors as these are associated with SIDS in our population.",
+   "url": "",
+   "year": "2021",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "34956982",
+   "doi": "10.1007/s10995-006-0166-z",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35628011",
+   "engine": "pubmed",
+   "title": "Impact of Statewide Mandatory Medicaid Managed Care (SMMC) Programs on Hospital Obstetric Outcomes.",
+   "text": "The state of Florida implemented mandatory managed care for Medicaid enrollees via the Statewide Medicaid Managed Care (SMMC) program in April of 2014. The objective of this study was to examine the impact of the implementation of the SMMC program on the access to care and quality of maternal care for Medicaid enrollees, as measured by several hospital obstetric outcomes. The primary data source for this retrospective observational study was the Hospital Cost and Utilization Project (HCUP) all-payer State ED (SED) visit and State Inpatient Databases (SIDs) from 2010 to 2017. The primary health outcomes for obstetric care were primary cesarean, preterm birth, postpartum preventable ED visits, postpartum preventable readmissions, and vaginal delivery after cesarean (VBAC) rates. Using difference-in-differences (DID) estimation, selected health outcomes were examined for Florida residents with Medicaid beneficiaries (treatment) and the commercially insured population (comparison), before and after the implementation of SMMC. Improvement in disparities for racial/ethnic minority Medicaid enrollees was estimated relative to whites, compared to the relative change among commercially insured patients. From the DID estimation, the findings showed that SMMC is statistically significantly associated with a higher reduction in primary cesarean rates, preterm births, preventable postpartum ED visits, and readmissions among Medicaid beneficiaries relative to their commercially insured counterparts. However, this study did not find any significant reduction in racial/ethnic disparities in obstetric outcomes. In general, this study highlights the impact of SMMC implementation on obstetric outcomes in Florida and provides important insights and potential scope for improvement in obstetric care quality and associated racial/ethnic disparities.",
+   "url": "",
+   "year": "2022",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "35628011",
+   "doi": "10.1111/birt.12411",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34116653",
+   "engine": "pubmed",
+   "title": "State-level trends in sudden unexpected infant death and immunization in the United States: an ecological study.",
+   "text": "Sudden unexpected infant death (SUID) continues to be a major contributor to infant mortality in the United States. The objective was to analyze time trends in SUID and their association with immunization coverage. The number of deaths and live births per year and per state (1992-2015) was obtained from the Centers for Disease Control and Prevention (CDC). We calculated infant mortality rates (i.e., deaths below one year of age) per 1000 live births for SUID. We obtained data on immunization in children aged 19-35 months with three doses or more of diphtheria-tetanus-pertussis (3+ DTP), polio (3+ Polio), and Haemophilus influenzae type b (3+ Hib) as well as four doses or more of DTP (4+ DTP) from the National Immunization Survey, and data on infant sleep position from the Pregnancy Risk Assessment Monitoring System (PRAMS) Study. Data on poverty and race were derived from the Current Population and American Community Surveys of the U.S. Census Bureau. We calculated mean SUID mortality rates with 95% confidence interval (CI) as well as the annual percentage change using breakpoint analysis. We used Poisson regression with random effects to examine the dependence of SUID rates on immunization coverage, adjusting for sleep position and poverty (1996-2015). In a second model, we additionally adjusted for race (2000-2015). Overall, SUID mortality decreased in the United States. The mean annual percent change was - 9.6 (95% CI = - 10.5, - 8.6) between 1992 and 1996, and - 0.3 (95% CI = - 0.4, - 0.1) from 1996 onwards. The adjusted rate ratios for SUID mortality were 0.91 (95% CI = 0.80, 1.03) per 10% increase for 3+ DTP, 0.88 (95% CI = 0.83, 0.95) for 4+ DTP, 1.00 (95% CI = 0.90, 1.10) for 3+ polio, and 0.95 (95% CI = 0.89, 1.02) for 3+ Hib. After additionally adjusting for race, the rate ratios were 0.76 (95% CI = 0.67, 0.85) for 3+ DTP, 0.83 (95% CI = 0.78, 0.89) for 4+ DTP, 0.81 (95% CI = 0.73, 0.90) for 3+ polio, and 0.94 (95% CI = 0.88, 1.00) for 3+ Hib. SUID mortality is decreasing, and inversely related to immunization coverage. However, since 1996, the decline has slowed down.",
+   "url": "",
+   "year": "2021",
+   "journal": "BMC pediatrics",
+   "pmid": "34116653",
+   "doi": "10.1097/PAF.0b013e3181fe33bd",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:33730532",
+   "engine": "pubmed",
+   "title": "County Poverty, Urban-Rural Classification, and the Causes of Term Infant Death : United States, 2012-2015.",
+   "text": "Higher mortality among full-term infants (term infant deaths) contributes to disparities in infant mortality between the United States and other developed countries. We examined differences in the causes of term infant deaths across county poverty levels and urban-rural classification to understand underlying mechanisms through which these factors may act. We linked period birth/infant death files for 2012-2015 with US Census poverty estimates and county urban-rural classifications. We grouped the causes of term infant deaths as sudden unexpected death in infancy (SUDI), congenital malformations, perinatal conditions, and all other causes. We computed the distribution and relative risk of overall and cause-specific term infant mortality rates (term IMRs) per 1000 live births and 95% CIs for county-level factors. The increase in term IMR across county poverty and urban-rural classification was mostly driven by an increase in the rate of SUDI. The relative risk of term infant deaths as a result of SUDI was 1.6 (95% CI, 1.5-1.8) times higher in medium-poverty counties and 2.3 (95% CI, 1.2-2.5) times higher in high-poverty counties than in low-poverty counties. Cause-specific IMRs of congenital malformations, perinatal conditions, and death from other causes did not differ by county poverty level. We found similar trends across county urban-rural classification. Sudden infant death syndrome was the main cause of SUDI across both county poverty levels and urban-rural classifications, followed by unknown causes and accidental suffocation and strangulation in bed. Interventions aimed at reducing SUDI, particularly in high-poverty and rural areas, could have a major effect on reducing term IMR disparities between the United States and other developed countries.",
+   "url": "",
+   "year": "2021",
+   "journal": "Public health reports (Washington, D.C. : 1974)",
+   "pmid": "33730532",
+   "doi": "10.1177/0003122410374086",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:42549357",
+   "engine": "pubmed",
+   "title": "Reconsidering the Complex Role of Inflammation in Sudden Infant Death Syndrome.",
+   "text": "Within sudden infant death syndrome (SIDS) reside several primary phenomena. These include a state of immune immaturity, susceptibility to infection, and an inflammatory state. Most SIDS risk factors increase the risk of infection (prematurity, lack of breastfeeding, low or absent transplacental antibody, ethnicity, genetics, specific gene polymorphisms associated with susceptibility to infection, poverty, etc.). Most SIDS cases display evidence of an inflammatory state (raised inflammatory markers and inflammatory cytokines). The pattern of inflammation is very similar to that observed following vaccination. The complex relationship between reactogenicity and immunogenicity is examined. Under certain circumstances, reactogenicity can cause immune paralysis and may leave a vulnerable infant open to infection and systemic inflammatory response syndrome, leading to shock. This mechanism is explored in this rapid review in the context of the aetiopathogenesis of SIDS.",
+   "url": "",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42549357",
+   "doi": "10.7759/cureus.112019",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:26645613",
+   "engine": "pubmed",
+   "title": "Disparities in Maternal Child and Health Outcomes Attributable to Prenatal Tobacco Use.",
+   "text": "Previous estimates of smoking-attributable adverse outcomes, such as preterm births (PTBs), low birth weight (LBW) and Sudden Infant Death Syndrome (SIDs) generally do not address disparities by maternal age, racial/ethnic group or socioeconomic status (SES). This study develops estimates of smoking-attributable PTB, LBW and SIDS for the US by age, SES and racial/ethnic groupings. Data on the number of births and the prevalence of PTB, LBW and SIDS were used to develop the number of outcomes by age, race/ethnicity, and SES. The prevalence of prenatal smoking by age, race/ethnic and education and the relative risk of outcomes for smokers were used to calculate smoking-attributable fractions of outcomes. Prenatal smoking among ages 15-24 is above 12 %, with 20-24 year olds representing at least 35 % of PTB, LBW SIDS cases. Women with a high school education or less represented more than 50 % of PTB and LBW births, and 44 % of SIDS cases. While non-Hispanic Whites had the majority of smoking-attributable outcomes, non-Hispanic Blacks represented a disproportionately high percentage of PTBs (18 %), LBW births (22 %), and SIDS cases (13 %). Reducing prenatal smoking has the potential to reduce adverse birth outcomes and costs with long-term implications, especially among the young, non-Hispanic Blacks and those of lower SES. Stricter tobacco control policies, especially higher cigarette taxes, higher minimum purchase ages for tobacco and improved cessation interventions can help reduce disparities and the cost to insurers, especially public costs through Medicaid.",
+   "url": "",
+   "year": "2016",
+   "journal": "Maternal and child health journal",
+   "pmid": "26645613",
+   "doi": "10.1007/s10995-015-1870-3",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:31201032",
+   "engine": "pubmed",
+   "title": "Implications of Mothers' Social Networks for Risky Infant Sleep Practices.",
+   "text": "To describe the structure of networks in a cohort of mothers and to analyze associations of social network characteristics and norms with infant sleep practices. We recruited a prospective cohort of mothers with infants <6 months of age from January 2015 to December 2016. Mothers completed a survey about their personal social networks and infant care practices. Latent class analysis identified unobserved network types. Binary statistics and path analysis were performed. Overall, 402 mothers were surveyed. Latent class analysis identified 2 a priori unknown social network types: \"exclusive\" (restricted) and \"expansive.\" Mothers who were black, younger, unmarried, less educated, and of lower socioeconomic status were more likely to have exclusive networks than expansive networks. Mothers with exclusive networks were more likely to be exposed to the norm of soft bedding (P = .002). Exposure to norms of non-supine infant placement, bedsharing, and soft bedding use within one's network was associated with engaging in these practices (P < .0001 for each). First-time mothers were more likely to pay attention to a non-supine norm and place infants in a non-supine position. Black mothers and first-time mothers were more likely to pay attention to the norm and use soft bedding. Both the type of networks mothers have and the norms regarding infant sleep practices that circulate within these networks differed by race. Network norms were strongly associated with infant sleep practices and may partially explain the racial disparity therein.",
+   "url": "",
+   "year": "2019",
+   "journal": "The Journal of pediatrics",
+   "pmid": "31201032",
+   "doi": "10.1016/j.jpeds.2019.05.027",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:455873",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome risk factors. Prospective data review.",
+   "text": "Prospective data from a population of newborn infants were searched for risk factors for Sudden Infant Death Syndrome (SIDS). Maternal smoking, younger maternal age, short intervals between pregnancies, gestational age of less than 40 weeks, birth weight of less than 3000 g, lower socioeconomic status and male sex were factors found to be associated with SIDS. Race, blood type, maternal hemoglobin level, placental abnormality and newborn condition were not associated with SIDS in this population. Scoring systems to predict which infants will die of SIDS are not yet sensitive enough for clinical use.",
+   "url": "",
+   "year": "1979",
+   "journal": "Clinical pediatrics",
+   "pmid": "455873",
+   "doi": "10.1177/000992287901800704",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:35927832",
+   "engine": "pubmed",
+   "title": "Protecting the Vulnerable: The Importance of Effective Parental Tobacco-Dependence Treatment During Prenatal and Newborn Care.",
+   "text": "Tobacco use among pregnant women, as well as second- and third-hand smoke exposure of their infants, translates into the startling fact that more than one third of American children live with at least one parent who smokes cigarettes daily. Maternal smoking or second-hand smoke exposure during pregnancy is deleterious to the mother's health and contributes to prematurity, low birth-weight infants, and increased risk of sudden infant death syndrome (SIDS) and recurrent wheezing during the first year of life. Pregnant women who stop tobacco use during pregnancy are at high risk for postpartum relapse frequently associated with a partner who smokes tobacco, stress, poverty, and lack of social and medical support to remain tobacco free. Enhanced efforts to identify and support pregnant women who smoke, and to implement strategies to prevent exposure of their fetus and newborn to the hazards of tobacco-smoke exposure, are paramount in our public health efforts to eliminate health disparities in the United States. We discuss the critical elements of programs to assist mothers to stop smoking during pregnancy and toward family efforts to maintain a smoke-free environment for their infant. Postpartum interventions, whether in the neonatal intensive care unit (NICU), newborn nursery, or postnatal care setting, can provide assistance that women need to remain smoke free, to educate spouses or significant others and their families, and to aide in establishing goals of maintaining a tobacco smoke-free home and car. Physicians and other perinatal healthcare providers have a duty to identify pregnant women who smoke for \"meaningful use\" in the electronic medical record, and to provide advice and assistance in evidence-based smoking interventions in obstetrical care settings. Pediatricians, neonatologists, and others providing postpartum, \"normal\" nursery or NICU care have an opportunity to protect infants and young children from second- and third-hand smoke exposure by assisting their parents and family members in maintaining a tobacco-free environment to improve the health of infants, toddlers, and young children.",
+   "url": "",
+   "year": "2012",
+   "journal": "Pediatric allergy, immunology, and pulmonology",
+   "pmid": "35927832",
+   "doi": "10.1089/ped.2011.0111",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:37868558",
+   "engine": "pubmed",
+   "title": "Trends and Factors Associated With Mortality Rates of Leading Causes of Infant Death: A CDC Wide-Ranging Online Data for Epidemiologic Research (CDC WONDER) Database Analysis.",
+   "text": "Infant mortality is a critical indicator of a nation's healthcare system and social well-being. This study explores trends and factors associated with mortality rates for three leading causes of infant death: congenital malformations, deformations, and chromosomal abnormalities; disorders related to short gestation and low birth weight, not elsewhere classified; and sudden infant death syndrome (SIDS). Utilizing the CDC WONDER (CDC Wide-Ranging Online Data for Epidemiologic Research) database, we conducted a retrospective observational analysis of infant mortality rates and associated factors. Data encompassed multiple years, allowing for trend analysis and exploration of influencing variables. Study variables included demographic, maternal, prenatal, and leading cause as factors. Trends in infant mortality rates varied across causes. The overall mortality rate was 2.69 per 1,000 (p=0.000) people during 2007-2020. The highest rates were observed in 2007 (3.05), 2008 (3.01), and 2009 (2.93) per 1,000 infants. For congenital malformations, deformations, and chromosomal abnormalities, the rate ranged from 1.35 to 1.12 (2007-2020). Gender-based mortality differences were subtle (male rate 2.88 per 1,000 infants, p=0.000; female infants 2.50 per 1,000 infants, p=0.000). The examination of infant mortality trends also explored maternal variables, including maternal age, education, and delivery method. The analysis revealed disparities across variables. Teenage maternal age correlated with higher mortality rates, while maternal education was associated with lower rates. Vaginal delivery (2.61 per 1,000 infants, p=0.199) showed slightly lower rates compared to cesarean section (2.86 per 1,000 infants, p=0.076). This study utilizes the CDC WONDER database and offers evidence of changing trends in infant mortality rates for the selected causes. Factors such as maternal age (30-34 years and 35-39 years), race/ethnicity (Black or African-American and White), birthplace (in hospital), and mother's education (master's degree) were identified as influencing mortality rates. These findings contribute to informed policymaking and interventions aimed at mitigating infant mortality and improving the well-being of infants and their families. Further research is needed to fully understand the underlying dynamics of these trends and factors.",
+   "url": "",
+   "year": "2023",
+   "journal": "Cureus",
+   "pmid": "37868558",
+   "doi": "10.7759/cureus.45652",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27747680",
+   "engine": "pubmed",
+   "title": "Using surveillance data to inform a SUID reduction strategy in Massachusetts.",
+   "text": "Non-supine infant sleep positions put infants at risk for sudden unexpected infant death (SUID). Disparities in safe sleep practices are associated with maternal income and race/ethnicity. The Special Supplemental Nutrition Program for Women, Infants and Children (WIC) is a nutrition supplement program for low-income (≤185% Federal Poverty Level) pregnant and postpartum women. Currently in Massachusetts, approximately 40% of pregnant/postpartum women are WIC clients. To inform the development of a SUID intervention strategy, the Massachusetts Department of Public Health (MDPH) investigated the association between WIC status and infant safe sleep practices among postpartum Massachusetts mothers using data from the Pregnancy Risk Assessment Monitoring System (PRAMS) survey. PRAMS is an ongoing statewide health surveillance system of new mothers conducted by the MDPH in collaboration with the Centers for Disease Control and Prevention (CDC). PRAMS includes questions about infant sleep position and mothers' prenatal WIC status. Risk Ratio (RR) and 95 percent confidence intervals (CI) were calculated for infant supine sleep positioning by WIC enrollment, yearly and in aggregate (2007-2010). The aggregate (2007-2010) weighted sample included 276,252 women (weighted n ≈ 69,063 women/year; mean survey response rate 69%). Compared to non-WIC mothers, WIC mothers were less likely to usually or always place their infants in supine sleeping positions [RR = 0.81 (95% CI: 0.80, 0.81)]. Overall, significant differences were found for each year (2007, 2008, 2009, 2010), and in aggregate (2007-2010) by WIC status. Massachusetts WIC mothers more frequently placed their babies in non-supine positions than non-WIC mothers. While this relationship likely reflects the demographic factors associated with safe sleep practices (e.g., maternal income and race/ethnicity), the finding informed the deployment of an intervention strategy for SUID prevention. Given WIC's statewide infrastructure and the large proportion of pregnant/postpartum women in Massachusetts that are enrolled in WIC, a WIC-based safe sleep intervention may be an effective SUID reduction strategy with potential national application.",
+   "url": "",
+   "year": "2014",
+   "journal": "Injury epidemiology",
+   "pmid": "27747680",
+   "doi": "10.1001/jama.283.16.2135",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:9686551",
+   "engine": "pubmed",
+   "title": "Prevalence and predictors of the prone sleep position among inner-city infants.",
+   "text": "The prone sleep position is associated with an increased risk of sudden infant death syndrome (SIDS), but few studies have assessed factors associated with the choice of infant sleep position. To describe infant sleep position in a cohort of infants born to predominantly low-income, inner-city mothers and to identify predictors of the prone sleep position in this population. Prospective birth cohort study. Three hundred ninety-four mother-infant dyads, systematically selected from 3 District of Columbia hospitals between August 1995 and September 1996. Mothers were interviewed shortly after delivery and again at 3 to 7 months postpartum. Position in which infants were placed for sleep on the night prior to the 3- to 7-month interview. At 3 to 7 months of age, 157 infants (40%) were placed for sleep in the prone position. Independent predictors of prone sleep position included poverty (odds ratio [OR], 1.81; 95% confidence interval [CI], 1.10-2.99), black race (OR, 2.06; 95% CI, 1.05-4.04), presence of infant's grandmother in the home (OR, 1.83; 95% CI, 1.11-3.00), and intent, as measured shortly after delivery, to place the infant in the prone position (OR, 2.28; 95% CI, 1.44-3.60). Importantly, of the 43 mothers who observed their infants in the prone sleep position while in the hospital, 40 (93%) intended to place their infants prone at home. A substantial proportion of infants in this predominantly low-income population were placed in the prone sleep position. Educational efforts should address both initial intentions and reinforcement of the correct sleep position, once initiated. Hospitals should ensure that healthy newborn infants are placed in the supine sleep position during the postpartum hospital stay.",
+   "url": "",
+   "year": "1998 Jul 22-29",
+   "journal": "JAMA",
+   "pmid": "9686551",
+   "doi": "10.1001/jama.280.4.341",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:34787305",
+   "engine": "pubmed",
+   "title": "The Epidemic of Despair and Infant Mortality: A Research Note.",
+   "text": "This research note documents that progress against infant mortality in the United States has stalled in the twenty-first century among infants born to White non-Hispanic women without a bachelor's degree. In contrast, the mortality rate fell considerably among infants born to White non-Hispanic women with a bachelor's degree, Black non-Hispanic women across levels of education, and Hispanic women with a bachelor's degree. The decline in infant mortality for Hispanic women without a bachelor's degree was small, but still greater than the decline for White non-Hispanic women without a bachelor's after adjusting for changes in the distribution of maternal age within groups. I also document a marked difference in trends for sudden unexpected infant death (SUID) rates by maternal education. The SUID rate increased among those born to women without a bachelor's degree across racial and ethnic groups, while declining or staying constant for those born to women with a bachelor's degree. The lack of progress against infant mortality for White non-Hispanic women without a bachelor's degree was driven by a relatively large increase in SUID rates, coupled with relatively slow progress against other types of infant mortality.",
+   "url": "",
+   "year": "2022",
+   "journal": "Demography",
+   "pmid": "34787305",
+   "doi": "10.1215/00703370-9621725",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40976581",
+   "engine": "pubmed",
+   "title": "Patterns of Infant Sleep and Care Practices: 2016-2020.",
+   "text": "The American Academy of Pediatrics (AAP) publishes evidence-based infant sleep recommendations to prevent sudden unexpected infant death (SUID). We defined common patterns of infant sleep and care practices in Illinois and assessed variation in patterns across demographic characteristics. We measured maternal report of AAP recommended practices in the 2016-2020 Illinois Pregnancy Risk Assessment Monitoring System, including breastfeeding greater than or equal to 8 weeks; no maternal smoking; and 4 aspects of the sleep environment for infant sleeping on back, on an approved surface, without items in sleep area, and without bed sharing. We applied nonhierarchical cluster analysis, coupled with knowledge of AAP recommendations, to define 6 mutually exclusive patterns of infant sleep and care practices. We produced weighted prevalence estimates for each individual practice and pattern and examined differences by maternal race and ethnicity, age, parity, education, and socioeconomic status using χ2 tests. Prevalence estimates for individual practices ranged from 49.6% for infants sleeping without items in sleep area to 90.8% for not smoking. When examining patterns, only 19.3% of new mothers reported all 6 recommended practices; this pattern varied significantly across all demographics examined. The prevalence of the other 5 patterns were as follows: 8.1% following all 4 sleep environment practices, 28.1% bed sharing and breastfeeding, 11.7% bed sharing and no breastfeeding, 25.1% no bed sharing and back sleep positioning, and 7.8% no bed sharing and no back sleep positioning. Examining common patterns of infant sleep and care practices provides improved understanding of how infant sleep recommendations are followed and may inform intervention strategies.",
+   "url": "",
+   "year": "2025",
+   "journal": "Pediatrics",
+   "pmid": "40976581",
+   "doi": "10.1016/j.jpeds.2017.06.069",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:10463279",
+   "engine": "pubmed",
+   "title": "Epidemiology of intrathoracic petechial hemorrhages in sudden infant death syndrome.",
+   "text": "The possible effects of a wide range of sociodemographic and environmental factors on the incidence and distribution of petechiae were investigated in 485 sudden infant death syndrome (SIDS) cases from the New Zealand Cot Death Study. The number (nil, few, many) of macroscopic petechial hemorrhages in the visceral pleura, capsule of thymus, and epicardium was recorded in 458 of 474 autopsied SIDS cases. Other information was obtained from parental interview and obstetric records. Univariate analysis showed highly significant relationships (P < or = 0.005) between the frequency of petechiae at one or more sites and socioeconomic status, parity, breast feeding, age at death, time of death, sleep position, and head covering at death and lesser but significant relationships (P < or = 0.05) with Maori ethnicity, birth weight, gestation, pacifier use, and bed sharing. After multivariate analysis, significant associations remained between increased frequencies of thymic petechiae and parity (P = 0.0001), age at death (P = 0.0003), Maori ethnicity (P = 0.0019), pacifier use (P = 0.0001), and head covering at death (P = 0.0032); between increased frequencies of epicardial petechiae and head covering at death (P = 0.008) and an estimated time of death between 00:00 and 05:59 h (P = 0.056); and between increased frequencies of pleural petechiae and maternal smoking (P = 0.058) and parity (P = 0.022). There was a decreased frequency of pleural petechiae in infants placed prone for their final sleep (P = 0.058). The distribution and frequency of petechiae are affected by environmental factors, including known risk factors for SIDS, but these factors occur inconsistently across the three sites. The findings imply differences in the pathogenesis at each site but do not provide consistent support for previous theories of causation of petechiae.",
+   "url": "",
+   "year": "1998",
+   "journal": "Pediatric and developmental pathology : the official journal of the Society for Pediatric Pathology and the Paediatric Pathology Society",
+   "pmid": "10463279",
+   "doi": "10.1007/s100249900027",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:12280339",
+   "engine": "pubmed",
+   "title": "The epidemiology of sudden infant death syndrome in Hawaii.",
+   "text": "",
+   "url": "",
+   "year": "1984",
+   "journal": "R & S report. Hawaii. Department of Health. Research and Statistics Office",
+   "pmid": "12280339",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:15066877",
+   "engine": "pubmed",
+   "title": "Adult hemoglobin levels at birth and risk of sudden infant death syndrome.",
+   "text": "During the final weeks of gestation, infants normally begin a transition from the production of fetal to adult hemoglobin. Delayed or faulty transition to the production of adult hemoglobin might play a role in the etiology of sudden infant death syndrome (SIDS). To examine the association between adult hemoglobin levels measured at birth and the subsequent risk of SIDS. Cohort study of all infants born in California between March 1, 1990, and December 31, 1997, who were enrolled in the state's Newborn Screening Program and followed up during the first year of life to identify deaths attributed to SIDS. Population-based sample of 3.2 million infants. Risk of death attributed to SIDS. The study included 2425 infants whose deaths were attributed to SIDS. There was an inverse relationship between adult hemoglobin level, expressed as a percentage of total hemoglobin, and the subsequent incidence of SIDS. After adjustment for infant sex, race/ethnicity, length of gestation, maternal age, maternal education, maternal smoking, intrauterine growth restriction, and preeclampsia/eclampsia, the relative risks of SIDS for infants in the lower 4 quintiles of adult hemoglobin level were, in descending order, 1.12 (95% confidence interval [CI], 0.96-1.32), 1.38 (95% CI, 1.19-1.59), 1.55 (95% CI, 1.34-1.80), and 2.15 (95% CI, 1.87-2.47) compared with infants in the highest quintile. These findings suggest that infants with low levels of adult hemoglobin in the first hours after birth are at elevated risk of SIDS. Delayed maturation in production of adult hemoglobin may play a role in the etiology of some SIDS cases.",
+   "url": "",
+   "year": "2004",
+   "journal": "Archives of pediatrics & adolescent medicine",
+   "pmid": "15066877",
+   "doi": "10.1001/archpedi.158.4.366",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  }
+ ],
+ "note": ""
+}

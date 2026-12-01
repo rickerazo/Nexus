@@ -1,0 +1,304 @@
+{
+ "engine": "pubmed",
+ "query": "(\"barriers to care\"[tiab] OR \"healthcare access\"[tiab] OR \"inadequate prenatal care\"[tiab] OR \"late prenatal care\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR \"infant mortality\"[tiab]) AND (\"PRAMS\"[tiab] OR \"case-control\"[tiab] OR cohort[tiab] OR \"risk factors\"[tiab])",
+ "retrieved_at": "2026-12-01T01:55:18.597313Z",
+ "total": 38,
+ "results": [
+  {
+   "id": "pmid:40044506",
+   "engine": "pubmed",
+   "title": "Health and societal infant mortality burden of neonatal hemolytic disorders.",
+   "text": "Hemolytic disorders in neonates, once exceedingly common causes of infant mortality, have become increasingly rare and now largely non-fatal. Global advancements in neonatal care and deeper understanding of the mechanisms of neonatal hemolysis have significantly improved survival outcomes, particularly among those in high-income countries. However, regional disparities persist due to non-equitable healthcare access. Their long-lasting health consequences have been attributed to social, demographic factors that are most likely amenable to healthcare governance. In this review, we focus our attention to neonatal hemolytic disorders to i) analyze data resourced from the Global Burden of Disease (GBD) 2021 report; ii) study the trends in infant mortality rates (IMR) as related to hemolytic disorders including its severe complication, extreme hyperbilirubinemia (EHB-IMR); iii) evaluate geospatial disparities among GBD super regions; and iv) examine these trends in relation to the socio-demographic index (SDI) of the countries that comprise the \"super-regions\". From 1991 to 2021, global EHB-related IMR has declined significantly, from 73 to 25 per 100,000 live births. By 2021, EHB and kernicterus accounted for only 0.7 % of all under-five deaths. High-income countries have dramatically minimized hemolytic disease fatalities, but matched progress eludes regions like South Asia and sub-Saharan Africa. The inverse relationship between SDI and EHB-IMR highlight these national disparities to manifest as slower decline in IMR. In order to achieve equitable healthcare access for all regions, an improved understanding of the societal risk factors would guide re-engineering solutions that are also empowered by audited resource utilization to evaluate remedial governance policies.",
+   "url": "",
+   "year": "2025",
+   "journal": "Seminars in fetal & neonatal medicine",
+   "pmid": "40044506",
+   "doi": "10.1016/j.siny.2025.101620",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:36195459",
+   "engine": "pubmed",
+   "title": "Sudden unexpected infant death risk profiles in the first month of life.",
+   "text": "Limited improvement in current SUID rates requires further identification of its characteristics, including age-specific risk patterns. Compare SUID risk factors in the first week versus the remainder in the first month of life. We compared maternal and infant data from New Jersey databases for SUID from 2000 to 2015 in infants ≥ 34 weeks GA in the two groups. In the period studied, 123 died in the first 27 days, 24 before seven. Deaths in the first week had a higher percentage of mothers with post-High School education (OR 3.50, CI: 1.38-8.87) and a primary Cesarean section delivery (OR 4.0, CI: 1.39-11.49), and a smaller percentage with inadequate prenatal care (OR 0.36, CI: 0.14, 0.94). A smaller percentage of first-week deaths had mothers who smoked during pregnancy or identified as Black, non-Hispanic, but these findings did not reach significance (p < .08 and p < .09, respectively). SUID in the first week and the first month of life is rare. However, despite a limited sample size, data suggest that even within the first month of life, there are differences in risk patterns for SUID based on age at death. Age-specific profiles may lead to new hypotheses regarding causality and more refined risk-reduction guidelines and warrant further study.",
+   "url": "",
+   "year": "2022",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "36195459",
+   "doi": "10.1080/14767058.2022.2128662",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38235348",
+   "engine": "pubmed",
+   "title": "Exploring Maternal and Child Health Among Tribal Communities in India: A Life Course Perspective.",
+   "text": "India experiences high rates of maternal and infant mortality and morbidity, with tribal communities disproportionately affected. Tribal populations frequently live in unfavorable socio-economic conditions and deficient social health indicators, culminating in adverse health consequences. Using a life course perspective, this qualitative study explored risks over the life course that contribute to maternal and child health problems among tribal populations in India. Additionally, the study examined barriers to utilization of healthcare services during the pregnancy and postpartum periods. Data collection occurred between 2017 and 2019 through participant observation, key informant interviews (n = 7) and in-depth interviews (n = 68) and a focus group (n = 7) with tribal women from the Madia-Gond tribe in the Indian state of Maharashtra. Additionally, verbal autopsies were conducted with relatives of three deceased women and five infants from the tribe. Multiple risk factors operating at different socio-ecological levels and developmental stages of life were associated with maternal and child health problems among the tribe. These included adherence to traditional harmful practices, limited access to nutritional diet, women's health neglected due to the double burden of domestic and professional labor, and a lack of accessible and well-equipped medical facilities. Inaccesibility stemmed from factors including extreme poverty, geographical isolation, and suboptimal healthcare infrastructure. There is need for provisions to promote access to care and to promote education and awareness centered on evidence-supported healthcare, particularly targeted towards expectant mothers. The implementation of nutritional support programs may help mitigate high maternal and child mortality and morbidity rates prevalent among tribal populations.",
+   "url": "",
+   "year": "2024",
+   "journal": "Global journal of health science",
+   "pmid": "38235348",
+   "doi": "10.18203/2394-6040.ijcmph20175322",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:7481918",
+   "engine": "pubmed",
+   "title": "Effect of maternal age on birth outcomes among young adolescents.",
+   "text": "This study examined the effect of maternal age on birth outcomes among young adolescents, ages 10 through 15. All records representing single births of primipara, Black or White adolescents, were selected for analysis from the 1983-1986 National Center for Health Statistics' Public Use Linked Live Birth-Infant Death Data File (n = 127,668). Logistic regression analyses controlled for effects of maternal race, marital status, prenatal care, gravidity, education, and metropolitan/nonmetropolitan residency. Univariate analyses indicated that the youngest adolescents were at greatest risk for negative birth outcomes including very preterm and preterm delivery, low birth weight, small for gestational age (SGA), and neonatal mortality. Logistic analyses showed similar results, with the exception that differences in SGA were insignificant. This study indicates the importance of examining age-specific birth outcomes among a population that has traditionally been studied in aggregate and underscores the need for increased prevention efforts.",
+   "url": "",
+   "year": "1995",
+   "journal": "Social biology",
+   "pmid": "7481918",
+   "doi": "10.1080/19485565.1995.9988885",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:40791266",
+   "engine": "pubmed",
+   "title": "Association between infant mortality and community social vulnerability in the USA: a cross-sectional study.",
+   "text": "Infant mortality rates in the USA demonstrate significant disparities among marginalised racial and ethnic groups. The Centers for Disease Control and Prevention and Agency for Toxic Substances and Disease Registry Social Vulnerability Index (SVI) represents a novel metric to identify patients with increased social vulnerability who may be at risk for worse health outcomes. The objective of this study was to examine the association between county-level SVI and infant mortality rates. We conducted a retrospective cross-sectional study using the 2018 National Center for Health Statistics Restricted Vitals Statistics birth cohort linked files. We used multivariable negative binomial regression with the county-level count of infant mortality as the dependent variable and SVI as the independent variable and adjusted for maternal factors (proportion of women in each county with each of the following characteristics: aged <19 years, unmarried, inadequate prenatal care, maternal smoking during pregnancy and ≥2 maternal risk factors). There were 3 791 712 infants in the study. Increased social vulnerability, measured by higher county-level SVI score, was associated with increasing infant mortality; quintile 2: adjusted incidence rate ratio (aIRR) 1.07 (95% CI 1.01 to 1.13); quintile 3: 1.11 (1.02 to 1.20); quintile 4: 1.14 (1.03 to 1.28); quintile 5: 1.21 (1.05 to 1.40). Being unmarried (aIRR 1.09 (1.01 to 1.13)), smoking (aIRR 1.05 (1.01 to 1.10)) and having inadequate prenatal care (aIRR 1.09 (1.01 to 1.16)) were also associated with increased infant mortality. County-level infant mortality was associated with increasing levels of social vulnerability in a stepwise fashion.",
+   "url": "",
+   "year": "2025",
+   "journal": "BMJ public health",
+   "pmid": "40791266",
+   "doi": "10.1001/jamapediatrics.2024.4267",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:22110293",
+   "engine": "pubmed",
+   "title": "The factors contributing to the risk of sudden infant death syndrome.",
+   "text": "Sudden infant death syndrome (SIDS) is defined as the sudden death of an infant under one year of age which remains unexplained after a thorough case investigation, including performance of a complete autopsy, examination of the death scene and review of the clinical history. SIDS is one of the leading causes of infant mortality and occurs from the first month, until the first year of life for newborns and infants.The aim of this review was to identify and examine risk factors responsible for causing the sudden infant death and to propose certain measures in order to protect newborns and infants from sudden death. The potential factors that contribute to the occurrence of SIDS include inadequate prenatal care, low birth weight (<2499gr), premature infants, intrauterine growth delay, short interval between pregnancies and maternal substance use (tobacco, alcohol, opiates). Moreover, factors related to infant's sleep environment such as the prone or side sleeping position and thick coverlet increase the risk of sudden death in infants. Also, the combination of risk factors such as that of prone sleeping position and soft bed mattress are linked to a 20-fold increased risk of death. Finally, polymorphisms in the serotonin transporter gene (5-HTT), viral respiratory infections, long Q-T (responsible for the presence of fatal arrhythmia) are related to the SIDS.Literature review indicates that each individual risk factor contributes to the appearance of SIDS and the establishment of certain protective measures for parents and health professionals has reduced its prevalence. But the precise identification of the SIDS causes and how these contribute to the occurrence of sudden death in neonates and infants, remains a challenge for health professionals.",
+   "url": "",
+   "year": "2011",
+   "journal": "Hippokratia",
+   "pmid": "22110293",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40840971",
+   "engine": "pubmed",
+   "title": "Socioeconomic inequalities in infant mortality in Colombia: a nationwide cohort study during 10 years.",
+   "text": "Although socioeconomic inequalities in infant mortality are well-documented globally, there is limited evidence from longitudinal studies, particularly in low-income and middle-income countries. This study investigates the association between maternal socioeconomic conditions, health system affiliation and infant mortality, and it measures the related socioeconomic inequalities in Colombia over a decade. A retrospective cohort study was conducted using data from the Unified Affiliation Registry on all singleton live births in Colombia from 1 January 2011 to 31 December 2020. Birth and death records were linked using anonymised maternal IDs. The primary outcome was 1-year survival. Key exposures included maternal educational level, health system enrolment scheme and area of residence. Cox regression models were used to estimate HRs, adjusting for relevant covariates. The Relative Index of Inequality (RII) and the Slope Index of Inequality (SII) were also calculated. Among the 5 951 953 live births recorded, 5 605 111 were analysed. Significant inequalities were noted based on maternal education, health system affiliation and area of residence. Children of mothers with primary or lower education had a 50% higher risk of dying in the first year (adjusted HR (aHR) 1.50; 95% CI 1.44 to 1.56). Those with uninsured mothers had a 61% higher risk compared with those with mothers in the contributory health scheme (aHR 1.61; 95% CI 1.54 to 1.68). Additionally, children of mothers in dispersed rural areas had an 8% higher risk of first-year mortality compared with those in urban municipal centres (aHR 1.08; 95% CI 1.05 to 1.11). There was a clear pattern of social gradients in infant mortality (educational level: RII 1.55, 95% CI 1.49 to 1.62, and SII 4.12, 95% CI 3.76 to 4.48; health insurance scheme: RII 1.67, 95% CI 1.60 to 1.73 and SII 4.78, 95% CI 4.42 to 5.14; residence's zone: RII 1.12, 95% CI 1.07 to 1.17 and 1.04, 95% CI 0.63 to 1.44) and a notable increasing trend in educational inequalities (The RII and SII revealed increasing from 2011 to 2020 (RII from 1.18 to 1.92; SII from 1.59 to 5.74)). Despite Colombia's economic growth, the persistence and increase of socioeconomic inequalities in infant mortality found in this analysis highlight the need for comprehensive policy reforms targeting healthcare access and socioeconomic conditions.",
+   "url": "",
+   "year": "2025",
+   "journal": "BMJ global health",
+   "pmid": "40840971",
+   "doi": "10.1186/1741-7015-12-95",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29936660",
+   "engine": "pubmed",
+   "title": "Disparities in Risk Factors and Birth Outcomes Among American Indians in North Dakota.",
+   "text": "Objectives High infant mortality rates among American Indians in North Dakota contribute to a 20-year gap in average age at death compared to whites. Geographic- and race-specific health disparities data to drive policy making and interventions are not well disseminated. The current study examines prenatal risk factors and birth outcomes between American Indian and whites in North Dakota. Methods A retrospective descriptive analysis of North Dakota live births from 2007 to 2012 was conducted. Period prevalence and prevalence ratios were calculated. Results The infant mortality rate from 2010 to 2012 for infants born to American Indian women was 3.5 times higher than whites. Racial disparities existed in education, teen births, tobacco use during pregnancy, and breastfeeding initiation. Disparities widened for inadequate prenatal care, illegal drug use during pregnancy, and infant mortality from 2007-2009 to 2010-2012 and narrowed for sexually transmitted infections and alcohol use during pregnancy. Conclusions for Practice American Indians are disproportionately affected by poor pregnancy and birth outcomes in North Dakota. Future geographic-specific American Indian research is warranted to aid current and future public health interventions.",
+   "url": "",
+   "year": "2018",
+   "journal": "Maternal and child health journal",
+   "pmid": "29936660",
+   "doi": "10.1007/s10995-018-2551-9",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31022657",
+   "engine": "pubmed",
+   "title": "Gastroschisis during gestation: prognostic factors of neonatal mortality from prenatal care to postsurgery.",
+   "text": "To evaluate the prognostic factors related to mortality in neonates with gastroschisis, ranging from prenatal care to corrective surgery. A retrospective cohort study was conducted and included neonates with gastroschisis who underwent surgical correction from 2010 to 2015. The patients were divided into two groups based on postoperative outcomes: those who were discharged and those who died postoperatively. Data regarding demographics, prenatal history, delivery route, surgery and postoperative outcomes were collected in both groups. In total, 168 patients were eligible; 82 (48.8%) were discharged, and 86 (51.2%) died postoperatively. Fewer prenatal visits (4.85 versus 6.05 visits, P = 0.004), delayed prenatal diagnosis (27.6 versus 22.2 weeks of gestational age, P = 0.005), low birth weight (2159 versus 2444 g, P < 0.001), intestinal injury (OR 5.5, P = 0.001) and sepsis (OR 112.1, P < 0.001) were associated with infant mortality. The type of delivery and the mean time between birth and the first corrective surgery (16.2 versus 21.1 h, P = 0.071) were not associated with increased neonatal mortality; however, the newborns who underwent their first corrective surgery after less than 4 h of life had lower mortality, and surgery performed after more than 4 h of life increased the risk of mortality (OR 2.7, CI 1.2-6.3, P 0.014). The mortality rate was high (51.2%) and was associated with inadequate prenatal care, low birth weight, gestational age, the severity of intestinal injury, infection and septicemia.",
+   "url": "",
+   "year": "2019",
+   "journal": "European journal of obstetrics, gynecology, and reproductive biology",
+   "pmid": "31022657",
+   "doi": "10.1016/j.ejogrb.2019.04.015",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:20920001",
+   "engine": "pubmed",
+   "title": "Time from pregnancy recognition to prenatal care and associated newborn outcomes.",
+   "text": "To examine the relationship between newborn outcomes and late prenatal care initiation after recognition of pregnancy. Secondary data analysis of the Pregnancy Risk Assessment and Monitoring System (PRAMS) data for the United States. Twenty-nine states. Women of childbearing age (135,623) who resided in 29 states in the PRAMS study who received prenatal care and had live births. Population-based survey from 2000 through 2004 that examined four newborn outcomes: prematurity, low birth weight (LBW), admission into Neonatal Intensive Care Unit (NICU), and infant mortality. The average time lag (difference between the time of pregnancy recognition and initiation of prenatal care) for the study was 3.2 weeks (99% CI [3.12, 3.21]). Women who recognized their pregnancies before 6 weeks had a longer lag time (3.5 weeks, 99% CI [3.43, 3.53]) than women who recognized their pregnancies later (2.1 weeks, 99% CI [1.96, 2.15]). After adjusting for confounders including the timing of pregnancy recognition, longer time lag was associated with reduced risks of prematurity (odds ratio [OR]=0.99, 99% Confidence Interval [CI] [0.97, 1.00], p<.01), LBW (OR=0.98, 99% CI [0.97, 0.99], p<.01) and NICU admission (OR=0.99, 99% CI [0.98, 1.00], p<.01) but not with infant mortality (OR=1.00, 99% CI [0.95, 1.05], p>.01). Average time lag from pregnancy recognition to prenatal care was not associated with poor newborn outcomes once results were adjusted for time of pregnancy recognition and other confounders.",
+   "url": "",
+   "year": "2010",
+   "journal": "Journal of obstetric, gynecologic, and neonatal nursing : JOGNN",
+   "pmid": "20920001",
+   "doi": "10.1111/j.1552-6909.2010.01167.x",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:34609027",
+   "engine": "pubmed",
+   "title": "Does a Rising Median Income Lift All Birth Weights? County Median Income Changes and Low Birth Weight Rates Among Births to Black and White Mothers.",
+   "text": "Policy Points Policies that increase county income levels, particularly for middle-income households, may reduce low birth weight rates and shrink disparities between Black and White infants. Given the role of aggregate maternal characteristics in predicting low birth weight rates, policies that increase human capital investments (e.g., funding for higher education, job training) could lead to higher income levels while improving population birth outcomes. The association between county income levels and racial disparities in low birth weight is independent of disparities in maternal risks, and thus a broad set of policies aimed at increasing income levels (e.g., income supplements, labor protections) may be warranted. Low birth weight (LBW; <2,500 grams) and infant mortality rates vary among place and racial group in the United States, with economic resources being a likely fundamental contributor to these disparities. The goals of this study were to examine time-varying county median income as a predictor of LBW rates and Black-White LBW disparities and to test county prevalence and racial disparities in maternal sociodemographic and health risk factors as mediators. Using national birth records for 1992-2014 from the National Center for Health Statistics, a total of approximately 27.4 million singleton births to non-Hispanic Black and White mothers were included. Data were aggregated in three-year county-period observations for 868 US counties meeting eligibility requirements (n = 3,723 observations). Sociodemographic factors included rates of low maternal education, nonmarital childbearing, teenage pregnancy, and advanced-age pregnancy; and health factors included rates of smoking during pregnancy and inadequate prenatal care. Among other covariates, linear models included county and period fixed effects and unemployment, poverty, and income inequality. An increase of $10,000 in county median income was associated with 0.34 fewer LBW cases per 100 live births and smaller Black-White LBW disparities of 0.58 per 100 births. Time-varying county rates of maternal sociodemographic and health risks mediated the association between median income and LBW, accounting for 65% and 25% of this estimate, respectively, but racial disparities in risk factors did not mediate the income association with Black-White LBW disparities. Similarly, county median income was associated with very low birth weight rates and related Black-White disparities. Efforts to increase income levels-for example, through investing in human capital, enacting labor union protections, or attracting well-paying employment-have broad potential to influence population reproductive health. Higher income levels may reduce LBW rates and lead to more equitable outcomes between Black and White mothers.",
+   "url": "",
+   "year": "2022",
+   "journal": "The Milbank quarterly",
+   "pmid": "34609027",
+   "doi": "10.1186/s12884-019-2190-1",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:25447630",
+   "engine": "pubmed",
+   "title": "Incidence and determinants of sudden infant death syndrome: a population-based study on 37 million births.",
+   "text": "The objective of our study is to measure the incidence of sudden infant death syndrome (SIDS), estimate the birth to death interval, and identify associated maternal and infant risk factors. We carried out a population-based cohort study on 37 418 280 births using data from the Centers for Disease Control and Prevention's \"Linked Birth-Infant Death\" and \"Fetal Death\" data files from 1995 to 2004. Descriptive statistics and cox-proportional hazard models were used to estimate the adjusted effect of maternal and newborn characteristics on the risk of SIDS. There were 24 101 cases of SIDS identified for an overall 10-year incidence of 6.4 cases per 10 000 births. Over the study period, the incidence decreased from 8.1 to 5.6 per 10 000 and appeared to be most common among infants aged 2-4 months. Risk factors included maternal age <20 years, black, non-Hispanic race, smoking, increasing parity, inadequate prenatal care, prematurity and growth restriction. While the incidence of SIDS in the US has declined, it currently remains the leading cause of post-neonatal mortality, highlighting an important public health priority. Educational campaigns should be targeted towards mothers at increased risk in order to raise their awareness of modifiable risk factors for SIDS such as maternal smoking and inadequate prenatal care.",
+   "url": "",
+   "year": "2015",
+   "journal": "World journal of pediatrics : WJP",
+   "pmid": "25447630",
+   "doi": "10.1007/s12519-014-0530-9",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:23010860",
+   "engine": "pubmed",
+   "title": "Pregnancy and birth outcome improvements for American Indians in the Healthy Start project of the Inter-Tribal Council of Michigan, 1998-2008.",
+   "text": "American Indians living in Michigan experience disproportionately high rates of infant mortality. This 11-year (1998-2008) cohort study evaluated impacts of a Healthy Start (HS) program administered by the Inter-Tribal Council of Michigan (ITCM) on perinatal outcomes. Women who enrolled in ITCM's HS program (\"exposed\") were compared with non-enrolled (\"unexposed\") for four outcomes: low birth weight (LBW), small for gestational age, preterm birth, and inadequate prenatal care. To classify exposed and unexposed women and their children, Michigan vital records data were linked with HS enrollment records to identify participants and non-participants among all American Indian births. Logistic regression was used to calculate odds ratios for the four outcomes of interest. Analyses were stratified for high and low access to care based on Medically Underserved Area (MUA) designation for a woman's county of residence. Of 4,149 American Indian births during the period, 872 were to women who enrolled prenatally in HS. Although unstratified analysis showed no differences between HS participants and non-participants, stratified analyses demonstrated that participants from MUA counties had decreased odds of LBW and inadequate prenatal care. Results suggest that in MUA counties where participants and non-participants are at similar risk for poor outcomes, HS may be reducing barriers and improving outcomes. In non-MUA counties participants had similar outcomes as non-participants. These results may reflect a wider disparity in risk factors between the two groups in non-MUA counties. The complex interplay among need, access, and benefit complicates analyses and suggests the importance of more in-depth and focused studies.",
+   "url": "",
+   "year": "2013",
+   "journal": "Maternal and child health journal",
+   "pmid": "23010860",
+   "doi": "10.1007/s10995-012-1075-y",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:10517072",
+   "engine": "pubmed",
+   "title": "Effect of prenatal care on infant mortality rates according to birth-death certificate files.",
+   "text": "Infant mortality has decreased nationwide; however, our national rates still log behind those of other industrialized countries, especially the rates for minority groups. This study evaluates the effect of prenatal care and risk factors on infant mortality rates in Chicago. Using linked infant birth and death certificates of Chicago residents for 1989-1995, a total of 5838 deaths occurring during the first year of life were identified. Birth certificate variables, especially prenatal care, were reviewed. Variables were compared by stratified analysis. Pearson chi 2 analysis and odd ratios (ORs) were computed. Infant mortality rate (IMR) in Chicago decreased from 17 in 1989 to 12.6 in 1995 (P < .0001). Some factors increased IMR several fold: prematurity (OR 17.43), no prenatal care (OR 4.07), inadequate weight gain (OR 2.95), African-American ethnicity (OR 2.55), and inadequate prenatal care (OR 2.03). Compared with no care, prenatal care was associated with lower IMR; however, early care was associated with higher IMR and ORs than later care. These results demonstrate prenatal care is associated with lower IMR; however, compared with late prenatal care, early care does not improve IMR. Further studies should evaluate whether improving the quality of care improves IMRs.",
+   "url": "",
+   "year": "1999",
+   "journal": "Journal of the National Medical Association",
+   "pmid": "10517072",
+   "doi": null,
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:22836820",
+   "engine": "pubmed",
+   "title": "Inadequate prenatal care utilization and risks of infant mortality and poor birth outcome: a retrospective analysis of 28,729,765 U.S. deliveries over 8 years.",
+   "text": "To evaluate the association between adequacy of prenatal care utilization and risk of fetal and neonatal mortality and adverse outcomes. We conducted a population-based cohort study using the Center for Disease Control and Prevention's Linked Birth-Infant Death and Fetal Death data on all deliveries in the United States between 1995 and 2002. Inclusion criteria were singleton births ≥22 weeks of gestation with no known congenital malformation. Inadequate prenatal care was defined according to the Adequacy of Prenatal Care Utilization Index, and its effect on fetal and neonatal death was estimated using unconditional logistic regression analysis adjusting for maternal age, race, education, and other confounding variables. During our 8-year study period, 32,206,417 births occurred, 28,729,765 (89.2%) of which met inclusion criteria. Inadequate prenatal care utilization occurred in 11.2% of expectant mothers, more commonly among women ≤20 years, black non-Hispanic and Hispanic women, and those without high school education. Relative to adequate care, inadequate care was associated with increased risk of prematurity 3.75 (3.73 to 3.77), stillbirth 1.94 (1.89 to 1.99), early neonatal dearth 2.03 (1.97 to 2.09), late neonatal death 1.67 (1.59 to 1.76), and infant death 1.79 (1.76 to 1.82). Risk of prematurity, stillbirth, early and late neonatal death, and infant death increased linearly with decreasing care. Given the population effect of this association, public health initiatives should target program expansion to ensure timely and adequate access, particularly for women ≤20 years, Black non-Hispanic and Hispanic women, and those without high school education.",
+   "url": "",
+   "year": "2012",
+   "journal": "American journal of perinatology",
+   "pmid": "22836820",
+   "doi": "10.1055/s-0032-1316439",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:12777585",
+   "engine": "pubmed",
+   "title": "Perinatal outcomes in two dissimilar immigrant populations in the United States: a dual epidemiologic paradox.",
+   "text": "Previous studies have addressed perinatal outcomes in Hispanic, black, and white non-Hispanic women and demonstrated that although foreign-born Mexican American women have many demographic and socioeconomic risk factors, their rates of low birth weight (LBW) infants and infant mortality are similar to those of white women. This phenomenon has been termed an epidemiologic paradox. There have been no population-based studies on women of Asian Indian origin, a relatively new, highly educated, and affluent immigrant group that has been reported to have a high rate of LBW infants. The objective of this study was to define the sociodemographic risk profile and perinatal outcomes in women of Asian Indian birth and to compare these outcomes to foreign-born Mexican American and US-born black and white women. The vital records for self-reported foreign-born Asian Indian (0.8%) and Mexican women (26.7%) and US-born black (31.2%) and white women (31.2%) were extracted from California's 1 622 324 births, 1995-1997. Sociodemographic risk profiles; the percentage of LBW, very low birth weight (VLBW), prematurity, and intrauterine growth retardation (less than third percentile); and percentage of fetal, neonatal, and postneonatal death rates were compared. Logistic models were used to estimate the importance of selected sociodemographic and medical factors to the prediction of LBW infants in each racial/ethnic group. When compared with whites, US-born blacks and foreign-born Mexican mothers were at increased risk for adverse perinatal outcomes on the basis of higher levels of inadequate prenatal care, teen births, Medi-Cal paid delivery, and lower levels of maternal and paternal education. Foreign-born Asian Indian mothers had good prenatal care, were rarely teenagers, had dramatically higher levels of both maternal and paternal education, and had the lowest percentage of deliveries paid for by Medi-Cal. Black infants had the highest rates of prematurity; intrauterine growth retardation; LBW; and fetal, neonatal, and postneonatal mortality. Paradoxically, despite their high-risk profile, Mexicans did not have elevated levels of LBW or neonatal mortality. Conversely, Asian Indian infants, although seemingly of low sociodemographic risk, had high levels of LBW, growth retardation, and fetal mortality. Logistic regression analysis of independent risk factors for giving birth to an LBW infant showed higher maternal education, early access to prenatal care, and having private insurance to be protective in white non-Hispanic and black but not in Asian Indian and Mexican-born women. Despite their high socioeconomic status and early entry into care, foreign-born Asian Indian women have a paradoxically higher incidence of LBW infants and fetal deaths when compared with US-born whites. Factors that protect from giving birth to an LBW infant in white women were not protective among Asian Indian women. Current knowledge regarding factors that confer a perinatal advantage or disadvantage is unable to explain this new epidemiologic paradox. These findings highlight the need for additional research into both epidemiologic and biological risk factors that determine perinatal outcomes.",
+   "url": "",
+   "year": "2003",
+   "journal": "Pediatrics",
+   "pmid": "12777585",
+   "doi": "10.1542/peds.111.6.e676",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Multicenter Study"
+   ]
+  },
+  {
+   "id": "pmid:32447407",
+   "engine": "pubmed",
+   "title": "State- and county-level income inequality and infant mortality in the USA in 2010: a cohort study.",
+   "text": "We examined the relationship between income inequality and the risk for infant/neonatal mortality at the state and county level and tested possible mediators of this relationship. We first linked state and county Gini coefficients to US Vital Statistics 2010 Cohort Linked Birth and Infant Death records (n = 3,954,325). We then fit multilevel models to test whether income inequality was associated with infant/neonatal mortality. County-level factors were tested as potential mediators. Adjusted analyses indicated that income inequality at the county level-but not at the state level-was associated with increased odds of infant mortality (OR 1.14, 95% CI 1.10, 1.18) and neonatal death (OR 1.17, 95% CI 1.12, 1.23). Our mediators explained most of this variation. Bivariate analyses revealed associations between 3 county-level measures-patient-to-physician ratio, the violent crime rate, and sexually transmitted infection rate-and infant and neonatal mortality. Proportion of college-educated adults was associated with decreased odds for neonatal mortality. Local variations in access to care, the rate of sexually transmitted disease, and crime are associated with infant mortality, while variations in college education in addition to these mediators explain neonatal mortality. To reduce infant and neonatal mortality, experiments are needed to examine the effectiveness of policies targeted at reducing income inequality and improving healthcare access, policing, and educational opportunities.",
+   "url": "",
+   "year": "2020",
+   "journal": "International journal of public health",
+   "pmid": "32447407",
+   "doi": "10.1007/s00038-020-01388-1",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:19306592",
+   "engine": "pubmed",
+   "title": "Lessons learned: the unintended consequences of policy decisions affecting maternity services for Pittsburgh's African Americans.",
+   "text": "In the Pittsburgh region, as elsewhere, the Black infant mortality rate, reflecting overall health disparities, is higher than the rate for White babies. This study suggests that the answer to the infant mortality racial disparity question may lie partially in the characteristics and availability of prenatal care as well as broader changes in the social and economic environment. Numerous known risk factors associated with infant mortality have been present for as long as statistics have been recorded. Only wide ranging comprehensive programs will combat such factors as low income, education, teenage motherhood, unemployment, and inadequate housing. The other more specific factors of low birth weight and inadequate prenatal care, however, can be addressed by providing adequate prenatal care in a setting that is accessible and designed specifically with the cultural awareness and concerns of the African American community in mind. The strategies of fifty years ago offer some insights that are worth noting as policy planners begin to design and implement new programs to combat the continuing tragedy of African American infant mortality.",
+   "url": "",
+   "year": "2007",
+   "journal": "Social work in public health",
+   "pmid": "19306592",
+   "doi": "10.1080/19371910802151994",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29517506",
+   "engine": "pubmed",
+   "title": "Absolute risks of obstetric outcomes by maternal age at first birth: a population-based cohort.",
+   "text": "First deliveries in women older than 35, 40, or 45 years are at increased risk for adverse pregnancy outcomes compared with those in younger women. However, specific relationships between each additional year of maternal age and pregnancy risks remain unclear, and absolute risks at each maternal age are not known. Using a population-based cohort of nulliparous women in British Columbia, Canada, from 2004 to 2014 (n = 203,414), We examined relationships between maternal age (modeled flexibly to allow curvilinear shapes) and pregnancy outcomes using logistic regression. We plotted absolute predicted risks to display curves from age 20 to 50 estimated for two risk profiles: (1) population average values of all risk factors; (2) a low-risk profile without preexisting diabetes/hypertension, smoking, prior spontaneous/therapeutic abortion, diagnosed infertility, inadequate prenatal care, low income, rural residence, or obesity. Risks of hypertensive disorders increased gradually until age 35, then accelerated. Risk of multiple gestations, major congenital anomalies, and maternal mortality or severe morbidity increased slowly until age 30, then accelerated. Cesarean delivery and gestational diabetes risks increased linearly with age. While indicated preterm delivery increased rapidly with maternal age, spontaneous preterm delivery did not. Stillbirth, neonatal mortality, and infant mortality had j-shaped relationships with maternal age, with nadirs near 30. Despite age-related increases, risks of severe outcomes remained low for women 35 and 40: < 1-2% for severe maternal morbidity and 5-7% for fetal-infant composite. This study provides risks for specific maternal ages to inform clinical counseling and public health messaging regarding the potential implications of delayed childbearing.",
+   "url": "",
+   "year": "2018",
+   "journal": "Epidemiology (Cambridge, Mass.)",
+   "pmid": "29517506",
+   "doi": "10.1097/EDE.0000000000000818",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:15608894",
+   "engine": "pubmed",
+   "title": "Infant mortality: comparison between two birth cohorts from Southeast and Northeast, Brazil.",
+   "text": "To obtain population estimates and profile risk factors for infant mortality in two birth cohorts and compare them among cities of different regions in Brazil. In Ribeirão Preto, southeast Brazil, infant mortality was determined in a third of hospital live births (2,846 singleton deliveries) in 1994. In São Luís, northeast Brazil, data were obtained using systematic sampling of births stratified by maternity unit (2,443 singleton deliveries) in 1997-1998. Mothers answered standardized questionnaires shortly after delivery and information on infant deaths was retrieved from hospitals, registries and the States Health Secretarys' Office. The relative risk (RR) was estimated by Poisson regression. In São Luís, the infant mortality rate was 26.6/1,000 live births, the neonatal mortality rate was 18.4/1,000 and the post-neonatal mortality rate was 8.2/1,000, all higher than those observed in Ribeirão Preto (16.9, 10.9 and 6.0 per 1,000, respectively). Adjusted analysis revealed that previous stillbirths (RR=3.67 vs 4.13) and maternal age <18 years (RR=2.62 vs 2.59) were risk factors for infant mortality in the two cities. Inadequate prenatal care (RR=2.00) and male sex (RR=1.79) were risk factors in São Luís only, and a dwelling with 5 or more residents was a protective factor (RR=0.53). In Ribeirão Preto, maternal smoking was associated with infant mortality (RR=2.64). In addition to socioeconomic inequalities, differences in access to and quality of medical care between cities had an impact on infant mortality rates.",
+   "url": "",
+   "year": "2004",
+   "journal": "Revista de saude publica",
+   "pmid": "15608894",
+   "doi": "10.1590/s0034-89102004000600004",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  }
+ ],
+ "note": ""
+}

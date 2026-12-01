@@ -1,0 +1,25 @@
+{
+ "exposure_terms": [
+  "pre-pregnancy hypertension",
+  "chronic hypertension",
+  "maternal hypertension",
+  "hypertensive disorders of pregnancy",
+  "high blood pressure"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "SIDS",
+  "sudden infant death",
+  "infant mortality"
+ ],
+ "pubmed": [
+  "(\"maternal hypertension\"[tiab] OR \"chronic hypertension\"[tiab] OR \"pre-pregnancy hypertension\"[tiab] OR \"prepregnancy hypertension\"[tiab] OR \"hypertensive disorders of pregnancy\"[tiab] OR \"Hypertension, Pregnancy-Induced\"[Mesh]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+  "(\"pre-pregnancy hypertension\"[tiab] OR \"prepregnancy hypertension\"[tiab] OR \"chronic hypertension\"[tiab] OR \"pre-existing hypertension\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab]) AND (\"maternal health\" OR \"pre-pregnancy\" OR \"prepregnancy\" OR \"chronic conditions\" OR diabetes OR obesity)",
+  "(\"chronic hypertension\"[tiab] OR \"maternal hypertension\"[tiab] OR \"hypertensive disorders of pregnancy\"[tiab]) AND (\"infant mortality\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab]) AND (\"birth certificate\"[tiab] OR \"linked birth\"[tiab] OR cohort[tiab] OR \"case-control\"[tiab] OR population-based[tiab])"
+ ],
+ "web": [
+  "does chronic hypertension in mothers increase the risk of SIDS",
+  "high blood pressure before pregnancy and sudden unexpected infant death risk"
+ ]
+}

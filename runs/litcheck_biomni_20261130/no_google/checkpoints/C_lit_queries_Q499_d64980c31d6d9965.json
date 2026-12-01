@@ -1,0 +1,23 @@
+{
+ "exposure_terms": [
+  "maternal smoking",
+  "smoking during pregnancy",
+  "prenatal smoking",
+  "tobacco"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "sudden infant death",
+  "SIDS"
+ ],
+ "pubmed": [
+  "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab] OR \"Tobacco Smoking\"[Mesh]) AND (\"Sudden Infant Death\"[Mesh] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab])",
+  "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab]) AND (SUID[tiab] OR SIDS[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab]) AND (\"postconceptional age\"[tiab] OR \"postmenstrual age\"[tiab] OR \"gestational age\"[tiab] OR \"age at death\"[tiab] OR preterm[tiab])",
+  "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab]) AND (SUID[tiab] OR SIDS[tiab] OR \"sudden unexpected infant death\"[tiab]) AND (\"birth cohort\"[tiab] OR \"linked birth\"[tiab] OR \"dose-response\"[tiab] OR \"population attributable\"[tiab])"
+ ],
+ "web": [
+  "maternal smoking during pregnancy SIDS risk by baby's age after conception",
+  "smoking during pregnancy sudden unexpected infant death SUID preterm postmenstrual age"
+ ]
+}

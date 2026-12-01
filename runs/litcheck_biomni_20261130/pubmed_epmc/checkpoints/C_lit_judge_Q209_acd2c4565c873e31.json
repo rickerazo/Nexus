@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:23580045",
+   "quote": "Research suggests that alcohol use during pregnancy may increase the risk of miscarriage, stillbirth, preterm delivery, and sudden infant death syndrome.",
+   "bears_on": "A review of the core association between prenatal alcohol exposure and SIDS. It also notes problems with exposure measurement and confounding."
+  },
+  {
+   "record_id": "pmid:36172920",
+   "quote": "Risk of SIDS was 130-280% higher in infants with parental SA compared to infants with no parental SA.",
+   "bears_on": "A Swedish population register study (N = 4.2 million). Parental alcohol and drug abuse was linked to higher SIDS risk, but alcohol is combined with drugs and the timing is not limited to pregnancy."
+  },
+  {
+   "record_id": "pmid:35726558",
+   "quote": "avoidance of exposure to nicotine, alcohol, marijuana, opioids, and illicit drugs",
+   "bears_on": "The 2022 AAP guidance lists avoiding alcohol exposure as a SIDS risk-reduction measure."
+  },
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Major modifiable risk factors include maternal and paternal smoking, drug use, alcohol use, and insufficient prenatal care.",
+   "bears_on": "A review of more than 85 studies lists maternal alcohol use as a modifiable SIDS risk factor."
+  },
+  {
+   "record_id": "pmid:31891356",
+   "quote": "may result in behavioral and attention disorders, as well as an increased predisposition to sudden infant death syndrome",
+   "bears_on": "A review of a possible mechanism: prenatal alcohol exposure, autonomic dysfunction, and SIDS. It says larger prospective studies are still needed to confirm causation."
+  },
+  {
+   "record_id": "pmid:28326963",
+   "quote": "The study mission is to determine the role of prenatal alcohol and/or cigarette smoke exposure in adverse pregnancy outcomes",
+   "bears_on": "Shows that a large prospective cohort (Safe Passage / PASS, 12,000 dyads) was built to answer this question. Its SIDS results are not among the retrieved records."
+  }
+ ],
+ "what_is_known": "Reviews, AAP guidance and a large Swedish register study treat maternal alcohol use as a likely SIDS risk factor. The register study found 130–280% higher SIDS risk with parental substance abuse. However, the alcohol-specific evidence is described as suggestive and hard to separate from smoking and drug use.",
+ "what_remains_open": "None of the retrieved records gives a pooled or adjusted estimate for alcohol use during pregnancy alone and SUID (as opposed to SIDS only). Open questions include dose and timing (trimester, binge drinking) and separating alcohol from co-exposures such as smoking and from postnatal caregiver drinking. The Safe Passage cohort was designed for this question, but its SIDS findings were not among the retrieved records."
+}

@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:15082732",
+   "quote": "An increased risk of sudden unexpected death in infancy was reported in 51 studies and 32 of 33 studies reporting graded measures of socioeconomic status showed a dose-response relation",
+   "bears_on": "Systematic review of 52 studies establishing the SES–sudden unexpected infant death association with dose-response"
+  },
+  {
+   "record_id": "pmid:23823880",
+   "quote": "the poorest neighbourhood income quintile had a higher hazard of neonatal death (adjusted HR 1.24, 95% CI 1.15-1.34), postneonatal death (adjusted HR 1.58, 95% CI 1.41-1.76) and SIDS (adjusted HR 1.83, 95% CI 1.49-2.26)",
+   "bears_on": "Large population-based Canadian cohort confirming the income–SIDS association"
+  },
+  {
+   "record_id": "pmid:33730532",
+   "quote": "The relative risk of term infant deaths as a result of SUDI was 1.6 (95% CI, 1.5-1.8) times higher in medium-poverty counties and 2.3 (95% CI, 1.2-2.5) times higher in high-poverty counties",
+   "bears_on": "US national data linking county poverty to SUDI"
+  },
+  {
+   "record_id": "pmid:34787305",
+   "quote": "The SUID rate increased among those born to women without a bachelor's degree across racial and ethnic groups",
+   "bears_on": "SES (maternal education) differences in SUID trends in the US"
+  },
+  {
+   "record_id": "pmid:36511387",
+   "quote": "marked variation in SUDI risk by DHB, but this is explained by socio-economic and demographic variation within DHBs",
+   "bears_on": "New Zealand population cohort showing deprivation explains regional SUDI variation"
+  },
+  {
+   "record_id": "pmid:34956982",
+   "quote": "Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age, low prenatal care",
+   "bears_on": "US state study finding low maternal education independently associated with SIDS"
+  }
+ ],
+ "what_is_known": "A systematic review of 52 studies found that lower socioeconomic status raises the risk of sudden unexpected infant death, with a dose-response pattern. In most of the studies that adjusted for them, the link held after accounting for maternal smoking and birth weight. Large population studies from Canada, the US and New Zealand confirm the link using neighbourhood income, county poverty, maternal education and area deprivation.",
+ "what_remains_open": ""
+}

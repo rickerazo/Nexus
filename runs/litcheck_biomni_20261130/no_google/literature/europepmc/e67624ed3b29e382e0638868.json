@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"pre-pregnancy\"[tiab] OR prepregnancy[tiab] OR preconception[tiab]) AND (smoking OR obesity OR \"body mass index\" OR diabetes OR hypertension OR depression OR alcohol) AND (\"sudden unexpected infant death\" OR SUID OR \"sudden infant death\" OR SIDS)",
+ "retrieved_at": "2026-12-01T01:43:57.612688Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

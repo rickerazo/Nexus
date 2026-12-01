@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"prenatal alcohol\"[tiab] OR \"maternal alcohol\"[tiab] OR alcohol[tiab] OR drinking[tiab] OR \"Alcohol Drinking\"[MeSH] OR \"Prenatal Exposure Delayed Effects\"[MeSH]) AND (\"Sudden Infant Death\"[MeSH] OR \"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+ "retrieved_at": "2026-12-01T01:42:13.731963Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

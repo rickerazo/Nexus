@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "bed sharing",
+  "bed-sharing",
+  "co-sleeping",
+  "cosleeping",
+  "postconceptional age",
+  "postmenstrual age"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "SIDS",
+  "sudden infant death"
+ ],
+ "pubmed": [
+  "(\"bed sharing\"[tiab] OR \"bed-sharing\"[tiab] OR \"co-sleeping\"[tiab] OR cosleeping[tiab]) AND (SUID[tiab] OR SIDS[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+  "(\"bed sharing\"[tiab] OR \"bed-sharing\"[tiab] OR \"co-sleeping\"[tiab] OR cosleeping[tiab]) AND (SUID[tiab] OR SIDS[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab]) AND (\"postconceptional age\"[tiab] OR \"postmenstrual age\"[tiab] OR \"gestational age\"[tiab] OR preterm[tiab] OR \"infant age\"[tiab] OR \"age-specific\"[tiab])",
+  "(\"postconceptional age\"[tiab] OR \"postmenstrual age\"[tiab]) AND (SUID[tiab] OR SIDS[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab])",
+  "(\"bed sharing\"[tiab] OR \"bed-sharing\"[tiab] OR \"co-sleeping\"[tiab]) AND (SIDS[tiab] OR \"sudden infant death\"[tiab] OR SUID[tiab]) AND (\"case-control\"[tiab] OR meta-analysis[pt] OR \"individual level\"[tiab]) AND (age[tiab] OR months[tiab])"
+ ],
+ "web": [
+  "does bed sharing risk of SIDS change with baby's age or preterm birth postconceptional age",
+  "bed-sharing sudden unexpected infant death SUID risk by age young infants vs older infants"
+ ]
+}

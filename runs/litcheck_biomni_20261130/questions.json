@@ -1,0 +1,137 @@
+[
+ {
+  "id": "Q499",
+  "statement": "Is there an association between maternal smoking during pregnancy and incidence rates of SUID at different postconceptional age stages?",
+  "rationale": "Identifying if smoking poses varying risks based on developmental milestones can inform targeted interventions."
+ },
+ {
+  "id": "Q247",
+  "statement": "Does socioeconomic status play a role in the incidence of SUID?",
+  "rationale": "Does socioeconomic status play a role in the incidence of SUID?"
+ },
+ {
+  "id": "Q319",
+  "statement": "The proportion of mothers with pre-pregnancy hypertension among SUID cases is higher compared to the weighted prevalence in the general population.",
+  "rationale": "This study aims to compare the prevalence of maternal pre-pregnancy health conditions between SUID cases and a representative sample of the general population. The design uses case-population comparison, which can establish whether there is an association but not causality or incidence rates."
+ },
+ {
+  "id": "Q697",
+  "statement": "How does preterm birth influence the incidence rate of SUID across different postconceptional age intervals?",
+  "rationale": "Determining if prematurity affects risk differently depending on developmental timing can improve targeted prevention strategies."
+ },
+ {
+  "id": "Q337",
+  "statement": "Is there an association between maternal smoking during pregnancy and SUID incidence?",
+  "rationale": "Maternal smoking is known to be a risk factor for several adverse health outcomes in infants."
+ },
+ {
+  "id": "Q209",
+  "statement": "Is there an association between maternal alcohol use during pregnancy and SUID incidence?",
+  "rationale": "Maternal alcohol consumption can impact fetal development."
+ },
+ {
+  "id": "Q605",
+  "statement": "Does infant feeding method impact SUID incidence?",
+  "rationale": "Infant feeding methods can influence nutrition and health outcomes."
+ },
+ {
+  "id": "Q537",
+  "statement": "The proportion of SUID cases among infants born to mothers with different pre-pregnancy health behaviors and conditions varies.",
+  "rationale": "This study design uses the case series (ncfrp_v51) for numerator, population reference (prams_p7_arf, prams_p8_arf) for exposure prevalence, and denominator source (cdc_natl15) to estimate live births stratified by maternal pre-pregnancy health behaviors. The design can identify associations but cannot establish causation or fully control for confounding variables."
+ },
+ {
+  "id": "Q321",
+  "statement": "Does prematurity influence SUID incidence?",
+  "rationale": "Premature birth is known to be associated with various health complications, including respiratory issues."
+ },
+ {
+  "id": "Q152",
+  "statement": "Does prenatal care influence SUID incidence?",
+  "rationale": "Prenatal care can affect the health of both mother and infant."
+ },
+ {
+  "id": "Q978",
+  "statement": "The proportion of mothers who had pre-pregnancy health checks for chronic diseases, high blood pressure, diabetes, and depression/anxiety is compared between SUID cases and PRAMS mothers from 2012-2015.",
+  "rationale": "This study design compares the use of pre-pregnancy health checks between SUID cases and a population reference using available data sources. The variables are measurable in both datasets, allowing for a valid comparison."
+ },
+ {
+  "id": "Q576",
+  "statement": "Is preterm birth associated with an increased risk of SUID?",
+  "rationale": "Is preterm birth associated with an increased risk of SUID?"
+ },
+ {
+  "id": "Q284",
+  "statement": "Is there an association between maternal education and SUID incidence?",
+  "rationale": "Maternal education is linked to access to healthcare and environmental factors."
+ },
+ {
+  "id": "Q939",
+  "statement": "Is there an association between socioeconomic status and SUID incidence?",
+  "rationale": "Socioeconomic factors may influence access to healthcare and environmental risks."
+ },
+ {
+  "id": "Q673",
+  "statement": "The proportion of mothers reporting Medicaid coverage differs between PRAMS Phase 7 and Phase 8.",
+  "rationale": "This design compares how insurance coverage documentation has changed over time, focusing on the differences in proportions reported by mothers in PRAMS Phase 7 (2012-2015) versus Phase 8 (2016-2021)."
+ },
+ {
+  "id": "Q361",
+  "statement": "The proportion of mothers reporting smoking during pregnancy differs between PRAMS Phase 7 and Phase 8.",
+  "rationale": "This design fits the available sources and can compare how maternal smoking is recorded differently in PRAMS Phase 7 versus Phase 8. The study aims to understand potential biases introduced by changes in measurement methods over different phases."
+ },
+ {
+  "id": "Q736",
+  "statement": "Does maternal smoking during pregnancy increase the risk of SUID?",
+  "rationale": "Does maternal smoking during pregnancy increase the risk of SUID?"
+ },
+ {
+  "id": "Q256",
+  "statement": "Does geographic variation in birthplace affect the incidence of SUID?",
+  "rationale": "Geographic variations might indicate environmental or socio-economic factors influencing SUID."
+ },
+ {
+  "id": "Q958",
+  "statement": "Does postconceptional age at which infants start bed-sharing differ between SUID cases and non-SUID live births?",
+  "rationale": "Understanding if there are specific developmental stages where starting to share a bed with parents increases risk for SUID could guide prevention efforts."
+ },
+ {
+  "id": "Q511",
+  "statement": "Is the risk of SUID associated with bed sharing different across postconceptional age windows?",
+  "rationale": "Is the risk of SUID associated with bed sharing different across postconceptional age windows?"
+ },
+ {
+  "id": "Q983",
+  "statement": "The risk of SUID among infants born to mothers who experienced significant barriers to healthcare access during pregnancy is higher compared to those without such obstacles.",
+  "rationale": "This design uses a case series (numerator) and population reference (exposure prevalence) to estimate exposure-specific rates, comparing proportions or odds among cases. The sources provide the necessary data to address the research question on SUID risk associated with healthcare access barriers during pregnancy."
+ },
+ {
+  "id": "Q484",
+  "statement": "The proportion of mothers reporting pregnancy weight gain differs between PRAMS Phase 8 Analytic Research File and Standard Section II.",
+  "rationale": "This design can be carried out using the provided data sources as they enable a direct comparison between PRAMS_P8_ARF and PRAMS_P8_STD2 on recording pregnancy weight gain related to SUID risk factors."
+ },
+ {
+  "id": "Q892",
+  "statement": "The proportion of mothers reporting discussions about preventive practices differs between PRAMS Phase 7 and Phase 8.",
+  "rationale": "This design focuses on comparing how the same concept (preventive practice discussions) is recorded in two different phases of PRAMS data collection. It evaluates measurement consistency rather than incidence rates or causality."
+ },
+ {
+  "id": "Q836",
+  "statement": "The proportion of SUID cases with recorded pregnancy weight gain differs between NCFR-P v5.1 and PRAMS Phase 8 ARF.",
+  "rationale": "This design compares how the same concept (pregnancy weight gain) is measured differently across two distinct sources (NCFR-P case series vs. PRAMS population reference)."
+ },
+ {
+  "id": "Q466",
+  "statement": "Does maternal exposure to environmental pollutants during pregnancy increase the risk of SUID in early infancy?",
+  "rationale": "Does maternal exposure to environmental pollutants during pregnancy increase the risk of SUID in early infancy?"
+ },
+ {
+  "id": "Q158",
+  "statement": "The SUID rate is higher among infants whose mothers experienced severe mental health issues during pregnancy compared to those who did not.",
+  "rationale": "This design uses the case series (ncfrp_v51) for numerator and population reference sources (prams_p8_arf, prams_p7_arf) to determine maternal mental health issues during pregnancy. The denominator source (cdc_natl15) provides necessary live birth denominators."
+ },
+ {
+  "id": "Q164",
+  "statement": "Does maternal age impact SUID incidence?",
+  "rationale": "Maternal age is associated with various health outcomes in infants."
+ }
+]

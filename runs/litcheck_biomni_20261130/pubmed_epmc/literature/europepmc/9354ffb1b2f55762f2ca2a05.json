@@ -1,0 +1,316 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal depression\" OR \"maternal mental illness\" OR \"maternal psychiatric disorder\" OR \"prenatal depression\" OR \"perinatal mental health\" OR \"Mental Disorders\") AND (\"SUID\" OR \"sudden unexpected infant death\" OR \"sudden infant death syndrome\" OR \"SIDS\" OR \"Sudden Infant Death\")",
+ "retrieved_at": "2026-12-01T02:21:08.792049Z",
+ "total": 9964,
+ "results": [
+  {
+   "id": "pmid:42684701",
+   "engine": "europepmc",
+   "title": "Perinatal Depression and Infant Mortality.",
+   "text": "Importance Perinatal depression is the most common maternal morbidity, but few US studies have examined whether perinatal depression is associated with infant mortality. Objectives To examine the association between maternal depressive symptoms and infant mortality, assess heterogeneity by maternal and infant demographic and socioeconomic characteristics and risk factors, and explore heterogeneity across leading causes of infant mortality. Design, setting, and participants This population-based retrospective cohort study used birth records from 2016 to 2020 linked to death records from 2016 to 2021 in New Jersey, which mandates screening for depressive symptoms in the immediate postpartum period. The cohort included singleton infants born in New Jersey between 2016 and 2020. Statistical analysis was performed between October 2025 and June 2026. Exposures Edinburgh Postnatal Depression Scale score of 10 or higher, which indicated maternal depressive symptoms. Main outcomes and measures The primary outcome was infant death within 364 days after birth. Adjusted relative risk (ARR) of infant death was estimated using log-link generalized linear models. Results Among the 414 890 infants (212 760 males [51.3%]) with complete data included in the analysis, 413 984 (99.8%) did not die and 906 (0.2%) died. Their mothers had a mean (SD) age of 30.5 (5.7) years, and 63.0% were born in the US, 60.0% were privately insured, and 70.6% completed high school or college. The infant mortality rate was 7.2 per 1000 births for infants whose mothers had depressive symptoms and 2.0 per 1000 births for infants whose mothers did not have depressive symptoms. After statistical adjustment for covariates, the relative risk of death within 364 days after birth was higher for infants of mothers with depressive symptoms compared with infants of mothers without depressive symptoms (model 2: ARR, 2.89; 95% CI, 2.36-3.54). This association was consistent across maternal race and ethnicity, educational level, insurance status, and infant preterm birth. Associations were found between maternal depressive symptoms and infant deaths with these leading causes: prematurity-related conditions (ARR, 4.07; 95% CI, 2.82-5.87), perinatal conditions (ARR, 5.12; 95% CI, 3.39-7.73), congenital malformations and chromosomal abnormalities (ARR, 3.56; 95% CI, 2.14-5.94), and sudden infant death syndrome (ARR, 2.08; 95% CI, 1.11-3.89). Conclusions and relevance In this cohort study, infants born to mothers with depressive symptoms had a higher risk of death before 1 year of age compared with infants whose mothers had no depressive symptoms. Expanding maternal depression screening and interventions for individuals with depressive symptoms is critical for improving maternal and infant health.",
+   "url": "https://europepmc.org/article/MED/42684701",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42684701",
+   "doi": "10.1001/jamanetworkopen.2026.31364",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42952128",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence Around the Time of Pregnancy and Infant Safe Sleep Practices.",
+   "text": "Does intimate partner violence (IPV) before or during pregnancy increase the likelihood of unsafe infant sleep practices (surface sharing and non-supine positioning) among women with a recent live birth? The sample included 213,556 women with a recent live birth participating in the 2016 to 2022 Pregnancy Risk Assessment Monitoring System (PRAMS) from 41 U.S. jurisdictions. We analyzed PRAMS data to estimate the prevalence of physical IPV 12 months before or during pregnancy and infant sleep practices (i.e., surface sharing and supine positioning) by demographic characteristics. We calculated adjusted odds ratios (aORs) to examine associations between physical IPV and infant sleep practices. Overall, 3.2% (95% confidence interval [CI] [3.1, 3.3]) of women reported physical IPV in the 12 months before or during pregnancy. Experiences of physical IPV in the 12 months before or during pregnancy were significantly associated with an increased likelihood of reporting surface sharing in the 2 weeks before survey administration and those who had experienced physical IPV had 20% higher odds of putting their infant in a non-supine sleep position compared to those who had not experienced IPV (aOR = 1.2, 95% CI [1.1, 1.4]). Physical IPV before or during pregnancy may be an important risk factor for unsafe infant sleep practices. Attention to IPV as a potential barrier to safe infant sleep practices may be an important consideration for perinatal care and support.",
+   "url": "https://europepmc.org/article/MED/42952128",
+   "year": "2026",
+   "journal": "Journal of interpersonal violence",
+   "pmid": "42952128",
+   "doi": "10.1177/08862605261494596",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39938879",
+   "engine": "europepmc",
+   "title": "A comparison of the outcomes of families with children aged less than 2 who received universal versus sustained nurse home visiting services in Korea: a cross-sectional study.",
+   "text": "Objectives This study aimed to compare maternal outcomes and the home environment between non‑vulnerable families with children under 2 receiving universal home visiting services and vulnerable families receiving sustained home visiting services. Methods This study was conducted in Seoul, Korea, where the country's first nurse‑led early childhood home visiting program was introduced. A total of 551 mother‑child dyads participated in cross‑sectional surveys conducted at various child ages (6±2 weeks, 6±1 months, 12±1 months, and 24±1 months). Universal home visiting services were provided within six weeks postpartum to non‑vulnerable families, while vulnerable families received sustained services consisting of 25 visits over 24 months. Maternal knowledge of sudden infant death syndrome (SIDS) and childcare, maternal distress, and the Korean Infant‑Toddler Home Observation for Measurement of Environment (K‑IT‑HOME) were assessed. Results Overall, the universal home visitation group demonstrated higher levels of maternal knowledge regarding SIDS and childcare compared to the sustained home visitation group (all p-values 0.05). Conclusions This study demonstrated that disparities in maternal outcomes and home environments persisted in early childhood between the sustained and universal home visitation groups.",
+   "url": "https://europepmc.org/article/MED/39938879",
+   "year": "2025",
+   "journal": "Epidemiology and health",
+   "pmid": "39938879",
+   "doi": "10.4178/epih.e2025004",
+   "pub_types": [
+    "Comparative Study",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40566370",
+   "engine": "europepmc",
+   "title": "Ultimate Context of the Termination of Parental Investment.",
+   "text": "This paper investigates the ultimate socioeconomic causes underlying the termination of parental investment in humans by analyzing the relationship between socioeconomic status and various forms of child mortality, including live births, stillbirths, infant deaths, and infanticide. Utilizing theoretical foundations from human behavioral ecology, the study illustrates how different forms of termination of parental investment can be viewed as points along a continuum of adaptive strategies aimed at optimizing reproductive fitness. The research emphasizes that technical and cognitive limitations lead to many instances of infanticide being concealed as natural child deaths, such as Sudden Infant Death Syndrome (SIDS), thus complicating the accurate detection of true causes of death. However, addressing common ultimate causes-specifically socioeconomic factors such as healthcare accessibility, nutritional quality, social support, and stress reduction-can simultaneously prevent or reduce all forms of investment termination. The paper further analyzes demographic data from Zagreb and surrounding municipalities. Ultimately, the study advocates a holistic approach to public health interventions and policies aimed at improving socioeconomic conditions as a crucial step toward reducing all forms of child mortality.",
+   "url": "https://europepmc.org/article/MED/40566370",
+   "year": "2025",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "40566370",
+   "doi": "10.3390/ijerph22060944",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40704863",
+   "engine": "europepmc",
+   "title": "Reported Experience of Family Violence in the New Zealand SUDI Case-Control Study.",
+   "text": "Aim This study aimed to investigate the prevalence of family violence (FV) in sudden Unexpected Death in Infancy (SUDI) cases in New Zealand. Methods A case-control study was implemented from March 2012 to February 2015. Cases comprised all SUDI deaths referred to the coroner. Controls were selected randomly, based on characteristics of previous SUDI deaths. The primary risk factor assessed was exposure to \"family violence ever\". Results Of 258 controls, 248 (96.1%) had FV data and 73 (29.4%) had ever experienced FV. Among 132 SUDI cases, 58 (43.9%) had FV data and 35 (60.3%) had ever experienced FV. Adjusted risk factors associated with FV in controls included being in a de facto relationship, being single, mother's current partner not being the baby's biological father, maternal depression during pregnancy, and the number of previous pregnancies. In the multivariable model, FV was significantly associated with an increased risk of SUDI (OR 2.57 (95% CI 1.14, 5.81)). Conclusion In this study, a history of FV was a significant risk factor for SUDI. Routine screening for FV exposure during perinatal and postnatal care is crucial, with appropriate support and referrals offered to affected families to potentially reduce SUDI risk.",
+   "url": "https://europepmc.org/article/MED/40704863",
+   "year": "2025",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+   "pmid": "40704863",
+   "doi": "10.1111/apa.70239",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42708018",
+   "engine": "europepmc",
+   "title": "The Takotsubo Syndrome: Where the Sympathetic Stress Reflex and the Dive Reflex Conflict.",
+   "text": "Understanding of the pathophysiology of Takotsubo syndrome (TTS) remains incomplete. This is a hypothesis-driven editorial, proposing a new autonomic mechanism that may explain several important and puzzling features of TTS. Rather than involving a single reflex pathway, we suggest that TTS may result from the interaction and conflict of two evolutionarily conserved autonomic reflex responses. The first is the sympathetic stress response (SSR), a cardiovascular predominantly sympathomimetic reaction characterised by heightened adrenergic activity, tachycardia and cardiovascular stress. The second is the mammalian dive response (DR), a predominantly parasympathetic reflex characterised by bradycardia, peripheral vasoconstriction, and redistribution of blood flow to vital organs. Usually activated by facial wetting and afferent input through the trigeminal nerve, the DR may be initiated and certainly is moderated from the carotid bodies by way of the glossopharyngeal nerves. We propose that elements of both the SSR and the DR may be sequentially activated in TTS, producing both augmented and physiologically opposing autonomic effects. This model may help explain several recognised features of the syndrome, including the occurrence of dissecting aneurysms, particularly of the coronary arteries; the prominence of pulmonary congestion and dyspnoea; and the variability in pulse rate, with some patients presenting with bradycardia while others have tachycardia. Other aspects of the disorder remain unexplained, particularly why some persons are afflicted while others, suffering the same stress, remainsymptom-free. The TTS retains both its mystery and its evocative name.",
+   "url": "https://europepmc.org/article/MED/42708018",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42708018",
+   "doi": "10.7759/cureus.114143",
+   "pub_types": [
+    "Editorial"
+   ]
+  },
+  {
+   "id": "pmid:38545311",
+   "engine": "europepmc",
+   "title": "Evaluation of mothers' knowledge about infant sudden death syndrome and its risk factors.",
+   "text": "Background Sudden infant death syndrome is the third leading cause of infant death in the first year of life and is one of the most important health problems around the world. The exact etiology of this phenomenon is not clear yet, but some risk factors, especially prone sleep positions, have been described. Fortunately, by modifying some environmental factors, the SIDS incidence might be decreased. Mothers' and caregivers' knowledge about this neglected event could be an important factor in determining SIDS prevalence. Materials and methods This cross-sectional study was conducted in the pediatric and neonatal specialty clinic of Bahar Shahroud Hospital in 2020. Five hundred and twenty-seven pregnant women of reproductive age (18 to 45 years) were included in the study. Assessment of mothers' knowledge was done using a sudden infant death syndrome risk questionnaire. Statistical analysis of data was performed using independent t -test, Chi-square, and logistic regression. Results The number of 527 pregnant women of childbearing age participated in our study. 81.9% were under 35 years old. According to the study, factors such as maternal age, mother's level of education, number of pregnancies, and history of previous infant death syndrome had a significant relationship with the mother's level of knowledge about infant death syndrome. The findings showed that the mother's age is over 35 years old during pregnancy (CI: 0.95-0.46-OR: 1.53) and the level of education under a diploma (CI: 3.13-1.6: 06, OR: 1.86), and increasing parity is associated with a lower level of knowledge about infant death syndrome. Conclusion According to mothers' lack of knowledge about SIDS and the availability of simple and cost-effective methods to prevent SIDS, improving mothers' knowledge about this important event in pregnancy and postpartum, educational sessions are crucial.",
+   "url": "https://europepmc.org/article/MED/38545311",
+   "year": "2024",
+   "journal": "Journal of education and health promotion",
+   "pmid": "38545311",
+   "doi": "10.4103/jehp.jehp_1625_22",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41711087",
+   "engine": "europepmc",
+   "title": "Healthcare professionals' experiences of supporting pregnant women with mental illness with their smoking behaviors: a qualitative study.",
+   "text": "Introduction Pregnant women who use specialist perinatal mental health services are more likely to be smokers at the time of giving birth than those without mental illness. This study explored health professionals' experiences of providing smoking cessation support to pregnant women with complex and severe mental illness. Methods Online video semi-structured interviews were conducted in England, October 2023-2024, with 20 National Health Service healthcare professionals whose role included discussing smoking cessation with pregnant women with mental illness. Using job descriptions, participants were categorized \"signposters\" (n = 11) or \"stop smoking practitioners\" (n = 9). Interview topic guides and data analysis were guided by the Theoretical Domains Framework. Results Reported barriers to effective provision of smoking cessation support included prioritizing mental health over smoking cessation and being cautious about communicating harms of smoking in case it caused women's mental health to deteriorate. Health professionals also lacked confidence that pregnant women with mental illness could quit. Lacking knowledge about the relationship between mental health and smoking was a barrier, specifically for many \"signposters.\" Facilitators included having capacity for health professionals to be responsive to women's needs, offering flexibility, and effective integration of smoking cessation services within maternity and mental health care settings. Conclusions Barriers to effective smoking cessation support included prioritizing mental illness over smoking cessation advice and a pessimistic view that pregnant women with mental illness would struggle to quit smoking. Facilitators included full integration of services and adapting to women's needs by offering flexible timing and delivery of smoking cessation support. Implications This study shows multiple areas which may be impacting on the effectiveness of smoking cessation support available to pregnant women with mental illness. Future research could address some of the barriers identified in the study including prioritizing mental health over smoking cessation, addressing health professionals' beliefs that pregnant women with mental illness are unlikely to quit smoking, training on communicating harms of smoking and improving knowledge on effect of smoking on mental health. Future research could also focus on sharing good practice including appointment flexibility and full integration of smoking cessation services within maternity and perinatal mental health services.",
+   "url": "https://europepmc.org/article/MED/41711087",
+   "year": "2026",
+   "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+   "pmid": "41711087",
+   "doi": "10.1093/ntr/ntag037",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34852708",
+   "engine": "europepmc",
+   "title": "Maternal, infant, and environmental risk factors for sudden unexpected infant deaths: results from a large, administrative cohort.",
+   "text": "Objectives Many studies of sudden unexpected infant death (SUID) have focused on individual domains of risk factors (maternal, infant, and environmental), resulting in limited capture of this multifactorial outcome. The objective of this study was to examine the geographic distribution of SUID in San Diego County, and assess maternal, infant, and environmental risk factors from a large, administrative research platform. Study design Births in California between 2005 and 2017 were linked to hospital discharge summaries and death files. From this retrospective birth cohort, cases of SUID were identified from infant death files in San Diego County. We estimated adjusted hazard ratios (aHRs) for infant, maternal, and environmental factors and SUID in multivariable Cox regression analysis. Models were adjusted for maternal sociodemographic characteristics and prenatal nicotine exposure. Results There were 211 (44/100,000 live births; absolute risk 0.04%) infants with a SUID among 484,905 live births. There was heterogeneity in geographic distribution of cases. Multiparity (0.05%; aHR 1.4, 95% confidence interval (CI) 1.1, 1.9), maternal depression (0.11%; aHR 1.8, 95% CI 1.0, 3.4), substance-related diagnoses (0.27%; aHR 2.3, 95% CI 1.3, 3.8), cannabis-related diagnosis (0.35%; aHR 2.7, 95% CI 1.5, 5.0), prenatal nicotine use (0.23%; aHR 2.5, 95% CI 1.5, 4.2), preexisting hypertension (0.11%; aHR 2.3, 95% CI 1.2, 4.3), preterm delivery (0.09%; aHR 2.1, 95% CI 1.5, 3.0), infant with a major malformation (0.09%; aHR 2.0, 95% CI 1.1, 3.6), respiratory distress syndrome (0.12%; aHR 2.6, 95% CI 1.5, 4.6), and select environmental factors were all associated with SUID. Conclusions Multiple risk factors were confirmed and expanded upon, and the geographic distribution for SUID in San Diego County was identified. Through this approach, prevention efforts can be targeted to geographies that would benefit the most.",
+   "url": "https://europepmc.org/article/MED/34852708",
+   "year": "2022",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "34852708",
+   "doi": "10.1080/14767058.2021.2008899",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39932108",
+   "engine": "europepmc",
+   "title": "The Cost of Untreated Perinatal Mood and Anxiety Disorders (PMADs) in Montana: An Economic Analysis of Perinatal Mental Health in a Rural State.",
+   "text": "Background Although extremely common, and with a broad range of associated negative outcomes for both parents and infants, the full impact and cost of perinatal mood and anxiety disorders (PMADs) is under-researched. Rural states, such as Montana, in particular experience gaps in access to mental healthcare and high rates of PMADs, emphasizing a need for an economic analysis of untreated PMADs. To address this gap, a cost analysis of the impact of untreated PMADs in Montana was conducted using 2021 birth data. Methods A cost-of-illness analysis was conducted to estimate the incremental costs of untreated PMADs in Montana. Secondary data sources and peer-reviewed literature were utilized to provide baseline estimates of the prevalence of maternal and birth outcomes in Montana and to estimate the impact of PMADs on these outcomes from the perinatal period through the first year postpartum. Results Using 15% as the PMAD prevalence rate in Montana, the total estimated incremental cost of untreated perinatal mood and anxiety disorders for births in 2021 is about $21.7 million. This is about $12,897 per impacted mother-child pair. Discussion This study provides needed insight into the economic impact of untreated PMADs and highlights the broad range of negative impacts PMADs have on the well-being of parents and infants. This study highlights the importance of providing effective treatment to people experiencing PMADs to improve the health of both parents and their infants and has important policy implications for increased funding and workforce development for the detection and treatment of PMADs.",
+   "url": "https://europepmc.org/article/MED/39932108",
+   "year": "2025",
+   "journal": "Birth (Berkeley, Calif.)",
+   "pmid": "39932108",
+   "doi": "10.1111/birt.12901",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41954856",
+   "engine": "europepmc",
+   "title": "Clinical Outcomes of a Tech-enabled Perinatal Collaborative Care Program to Treat Depression and Anxiety.",
+   "text": "OBJECTIVE: To evaluate a tech-enabled collaborative care program in an obstetrics and gynecology (OB/GYN) practice for the treatment of perinatal depression and anxiety symptoms. METHODS: We conducted a retrospective cohort chart review from the electronic medical records of N = 185 patients enrolled in a pilot perinatal collaborative care program delivered by a behavioral health company, Family Well Health, in partnership with a large OB/GYN practice in Massachusetes (USA). FamilyWell’s collaborative care model (CoCM) provides telehealth sessions with a certified perinatal behavioral health coach or a licensed therapist, medication management, and implementation assistance to enhance depression screening, assessment, and treatment of perinatal mood and anxiety disorders (PMADs). English-speaking adults aged ≥ 18 years who screened positive for depression (Edinburgh Postnatal Depression Scale [EPDS] score ≥ 10) by their OB/GYN clinician were referred to the FamilyWell program. Enrolled patients received weekly or biweekly telehealth sessions with a certified coach or licensed therapist and completed monthly electronic symptom assessments for anxiety (Generalized Anxiety Disorder 7-item scale [GAD-7]) and depression (Patient Health Questionnaire 9-item scale [PHQ-9]). Assessment scores were monitored by a behavioral care manager. We evaluated three clinical outcomes including change in GAD-7 and PHQ-9 scores, treatment response (50% or greater decrease in GAD-7 or PHQ-9 scores), and symptom remission (follow-up PHQ-9 or GAD-7 score < 5). RESULTS: Over 80% of referred patients enrolled in CoCM and more than 70% completed their intake session within one week. At baseline, 86% had a positive GAD-7 or PHQ-9 score (GAD-7 or PHQ-9 ≥ 10 indicating symptoms of moderate, moderate-severe, or severe depression or anxiety). Patients received services from a certified coach (77%) or therapist (23%). PHQ-9 scores decreased by 1.3 points per month (95% CI [− 1.5, − 1.2], p < .001) and GAD-7 scores decreased by 1.3 points per month (95% CI [− 1.5, − 1.2], p < .001). Forty-seven percent of patients (n = 33) demonstrated depression treatment response and 52% (n = 45) demonstrated anxiety treatment response. In addition, 30% of patients (n = 26) experienced anxiety symptom remission in a mean time of 3.2 months and 31% (n = 22) experienced depression symptom remission in a mean time of 3.5 months. Patients received a mean of 8 sessions with a therapist and 9 sessions with a coach before experiencing symptom remission. CONCLUSION: These data suggest that implementing a tech-enabled, coach-driven perinatal collaborative care program is associated with decreases in depression and anxiety symptoms. Symptom remission occurred within eight sessions with a therapist or nine sessions with a coach. Unlike other psychiatric collaborative care programs described in the literature, this program uniquely addresses the behavioral health workforce shortages by integrating certified coaches as a primary intervention and utilizing telehealth- and text-based support to enable scale. Our results suggest that this integrated behavioral health approach can be implemented outside the research setting.",
+   "url": "https://europepmc.org/article/MED/41954856",
+   "year": "2026",
+   "journal": "Maternal and child health journal",
+   "pmid": "41954856",
+   "doi": "10.1007/s10995-026-04245-4",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42476512",
+   "engine": "europepmc",
+   "title": "COVID-19 and Global Perinatal Health: Lessons Learned on Maternal-Neonatal Outcomes, Infant Feeding Practices, and Health Care Economics across Income Settings.",
+   "text": "The coronavirus disease 2019 (COVID-19) pandemic fundamentally disrupted health care systems worldwide, with disproportionate consequences for maternal and newborn health. Pregnant individuals and neonates faced both direct clinical consequences of severe acute respiratory syndrome-coronavirus-2 (SARS-CoV-2) infection and indirect effects of health system disruption. This narrative review synthesizes global evidence on the pandemic's impact on perinatal outcomes, neonatal care, breastfeeding practices, and financial burden on health care institutions, contrasting high-income countries (HICs) and low- and middle-income countries (LMICs). PubMed, the World Health Organization (WHO), the American Academy of Pediatrics (AAP), and the Centers for Disease Control and Prevention (CDC) databases were searched for peer-reviewed publications through early 2026. The pandemic increased maternal mortality, stillbirth, and neonatal morbidity, particularly in LMICs, alongside paradoxical preterm birth reductions in some HICs. Vertical SARS-CoV-2 transmission remained infrequent. Neonatal admissions fell while acuity and length of stay increased. Breastfeeding was profoundly disrupted by inconsistent separation policies and infection control measures. Health care institutions absorbed substantial additional costs from screening programs and care pathway reorganization. COVID-19 exposed and exacerbated existing global health inequities in maternal and neonatal care. Evidence-based, context-sensitive policies from the WHO, AAP, and CDC are essential to preserve perinatal care quality during future health emergencies. · COVID-19 worsened maternal and neonatal outcomes, with LMICs bearing the greatest burden.. · Separation policies disrupted breastfeeding; breast milk was confirmed safe and protective.. · Vaccination in pregnancy reduced hospitalization by 62% and stillbirth risk by up to 45%..",
+   "url": "https://europepmc.org/article/MED/42476512",
+   "year": "2026",
+   "journal": "American journal of perinatology",
+   "pmid": "42476512",
+   "doi": "10.1055/a-2918-3933",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39845574",
+   "engine": "europepmc",
+   "title": "Safe sleep crib clinics: Promoting risk reduction strategies for sudden unexpected infant death.",
+   "text": "Objectives Safe Sleep Community Baby Showers (CBS) provide group education to reduce risk factors of sudden unexpected infant death (SUID). Based on CBS success, Safe Sleep Crib Clinics were developed to provide individual education. This study assessed Crib Clinic outcomes and differences in Crib Clinics compared to CBSs. Methods Certified Safe Sleep Instructors facilitated CBSs and/or Crib Clinics in their communities and collected participant data related to safe sleep, tobacco avoidance and breastfeeding. Crib Clinic data was compared pre- to post-test; post-test results were compared between Crib Clinics and CBSs. Results Crib Clinic attendees exhibited significant increases in intention to have infant follow safe sleep recommendations, avoid secondhand smoke and breastfeed (all p p p = 0.05). Conclusions Overall Crib Clinics appear to be effective in increasing knowledge, intentions and confidence related to safe sleep, tobacco avoidance and breastfeeding. Crib Clinics may offer flexibility (e.g., time, format) that increases accessibility to safe sleep education for families. Innovation Results suggest the ability to shift education delivery method based on group size was important in both rural and urban settings.",
+   "url": "https://europepmc.org/article/MED/39845574",
+   "year": "2025",
+   "journal": "PEC innovation",
+   "pmid": "39845574",
+   "doi": "10.1016/j.pecinn.2024.100370",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42596958",
+   "engine": "europepmc",
+   "title": "Cost-effectiveness of virtual Mindfulness-Based Cognitive Therapy on pregnancies at high risk of perinatal depression.",
+   "text": "Objective Previous research has shown that preventive counseling for women at high risk of perinatal depression leads to a reduction in the development of perinatal depression and is cost-effective. Barriers of cost, transit, time, and staffing limit accessibility of these services. We examined whether a theoretical, virtual, group, social worker (SW)-led Mindfulness-Based Cognitive Therapy (MBCT) program for patients at high risk of perinatal depression would be cost-effective. Study design We developed a decision-analytic model using TreeAge to compare outcomes in pregnant patients at high risk of perinatal depression who received a preventive virtual group MBCT curriculum versus standard care. We used a theoretical cohort of 469,000 patients, representing the number of annual pregnancies to individuals with a history of depression in the United States. Outcomes included postpartum depression, maternal suicide, postpartum psychosis, preterm birth, neonatal death, and neurodevelopmental delay in addition to cost and quality-adjusted life years (QALYs). The willingness-to-pay threshold was set to $100,000/QALY. Literature searches were used to identify model inputs, and sensitivity analyses were conducted to assess model robustness. Results Within the theoretical cohort of 469,000 people, the virtual, group, SW-led MBCT curriculum prevented 26,180 cases of postpartum depression, 1 maternal suicide, 2 cases of postpartum psychosis, 4044 preterm deliveries, 39 neonatal deaths, and 47 cases of neurodevelopmental delay. The MBCT strategy led to lower costs (saving $152,496,858) and better outcomes (15,052 gained QALYs), making it cost-saving. Sensitivity analyses demonstrated that MBCT remained cost-saving until treatment reached $800, and cost-effective until $4014, both of which were significantly higher than the expected cost of MBCT delivery. Conclusion We found that virtual SW-led group MBCT led to better outcomes and lower costs for pregnant patients at high risk of depression. Given these findings, the benefits to high-risk patients, and the shortage of mental health providers, such preventive mental health models should be examined for broader implementation.",
+   "url": "https://europepmc.org/article/MED/42596958",
+   "year": "2026",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42596958",
+   "doi": "10.1002/pmf2.70305",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38998813",
+   "engine": "europepmc",
+   "title": "Exploring the Relationship between Co-Sleeping, Maternal Mental Health and Expression of Complaints during Infancy, and Breastfeeding.",
+   "text": "Background This study explores whether the implementation of co-sleeping in infants aged 6-12 months (a) is associated with maternal complaints and mothers' difficulties regarding their infant's sleep, (b) is associated with maternal mental health, (c) affects infant sleep characteristics and maternal sleep quality, and (d) is associated with breastfeeding. Methods This study is a cross-sectional study conducted from July to November 2021. A total of 151 new mothers of infants aged 6-12 months participated. All participants were divided into two different groups, the group of mothers who adopted the co-sleeping method from birth up to the time of the survey and the group of those who did not adopt co-sleeping at that time. The Brief Infant Sleep Questionnaire-Revised Short Form (BISQ-R SF), the Edinburgh Postnatal Depression Scale (EPDS), the State-Trait Anxiety Inventory (STAI), and a questionnaire on mothers' demographics were administered. Results Regarding the mothers' complaints, mothers who co-sleep with their children have lower sleep quality than those who do not co-sleep. In respect of the mothers' mental health, there did not seem to be a statistically significant difference in the two groups. Regarding the difficulties during the sleep process, children who sleep with their parents seem to have more difficulties compared to the others ( p = 0.008). It was also shown that co-sleeping children seem to have more disturbed sleep compared to those who sleep alone ( p = 0.018), and a general trend obtained of a significantly higher number of awakenings for co-sleeping children ( p p Conclusions This study showed that co-sleeping is associated with more difficulties in infant and maternal sleep, but no direct correlation with maternal mental health was found. In addition, it showed a positive correlation of co-sleeping with breastfeeding.",
+   "url": "https://europepmc.org/article/MED/38998813",
+   "year": "2024",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "38998813",
+   "doi": "10.3390/healthcare12131278",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42930333",
+   "engine": "europepmc",
+   "title": "The Association Between Self-Reported Acquisition of Perinatal Knowledge and Perinatal Depressive Symptoms: Evidence from the Korean Early Childhood Education & Care Panel Study.",
+   "text": "Background/objectives Postpartum depression is a major public health concern in South Korea, where fertility is among the world's lowest. We examined whether self-reported acquisition of perinatal knowledge is associated with perinatal depressive symptoms and whether these symptoms are related to intention for a further birth. Methods We analyzed 3278 women from the nationally representative Korean Early Childhood Education & Care Panel Study, assessed with the Korean Edinburgh Postnatal Depression Scale (K-EPDS; screen-positive ≥ 11) at mid-pregnancy, late pregnancy, one month postpartum and the first annual follow-up (median child age 6 months). Acquisition of perinatal knowledge in four domains was self-reported at that follow-up. Associations were examined with logistic and linear regression and generalized estimating equations. Results Screen-positive prevalence rose from 10.68% to 28.08% across the four assessments (OR 1.46 per assessment, 95% CI 1.41-1.53). Absence of reported knowledge on maternal-neonatal interaction was associated with screen-positive status in unadjusted analysis (OR 1.47, 95% CI 1.06-2.04) but not after adjustment for antenatal symptoms, social support and sociodemographic covariates (adjusted OR 1.10, 95% CI 0.67-1.80; n = 2037). Social support was inversely associated with screen-positive status (adjusted OR 0.64 per point, 95% CI 0.54-0.76). Among 2236 women with complete data, intention for a further birth was reported by 38.69% of never-symptomatic women, 35.92% with antenatal symptoms only, 28.68% with postpartum-onset symptoms and 23.51% with persistent symptoms (χ 2 = 36.40, p Conclusions Social support, not reported perinatal knowledge, was independently associated with postpartum depressive symptoms, and postpartum-onset and persistent symptoms were associated with lower intention for a further birth. These findings support screening that begins in pregnancy and continues beyond the early postpartum period, together with strengthening social support; they do not establish that perinatal education prevents depressive symptoms.",
+   "url": "https://europepmc.org/article/MED/42930333",
+   "year": "2026",
+   "journal": "Epidemiologia (Basel, Switzerland)",
+   "pmid": "42930333",
+   "doi": "10.3390/epidemiologia7050145",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42651317",
+   "engine": "europepmc",
+   "title": "Analysis of Perinatal Care in Zambia in the Context of WHO Recommendations.",
+   "text": "Background/Objectives : Perinatal care is essential for the health and well-being of women and adolescent girls from conception through the first year postpartum. The World Health Organization (WHO) provides evidence-based recommendations aimed at improving the quality of antenatal, intrapartum, and postnatal care. This study mapped 51 WHO perinatal care recommendations against Zambian guidelines to identify areas of alignment, as well as gaps and challenges related to their implementation. Methods : The review was conducted following Joanna Briggs Institute (JBI) guidance. Published recommendations and relevant documents issued from 2016 onwards were included. National guidelines, policy documents, professional standards, and literature related to perinatal care in Zambia were identified through searches of PubMed, Google Scholar, WHO resources, and relevant institutional websites. WHO recommendations were mapped against Zambian guidelines and classified according to their level of alignment. Results : The findings demonstrated significant alignment between WHO recommendations and Zambian guidelines in perinatal healthcare. However, important implementation gaps remain; for example, only 4.7% of pregnant women attended all eight recommended antenatal care visits. Intrapartum care largely aligns with WHO standards, though there are differences in pain-relief choices. Furthermore, difficulties in adopting WHO recommendations are mostly due to health system constraints. Conclusions : Most of the Zambian guidelines align with the WHO recommendations. However, ten were classified as partly aligned, and one did not align. This small proportion of non-alignment may reflect adaptation for a national context and require further evidence-based evaluation. In addition, consolidating existing recommendations, strengthening health-system capacity, and addressing implementation gaps may support the delivery of standardized, high-quality perinatal care and contribute to improved maternal and newborn health outcomes.",
+   "url": "https://europepmc.org/article/MED/42651317",
+   "year": "2026",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "42651317",
+   "doi": "10.3390/healthcare14162548",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42794859",
+   "engine": "europepmc",
+   "title": "Stressed, Stained, and Stored: The Impact of Maternal Distress and Smoking on Amniotic Biomarkers-A Scoping Review.",
+   "text": "This scoping review represents a comprehensive effort to conceptualize the mother, fetus, and amniotic fluid as a dynamic triad. The primary objective is to map the available literature and synthesize findings regarding how maternal mental health, psychiatric treatments, and environmental lifestyle exposures (specifically smoking) affect the biochemical composition of amniotic fluid in the context of metabolic programming. A systematic search was conducted using PubMed, Web of Science, and Embase in accordance with PRISMA Extension for Scoping Reviews guidelines. The quality (using the Quality Assessment Tool for Observational Cohort and Cross-Sectional Studies designed by the NIH) of all 30 original articles was assessed, and data regarding pregnancy and amniotic fluid findings were extracted for narrative synthesis. Chronic stress and maternal anxiety positively correlate with cortisol and corticotropin-releasing hormone levels in amniotic fluid. Psychiatric treatment with selective serotonin reuptake inhibitors was linked to elevated neuronal injury markers, such as S100B and activin A. Furthermore, smoking during pregnancy interferes with amniotic metabolic pathways, including those related to oxidative stress. The available evidence, despite limitations in examining amniotic fluid and the challenges of scientifically measuring maternal stress, supports the role of a dynamic triad between the mother, amniotic fluid, and the fetus and its interface in shaping fetal development and long-term health outcomes. Changes at the biochemical, hormonal, and genetic levels in amniotic fluid composition support the concept of metabolic programming. Understanding these pathways is crucial for recognizing early influences on fetal development and optimizing long-term health outcomes.",
+   "url": "https://europepmc.org/article/MED/42794859",
+   "year": "2026",
+   "journal": "International journal of molecular sciences",
+   "pmid": "42794859",
+   "doi": "10.3390/ijms27188434",
+   "pub_types": [
+    "Scoping Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43054764",
+   "engine": "europepmc",
+   "title": "The Clinical Approach to Perinatal Obsessive Compulsive Disorder.",
+   "text": "",
+   "url": "https://europepmc.org/article/MED/43054764",
+   "year": "2026",
+   "journal": "Advances in psychiatry and behavioral health",
+   "pmid": "43054764",
+   "doi": "10.1016/j.ypsc.2026.04.007",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

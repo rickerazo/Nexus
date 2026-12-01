@@ -1,0 +1,306 @@
+{
+ "engine": "pubmed",
+ "query": "(\"prenatal depression\"[tiab] OR \"antenatal anxiety\"[tiab] OR \"perinatal mental health\"[tiab] OR \"maternal depression\"[tiab]) AND (\"Pregnancy\"[Mesh] OR pregnan*[tiab] OR antenatal[tiab]) AND (\"SUID\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"SIDS\"[tiab] OR \"infant mortality\"[tiab])",
+ "retrieved_at": "2026-12-01T02:00:32.332135Z",
+ "total": 21,
+ "results": [
+  {
+   "id": "pmid:42684701",
+   "engine": "pubmed",
+   "title": "Perinatal Depression and Infant Mortality.",
+   "text": "Perinatal depression is the most common maternal morbidity, but few US studies have examined whether perinatal depression is associated with infant mortality. To examine the association between maternal depressive symptoms and infant mortality, assess heterogeneity by maternal and infant demographic and socioeconomic characteristics and risk factors, and explore heterogeneity across leading causes of infant mortality. This population-based retrospective cohort study used birth records from 2016 to 2020 linked to death records from 2016 to 2021 in New Jersey, which mandates screening for depressive symptoms in the immediate postpartum period. The cohort included singleton infants born in New Jersey between 2016 and 2020. Statistical analysis was performed between October 2025 and June 2026. Edinburgh Postnatal Depression Scale score of 10 or higher, which indicated maternal depressive symptoms. The primary outcome was infant death within 364 days after birth. Adjusted relative risk (ARR) of infant death was estimated using log-link generalized linear models. Among the 414 890 infants (212 760 males [51.3%]) with complete data included in the analysis, 413 984 (99.8%) did not die and 906 (0.2%) died. Their mothers had a mean (SD) age of 30.5 (5.7) years, and 63.0% were born in the US, 60.0% were privately insured, and 70.6% completed high school or college. The infant mortality rate was 7.2 per 1000 births for infants whose mothers had depressive symptoms and 2.0 per 1000 births for infants whose mothers did not have depressive symptoms. After statistical adjustment for covariates, the relative risk of death within 364 days after birth was higher for infants of mothers with depressive symptoms compared with infants of mothers without depressive symptoms (model 2: ARR, 2.89; 95% CI, 2.36-3.54). This association was consistent across maternal race and ethnicity, educational level, insurance status, and infant preterm birth. Associations were found between maternal depressive symptoms and infant deaths with these leading causes: prematurity-related conditions (ARR, 4.07; 95% CI, 2.82-5.87), perinatal conditions (ARR, 5.12; 95% CI, 3.39-7.73), congenital malformations and chromosomal abnormalities (ARR, 3.56; 95% CI, 2.14-5.94), and sudden infant death syndrome (ARR, 2.08; 95% CI, 1.11-3.89). In this cohort study, infants born to mothers with depressive symptoms had a higher risk of death before 1 year of age compared with infants whose mothers had no depressive symptoms. Expanding maternal depression screening and interventions for individuals with depressive symptoms is critical for improving maternal and infant health.",
+   "url": "",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42684701",
+   "doi": "10.1001/jamahealthforum.2025.3608",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:33386983",
+   "engine": "pubmed",
+   "title": "The impact of maternal prenatal mental health disorders on stillbirth and infant mortality: a systematic review and meta-analysis.",
+   "text": "Evidence about the association between maternal mental health disorders and stillbirth and infant mortality is limited and conflicting. We aimed to examine whether maternal prenatal mental health disorders are associated with stillbirth and/or infant mortality. MEDLINE, Embase, PsycINFO, and Scopus were searched for studies examining the association of any maternal prenatal (occurring before or during pregnancy) mental health disorder(s) and stillbirth or infant mortality. A random-effects meta-analysis was used to calculate pooled odds ratios (ORs) with 95% confidence intervals (CIs). The between-study heterogeneity was quantified using the I2 statistic. Subgroup analyses were performed to identify the source of heterogeneity. Of 4487 records identified, 28 met our inclusion criteria with 27 contributing to the meta-analyses. Over 60% of studies examined stillbirth and 54% of them evaluated neonatal or infant mortality. Thirteen studies investigated the association between maternal depression and anxiety and stillbirth/infant mortality, pooled OR, 1.42 (95% CI, 1.16-1.73; I2, 76.7%). Another 13 studies evaluated the association between severe maternal mental illness and stillbirth/infant mortality, pooled OR, 1.47 (95% CI, 1.28-1.68; I2, 62.3%). We found similar results for the association of any maternal mental health disorders and stillbirth/infant mortality (OR, 1.59; 95% CI, 1.43-1.77) and in subgroup analyses according to types of fetal/infant mortality. We found no significant evidence of publication bias. Maternal prenatal mental health disorders appear to be associated with a moderate increase in the risk of stillbirth and infant mortality, although the mechanisms are unclear. Efforts to prevent and treat these disorders may reduce the scale of stillbirth/infant deaths.",
+   "url": "",
+   "year": "2021",
+   "journal": "Archives of women's mental health",
+   "pmid": "33386983",
+   "doi": "10.1016/j.psyneuen.2016.11.036",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:34852708",
+   "engine": "pubmed",
+   "title": "Maternal, infant, and environmental risk factors for sudden unexpected infant deaths: results from a large, administrative cohort.",
+   "text": "Many studies of sudden unexpected infant death (SUID) have focused on individual domains of risk factors (maternal, infant, and environmental), resulting in limited capture of this multifactorial outcome. The objective of this study was to examine the geographic distribution of SUID in San Diego County, and assess maternal, infant, and environmental risk factors from a large, administrative research platform. Births in California between 2005 and 2017 were linked to hospital discharge summaries and death files. From this retrospective birth cohort, cases of SUID were identified from infant death files in San Diego County. We estimated adjusted hazard ratios (aHRs) for infant, maternal, and environmental factors and SUID in multivariable Cox regression analysis. Models were adjusted for maternal sociodemographic characteristics and prenatal nicotine exposure. There were 211 (44/100,000 live births; absolute risk 0.04%) infants with a SUID among 484,905 live births. There was heterogeneity in geographic distribution of cases. Multiparity (0.05%; aHR 1.4, 95% confidence interval (CI) 1.1, 1.9), maternal depression (0.11%; aHR 1.8, 95% CI 1.0, 3.4), substance-related diagnoses (0.27%; aHR 2.3, 95% CI 1.3, 3.8), cannabis-related diagnosis (0.35%; aHR 2.7, 95% CI 1.5, 5.0), prenatal nicotine use (0.23%; aHR 2.5, 95% CI 1.5, 4.2), preexisting hypertension (0.11%; aHR 2.3, 95% CI 1.2, 4.3), preterm delivery (0.09%; aHR 2.1, 95% CI 1.5, 3.0), infant with a major malformation (0.09%; aHR 2.0, 95% CI 1.1, 3.6), respiratory distress syndrome (0.12%; aHR 2.6, 95% CI 1.5, 4.6), and select environmental factors were all associated with SUID. Multiple risk factors were confirmed and expanded upon, and the geographic distribution for SUID in San Diego County was identified. Through this approach, prevention efforts can be targeted to geographies that would benefit the most.",
+   "url": "",
+   "year": "2022",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "34852708",
+   "doi": "10.1289/ehp.10370",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38670549",
+   "engine": "pubmed",
+   "title": "Improving Maternal Health and Birth Outcomes Through FreshRx: A Food-Is-Medicine Intervention.",
+   "text": "Food insecurity has far-reaching consequences for health and well-being, especially during pregnancy and postpartum periods. This study examines a food-is-medicine approach that aimed to reduce food insecurity, maternal stress, depression, anxiety, preterm labor, and low birthweight. Pre-post interventional study of FreshRx: Nourishing Healthy Starts, a pregnancy focused food-is-medicine program led by a local hunger relief organization and obstetrics department. St. Louis, Missouri, a Midwestern U.S. city with higher-than-average infant mortality, low birthweight, and preterm birth rates. Participants (N = 125) recruited from a local obstetrics clinic had pregnancies earlier than 24 weeks gestation; spoke English; and were enrolled in Medicaid. At baseline, 67.0% reported very low food security and none reported high food security, while 34.7% indicated depressive symptoms. FreshRx included weekly deliveries of fresh food meal kits, nutrition counseling and education, care coordination, and supportive services. 18-Question U.S. Household Food Security Survey, Edinburgh Postnatal Depression Scale, birthweight, gestational age. Single arm pre-post analysis. Average gestational age of 38.2 weeks (n = 84) and birthweight of 6.7 pounds (n = 81) were higher than rates for the general population in the area. For study participants who completed a sixty-day post-partum assessment, 13% (n = 45) indicated maternal depression (P < .01). Food-is-medicine interventions may be an efficient, effective, and equitable tool for improving birth and maternal health outcomes.",
+   "url": "",
+   "year": "2025",
+   "journal": "American journal of health promotion : AJHP",
+   "pmid": "38670549",
+   "doi": "10.1016/j.jand.2023.02.004",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34388192",
+   "engine": "pubmed",
+   "title": "Preterm birth and social support services for prenatal depression and social determinants.",
+   "text": "Preterm birth (PTB; <37 weeks gestation), is a leading cause of infant mortality and morbidity. Among those born preterm, risk increases as gestational age at birth decreases. Psychosocial factors such as depression symptoms and social determinants of health (SDH) may increase risk for PTB. Research is needed to understand these risk factors and identify effective interventions. This retrospective cohort study recruited English- and Spanish-speaking women presenting symptoms of preterm labor or admitted for PTB from an urban county hospital in the San Francisco Bay Area (n = 47). We used an iterative analytic approach by which qualitative data informed an exploratory quantitative analysis. Key exposures were presence of self-reported depression symptoms during pregnancy, SDH along eight domains, and receipt of behavioral health services. The outcome was gestational age at birth. T-tests, Wilcoxon rank sum tests, and linear regression models were used to test associations between the exposures and gestational age. Most participants were Black (25.5%) or Latina (59.6%). After adjusting for covariates, participants with depression symptoms had an average gestational age 3.1 weeks shorter (95% CI: -5.02, -1.20) than women reporting no symptoms. After adjusting for covariates, high number of adverse social determinants (≥ 4) suggested an association with shorter gestational age (p = 0.07, 1.65 weeks, 95% CI: -3.44, 0.14). Receipt of behavioral health services was associated with a significantly later gestational age; the median difference was 5.5 weeks longer for depression symptoms, 3.5 weeks longer for high social determinants, and 6 weeks longer for depression symptoms and high social determinants. Among a cohort of high-risk pregnant women, both depression symptoms during pregnancy and co-occurring with exposure to high adverse SDH are associated with shorter gestational age at birth, after controlling for psychosocial factors. Receipt of behavioral health services may be an effective intervention to address disparities in PTB.",
+   "url": "",
+   "year": "2021",
+   "journal": "PloS one",
+   "pmid": "34388192",
+   "doi": "10.1177/1049732319885369",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:39726725",
+   "engine": "pubmed",
+   "title": "Maternal and pregnancy factors contributing to the association between area deprivation and infant mortality in England: a retrospective cohort study.",
+   "text": "Socioeconomic inequality in infant mortality in the UK is rising. This study aims to identify contributory maternal and pregnancy factors that can explain the known association between area deprivation and infant mortality. A cohort study was conducted using Clinical Practice Research Datalink (CPRD) primary care data between 2004 and 2019 linked to the Index of Multiple Deprivation (IMD), and infant mortality from the Office for National Statistics death data. Potential maternal and pregnancy contributory factors included: maternal age, prior maternal health conditions, pregnancy lifestyle factors and complications, use of medications during pregnancy, and characteristics of birth. Counterfactual-based decomposition analysis was used to quantify the relative importance of equalising these factors to reduce inequalities in infant mortality. A total of 392,606 mother-child dyads were included in this study. The overall risk of infant mortality was greatest for individuals in the most deprived quintile (risk ratio 2.13 [95% CI 1.58-2.90]; risk difference 6.6 [3.8-8.8] per 10,000 live births) compared with the least deprived. Four contributory factors were identified as potentially important: preterm birth (Proportion eliminated [PE] 15.25% [95% CI 9.44-24.12%]), smoking during pregnancy (PE 13.61% [95% CI 3.96-80.97%]), maternal age <20 years at childbirth (PE 10.52% [95% CI 2.93-21.35%]) and maternal depression (PE 9.13% [95% CI 4.47-14.93%]). These collectively accounted for more than one-third of the socioeconomic inequality in mortality. Multifactorial interventions targeting maternal mental health, smoking, teenage pregnancy and preterm birth may mitigate a proportion of the effects of socioeconomic inequality but targeting these, alone, will not stem the rise in infant mortality. Structural efforts to reduce socioeconomic inequalities will also be required to prevent these excess infant deaths. UK Medical Research Council, Scottish Chief Scientist Office, Wellcome Trust.",
+   "url": "",
+   "year": "2024",
+   "journal": "The Lancet regional health. Europe",
+   "pmid": "39726725",
+   "doi": "10.1016/j.lanepe.2024.101075",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35282745",
+   "engine": "pubmed",
+   "title": "Prevention of perinatal depression with counseling in adolescents: a cost-effectiveness analysis.",
+   "text": "The US Preventive Services Task Force recently recommended that clinicians refer all pregnant and postpartum individuals at increased risk of perinatal depression to a counseling intervention. Adolescents are considered a high-risk group for perinatal depression. Therefore, we examined whether it is cost effective for all pregnant adolescents to be referred for preventive counseling. We developed a decision-analytic model using TreeAge Pro software to compare outcomes in pregnant adolescents who received versus did not receive counseling interventions. We used a theoretical cohort of 180,000 individuals, which is the estimated annual number of births to persons ≤ 19 years in the US. Outcomes included perinatal depression, chronic depression, maternal suicide attributed to depression, preterm delivery, neonatal death, cerebral palsy, and sudden infant death syndrome (SIDS), in addition to cost and quality-adjusted life years (QALYs). The willingness-to-pay (WTP) threshold was set to $100,000/QALY. We derived model inputs from the literature, and sensitivity analyses were used to assess robustness of the model. A strategy of referral to counseling interventions was cost effective in our theoretical cohort, with 8935 fewer cases of perinatal depression, 1606 fewer cases of chronic depression, 166 fewer preterm deliveries, 4 fewer neonatal deaths, 1 fewer case of cerebral palsy, 20 fewer cases of SIDS. In total, there were 21,976 additional QALYs and cost savings of $223,549,872, making it the dominant strategy (better outcomes with lower costs). We found that counseling interventions remained cost saving until the annual direct and indirect cost of chronic, severe depression was set below $30,000, at which point it became cost effective (baseline input: $182,309). We found it was cost effective to refer all pregnant adolescents for preventive counseling interventions. Clinicians should develop approaches to identify and refer pregnant adolescents for behavioral counseling to prevent perinatal depression.",
+   "url": "",
+   "year": "2022",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "35282745",
+   "doi": "10.1080/14767058.2022.2049746",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32134836",
+   "engine": "pubmed",
+   "title": "The Impact of Paid Maternity Leave on the Mental and Physical Health of Mothers and Children: A Review of the Literature and Policy Implications.",
+   "text": "For decades, national paid maternity leave policies of 12 weeks or more have been established in every industrialized country except the United States. Despite women representing 47% of the current U.S. labor force, only 16% of all employed American workers have access to paid parental leave through their workplace. As many as 23% of employed mothers return to work within ten days of giving birth, because of their inability to pay living expenses without income. We reviewed recent studies on the possible effects of paid maternity leave on the mental and physical health of mothers and children. We found that paid maternity leave is associated with beneficial effects on (1) the mental health of mothers and children, including a decrease in postpartum maternal depression and intimate partner violence, and improved infant attachment and child development, (2) the physical health of mothers and children, including a decrease in infant mortality and in mother and infant rehospitalizations, and an increase in pediatric visit attendance and timely administration of infant immunizations, and (3) breastfeeding, with an increase in its initiation and duration. Given the substantial mental and physical health benefits associated with paid leave, as well as favorable results from studies on its economic impact, the United States is facing a clear, evidence-based mandate to create a national paid maternity leave policy. We recommend a national paid maternity leave policy of at least 12 weeks.",
+   "url": "",
+   "year": "2020",
+   "journal": "Harvard review of psychiatry",
+   "pmid": "32134836",
+   "doi": "10.1097/HRP.0000000000000246",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:34656672",
+   "engine": "pubmed",
+   "title": "Structural gender inequalities and symptoms of postpartum depression in 40 countries.",
+   "text": "The role of structural gender inequality in macro-level differences in women's perinatal mental health remains largely unexplored. This short communication explores structural gender inequalities and their potential as a macro-level, upstream social determinant of postpartum depression (PPD). We compiled meta-analytically derived national-level prevalence estimates of PPD symptoms - based on the Edinburgh Postnatal Depression Scale - with economic (e.g., income inequality), health (e.g., infant mortality rate), sociodemographic (e.g., urban population), and structural gender inequality variables (e.g., abortion policies) for 40 countries. Meta-regression techniques and traditional p-value based stepwise procedures, complemented with a Bayesian model averaging approach, were used for a robust selection of variables associated with national-level PPD symptom prevalence. Income inequality (β = 0.04, 95% CI = 0.02 to 0.07) and abortion policies (β = 0.02, 95% CI = 0.00 to 0.03) were the only variables selected in the final, adjusted model, accounting for 60.7% of cross-national variations in PPD symptoms. Study quality of primary studies was not assessed and some national-level meta-analytical estimates were based on few primary studies. A fifth of world countries and territories could be included, with high-income regions overrepresented. High rate of missing national-level data for potential predictors of PPD. Cross-sectional analyses precludes causal inferences. Abortion policies are a significant macro-level social determinant of PPD, and its liberalization might be associated with women's mental health at a population level. Our findings should be a relevant argument for clinicians to advocate for changing discriminatory social norms against women.",
+   "url": "",
+   "year": "2022",
+   "journal": "Journal of affective disorders",
+   "pmid": "34656672",
+   "doi": "10.1016/j.jad.2021.10.014",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:35037321",
+   "engine": "pubmed",
+   "title": "In support of the placental programming hypothesis: Placental endocrine insufficiency programs atypical behaviour in mothers and their offspring.",
+   "text": "What is the topic of this review? More than half of all pregnancies in the UK are exposed to adversity linked to increased problems in pregnancy for mothers and adverse outcomes for their children, but we do not know the mechanism(s) underpinning these relationships. What advances does it highlight? Studies in mice prove that placental endocrine insufficiency driven by genetic manipulation of imprinted genes in the offspring can concurrently drive fetal growth restriction, alterations in maternal caregiving and aberrant behaviour in wild-type offspring exposed to an adverse environment. This suggests that placental endocrine insufficiency might contribute to the co-morbidity of low birth weight, maternal depression and neurodevelopmental disorders observed in human populations. Prenatal adversity, which is estimated to impact more than half of all pregnancies in the UK, compromises fetal growth and increases the chances of stillbirth, prematurity and infant mortality. Beyond these immediate and highly visible problems, infants that survive carry the invisible burden of increased risk of some of the most common and pervasive diseases that impact human populations. In utero exposure to depression and anxiety is one adversity that has been linked to these poorer outcomes, suggesting that maternal mood disorders drive the outcomes. However, recent studies in animal models suggest that both the maternal mood disorders and the detrimental outcomes for children could be the result of the same underlying placental pathology. In these studies, genetically wild-type rodent mothers exposed to placental endocrine insufficiency engaged in less pup-focused behaviours and less self-care. Genetically wild-type rodent offspring raised in this abnormal environment exhibited increased anxiety-like behaviours, with male offspring additionally exhibiting deficits in cognition and atypical social behaviour, with some evidence of depressive-like symptoms. This work establishes experimentally that placental endocrine insufficiency alone is sufficient to drive atypical behaviour in both mothers and their offspring. Although there are some data to suggest that this phenomenon is relevant to human pregnancy, considerably more work is required.",
+   "url": "",
+   "year": "2022",
+   "journal": "Experimental physiology",
+   "pmid": "35037321",
+   "doi": "10.3389/fendo.2018.00570",
+   "pub_types": [
+    "Journal Article",
+    "Review",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:27995411",
+   "engine": "pubmed",
+   "title": "Depression During Pregnancy and Adverse Birth Outcomes Among Predominantly Puerto Rican Women.",
+   "text": "Objectives To examine associations between depression and preterm birth and small-for gestational age (SGA) among women of predominantly Puerto Rican descent, a population who experiences disparities in adverse birth outcomes and one of the highest infant mortality rates in the United States. Methods Proyecto Buena Salud (PBS) was a prospective cohort study conducted from 2006 to 2011 at a large tertiary care center in Western Massachusetts. Caribbean Islander (i.e., Puerto Rican and Dominican Republic) women were interviewed in early, mid and late pregnancy. Among 1262 participants, associations between depression, assessed using the Edinburgh Postnatal Depression Scale, and risk of preterm birth and small-for-gestational age (SGA) were evaluated. Results Women with at least probable minor depression [odds ratio (OR) = 1.77 (95% confidence interval (CI) = 1.02, 3.07)] or probable major depression [OR = 1.82 (95% CI = 1.01, 3.25)] in mid-pregnancy had an increased risk of SGA compared to non-depressed women in adjusted analyses. Borderline significant associations were observed between increasing levels of depressive symptom scores in early and mid-pregnancy [OR = 1.05 (95% CI = 1.00, 1.11) and OR = 1.04 (95% CI = 1.00, 1.09), respectively] and each additional trimester of exposure to probable major depression across mid- to late pregnancy [OR = 1.66 (95% CI = 1.00, 2.74)] and SGA. Late pregnancy depression was not associated with SGA; depression during pregnancy was not associated with preterm birth. Conclusions for Practice In this population of predominantly Puerto Rican women, mid-pregnancy depression increased risk for SGA. Findings can inform culturally appropriate, targeted interventions to identify and treat pregnant women with depression.",
+   "url": "",
+   "year": "2017",
+   "journal": "Maternal and child health journal",
+   "pmid": "27995411",
+   "doi": "10.1007/s10995-016-2195-6",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34100558",
+   "engine": "pubmed",
+   "title": "Early postnatal discharge from hospital for healthy mothers and term infants.",
+   "text": "Length of postnatal hospital stay has declined dramatically in the past 50 years. There is ongoing controversy about whether staying less time in hospital is harmful or beneficial. This is an update of a Cochrane Review first published in 2002, and previously updated in 2009. To assess the effects of a policy of early postnatal discharge from hospital for healthy mothers and term infants in terms of important maternal, infant and paternal health and related outcomes. We searched the Cochrane Pregnancy and Childbirth Group's Trials Register, ClinicalTrials.gov, the WHO International Clinical Trials Registry Platform (ICTRP) (21 May 2021) and the reference lists of retrieved articles. Randomised controlled trials comparing early discharge from hospital of healthy mothers and term infants (at least 37 weeks' gestation and greater than or equal to 2500 g), with the standard care in the respective settings in which trials were conducted. Trials using allocation methods that were not truly random (e.g. based on patient number or day of the week), trials with a cluster-randomisation design and trials published only in abstract form were also eligible for inclusion. Two review authors independently assessed trials for inclusion and risk of bias, extracted and checked data for accuracy, and assessed the certainty of evidence using the GRADE approach. We contacted authors of ongoing trials for additional information. We identified 17 trials (involving 9409 women) that met our inclusion criteria. We did not identify any trials from low-income countries. There was substantial variation in the definition of 'early discharge', ranging from six hours to four to five days. The extent of antenatal preparation and midwifery home care offered to women following discharge in intervention and control groups also varied considerably among trials. Nine trials recruited and randomised women in pregnancy, seven trials randomised women following childbirth and one did not report whether randomisation took place before or after childbirth. Risk of bias was generally unclear in most domains due to insufficient reporting of trial methods. The certainty of evidence is moderate to low and the reasons for downgrading were high or unclear risk of bias, imprecision (low numbers of events or wide 95% confidence intervals (CI)), and inconsistency (heterogeneity in direction and size of effect). Infant outcomes Early discharge probably slightly increases the number of infants readmitted within 28 days for neonatal morbidity (including jaundice, dehydration, infections) (risk ratio (RR) 1.59, 95% CI 1.27 to 1.98; 6918 infants; 10 studies; moderate-certainty evidence). In the early discharge group, the risk of infant readmission was 69 per 1000 infants compared to 43 per 1000 infants in the standard care group. It is uncertain whether early discharge has any effect on the risk of infant mortality within 28 days (RR 0.39, 95% CI 0.04 to 3.74; 4882 infants; two studies; low-certainty evidence). Early postnatal discharge probably makes little to no difference in the number of infants having at least one unscheduled medical consultation or contact with health professionals within the first four weeks after birth (RR 0.88, 95% CI 0.67 to 1.16; 639 infants; four studies; moderate-certainty evidence). Maternal outcomes Early discharge probably results in little to no difference in women readmitted within six weeks postpartum for complications related to childbirth (RR 1.12, 95% CI 0.82 to 1.54; 6992 women; 11 studies; moderate-certainty evidence) but the wide 95% CI indicates the possibility that the true effect is either an increase or a reduction in risk. Similarly, early discharge may result in little to no difference in the risk of depression within six months postpartum (RR 0.80, 95% CI 0.46 to 1.42; 4333 women; five studies; low-certainty evidence) but the wide 95% CI suggests the possibility that the true effect is either an increase or a reduction in risk. Early discharge probably results in little to no difference in women breastfeeding at six weeks postpartum (RR 1.04, 95% CI 0.96 to 1.13; 7156 women; 10 studies; moderate-certainty evidence) or in the number of women having at least one unscheduled medical consultation or contact with health professionals (RR 0.72, 95% CI 0.43 to 1.20; 464 women; two studies; moderate-certainty evidence). Maternal mortality within six weeks postpartum was not reported in any of the studies. Costs Early discharge may slightly reduce the costs of hospital care in the period immediately following the birth up to the time of discharge (low-certainty evidence; data not pooled) but it may result in little to no difference in costs of postnatal care following discharge from hospital, in the period up to six weeks after the birth (low-certainty evidence; data not pooled). The definition of 'early discharge' varied considerably among trials, which made interpretation of results challenging. Early discharge probably leads to a higher risk of infant readmission within 28 days of birth, but probably makes little to no difference to the risk of maternal readmission within six weeks postpartum. We are uncertain if early discharge has any effect on the risk of infant or maternal mortality. With regard to maternal depression, breastfeeding, the number of contacts with health professionals, and costs of care, there may be little to no difference between early discharge and standard discharge but further trials measuring these outcomes are needed in order to enhance the level of certainty of the evidence. Large well-designed trials of early discharge policies, incorporating process evaluation and using standardized approaches to outcome assessment, are needed to assess the uptake of co-interventions. Since none of the evidence presented here comes from low-income countries, where infant and maternal mortality may be higher, it is important to conduct future trials in low-income settings.",
+   "url": "",
+   "year": "2021",
+   "journal": "The Cochrane database of systematic reviews",
+   "pmid": "34100558",
+   "doi": "10.1002/14651858.CD002958",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:36727096",
+   "engine": "pubmed",
+   "title": "The Effect of Socioeconomic Factors on Maternal Perinatal Depressive Symptoms and the Contribution of Group Prenatal Support as a Preventive Measure.",
+   "text": "The European and Greek financial turmoil that began in 2007 has had adverse health consequences. Stillbirth, low birth weight, infant mortality, and maternal suicide have all increased. The purpose of this study was to evaluate whether socioeconomic factors contribute to postpartum blues, and whether psychoprophylaxis with group prenatal education and support may have a beneficial effect. The sample study comprised 414 pregnant women equally divided into psychoprophylaxis or standard care. There were six psychoprophylaxis sessions, with two each week lasting 2 hours each in groups of five people at the urban health center of Larissa, Greece. A questionnaire was used for data collection, including (1) closed-type questions about sociodemographic characteristics, and medical and obstetric history; (2) the Hamilton Depression Scale; (3) a Blues Questionnaire; (4) the Holmes and Rahe stressful life events scale; and (5) a scale of effects of the economic crisis. Differences between the two groups and within the groups at different time points were assessed by two-way repeated measures ANOVA tests. Maternity blues scores, depression scores at all time points, life stress event score, and financial difficulty score were all significantly related to each other in both groups at all time points (p < 0.01). The correlation between financial difficulties and depression/maternity blues disappeared after delivery in the intervention group. Financial difficulties, depression, and psychoprophylaxis sessions emerged as independent prognostic factors of maternity blues score, the group variable being most significantly associated with maternal blues. Although financial status as well as depression continued to play a role, the deterrent contribution of psychoprophylaxis was the most important parameter in the final maternity blues prognostic model. The results of our study show a potential for prevention and suggest interesting hypotheses for future interventions.",
+   "url": "",
+   "year": "2023",
+   "journal": "Women's health reports (New Rochelle, N.Y.)",
+   "pmid": "36727096",
+   "doi": "10.5455/aim.2021.29.38-4",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39821391",
+   "engine": "pubmed",
+   "title": "Unveiling complexities: Examining the role of traumatic loss in shaping the interplay between black maternal mental health and maternal bonding.",
+   "text": "Black women are more likely to experience traumatic birthing events, more likely to experience perinatal depression, and less likely to receive mental health treatment than women of other racial and ethnic backgrounds, and yet largely overlooked in perinatal mental health research. This pilot study seeks to understand how unacceptable racial disparities and adverse perinatal outcomes influence Black maternal depression and maternal bonding by exploring how prior traumatic loss moderates the relationship between depression and bonding during a subsequent pregnancy among a sample of Black mothers. We use survey data collected from 75 Black mothers as part of the Black Fathers, Equal Partners in Promoting Maternal and Infant Health study, a collaboration between the University of Wisconsin Madison and the African American Breastfeeding Network in Milwaukee, Wisconsin, USA. Study results suggest there is a correlation between maternal depression and bonding; when traumatic loss is included as an interaction variable, it produces a moderating effect, changing the direction of the relationship between bonding and depression. As maternal depression increases, bonding increases when moderated by the variable traumatic loss. This finding has important implications for infant mental health research and practice, disrupting the expectation that depression necessarily poses a risk to maternal-infant bonding.",
+   "url": "",
+   "year": "2025",
+   "journal": "Infant mental health journal",
+   "pmid": "39821391",
+   "doi": "10.1089/jwh.2021.0426",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:21416390",
+   "engine": "pubmed",
+   "title": "The Black and White of infant back sleeping and infant bed sharing in Florida, 2004-2005.",
+   "text": "Not using the infant back sleep position is an established risk factor for sudden unexpected infant death (SUID). Infant bed sharing may also increase SUID risk, particularly under certain circumstances. Both of these infant sleeping behaviors are disproportionately higher among Black mothers. We explored the relationship between not using the infant back sleeping and infant bed sharing, developed separate risk factor profiles for these behaviors, and identified maternal characteristics contributing to racial differences in their practice. Merged 2004-2005 birth certificate and Pregnancy Risk Assessment Monitoring System data for 2,791 non-Hispanic Black and White Florida women were evaluated using univariable and multivariable analyses to develop risk factor profiles for infrequent back sleeping and frequent bed sharing. Cross-product interaction terms were introduced to identify factors contributing to racial differences. Infrequent back sleeping and frequent bed sharing were reported by two-thirds of Black women and one-third of White women. There was no association between the infant sleeping behaviors when adjusted for race (adjusted odds ratio [aOR], 1.04; 95% CI, 0.83-1.31). The infant sleeping behaviors shared no common independent maternal characteristics. Father acknowledgement on the birth certificate was a strong contributor to racial differences in infrequent back sleeping while breastfeeding, trimester of entry to prenatal care, and maternal depression revealed notable racial differences for bed sharing. Behavior-specific and race-specific public health messages may be an important public health strategy for reducing risky infant sleeping behaviors and decreasing SUIDs.",
+   "url": "",
+   "year": "2012",
+   "journal": "Maternal and child health journal",
+   "pmid": "21416390",
+   "doi": "10.1007/s10995-011-0768-y",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:11856187",
+   "engine": "pubmed",
+   "title": "Can maternal depression increase infant risk of illness and growth impairment in developing countries?",
+   "text": "Despite relative improvement in living conditions and availability of modern healthcare, infant mortality rates continue to be very high in many developing countries. High rates of depression have also been reported in women in these countries. The continuous care and attention of children is a demanding task, and poor physical or mental health in mothers might be expected to have adverse consequences on their children's health, nutrition and psychological well-being. Review of published literature reveals very little research in developing countries on the association between poor mental health in mothers and the subsequent physical well-being of their children. We hypothesize that the level of care provided by mothers with depression may put their infants at higher risk of infection and impaired growth, compared with infants of mothers without depression. We outline approaches to test such a hypothesis in a developing country, and discuss its implications.",
+   "url": "",
+   "year": "2002",
+   "journal": "Child: care, health and development",
+   "pmid": "11856187",
+   "doi": "10.1046/j.1365-2214.2002.00239.x",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24848269",
+   "engine": "pubmed",
+   "title": "Effects of maternal pregnancy intention, depressive symptoms and social support on risk of low birth weight: a prospective study from southwestern Ethiopia.",
+   "text": "Low birth weight (LBW) is the principal risk factor for neonatal and infant mortality in developing countries. This study examines the effects of unwanted pregnancy, prenatal depression and social support on the risk of low birth weight in rural southwestern Ethiopia. We hypothesized that unwanted pregnancy and prenatal depression increase the risk of low birth weight, while social support mediates this association. Data for the study comes from a prospective study in which women were followed from pregnancy through to delivery. Six hundred twenty two women were followed and 537 birth weights were measured within 72 hours. Multivariable log binomial regression was used to model the risk of low birth weight. The mean birth weight was 2989 grams (SD ± 504 grams), and the incidence of LBW was 17.88%. The mean birth weight of babies after unwanted pregnancy was 114 g lower compared to births from intended pregnancy. Similarly, mean birth weight for babies among women with symptoms of antenatal depression was 116 grams lower. Results of unadjusted log-binomial regression showed that unwanted pregnancy, prenatal depression and social support were associated with LBW. The relationship between antenatal depressive symptoms and LBW was mediated by the presence of social support, while the association between LBW and unwanted pregnancy remained after multivariable adjustment. The incidence of low birth weight is high in the study area. Poverty, nonuse of antenatal care, low social support and unwanted pregnancy contribute to this high incidence of low birth weight. Hence, identifying women's pregnancy intention during antenatal care visits, and providing appropriate counseling and social support will help improve birth outcomes.",
+   "url": "",
+   "year": "2014",
+   "journal": "PloS one",
+   "pmid": "24848269",
+   "doi": "10.1371/journal.pone.0096304",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:34618311",
+   "engine": "pubmed",
+   "title": "Testing an Incentive-Based and Community Health Worker Package Intervention to Improve Maternal Health and Nutrition Outcomes: A Pilot Randomized Controlled Trial.",
+   "text": "In order to address South Africa's maternal and infant mortality and morbidity rates, patient and community-level preventable factors need to be identified and addressed. However, there are few rigorously implemented and tested studies in low- and middle-income countries that evaluate the impact of community-level interventions on maternal and infant health outcomes. This study examined the impact of a package intervention, consisting of an incentive called the Thula Baba Box (TBB) and a community health worker (CHW) programme, on maternal depressive symptoms, maternal nutrition and intention to exclusively breastfeed. The intervention was tested using a pilot randomised controlled trial consisting of 72 (39 treatment and 33 control) adult women, implemented in a low-income, peri-urban area in Cape Town, South Africa. Data was collected using a baseline questionnaire conducted shortly after recruitment, and an end line questionnaire conducted a week after giving birth. The intervention resulted in a 0.928-point drop in the maternal depressive symptom scale (which ranges from 1 to 8). We find no evidence that the intervention has either a sizeable or precisely estimated impact on maternal nutrition, measured using middle-upper arm circumference. While the intervention has almost no effect on the infant feeding intention of women who own refrigerators, it has a very large positive effect of 3.349-points (on a scale ranging from 1 to 8) for women without refrigerators. A package intervention consisting of psycho-social support, additional tailored health information, and an incentive to utilise public antenatal care services has the potential to increase exclusive breastfeeding intention and reduce maternal depressive symptoms among the economically vulnerable.",
+   "url": "",
+   "year": "2021",
+   "journal": "Maternal and child health journal",
+   "pmid": "34618311",
+   "doi": "10.1007/s10995-021-03229-w",
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial"
+   ]
+  },
+  {
+   "id": "pmid:30009089",
+   "engine": "pubmed",
+   "title": "The Effects of Preeclampsia on Perinatal Risks and Infant Temperaments Among Mothers With Antenatal Depression.",
+   "text": "Preeclampsia and depression are two most prevalent disorders known to affect pregnant women and unborn infant. However, few studies have prospectively examined the adverse influence of the in-utero exposures to the two disorders on the optimal development in their offspring, including mortality, adverse birth outcomes, and infant temperament styles. (1) To examine whether exposures to preeclampsia and antenatal depression were associated with developmental indices of offspring at birth and temperament at 3 months; and (2) To evaluate how preeclampsia and antenatal depression associated with offspring temperamental style. Prospective cohort study with regular assessment of mother's blood pressure at each prenatal visit: offspring were followed till 3 months. Two prenatal clinics, New York City, USA. A cohort of 233 pregnant women was followed throughout pregnancy. Of those, 141 provided ratings of infant temperament at three months. Diagnostic outcome of maternal depression by clinical interviewers blind to preeclampsia status, were ascertained using the Structured Clinical Interview for DSM-IV Axis I Disorders. The development of preeclampsia, defined by the onset of hypertension (> 140/90 mm HG) after 20 weeks' gestation, accompanied by 300 mg of protein, monitored via electronic medical records. Birth outcomes were assessed via standardized ratings at delivery. Infant temperament was reported by the mother at three months, using 91-item IBQ-R (Infant Behavioral Questionnaire-Revised). Preeclampsia was associated with an over 5-fold increased risk for fetal/infant mortality, a 3- to 7-fold increased risk for poorer birth outcomes, and flatter affect and distress in infants. Furthermore, infants born to preeclamptic mothers with co-occurring depression displayed lower levels of smile/laughter, high-intensity pleasure seeking behavior, perceptual sensitivity, and approach behavior. Preeclampsia was associated with a few difficult temperament styles in the first three months after birth. Moreover, its negative impact was amplified by mother's antenatal depression. Our findings regarding additive risk for negative infant outcomes in babies exposed to preeclampsia and antenatal depression suggests that the development of early detection programs to identify and monitor women who are at heightened risk for these conditions can potentially have a positive influence on long-term infant neurobehavioral development.",
+   "url": "",
+   "year": "2014",
+   "journal": "Psychology research (Libertyville, Ill.)",
+   "pmid": "30009089",
+   "doi": "10.17265/2159-5542/2014.06.005",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:25389015",
+   "engine": "pubmed",
+   "title": "Perceptions of postnatal depression and health care needs in a South African sample: the \"mental\" in maternal health care.",
+   "text": "Maternal mental health care is a neglected area in low and middle income countries (LAMIC) such as South Africa, where maternal and child health care priorities are focused on reducing maternal and infant mortality and promoting infant physical health. In the context of a paucity of mental health specialists, the aim of this study was to understand the explanatory models of illness held by women with maternal depression with the view to informing the development of an appropriate counselling intervention using a task sharing approach. Twenty semi-structured qualitative interviews were conducted with mothers from a poor socio-economic area who were diagnosed with depression at the time of attending a primary health care facility. Follow-up interviews were conducted with 10 participants in their homes. Dimensions of poverty, particularly food and financial insecurity and insecure accommodation; unwanted pregnancy; and interpersonal conflict, particularly partner rejection, infidelity and general lack of support were reported as the causes of depression. Exacerbating factors included negative thoughts and social isolation. Respondents embraced the notion of task sharing, indicating that counselling provided by general health care providers either individually or in groups could be helpful. Counselling interventions drawing on techniques from cognitive behavioural therapy and problem solving therapy within a task sharing approach are recommended to build self-efficacy to address their material conditions and relationship problems in poorly resourced primary health care facilities in South Africa.",
+   "url": "",
+   "year": "2014",
+   "journal": "BMC women's health",
+   "pmid": "25389015",
+   "doi": "10.1371/journal.pmed.1001122",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  }
+ ],
+ "note": ""
+}

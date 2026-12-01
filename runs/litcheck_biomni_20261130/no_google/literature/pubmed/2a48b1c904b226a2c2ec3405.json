@@ -1,0 +1,301 @@
+{
+ "engine": "pubmed",
+ "query": "(rural[tiab] OR urban[tiab] OR county[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death syndrome\"[tiab]) AND (socioeconomic[tiab] OR poverty[tiab] OR deprivation[tiab] OR environment*[tiab])",
+ "retrieved_at": "2026-12-01T01:52:24.303573Z",
+ "total": 47,
+ "results": [
+  {
+   "id": "pmid:39168593",
+   "engine": "pubmed",
+   "title": "Tobacco retailer density and its association with birth outcomes in the USA: 2000-2016.",
+   "text": "Significant progress has been made in reducing maternal exposure to tobacco smoke and subsequent adverse birth outcomes, however, reductions may require strategies that reduce the availability of tobacco retailers. In this study, we investigated the relationship between tobacco retailer density and birth outcomes across the USA and predicted the potential impact of a tobacco retailer density cap on these outcomes. Annual US county (n=3105), rates of preterm birth, low birth weight, small-for-gestational age, all-cause infant mortality and sudden infant death syndrome (SIDS) were calculated using National Vital Statistics System data. Tobacco retailers were identified from the National Establishment Time-Series Database. We used Poisson regression to estimate the effect of capping retailer density at 1.4 retailers per 1000 population, controlling for county demographics and air pollution, using propensity score weighting. Tobacco retailer density was positively associated with most adverse birth outcomes. We estimate that a nationwide cap on tobacco retailer density, implemented in 2016, would have resulted in a reduction of 4275 (95% CI 2210 to 6392) preterm births, 6096 (95% CI 4421 to 7806) small-for-gestational-age births, 3483 (95% CI 2615 to 4378) low birthweight births, 538 (95% CI 345 to 733) all-cause infant deaths and 107 (95% CI 55 to 158) SIDS deaths in that year. Higher rates of adverse birth outcomes were seen in counties with high tobacco retailer density compared with those with low density. These results provide further support for regulating tobacco retail density to reduce adverse health outcomes associated with tobacco use.",
+   "url": "",
+   "year": "2025",
+   "journal": "Tobacco control",
+   "pmid": "39168593",
+   "doi": "10.1177/10901981211008390",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:39484886",
+   "engine": "pubmed",
+   "title": "Using Sudden Unexpected Infant Death-Case Registry Data to Drive Prevention.",
+   "text": "Sudden unexpected infant death (SUID) is a major contributor to infant death and a persistent public health issue. After an initial decline after the 1994 \"Back to Sleep\" campaign, SUID numbers plateaued. Currently, ∼10 infants die suddenly and unexpectedly each day in the United States. In 2019, we established a surveillance system for SUID in Cook County, Illinois, partnering our academic medical center, the Cook County Medical Examiner's Office, and child death review to create the Cook County SUID Case Registry. Our data show that, in Cook County, including the city of Chicago, ∼1 infant dies unexpectedly during sleep every week. Of these SUID, ∼25% were because of suffocation/possible suffocation. SUID peaks at 30 to 60 days old. SUID rates are 15 times higher in non-Hispanic Black infants and 3 times higher in Hispanic infants, compared with white infants. Nearly all involved 1 or more unsafe sleep factors. SUID are concentrated in community areas experiencing high hardship. Through our Community Partnership Approaches for Safe Sleep-Chicago team, we have developed collaborative prevention approaches in affected communities, allowing for conversations with families and those who support them to better understand barriers to safe sleep that they experience. These partnerships and our data allow for tailoring of informed prevention approaches to address upstream factors driving disproportionate infant mortality in historically disinvested communities, as well as optimizing the immediate risks posed by the infant sleep environment. Data from our system show the number of SUID declining modestly since our prevention work began.",
+   "url": "",
+   "year": "2024",
+   "journal": "Pediatrics",
+   "pmid": "39484886",
+   "doi": "10.1542/peds.2024-067043J",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33730532",
+   "engine": "pubmed",
+   "title": "County Poverty, Urban-Rural Classification, and the Causes of Term Infant Death : United States, 2012-2015.",
+   "text": "Higher mortality among full-term infants (term infant deaths) contributes to disparities in infant mortality between the United States and other developed countries. We examined differences in the causes of term infant deaths across county poverty levels and urban-rural classification to understand underlying mechanisms through which these factors may act. We linked period birth/infant death files for 2012-2015 with US Census poverty estimates and county urban-rural classifications. We grouped the causes of term infant deaths as sudden unexpected death in infancy (SUDI), congenital malformations, perinatal conditions, and all other causes. We computed the distribution and relative risk of overall and cause-specific term infant mortality rates (term IMRs) per 1000 live births and 95% CIs for county-level factors. The increase in term IMR across county poverty and urban-rural classification was mostly driven by an increase in the rate of SUDI. The relative risk of term infant deaths as a result of SUDI was 1.6 (95% CI, 1.5-1.8) times higher in medium-poverty counties and 2.3 (95% CI, 1.2-2.5) times higher in high-poverty counties than in low-poverty counties. Cause-specific IMRs of congenital malformations, perinatal conditions, and death from other causes did not differ by county poverty level. We found similar trends across county urban-rural classification. Sudden infant death syndrome was the main cause of SUDI across both county poverty levels and urban-rural classifications, followed by unknown causes and accidental suffocation and strangulation in bed. Interventions aimed at reducing SUDI, particularly in high-poverty and rural areas, could have a major effect on reducing term IMR disparities between the United States and other developed countries.",
+   "url": "",
+   "year": "2021",
+   "journal": "Public health reports (Washington, D.C. : 1974)",
+   "pmid": "33730532",
+   "doi": "10.1177/0003122410374086",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:7234850",
+   "engine": "pubmed",
+   "title": "Seasonal relationship of sudden infant death syndrome and environmental pollutants.",
+   "text": "Evidence that chronic hypoxia precedes death from sudden infant death syndrome (SIDS) is mounting. Prolonged exposure to moderate levels of pollutants could be a contributing factor to hypoxia. Levels of carbon monoxide (CO), sulphur dioxide (SO2), nitrogen dioxide (NO2) and hydrocarbons (HC) are highest in the winter when incidence of SIDS is increased. SIDS cases in Los Angeles County were correlated with daily mean levels of these pollutants, temperature, barometric pressure and monthly lead levels with the aid of time series analyses. Peaks in CO, SO2, NO2, HC and lead preceded the seasonal increase in SIDS by seven weeks. Theoretical considerations, such as the hypoxia-inducing effects of CO, support the hypothesis that this temporal relation has functional significance. Three additional findings provided evidence for this hypothesis: 1) SIDS infants born during months of low pollution lived longer than those born during months of high pollution. 2) SIDS infants born in a district with low pollution lived longer than those born in a district with high pollution. 3) The bimonthly rate of SIDS was directly proportional to the level of CO pollution to which the infants had been exposed between conception and two months of age. The role of pollution levels as a predisposing factor in risk for SIDS cannot be summarily dismissed.",
+   "url": "",
+   "year": "1981",
+   "journal": "American journal of epidemiology",
+   "pmid": "7234850",
+   "doi": "10.1093/oxfordjournals.aje.a113141",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:8377674",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome (SIDS): oxygen utilization and energy production.",
+   "text": "Reid found selenium (Se) deficient soils were a common factor in two populations with the highest incidence of SIDS world-wide (Indian population of King County Washington State, USA and the population of Canterbury, New Zealand). Reid compared a map of the selenium responsive livestock areas in New Zealand with areas of low soil iodine (I). She found that the 1989 report of areas of the highest SIDS incidence coincided with Se responsive livestock areas combined with low soil iodine. Foster found the 1983-84 incidence of SIDS in USA has the strongest positive correlation with the incidence of goitre in World War I troops (1916). Sodium and strontium were positively related. Emery found a hypernatraemic SIDS victim in a very cold environment. Robertson and Parker associated increased sodium (Na) (used in Scunthorpe, England, as a water softener) with increased incidence of SIDS. Godwin's study of White Muscle Disease in lambs describes Se protection. Skeletal muscle mitochondria from dystrophic animals showed lowered respiratory rates with palmitoyl-dl-carnitine and acetyl-dl-carnitine as substrate. Dystrophic organelles failed to respond to ADP. Rognun found elevated hypoxanthine and an enhanced immune response in most SIDS victims. A syndrome associated with potassium deficiency has been described as a killer of healthy, young Asian men, most often during sleep. This paper describes the interactions of sodium (Na), potassium (K), selenium (Se), and iodine (I) to some factors affecting the utilization of oxygen and the production of energy.",
+   "url": "",
+   "year": "1993",
+   "journal": "Medical hypotheses",
+   "pmid": "8377674",
+   "doi": "10.1016/0306-9877(93)90219-g",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34485625",
+   "engine": "pubmed",
+   "title": "Poverty and Paternal Education Associated With Infant Safe Sleep Intentions in a Peri-Urban Community in Ecuador.",
+   "text": "Ecuador's annual mortality rate from SIDS is 0.4 per 100 000 people, 4 times higher than neighboring countries Peru, Bolivia, and Brazil. Modifying the infant sleep environment toward safe practice has been demonstrated to be the most effective risk reduction strategy in reducing mortality from SIDS and little is known about sleep practices in Ecuador. The purpose of this study is to describe baseline infant sleep intentions of pregnant women in a peri-urban, low resource community in Ecuador. We also aim to identify demographic and psychosocial factors associated with suboptimal sleep practices in this context to develop long-term strategies to identify infants with high risk for SIDS/SUID. A cross-sectional study design was employed with 100 women in their third trimester of pregnancy. The majority of women were partnered (82%), both parents had approximately 8 years of education, and over half reported that their incomes met or exceeded their basic needs (55%). Significant predictors of safer sleep intention included years of paternal education (P = .019) and income meeting their basic needs (P = .0049). For each additional year of paternal education, families were 23% more likely to report safer intended infant sleep practices. Compared to those whose income did not allow for basic needs, those who had sufficient income to meet (or exceed) basic needs were 425% more likely to report safer intended sleep practices. Targeted interventions to high-risk populations may reduce the burden of SIDS/SUID in this community.",
+   "url": "",
+   "year": "2021",
+   "journal": "Global pediatric health",
+   "pmid": "34485625",
+   "doi": "10.1177/0890334419851797",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23782227",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome in an urban Aboriginal community.",
+   "text": "The study aims to understand sudden infant death syndrome (SIDS) risk and preventive practices in an urban Aboriginal community, through exploration of mothers' knowledge and practices and examination of coroner case records. Data were collected from the mothers of Aboriginal infants participating in the Gudaga Study, a longitudinal birth cohort study. At 2-3 weeks post-natal, mothers were asked about SIDS risk-reduction practices, infant sleeping position and smoking practices within the home. Questions were repeated when study infants were 6 months of age. During the first 18 months of the study, three infants within the cohort died. All deaths were identified as SIDS related. The Coroner reports for these infants were reviewed. At the 2-3 weeks data collection point, approximately 66.2% (n = 98) of mothers correctly identified two or more SIDS risk-reduction strategies. At this same data point, approximately 82% (n = 122) of mothers were putting their infants to sleep on their backs (supine). Higher maternal education was significantly associated (P < 0.01), with identification of two or more correct SIDS risk-reduction strategies and supine sleeping position at 2-3 weeks. The Coroner considered two infants who had been sleeping in an unsafe sleeping environment. Rates of SIDS deaths within the study community were much higher than the national average. Most mothers were putting their infant to sleep correctly even though they may be unaware that their practice was in accordance with recommended guidelines. Best practice safe sleeping environments are difficult to achieve for some families living in low socio-economic settings.",
+   "url": "",
+   "year": "2013",
+   "journal": "Journal of paediatrics and child health",
+   "pmid": "23782227",
+   "doi": "10.1111/jpc.12306",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:34801792",
+   "engine": "pubmed",
+   "title": "A mouse zoonotic virus (LCMV): A possible candidate in the causation of SIDS.",
+   "text": "Lymphocytic choriomeningitis virus (LCMV) is a ubiquitous virus carried by rodents. It causes human disease through contact with infectious mouse faeces, urine or secretions. The virus initially infects the human respiratory tract and lungs and produces typical viral symptoms and signs. The infection is usually self-limiting and recovery is the norm. A small proportion of individuals may develop aseptic meningitis. It is hypothesised that in infancy the virus may cause respiratory tract infection through contact with mouse excreta. The infection could activate production of staphylococcal enterotoxin in babies who are colonised by Staphylococcus aureus. Indeed, a mouse animal model has shown that the combination of LCMV infection and introduction of enterotoxin B produces fatal haematogenous shock. Neither agent alone is lethal. Pathological (and physiological) evidence indicates shock could be the underlying terminal event in SIDS (the observed tissue damage seen in the heart and diaphragmatic muscles, and apoptosis observed in the brain and brainstem of SIDS cases). These features are consistent with a haematogenous shock event. The epidemiology of SIDS is entirely consistent with a mouse-related viral zoonosis. Moreover, rural cases of SIDS tend to feature more often than urban cases and their occurrence would be consistent with the dynamics of mouse populations. Low socioeconomic living conditions (a major risk factor for SIDS) is consistent with prevalence of mouse populations and poor hygienic conditions, with overcrowding. Prone sleeping would facilitate aspiration or ingestion of infectious material from contaminated surfaces. and poor hygienic conditions, with overcrowding, and prone sleeping would facilitate aspiration or ingestion of infectious material from contaminated surfaces. The epidemiology and pathology of SIDS and the dynamics and ubiquity of mouse populations together with human serological data would support the hypothesis that LCMV is a potential candidate as a key factor in the causation of SIDS.",
+   "url": "",
+   "year": "2021",
+   "journal": "Medical hypotheses",
+   "pmid": "34801792",
+   "doi": "10.1016/j.mehy.2021.110735",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34852708",
+   "engine": "pubmed",
+   "title": "Maternal, infant, and environmental risk factors for sudden unexpected infant deaths: results from a large, administrative cohort.",
+   "text": "Many studies of sudden unexpected infant death (SUID) have focused on individual domains of risk factors (maternal, infant, and environmental), resulting in limited capture of this multifactorial outcome. The objective of this study was to examine the geographic distribution of SUID in San Diego County, and assess maternal, infant, and environmental risk factors from a large, administrative research platform. Births in California between 2005 and 2017 were linked to hospital discharge summaries and death files. From this retrospective birth cohort, cases of SUID were identified from infant death files in San Diego County. We estimated adjusted hazard ratios (aHRs) for infant, maternal, and environmental factors and SUID in multivariable Cox regression analysis. Models were adjusted for maternal sociodemographic characteristics and prenatal nicotine exposure. There were 211 (44/100,000 live births; absolute risk 0.04%) infants with a SUID among 484,905 live births. There was heterogeneity in geographic distribution of cases. Multiparity (0.05%; aHR 1.4, 95% confidence interval (CI) 1.1, 1.9), maternal depression (0.11%; aHR 1.8, 95% CI 1.0, 3.4), substance-related diagnoses (0.27%; aHR 2.3, 95% CI 1.3, 3.8), cannabis-related diagnosis (0.35%; aHR 2.7, 95% CI 1.5, 5.0), prenatal nicotine use (0.23%; aHR 2.5, 95% CI 1.5, 4.2), preexisting hypertension (0.11%; aHR 2.3, 95% CI 1.2, 4.3), preterm delivery (0.09%; aHR 2.1, 95% CI 1.5, 3.0), infant with a major malformation (0.09%; aHR 2.0, 95% CI 1.1, 3.6), respiratory distress syndrome (0.12%; aHR 2.6, 95% CI 1.5, 4.6), and select environmental factors were all associated with SUID. Multiple risk factors were confirmed and expanded upon, and the geographic distribution for SUID in San Diego County was identified. Through this approach, prevention efforts can be targeted to geographies that would benefit the most.",
+   "url": "",
+   "year": "2022",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "34852708",
+   "doi": "10.1289/ehp.10370",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27019936",
+   "engine": "pubmed",
+   "title": "Nurses' Knowledge and Adherence To Sudden Infant Death Syndrome Prevention Guidelines.",
+   "text": "The American Academy of Pediatrics (AAP) defines standard guidelines for infant positioning and sleep environment to reduce the rate of sudden infant death syndrome (SIDS), but recent data on nurses' knowledge and adherence to these guidelines in hospital settings are limited. An observational, quantitative, and descriptive study was conducted on well-baby postpartum nurseries at two urban Washington, DC, hospitals. Sixty-six direct observations of infant position and crib environment were conducted, and a 17-question survey was administered to determine nurses' knowledge and practice regarding AAP SIDS prevention guidelines. Of observed sleeping conditions, 69.7% failed the guidelines for infant positioning, crib environment, or both, despite nurses' reporting knowledge of the AAP guidelines. Further research is needed to determine if the study's findings are consistent with hospitals elsewhere, and to better understand the disconnect between nurses' knowledge and behavior regarding SIDS prevention guidelines.",
+   "url": "",
+   "year": "2016",
+   "journal": "Pediatric nursing",
+   "pmid": "27019936",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:40470244",
+   "engine": "pubmed",
+   "title": "Present or Absent: Risks and protective factors of sudden infant death syndrome (SIDS) in the Zambian context.",
+   "text": "Despite a reduction in Sudden Unexplained Infant Death (SUID) in high-income countries, the incidence of SUID and the prevalence of its risk and protective factors remain poorly understood in Zambia due to limited research. The aim of our study was to describe the infant sleep positions and sleep environments in an urban Zambian population to gain a better understanding of the modifiable risk factors for SUID. Data from the Zambian Infant Cohort Study (ZICS), a prospective birth cohort, were collected to describe infant sleep practices in Chawama, a densely populated peri-urban community in Lusaka, Zambia. During the 20-week study visit a structured questionnaire was administered to obtain data about the sleeping and environmental risks associated with SUID. Data were collected from 596 caregivers and 605 infants. Only 6.4% of caregivers did attain an education beyond secondary school, and a significant proportion of infants (20.2%) had low birth weights, with 10.7% of infants confirmed by ultrasound as preterm. Furthermore, 96.5% of infants were placed to sleep on their side or in a prone position, and 98.2% of infants shared a sleep surface with their caregiver. Breastfeeding, a protective factor, was highly prevalent, with 90.2% of infants receiving some form of breastfeeding at the 24-week visit. The results of this study show that both modifiable (bed-sharing and prone sleep position) and non-modifiable risk factors (low birthweight and prematurity) of SUID are prevalent in this low socioeconomic setting in Zambia. Public health strategies to prevent SUID will need to be innovative and culturally congruent in addressing modifiable risks, such as bedsharing, in settings where there is a lack of space. Trial number: 1R01HD094650.",
+   "url": "",
+   "year": "2025",
+   "journal": "Research square",
+   "pmid": "40470244",
+   "doi": "10.3389/fped.2022.816136",
+   "pub_types": [
+    "Journal Article",
+    "Preprint"
+   ]
+  },
+  {
+   "id": "pmid:39166449",
+   "engine": "pubmed",
+   "title": "Using Social Vulnerability Indices to Predict Priority Areas for Prevention of Sudden Unexpected Infant Death in Cook County, IL: Cross-Sectional Study.",
+   "text": "The incidence of sudden unexpected infant death (SUID) in the United States has persisted at roughly the same level since the mid-2000s, despite intensive prevention efforts around safe sleep. Disparities in outcomes across racial and socioeconomic lines also persist. These disparities are reflected in the spatial distribution of cases across neighborhoods. Strategies for prevention should be targeted precisely in space and time to further reduce SUID and correct disparities. We sought to aid neighborhood-level prevention efforts by characterizing communities where SUID occurred in Cook County, IL, from 2015 to 2019 and predicting where it would occur in 2021-2025 using a semiautomated, reproducible workflow based on open-source software and data. This cross-sectional retrospective study queried geocoded medical examiner data from 2015-2019 to identify SUID cases in Cook County, IL, and aggregated them to \"communities\" as the unit of analysis. We compared demographic factors in communities affected by SUID versus those unaffected using Wilcoxon rank sum statistical testing. We used social vulnerability indicators from 2014 to train a negative binomial prediction model for SUID case counts in each given community for 2015-2019. We applied indicators from 2020 to the trained model to make predictions for 2021-2025. Validation of our query of medical examiner data produced 325 finalized cases with a sensitivity of 95% (95% CI 93%-97%) and a specificity of 98% (95% CI 94%-100%). Case counts at the community level ranged from a minimum of 0 to a maximum of 17. A map of SUID case counts showed clusters of communities in the south and west regions of the county. All communities with the highest case counts were located within Chicago city limits. Communities affected by SUID exhibited lower median proportions of non-Hispanic White residents at 17% versus 60% (P<.001) and higher median proportions of non-Hispanic Black residents at 32% versus 3% (P<.001). Our predictive model showed moderate accuracy when assessed on the training data (Nagelkerke R2=70.2% and RMSE=17.49). It predicted Austin (17 cases), Englewood (14 cases), Auburn Gresham (12 cases), Chicago Lawn (12 cases), and South Shore (11 cases) would have the largest case counts between 2021 and 2025. Sharp racial and socioeconomic disparities in SUID incidence persisted within Cook County from 2015 to 2019. Our predictive model and maps identify precise regions within the county for local health departments to target for intervention. Other jurisdictions can adapt our coding workflows and data sources to predict which of their own communities will be most affected by SUID.",
+   "url": "",
+   "year": "2024",
+   "journal": "JMIR public health and surveillance",
+   "pmid": "39166449",
+   "doi": "10.1002/(sici)1097-0258(19970415)16:7<741::aid-sim501>3.0.co;2-1",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:12292487",
+   "engine": "pubmed",
+   "title": "A multilevel model of sudden infant death syndrome in England and Wales.",
+   "text": "The relationship between migration and sudden infant death syndrome (SIDS) in England and Wales is analyzed using official data for the period 1979-1983. \"In this paper, multilevel modelling is used to examine the variability in SIDS deaths at different geographical scales, namely district, county, and regional levels. Given the population-mixing hypothesis, it is possible that high levels of population mixing in one district will have an effect on the spread of infections in an adjacent district, and the rates for individual districts will not be spatially independent of each other. Factors such as climate varying at regional scale may also be important. A log-linear multilevel model is developed to examine these issues, and the discussion focuses on the methodological issues raised by the analysis such as appropriate multilevel structure, methods of estimation, dispersion of residuals, and significance of parameter estimates.\"",
+   "url": "",
+   "year": "1997",
+   "journal": "Environment & planning A",
+   "pmid": "12292487",
+   "doi": "10.1068/a290629",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23823880",
+   "engine": "pubmed",
+   "title": "Neighbourhood income and neonatal, postneonatal and sudden infant death syndrome (SIDS) mortality in Canada, 1991-2005.",
+   "text": "Rates of infant mortality declined in Canada in the 1990s and 2000s, but the extent to which all socio-economic levels benefitted from this progress is unknown. This study investigated differences and time trends in neonatal, postneonatal and sudden infant death syndrome (SIDS) mortality across neighbourhood income quintiles among live births in Canada from 1991 through 2005. The Canadian linked live birth and infant death file was used, excluding births from Ontario, Yukon, Northwest Territories and Nunavut. Mortality rates for neonatal, postneonatal and sudden infant death syndrome (SIDS) were calculated by neighbourhood income quintile and period (1991-1995, 1996-2000, 2001-2005). Hazard ratios (HR) for neighbourhood income quintile and period were computed, adjusting for province of residence, maternal age, parity, infant sex and multiple birth. In urban areas, for the entire study period (1991-2005), the poorest neighbourhood income quintile had a higher hazard of neonatal death (adjusted HR 1.24, 95% CI 1.15-1.34), postneonatal death (adjusted HR 1.58, 95% CI 1.41-1.76) and SIDS (adjusted HR 1.83, 95% CI 1.49-2.26) compared to the richest quintile. Postneonatal and SIDS mortality rates declined by 37% and 57%, respectively, between 1991-1995 and 2001-2005 whereas no significant change was observed in neonatal mortality. The decrease in postneonatal and SIDS mortality rates occurred across all income quintiles. This study shows that despite a decrease in infant mortality and SIDS across all neighbourhood income quintiles over time in Canada, socio-economic inequalities persist. This finding highlights the need for effective infant health promotion strategies in vulnerable populations.",
+   "url": "",
+   "year": "2013",
+   "journal": "Canadian journal of public health = Revue canadienne de sante publique",
+   "pmid": "23823880",
+   "doi": "10.1542/peds.2010-3000",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:11338691",
+   "engine": "pubmed",
+   "title": "Effects of environmental tobacco smoke on the health of children in the Syrian Arab Republic.",
+   "text": "In the Syrian Arab Republic, studies on the effects of environmental tobacco smoke on children are lacking. We conducted a cross-sectional study on the effect of household environmental tobacco smoke on 1859 children under 12 years from both urban and rural areas. Parental and household smoking were associated with respiratory morbidity in the children. Parental smoking was associated with an increased likelihood of having sudden infant death syndrome in the family and was also associated with the presence of other smokers within households, which adds to children's exposure. To our knowledge this is the first study in the Syrian Arab Republic to report a clear association between environmental tobacco smoke and childhood respiratory morbidity.",
+   "url": "",
+   "year": "1999",
+   "journal": "Eastern Mediterranean health journal = La revue de sante de la Mediterranee orientale = al-Majallah al-sihhiyah li-sharq al-mutawassit",
+   "pmid": "11338691",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:18838649",
+   "engine": "pubmed",
+   "title": "Use of a fan during sleep and the risk of sudden infant death syndrome.",
+   "text": "To examine the relation between room ventilation during sleep and risk of sudden infant death syndrome (SIDS). Population-based case-control study. Eleven California counties. Mothers of 185 infants with a confirmed SIDS diagnosis and 312 randomly selected infants matched on county of residence, maternal race/ethnicity, and age. Intervention Fan use and open window during sleep. Main Outcome Measure Risk of SIDS. Fan use during sleep was associated with a 72% reduction in SIDS risk (adjusted odds ratio [AOR], 0.28; 95% confidence interval [CI], 0.10-0.77). The reduction in SIDS risk seemed more pronounced in adverse sleep environments. For example, fan use in warmer room temperatures was associated with a greater reduction in SIDS risk (AOR, 0.06; 95% CI, 0.01-0.52) compared with cooler room temperatures (0.77; 0.22-2.73). Similarly, the reduction associated with fan use was greater in infants placed in the prone or side sleep position (AOR, 0.14; 95% CI, 0.03-0.55) vs supine (0.84; 0.21-3.39). Fan use was associated with a greater reduction in SIDS risk in infants who shared a bed with an individual other than their parents (AOR, 0.15; 95% CI, 0.01-1.85) vs with a parent (0.40; 0.03-4.68). Finally, fan use was associated with reduced SIDS risk in infants not using pacifiers (AOR, 0.22; 95% CI, 0.07-0.69) but not in pacifier users (1.99; 0.16-24.4). Some differences in the effect of fan use on SIDS risk did not reach statistical significance. Fan use may be an effective intervention for further decreasing SIDS risk in infants in adverse sleep environments.",
+   "url": "",
+   "year": "2008",
+   "journal": "Archives of pediatrics & adolescent medicine",
+   "pmid": "18838649",
+   "doi": "10.1001/archpedi.162.10.963",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:12728140",
+   "engine": "pubmed",
+   "title": "Sleep environment and the risk of sudden infant death syndrome in an urban population: the Chicago Infant Mortality Study.",
+   "text": "To examine risk factors for sudden infant death syndrome (SIDS) with the goal of reducing SIDS mortality among blacks, which continues to affect this group at twice the rate of whites. We analyzed data from a population-based case-control study of 260 SIDS deaths that occurred in Chicago between 1993 and 1996 and an equal number of matched living controls to determine the association between SIDS and factors in the sleep environment and other variables related to infant care. The racial/ethnic composition of the study groups was 75.0% black; 13.1% Hispanic white; and 11.9% non-Hispanic white. Several factors related to the sleep environment during last sleep were associated with higher risk of SIDS: placement in the prone position (unadjusted odds ratio [OR]: 2.4; 95% confidence interval [CI]: 1.7-3.4), soft surface (OR: 5.1; 95% CI: 3.1-8.3), pillow use (OR: 2.5; 95% CI: 1.5-4.2), face and/or head covered with bedding (OR: 2.5; 95% CI: 1.3-4.6), bed sharing overall (OR: 2.7; 95% CI: 1.8-4.2), bed sharing with parent(s) alone (OR: 1.9; 95% CI: 1.2-3.1), and bed sharing in other combinations (OR: 5.4; 95% CI: 2.8-10.2). Pacifier use was associated with decreased risk (unadjusted OR: 0.3; 95% CI: 0.2-0.5), as was breastfeeding either ever (OR: 0.2; 95% CI: 0.1-0.3) or currently (OR: 0.2; 95% CI: 0.1-0.4). In a multivariate model, several factors remained significant: prone sleep position, soft surface, pillow use, bed sharing other than with parent(s) alone, and not using a pacifier. To lower further the SIDS rate among black and other racial/ethnic groups, prone sleeping, the use of soft bedding and pillows, and some types of bed sharing should be reduced.",
+   "url": "",
+   "year": "2003",
+   "journal": "Pediatrics",
+   "pmid": "12728140",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:39845574",
+   "engine": "pubmed",
+   "title": "Safe sleep crib clinics: Promoting risk reduction strategies for sudden unexpected infant death.",
+   "text": "Safe Sleep Community Baby Showers (CBS) provide group education to reduce risk factors of sudden unexpected infant death (SUID). Based on CBS success, Safe Sleep Crib Clinics were developed to provide individual education. This study assessed Crib Clinic outcomes and differences in Crib Clinics compared to CBSs. Certified Safe Sleep Instructors facilitated CBSs and/or Crib Clinics in their communities and collected participant data related to safe sleep, tobacco avoidance and breastfeeding. Crib Clinic data was compared pre- to post-test; post-test results were compared between Crib Clinics and CBSs. Crib Clinic attendees exhibited significant increases in intention to have infant follow safe sleep recommendations, avoid secondhand smoke and breastfeed (all p < 0.001). Significant differences between Crib Clinic and CBS participants related to marital status, language, tobacco, education and insurance (all p < 0.01). CBS and Crib Clinic participants differed on items related to sleep environment, breastfeeding and tobacco (all p = 0.05). Overall Crib Clinics appear to be effective in increasing knowledge, intentions and confidence related to safe sleep, tobacco avoidance and breastfeeding. Crib Clinics may offer flexibility (e.g., time, format) that increases accessibility to safe sleep education for families. Results suggest the ability to shift education delivery method based on group size was important in both rural and urban settings.",
+   "url": "",
+   "year": "2025",
+   "journal": "PEC innovation",
+   "pmid": "39845574",
+   "doi": "10.1136/bmjpo-2017-000133",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36776783",
+   "engine": "pubmed",
+   "title": "Generations in Families Talking Safe Sleep (GIFTSS): Randomized Controlled Trial of a Safe Sleep Educational Intervention for Young Pregnant Women.",
+   "text": "Sudden Infant Death Syndrome (SIDS) and suffocation account for more than half of all Sudden Unexpected Infant Deaths (SUID) and are leading causes of post-neonatal deaths. Risk reduction strategies, including supine sleep position and safe sleep environment, are critical for prevention. Teen mothers, especially those in rural, poor, southern states, are at higher risk due to low compliance with recommendations. We will conduct a randomized trial to test a tailored educational intervention on the sleep-related safety behaviors of teen mothers. In one study arm, the intervention will include not only the teen mothers but also senior caregivers (SCGs) to assess the influence they have in the decision-making of young mothers regarding infant health and safety. Our hypotheses are H1) teen mothers exposed to intervention will be more likely than controls to adopt safe sleep practices, and H2) teen mothers will be more likely to use those practices when they and their mothers or other significant female senior caregivers also participate in safe sleep education. Better understanding of the mediating role of female SCGs in the health decision of young mothers for their children may have implications for interventions addressing important health problems.",
+   "url": "",
+   "year": "2020",
+   "journal": "Social science protocols",
+   "pmid": "36776783",
+   "doi": "10.1371/journal.pone.0068211",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35620144",
+   "engine": "pubmed",
+   "title": "Maternal Smoking, Alcohol and Recreational Drug Use and the Risk of SIDS Among a US Urban Black Population.",
+   "text": "Rates of sudden infant death syndrome (SIDS) are twice as high among Black infants compared to white infants in the US. While the contribution of sleep environment factors to this disparity is known, little is known about the risk of SIDS among Black infants in relation to maternal prenatal smoking, alcohol and drug use as well as infant smoke exposure. To assess the contribution of maternal substance use during pregnancy and the potential interactions with infant bedsharing in a high-risk, urban Black population. The Chicago Infant Mortality Study (CIMS) collected data on 195 Black infants who died of SIDS and 195 controls matched on race, age and birthweight. Risk of SIDS was calculated for maternal smoking, alcohol and drug use, adjusting for potential confounding variables and other risk factors for SIDS. Interactions between these substance use variables and bedsharing were also calculated. Infants were more likely to die from SIDS if the mother smoked during pregnancy (aOR 3.90, 95% CI 1.37-3.30) and post-pregnancy (aOR 2.49, 95% CI 1.49-4.19). There was a dose response seen between amount smoked during pregnancy and risk of SIDS. Use of alcohol (aOR 2.89, 95% CI 1.29-6.99), cocaine (aOR 4.78, 95% CI 2.45-9.82) and marijuana (aOR 2.76, 95% CI 1.28-5.93) were associated with increased risk of SIDS. In the final, multivariable model controlling for sociodemographic factors and covariates, maternal smoking (aOR 3.03, 95% CI 1.03-8.88) and cocaine use (aOR 4.65, 95% CI 1.02-21.3) during pregnancy remained significant. There were significant, positive interactions between bedsharing and maternal smoking during pregnancy and post-pregnancy, alcohol use and cocaine use. Maternal use of tobacco, alcohol and cocaine during pregnancy is associated with significantly increased risk of SIDS in a Black, urban population. Reducing substance use and eliminating disparities in SIDS, sudden unexpected infant death (SUID) (also known as sudden unexpected death in infancy or SUDI) and infant mortality need to involve more than individual level education, but instead will require a comprehensive examination of the role of social determinants of health as well as a multi-pronged approach to address both maternal and infant health and wellbeing.",
+   "url": "",
+   "year": "2022",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "35620144",
+   "doi": "10.1080/10810730.2011.551990",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:23793691",
+   "quote": "Bed sharing risk decreased with increasing infant age.",
+   "bears_on": "An individual-level pooled analysis of five case-control studies shows that bed-sharing risk changes with postnatal age"
+  },
+  {
+   "record_id": "pmid:25238618",
+   "quote": "The risk associated with co-sleeping next to someone who smoked was significant for infants under 3 months old (OR = 8.9 [95% CI: 5.3-15.1]) but not for older infants",
+   "bears_on": "Shows that the bed-sharing/co-sleeping effect differs between postnatal age groups"
+  },
+  {
+   "record_id": "pmid:14670769",
+   "quote": "was not significant for infants who were > or =20 weeks of age",
+   "bears_on": "Shows that the co-sleeping effect differs by postnatal age in Ireland"
+  },
+  {
+   "record_id": "pmid:10582925",
+   "quote": "The risk associated with being found in the parental bed was not significant for older infants (>14 weeks)",
+   "bears_on": "Shows that bed-sharing risk depends on postnatal age in England"
+  },
+  {
+   "record_id": "pmid:34869115",
+   "quote": "For infants <4 months, the risk for SUDI was higher when bed-sharing (aOR = 3.3)",
+   "bears_on": "Shows an age-specific bed-sharing effect for SUDI (a broader category similar to SUID)"
+  },
+  {
+   "record_id": "pmid:7651779",
+   "quote": "to determine if the postconceptional age of SIDS deaths varies by gestational age at birth",
+   "bears_on": "Shows that postconceptional age matters for SIDS timing in preterm infants, but this study does not look at bed sharing"
+  }
+ ],
+ "what_is_known": "Pooled and individual case-control studies agree that the SIDS/SUDI risk from bed sharing is greatest in young infants (under about 3–4 months) and weakens or disappears at older postnatal ages. Separately, studies show that preterm infants die of SIDS at a younger postconceptional age than term infants.",
+ "what_remains_open": "None of the records measures how the bed-sharing effect changes by postconceptional (postmenstrual) age, which would put preterm and term infants on one maturational scale. None looks at SUID as a whole (including accidental suffocation) by postconceptional age window either."
+}

@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"pre-pregnancy hypertension\"[tiab] OR \"prepregnancy hypertension\"[tiab] OR \"chronic hypertension\"[tiab] OR \"pre-existing hypertension\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab]) AND (\"maternal health\" OR \"pre-pregnancy\" OR \"prepregnancy\" OR \"chronic conditions\" OR diabetes OR obesity)",
+ "retrieved_at": "2026-12-01T01:40:17.137213Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

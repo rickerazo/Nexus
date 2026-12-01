@@ -1,0 +1,300 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal age\"[tiab] OR \"advanced maternal age\"[tiab] OR \"teenage mother\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (\"Infant Mortality\"[MeSH Terms] OR incidence[tiab] OR trends[tiab] OR \"birth cohort\"[tiab] OR \"linked birth\"[tiab])",
+ "retrieved_at": "2026-12-01T02:01:46.343440Z",
+ "total": 84,
+ "results": [
+  {
+   "id": "pmid:34572203",
+   "engine": "pubmed",
+   "title": "Maternal Age, the Disparity across Regions and Their Correlation to Sudden Infant Death Syndrome in Taiwan: A Nationwide Cohort Study.",
+   "text": "Sudden infant death syndrome (SIDS) has always been a regrettable issue for families. After sleeping in the supine position was proposed, the incidence of SIDS declined dramatically worldwide. However, SIDS still accounts for the top 10 causes of infant deaths in Taiwan. Recognizing the risk factors and attempting to minimize these cases are imperative. We obtained information on cases with SIDS from the National Health Insurance Research Database in Taiwan and interconnected it with the Taiwan Maternal and Child Health Database to acquire infant-maternal basal characteristics between 2004 and 2017. The SIDS subjects were matched 1:10 considering gestational age to normal infants. After case selection, a total of 953 SIDS cases were included. Compared with healthy infants, SIDS infants had younger parents, lower birth weight, and lower Apgar scores. After adjusting for potential confounders, infants with mothers aged <20 years had 2.81 times higher risk of SIDS. Moreover, infants in the non-eastern region had a significantly lower risk of SIDS than those in the eastern region. We concluded that infants of young mothers (especially maternal age <20 years) and infants in the eastern region of Taiwan had a higher risk of SIDS than their counterparts.",
+   "url": "",
+   "year": "2021",
+   "journal": "Children (Basel, Switzerland)",
+   "pmid": "34572203",
+   "doi": "10.1097/MD.0000000000005218",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:16477261",
+   "engine": "pubmed",
+   "title": "The continuing enigma of pyloric stenosis of infancy: a review.",
+   "text": "Striking features of the descriptive epidemiology of pyloric stenosis of infancy have been identified but until recently have not suggested any useful etiologic lead. The disease first received serious attention approximately 100 years ago and has since occurred throughout the Western world at a rate between 2 and 5 per thousand live births; it appears to be uncommon elsewhere. Its age distribution is essentially limited to the period between the third and eighth weeks after birth. It is 4 to 5 times more common in boys than girls. It is less common in blacks than whites in the United States and less common among Asians than whites in the United States and elsewhere. Its incidence is highest in first-born infants. Evidence on a role for maternal age is not consistent. The disease re-occurs in families with sufficient frequency to incite the interest of geneticists, although no genetic model yet proposed offers a better basis for counseling than do the empiric observations on which it is based. Monozygous twins are concordant for the disease not much more frequently than are dizygous twins, and indeed not a great deal more often than nontwin siblings, which should prompt a search for environmental explanations of the disease's familial nature. Sharp declines in the incidence of the disease in Denmark and Sweden during the 1990s led to the hypothesis that infants sleeping in the prone position-a practice discouraged with some success by Scandinavian campaigns to reduce the frequency of sudden infant death syndrome (SIDS)-may also be at increased risk of pyloric stenosis. If supported, this hypothesis may offer the first-ever possibility of reducing the frequency of this disease, as well as SIDS. If the hypothesis is not supported, the recent declines in the disease in Denmark and Sweden add another facet to its enigmatic nature.",
+   "url": "",
+   "year": "2006",
+   "journal": "Epidemiology (Cambridge, Mass.)",
+   "pmid": "16477261",
+   "doi": "10.1097/01.ede.0000192032.83843.c9",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:2903329",
+   "engine": "pubmed",
+   "title": "Infant mortality.",
+   "text": "",
+   "url": "",
+   "year": "1988",
+   "journal": "Lancet (London, England)",
+   "pmid": "2903329",
+   "doi": null,
+   "pub_types": [
+    "Editorial"
+   ]
+  },
+  {
+   "id": "pmid:34956982",
+   "engine": "pubmed",
+   "title": "Risk Factors for Sudden Infant Death in North Carolina.",
+   "text": "Background: Sudden infant death syndrome (SIDS) is the sudden, unexplained death of infants <1 year old. SIDS remains a leading cause of death in US infants. We aim to identify associations between SIDS and race/ethnicity, birth weight/gestational age, and socioeconomic/environmental factors in North Carolina (NC) to help identify infants at risk for SIDS. Methods and Results: In this IRB-approved study, infant mortality 2007-2016 and death certificate-linked natality 2007-2014 were obtained from the NC Department of Health and Human Services. General, NC natality statistics 2007-2016 were obtained from CDC Wonder. Association between SIDS/total infant death and covariates (below) were calculated. Total infant mortality decreased 2007-2016 by an average of 14 deaths/100,000 live births per year, while SIDS incidence remained constant. Risk ratios of SIDS/total infant deaths, standardized to Non-Hispanic White, were 1.76/2.41 for Non-Hispanic Black and 0.49/0.97 for Hispanic infants. Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age, low prenatal care, gestational age <39 weeks, birthweight <2500 g, low maternal education, and maternal tobacco use (p < 0.01). Maternal previous children now deceased also trended toward association with increased SIDS risk. Conclusions: A thorough SIDS risk assessment should include maternal, socioeconomic, and environmental risk factors as these are associated with SIDS in our population.",
+   "url": "",
+   "year": "2021",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "34956982",
+   "doi": "10.1007/s10995-006-0166-z",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31489898",
+   "engine": "pubmed",
+   "title": "Ambient Air Pollution and Sudden Infant Death Syndrome in Korea: A Time-Stratified Case-Crossover Study.",
+   "text": "Sudden infant death syndrome (SIDS) is an occasional cause of unexpected mortality in infancy. While various etiological factors have been hypothesized, air pollution has been consistently presented as an environmental factor. In this study, we aimed to estimate the risk of SIDS in relation to exposure to air pollution and the effects of its modifying factors. A mortality dataset with supplementary infant mortality survey data from Statistics Korea was used and combined the concentration of ambient air pollution data from AirKorea based on the date of death and residential addresses of the SIDS cases. Odds ratios (ORs) were estimated according to birthweight, gestational age, maternal age, and infant age using a time-stratified case-crossover study design. The risk of exposure to particulate matter of less than 10 μm in diameter (PM10), nitrogen dioxide (NO2), carbon monoxide (CO), and sulfur dioxide was estimated. The number of deaths due to SIDS was 454 (253 males and 201 females). The OR per 27.8 µg/m3 increment of PM10 was 1.14 (95% confidence interval [CI]: 1.03-1.25) and that per 215.8 ppb of CO was 1.20 (95% CI: 1.03-1.40) in all infants. In females, an increase in NO2 and CO levels was associated with a higher risk of SIDS in low-birthweight and preterm infants. The OR per 15.7 ppb increment in NO2 was highest among preterm infants, with a value of 5.12 (95% CI: 1.27-20.63), and low-birthweight individuals, with a value of 4.11 (95% CI: 1.74-9.72), at a moving average of 0 to 3 days. In males, however, no significant association was found. In the present study, exposure to air pollution was associated with an increased risk of SIDS. This association was more evident in susceptible infants with a low-birthweight or in cases of preterm birth.",
+   "url": "",
+   "year": "2019",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "31489898",
+   "doi": "10.1097/01.ede.0000181315.18836.9d",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:38545311",
+   "engine": "pubmed",
+   "title": "Evaluation of mothers' knowledge about infant sudden death syndrome and its risk factors.",
+   "text": "Sudden infant death syndrome is the third leading cause of infant death in the first year of life and is one of the most important health problems around the world. The exact etiology of this phenomenon is not clear yet, but some risk factors, especially prone sleep positions, have been described. Fortunately, by modifying some environmental factors, the SIDS incidence might be decreased. Mothers' and caregivers' knowledge about this neglected event could be an important factor in determining SIDS prevalence. This cross-sectional study was conducted in the pediatric and neonatal specialty clinic of Bahar Shahroud Hospital in 2020. Five hundred and twenty-seven pregnant women of reproductive age (18 to 45 years) were included in the study. Assessment of mothers' knowledge was done using a sudden infant death syndrome risk questionnaire. Statistical analysis of data was performed using independent t-test, Chi-square, and logistic regression. The number of 527 pregnant women of childbearing age participated in our study. 81.9% were under 35 years old. According to the study, factors such as maternal age, mother's level of education, number of pregnancies, and history of previous infant death syndrome had a significant relationship with the mother's level of knowledge about infant death syndrome. The findings showed that the mother's age is over 35 years old during pregnancy (CI: 0.95-0.46-OR: 1.53) and the level of education under a diploma (CI: 3.13-1.6: 06, OR: 1.86), and increasing parity is associated with a lower level of knowledge about infant death syndrome. According to mothers' lack of knowledge about SIDS and the availability of simple and cost-effective methods to prevent SIDS, improving mothers' knowledge about this important event in pregnancy and postpartum, educational sessions are crucial.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of education and health promotion",
+   "pmid": "38545311",
+   "doi": "10.4103/jehp.jehp_1625_22",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34787305",
+   "engine": "pubmed",
+   "title": "The Epidemic of Despair and Infant Mortality: A Research Note.",
+   "text": "This research note documents that progress against infant mortality in the United States has stalled in the twenty-first century among infants born to White non-Hispanic women without a bachelor's degree. In contrast, the mortality rate fell considerably among infants born to White non-Hispanic women with a bachelor's degree, Black non-Hispanic women across levels of education, and Hispanic women with a bachelor's degree. The decline in infant mortality for Hispanic women without a bachelor's degree was small, but still greater than the decline for White non-Hispanic women without a bachelor's after adjusting for changes in the distribution of maternal age within groups. I also document a marked difference in trends for sudden unexpected infant death (SUID) rates by maternal education. The SUID rate increased among those born to women without a bachelor's degree across racial and ethnic groups, while declining or staying constant for those born to women with a bachelor's degree. The lack of progress against infant mortality for White non-Hispanic women without a bachelor's degree was driven by a relatively large increase in SUID rates, coupled with relatively slow progress against other types of infant mortality.",
+   "url": "",
+   "year": "2022",
+   "journal": "Demography",
+   "pmid": "34787305",
+   "doi": "10.1215/00703370-9621725",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:8678041",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and local meteorologic temperature in North Carolina.",
+   "text": "The association between meteorologic temperature and sudden infant death syndrome was investigated in the 1982-1983 North Carolina birth cohort. Maximum daily temperatures recorded at weather stations in the subject's county of residence for each day of the first year of life were entered into hazards models as time-dependent covariates. Risk ratios for a maximum temperature of < or = 53 degrees F (12 degrees C) 5 days before the event compared with a maximum temperature of > 53 degrees F were 2.3 (95% confidence interval 1.6-3.3) for blacks and 1.5(95% confidence interval 1.0-2.1) for whites. Similar results were found for minimum daily temperature. The analysis controlled for season of birth, sex, maternal age, maternal education, parity, and birth weight.",
+   "url": "",
+   "year": "1996",
+   "journal": "American journal of epidemiology",
+   "pmid": "8678041",
+   "doi": "10.1093/oxfordjournals.aje.a008897",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:19878129",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome during low incidence in Sweden 1997-2005.",
+   "text": "Following the change from prone to supine in preferred sleeping position, the incidence of Sudden Infant Death Syndrome (SIDS) in Sweden fell from 1.1 per 1000 live births in 1992 to 0.41 in 1995. After a further small decline, we have been experiencing a plateau at around 0.25 since 2000. To identify the changes that have occurred in the epidemiology of SIDS since the end of the Nordic Epidemiological SIDS Study in 1995. Data from the Medical Birth Register of Sweden, covering the years 1995-2005, were used. Sleeping position is not included in the register. The incidence of SIDS has remained low in Sweden. Independent risk factors were smoking during early pregnancy, parents not living together, low maternal age, high parity and short gestational age. The odds ratio for smoking has continued to increase and the median age of death has continued to decrease since the previous study. We found no signs of seasonality in the current material. Age at death continued to decrease. The high incidence during weekends persisted. Seasonality was not significant. There was no evidence of a changing effect from risk factors in the studied period.",
+   "url": "",
+   "year": "2010",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+   "pmid": "19878129",
+   "doi": "10.1111/j.1651-2227.2009.01539.x",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:10193249",
+   "engine": "pubmed",
+   "title": "Case-control study of current validity of previously described risk factors for SIDS in The Netherlands.",
+   "text": "This study aimed to assess whether previously established risk factors for sudden infant death syndrome (SIDS) are still valid now that the incidence in the Netherlands has dropped to 0.26 per 1000 liveborn infants. A distinction was made between immutable and mutable risk factors. This case-control study (part of the European Concerted Action on SIDS) comprised 73 SIDS cases and 146 controls and lasted from March 1995 to September 1996. Adjustments were made for sleeping position and bedding factors by treating them as covariables. Apart from these factors, well known risk factors that remain of importance in the Netherlands are: male sex, young maternal age, twins, and low socioeconomic status. These factors are largely immutable. Other well known risk factors which might reflect attitudes to child care and could possibly be mutable are: smoking, alcohol consumption by the mother, bottle feeding, and change of babycare routine. Intervention strategies should focus on early signalling, thereby assisting parents in changing these unfavourable parenting attitudes. Information on optimal child care and extra support by public health nurses specifically aimed at families at risk could help to decrease further the incidence of SIDS in the Netherlands.",
+   "url": "",
+   "year": "1998",
+   "journal": "Archives of disease in childhood",
+   "pmid": "10193249",
+   "doi": "10.1136/adc.79.5.386",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:30030600",
+   "engine": "pubmed",
+   "title": "Prevalence and characteristics of positional plagiocephaly in healthy full-term infants at 8-12 weeks of life.",
+   "text": "Positional plagiocephaly (PP) denotes flattening of the skull that occurs frequently in healthy infants. Aim of this study was to estimate the prevalence of positional plagiocephaly and to identify the risk factors in a cohort of healthy infants in order to help prevention of PP. In a prospective design, all healthy full-term infants, ranging from 8 to 12 weeks of age, who presented at the public immunization clinic in Ferrara, were eligible for the study. After obtaining informed consent, we interviewed the parents and examined the infants using the Argenta's assessment tool. Of 283 infants examined, 107 (37.8%) were found to have PP at 8-12 weeks of age. In 64.5%, PP was on the right side, 50.5% were male and 15% presented also with brachycephaly. Risk factors significantly associated were lower head circumference, advanced maternal age, Italian compared to African, and supine sleep position, in particular for infants born at 37 weeks, preference for one side of the head. In logistic regression, risk factors significantly associated were lower birth weight, advanced maternal age, and supine sleep position. Positional plagiocephaly is a common issue faced by pediatricians; our results reinforce the need of improving prevention both of sudden infant death and positional plagiocephaly, through uniform messages provided prenatally and postnatally by different health professionals. \"What is Known:\" •The incidence of positional plagiocephaly varies due to population studied and measuring methods. •Different factors are considered in the literature as being associated to positional plagiocephaly (infant factors, obstetric factors, infant care practices, sociodemographic factors). \"What is New:\" •This is one of the few European studies quantifying positional plagiocephaly prevalence in a population of unselected healthy infants. •In this study, positional plagiocephaly is confirmed as a common issue, related to some factor (as supine sleep position and positional head prevalence) that should be addressed in pre and postnatal counseling. •The prone sleepers rate in our population highlight the need to improve parental awareness regarding SIDS prevention, in particular in borderline gestational age.",
+   "url": "",
+   "year": "2018",
+   "journal": "European journal of pediatrics",
+   "pmid": "30030600",
+   "doi": "10.1007/s00431-018-3212-0",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37868558",
+   "engine": "pubmed",
+   "title": "Trends and Factors Associated With Mortality Rates of Leading Causes of Infant Death: A CDC Wide-Ranging Online Data for Epidemiologic Research (CDC WONDER) Database Analysis.",
+   "text": "Infant mortality is a critical indicator of a nation's healthcare system and social well-being. This study explores trends and factors associated with mortality rates for three leading causes of infant death: congenital malformations, deformations, and chromosomal abnormalities; disorders related to short gestation and low birth weight, not elsewhere classified; and sudden infant death syndrome (SIDS). Utilizing the CDC WONDER (CDC Wide-Ranging Online Data for Epidemiologic Research) database, we conducted a retrospective observational analysis of infant mortality rates and associated factors. Data encompassed multiple years, allowing for trend analysis and exploration of influencing variables. Study variables included demographic, maternal, prenatal, and leading cause as factors. Trends in infant mortality rates varied across causes. The overall mortality rate was 2.69 per 1,000 (p=0.000) people during 2007-2020. The highest rates were observed in 2007 (3.05), 2008 (3.01), and 2009 (2.93) per 1,000 infants. For congenital malformations, deformations, and chromosomal abnormalities, the rate ranged from 1.35 to 1.12 (2007-2020). Gender-based mortality differences were subtle (male rate 2.88 per 1,000 infants, p=0.000; female infants 2.50 per 1,000 infants, p=0.000). The examination of infant mortality trends also explored maternal variables, including maternal age, education, and delivery method. The analysis revealed disparities across variables. Teenage maternal age correlated with higher mortality rates, while maternal education was associated with lower rates. Vaginal delivery (2.61 per 1,000 infants, p=0.199) showed slightly lower rates compared to cesarean section (2.86 per 1,000 infants, p=0.076). This study utilizes the CDC WONDER database and offers evidence of changing trends in infant mortality rates for the selected causes. Factors such as maternal age (30-34 years and 35-39 years), race/ethnicity (Black or African-American and White), birthplace (in hospital), and mother's education (master's degree) were identified as influencing mortality rates. These findings contribute to informed policymaking and interventions aimed at mitigating infant mortality and improving the well-being of infants and their families. Further research is needed to fully understand the underlying dynamics of these trends and factors.",
+   "url": "",
+   "year": "2023",
+   "journal": "Cureus",
+   "pmid": "37868558",
+   "doi": "10.7759/cureus.45652",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:2319397",
+   "engine": "pubmed",
+   "title": "Risk of sudden infant death syndrome in subsequent siblings.",
+   "text": "To determine the risk of recurrence of sudden infant death syndrome in families, we studied 251,124 live births by linked birth and death certificates from Oregon for a 10-year period. We found five recurrences among 385 subsequent siblings, for a rate of 13/1000 live births and a relative risk of 6. When the recurrences were adjusted separately for birth order and maternal age, the risk was still five times that expected (p less than 0.001). Families with infant deaths from causes other than sudden infant death syndrome had similar recurrence rates, suggesting that the phenomenon was not specific to sudden infant death syndrome. The overall mortality rate for subsequent siblings after a sudden death event totaled 20.8/1000. We believe that a risk of 2%, although small in the design of studies of infants at risk for sudden infant death syndrome, is not trivial in the counseling of parents.",
+   "url": "",
+   "year": "1990",
+   "journal": "The Journal of pediatrics",
+   "pmid": "2319397",
+   "doi": "10.1016/s0022-3476(05)81596-3",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23439895",
+   "engine": "pubmed",
+   "title": "Maternal alcohol use and sudden infant death syndrome and infant mortality excluding SIDS.",
+   "text": "Improvements in the rate of infant mortality (death in first year of life) have not occurred in recent years. This study investigates the association between maternal alcohol-use disorder and sudden infant death syndrome (SIDS) and infant mortality not classified as SIDS using linked, population-based health and mortality data. Exposed mothers were identified through the presence of an International Classification of Diseases 9/10 alcohol diagnosis, a proxy for alcohol-use disorder, recorded on health, mental health, and/or drug and alcohol datasets (1983-2005). Comparison mothers without an alcohol diagnosis were frequency matched to exposed mothers on maternal age within maternal race and year of birth of their children. All offspring with their birth recorded on the Midwives Notification System compose the exposed (n = 21 841) and comparison (n = 56 054) cohorts. Cases of SIDS (n = 303) and infant mortality excluding SIDS (n = 598) were identified through linkage with the Western Australian Mortality Register. Analyses were conducted by using Cox regression and results presented as adjusted hazard ratios (aHRs) and 95% confidence intervals (CIs). The highest risk of SIDS occurred when a maternal alcohol diagnosis was recorded during pregnancy (aHR 6.92, 95% CI 4.02-11.90) or within 1 year postpregnancy (aHR 8.61, 95% CI 5.04-14.69). An alcohol diagnosis recorded during pregnancy more than doubled the risk of infant deaths (excluding SIDS) (aHR 2.35, 95% CI 1.45-3.83). Maternal alcohol-use disorder is attributable for at least 16.41% (95% CI 9.73%-23.69%) of SIDS and 3.40% (95% CI 2.28%-4.67%) of infant deaths not classified as SIDS. Maternal alcohol-use disorder is a significant risk factor for SIDS and infant mortality excluding SIDS.",
+   "url": "",
+   "year": "2013",
+   "journal": "Pediatrics",
+   "pmid": "23439895",
+   "doi": "10.1542/peds.2012-1907",
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:2496819",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and postneonatal mortality in immigrants in England and Wales.",
+   "text": "To examine ethnic differences in postneonatal mortality and the incidence of sudden infant death in England and Wales during 1982-5 records were analysed, the mother's country of birth being used to determine ethnic group. Postneonatal mortality was highest in infants of mothers born in Pakistan (6.4/1000 live births) followed by infants of mothers born in the Caribbean (4.5) and the United Kingdom and Republic of Ireland (4.1). Crude rates were lower in infants of mothers born in India (3.9/1000), east and west Africa (3.0), and Bangladesh (2.8) than in infants of mothers born in the United Kingdom despite less favourable birth weights. Mortality ratios standardised separately for maternal age, parity, and social class were significantly higher in infants of mothers born in Pakistan and lower in those of mothers born in Bangladesh. The ratio for infants of Caribbean mothers was significantly higher when adjusted for maternal age. Ratios for infants of Indian and east African mothers did not show significant differences after standardisation. An important finding was a low incidence of sudden infant death in infants of Asian origin. This was paralleled by lower mortality from respiratory causes. During 1975-85 postneonatal mortality in all immigrant groups except Pakistanis fell to a similar or lower rate than that in the United Kingdom group; Pakistanis showed a persistent excess. During 1984-5 several immigrant groups (from the Republic of Ireland, India, west Africa, and the Caribbean) recorded an increase in postneonatal mortality. Surveillance of postneonatal mortality among ethnic communities should be continued, and research is needed to identify the causes underlying the differences.",
+   "url": "",
+   "year": "1989",
+   "journal": "BMJ (Clinical research ed.)",
+   "pmid": "2496819",
+   "doi": "10.1136/bmj.298.6675.716",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:12839539",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and social deprivation: assessing epidemiological factors after post-matching for deprivation.",
+   "text": "As part of the confidential enquiry into stillbirths and deaths in infancy (CESDI), a 3-year population-based case-control study was specifically designed to look at risk factors associated with sudden infant death syndrome (SIDS) after the dramatic fall in incidence. The study was conducted between 1993 and 1996 in five English Health Regions (population 17 million) with parental interviews for each death and four age-matched controls. The aim of this analysis was to investigate the extent to which epidemiological characteristics associated with SIDS were particular to the syndrome or more general markers for socio-economic deprivation. One control was reassigned to each case post-matched for infant age, time of sleep and socio-economic status using components of the Townsend Deprivation Score. The post-matched analysis involved 323 SIDS infants and 323 controls with a similar socio-economic profile. Notable factors significant in the original univariable analysis that became non-significant after post-matching included young maternal age (median: 23 years 4 months SIDS vs. 23 years 11 months post-matched controls), being an unsupported mother (13.6% SIDS vs. 11.1% post-matched controls) and being bottle-fed (56.7% SIDS vs. 55.4% post-matched controls). Other factors, although clearly related to deprivation, such as parental smoking, remained significant in both the univariable and multivariable post-matched analyses.",
+   "url": "",
+   "year": "2003",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "12839539",
+   "doi": "10.1046/j.1365-3016.2003.00465.x",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:23823880",
+   "engine": "pubmed",
+   "title": "Neighbourhood income and neonatal, postneonatal and sudden infant death syndrome (SIDS) mortality in Canada, 1991-2005.",
+   "text": "Rates of infant mortality declined in Canada in the 1990s and 2000s, but the extent to which all socio-economic levels benefitted from this progress is unknown. This study investigated differences and time trends in neonatal, postneonatal and sudden infant death syndrome (SIDS) mortality across neighbourhood income quintiles among live births in Canada from 1991 through 2005. The Canadian linked live birth and infant death file was used, excluding births from Ontario, Yukon, Northwest Territories and Nunavut. Mortality rates for neonatal, postneonatal and sudden infant death syndrome (SIDS) were calculated by neighbourhood income quintile and period (1991-1995, 1996-2000, 2001-2005). Hazard ratios (HR) for neighbourhood income quintile and period were computed, adjusting for province of residence, maternal age, parity, infant sex and multiple birth. In urban areas, for the entire study period (1991-2005), the poorest neighbourhood income quintile had a higher hazard of neonatal death (adjusted HR 1.24, 95% CI 1.15-1.34), postneonatal death (adjusted HR 1.58, 95% CI 1.41-1.76) and SIDS (adjusted HR 1.83, 95% CI 1.49-2.26) compared to the richest quintile. Postneonatal and SIDS mortality rates declined by 37% and 57%, respectively, between 1991-1995 and 2001-2005 whereas no significant change was observed in neonatal mortality. The decrease in postneonatal and SIDS mortality rates occurred across all income quintiles. This study shows that despite a decrease in infant mortality and SIDS across all neighbourhood income quintiles over time in Canada, socio-economic inequalities persist. This finding highlights the need for effective infant health promotion strategies in vulnerable populations.",
+   "url": "",
+   "year": "2013",
+   "journal": "Canadian journal of public health = Revue canadienne de sante publique",
+   "pmid": "23823880",
+   "doi": "10.1542/peds.2010-3000",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:9279146",
+   "engine": "pubmed",
+   "title": "The epidemic of SIDS in Norway 1967-93: changing effects of risk factors.",
+   "text": "Time trends on the association of maternal age, birth order, and marital status with the risk of sudden infant death syndrome (SIDS) and non-SIDS deaths in Norway were analysed: 2356 postperinatal SIDS deaths and 4069 postperinatal non-SIDS deaths were ascertained during 1967-93. The SIDS incidence was 1.25 per 1000 in 1967, reached a peak of 2.69 in 1988, and fell to 1.22 in 1990 after the initiation of an intervention programme to avoid prone sleeping. In the entire period, young maternal age, high birth order, and unmarried motherhood were associated with SIDS. The adverse effects of young maternal age and high birth order increased continuously with time. From 1967-71 to 1990-93, the relative risk for maternal age < 20 years v maternal age 25-29 changed from 2.5 (95% confidence interval 2.0 to 3.2) to 7.0 (95% CI 4.2 to 11.9) (p < 0.0001), and for birth order 4+ nu birth order 1 from 3.2 (95% CI 2.5 to 4.2) to 14.4 (95% CI 8.3 to 24.9) (p < 0.0001). Effects on non-SIDS deaths were far weaker and no secular trends were observed. The strong association of young maternal age, high birth order, and marital status in SIDS, but not in non-SIDS, provides evidence that SIDS is an epidemiological entity. The increasing effects of young maternal age and high birth order, which continued after the sudden drop in the SIDS rate in 1990, suggest that further efforts to prevent SIDS should be aimed particularly at identifying causal mechanisms in high risk groups.",
+   "url": "",
+   "year": "1997",
+   "journal": "Archives of disease in childhood",
+   "pmid": "9279146",
+   "doi": "10.1136/adc.77.1.23",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:25452654",
+   "engine": "pubmed",
+   "title": "Trends in infant bedding use: National Infant Sleep Position study, 1993-2010.",
+   "text": "Use of potentially hazardous bedding, as defined by the American Academy of Pediatrics (eg, pillows, quilts, comforters, loose bedding), is a modifiable risk factor for sudden infant death syndrome and unintentional sleep-related suffocation. The proportion of US infants sleeping with these types of bedding is unknown. To investigate the US prevalence of and trends in bedding use, we analyzed 1993-2010 data from the National Infant Sleep Position study. Infants reported as being usually placed to sleep with blankets, quilts, pillows, and other similar materials under or covering them in the last 2 weeks were classified as bedding users. Logistic regression was used to describe characteristics associated with bedding use. From 1993 to 2010, bedding use declined but remained a widespread practice (moving average of 85.9% in 1993-1995 to 54.7% in 2008-2010). Prevalence was highest for infants of teen-aged mothers (83.5%) and lowest for infants born at term (55.6%). Bedding use was also frequently reported among infants sleeping in adult beds, on their sides, and on a shared surface. The rate of decline in bedding use was markedly less from 2001-2010 compared with 1993-2000. For 2007 to 2010, the strongest predictors (adjusted odds ratio: ≥1.5) of bedding use were young maternal age, non-white race and ethnicity, and not being college educated. Bedding use for infant sleep remains common despite recommendations against this practice. Understanding trends in bedding use is important for tailoring safe sleep interventions.",
+   "url": "",
+   "year": "2015",
+   "journal": "Pediatrics",
+   "pmid": "25452654",
+   "doi": "10.1542/peds.2014-1793",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:34080518",
+   "engine": "pubmed",
+   "title": "Prevalence of positive toxicology analysis from the French national registry for sudden unexpected infant death (Tox-MIN).",
+   "text": "Sudden unexpected infant death (SUID) remains the leading cause of postnatal mortality in many countries. French and international guidelines recommend a thorough examination with toxicology studies. The main objective was to determine the prevalence of toxic detection and positive analyses. The secondary objectives were to describe the different toxics and compare children with positive (Tox+) and negative results (Tox-) with other SUID risk factors. We used the data registered from May 2015 to December 2018 by the French national SUID registry (OMIN). It collects data for all SUID cases admitted to any of the 35 participating French SUID referral centers. Of the 624 SUID cases registered in the OMIN, a post-mortem toxicological analysis was performed in 398 infants. Thirty-six patients (9%) were positives for expected (Etox+ (n = 19 [53%], e.g., resuscitation drugs, regular treatments) and unexpected (UTox+) (n = 17 [47%]) toxics. The unexpected toxics were opioids (n = 8), cannabis (n = 4), cocaine (n = 3), cotinine (n = 2), carbon monoxide (n = 2), caffeine (n = 2), alcohol (n = 1) and GHB (n = 1). UTox + infants had a different seasonal distribution (p = .03), a higher incidence of inappropriate sleeping position and bedding at the time of death (respectively OR 3.8, p = .037 - OR 5.4, p = .026); inadequate body hygiene (OR 10.6, p = .0005), a younger maternal age (p = .045) and a higher rate of maternal drug abuse (OR 21.9, p = .0008). The high rate of positive results warrants routine toxicology testing. The imputability of identified molecules is complicated by the presence of other known risk factors for SUID.",
+   "url": "",
+   "year": "2022",
+   "journal": "Clinical toxicology (Philadelphia, Pa.)",
+   "pmid": "34080518",
+   "doi": "10.1080/15563650.2021.1933005",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

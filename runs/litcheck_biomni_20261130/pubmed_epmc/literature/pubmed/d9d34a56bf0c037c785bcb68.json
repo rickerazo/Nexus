@@ -1,0 +1,147 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal tobacco exposure\"[tiab]) AND (SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR \"systematic review\"[tiab] OR \"meta-analysis\"[tiab])",
+ "retrieved_at": "2026-12-01T01:51:31.656827Z",
+ "total": 9,
+ "results": [
+  {
+   "id": "pmid:38684567",
+   "engine": "pubmed",
+   "title": "Prenatal and postnatal factors associated with sudden infant death syndrome: an umbrella review of meta-analyses.",
+   "text": "Comprehensive quantitative evidence on the risk and protective factors for sudden infant death syndrome (SIDS) effects is lacking. We investigated the risk and protective factors related to SIDS. We conducted an umbrella review of meta-analyses of observational and interventional studies assessing SIDS-related factors. PubMed/MEDLINE, Embase, EBSCO, and Google Scholar were searched from inception until January 18, 2023. Data extraction, quality assessment, and certainty of evidence were assessed by using A Measurement Tool Assessment Systematic Reviews 2 following PRISMA guidelines. According to observational evidence, credibility was graded and classified by class and quality of evidence (CE; convincing, highly suggestive, suggestive, weak, or not significant). Our study protocol was registered with PROSPERO (CRD42023458696). The risk and protective factors related to SIDS are presented as equivalent odds ratios (eORs). We identified eight original meta-analyses, including 152 original articles, covering 12 unique risk and protective factors for SIDS across 21 countries/regions and five continents. Several risk factors, including prenatal drug exposure [eOR = 7.84 (95% CI = 4.81-12.79), CE = highly suggestive], prenatal opioid exposure [9.55 (95% CI = 4.87-18.72), CE = suggestive], prenatal methadone exposure [9.52 (95% CI = 3.34-27.10), CE = weak], prenatal cocaine exposure [4.38 (95% CI = 1.95-9.86), CE = weak], prenatal maternal smoking [2.25 (95% CI = 1.95-2.60), CE = highly suggestive], postnatal maternal smoking [1.97 (95% CI = 1.75-2.22), CE = weak], bed sharing [2.89 (95% CI = 1.81-4.60), CE = weak], and infants found with heads covered by bedclothes after last sleep [11.01 (95% CI = 5.40-22.45), CE = suggestive], were identified. On the other hand, three protective factors, namely, breastfeeding [0.57 (95% CI = 0.39-0.83), CE = non-significant], supine sleeping position [0.48 (95% CI = 0.37-0.63), CE = suggestive], and pacifier use [0.44 (95% CI = 0.30-0.65), CE = weak], were also identified. Based on the evidence, we propose several risk and protective factors for SIDS. This study suggests the need for further studies on SIDS-related factors supported by weak credibility, no association, or a lack of adequate research.",
+   "url": "",
+   "year": "2024",
+   "journal": "World journal of pediatrics : WJP",
+   "pmid": "38684567",
+   "doi": "10.1007/s12519-024-00806-1",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:23219585",
+   "engine": "pubmed",
+   "title": "Maternal smoking and increased risk of sudden infant death syndrome: a meta-analysis.",
+   "text": "Maternal smoking is detrimental to the development of fetuses and neonates. This meta-analysis was performed to measure the accumulated association of sudden infant death syndrome (SIDS) risk with both prenatal and postnatal maternal smoking. The odds ratio (OR) corresponding to the 95% confidence interval (CI) was used to assess the associations between maternal smoking and SIDS risk. The statistical heterogeneity among studies was assessed with the Q-test and I(2) statistics. The data for this meta-analysis were available from 35 case-control studies. The prenatal and postnatal maternal smoking was associated with a significantly increased risk of SIDS (OR=2.25, 95% CI=2.03-2.50 for prenatal maternal smoking analysis, and OR=1.97, 95% CI=1.77-2.19 for postnatal maternal smoking analysis, respectively) by random effects model. After stratified analyses, regardless of prenatal or postnatal smoking, heavy cigarette consumption increased the risk of SIDS and significantly elevated SIDS risk was found to be associated with co-sleeping with postnatal smoking mothers. Our results suggested that maternal smoking were associated with elevated SIDS risk, the effects were dose-dependent. In addition, SIDS risk was significantly increased in infants co-sleeping with postnatal smoking mothers.",
+   "url": "",
+   "year": "2013",
+   "journal": "Legal medicine (Tokyo, Japan)",
+   "pmid": "23219585",
+   "doi": "10.1016/j.legalmed.2012.10.007",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:33771100",
+   "engine": "pubmed",
+   "title": "Health outcomes of smoking during pregnancy and the postpartum period: an umbrella review.",
+   "text": "Smoking during pregnancy (SDP) and the postpartum period has serious health outcomes for the mother and infant. Although some systematic reviews have shown the impact of maternal SDP on particular conditions, a systematic review examining the overall health outcomes has not been published. Hence, this paper aimed to conduct an umbrella review on this issue. A systematic review of systematic reviews (umbrella review) was conducted according to a protocol submitted to PROSPERO ( CRD42018086350 ). CINAHL, EMBASE, MEDLINE, PsycINFO, Web of Science, CRD Database and HMIC databases were searched to include all studies published in English by 31 December 2017, except those focusing exclusively on low-income countries. Two researchers conducted the study selection and quality assessment independently. The review included 64 studies analysing the relationship between maternal SDP and 46 health conditions. The highest increase in risks was found for sudden infant death syndrome, asthma, stillbirth, low birth weight and obesity amongst infants. The impact of SDP was associated with the number of cigarettes consumed. According to the causal link analysis, five mother-related and ten infant-related conditions had a causal link with SDP. In addition, some studies reported protective impacts of SDP on pre-eclampsia, hyperemesis gravidarum and skin defects on infants. The review identified important gaps in the literature regarding the dose-response association, exposure window, postnatal smoking. The review shows that maternal SDP is not only associated with short-term health conditions (e.g. preterm birth, oral clefts) but also some which can have life-long detrimental impacts (e.g. obesity, intellectual impairment). This umbrella review provides a comprehensive analysis of the overall health impacts of SDP. The study findings indicate that while estimating health and cost outcomes of SDP, long-term health impacts should be considered as well as short-term effects since studies not including the long-term outcomes would underestimate the magnitude of the issue. Also, interventions for pregnant women who smoke should consider the impact of reducing smoking due to health benefits on mothers and infants, and not solely cessation.",
+   "url": "",
+   "year": "2021",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "33771100",
+   "doi": "10.2105/AJPH.87.7.1201",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:26472248",
+   "engine": "pubmed",
+   "title": "Short and long term health effects of parental tobacco smoking during pregnancy and lactation: a descriptive review.",
+   "text": "A great deal of attention has been focused on adverse effects of tobacco smoking on conception, pregnancy, fetal, and child health. The aim of this paper is to discuss the current evidence regarding short and long-term health effects on child health of parental smoking during pregnancy and lactation and the potential underlying mechanisms. Studies were searched on MEDLINE(®) and Cochrane database inserting, individually and using the Boolean ANDs and ORs, 'pregnancy', 'human lactation', 'fetal growth', 'metabolic outcomes', 'obesity', 'cardiovascular outcomes', 'blood pressure', 'brain development', 'respiratory outcomes', 'maternal or paternal or parental tobacco smoking', 'nicotine'. Publications coming from the reference list of studies were also considered from MEDLINE. All sources were retrieved between 2015-01-03 and 2015-31-05. There is overall consistency in literature about negative effects of fetal and postnatal exposure to parental tobacco smoking on several outcomes: preterm birth, fetal growth restriction, low birth weight, sudden infant death syndrome, neurodevelopmental and behavioral problems, obesity, hypertension, type 2 diabetes, impaired lung function, asthma and wheezing. While maternal smoking during pregnancy plays a major role on adverse postnatal outcomes, it may also cumulate negatively with smoking during lactation and with second-hand smoking exposure. Although this review was not strictly designed as a systematic review and the PRISMA Statement was not fully applied it may benefit the reader with a promptly and friendly readable update of the matter. This review strengthens the need to plan population health policies aimed to implement educational programs to hopefully minimize tobacco smoke exposure during pregnancy and lactation.",
+   "url": "",
+   "year": "2015",
+   "journal": "Journal of translational medicine",
+   "pmid": "26472248",
+   "doi": "10.1007/s10995-013-1330-x",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:29419622",
+   "engine": "pubmed",
+   "title": "Experiences and cessation needs of Indigenous women who smoke during pregnancy: a systematic review of qualitative evidence.",
+   "text": "The aim of this review was to identify and synthesize the best available evidence to address two questions: i) what is the experience of smoking during pregnancy for Indigenous women? and ii) what are the smoking cessation needs of Indigenous women who smoke during pregnancy? Smoking during pregnancy not only affects pregnant women's general health but also causes such serious problems as pre-term delivery, low birth weight, and sudden infant death. Rates of smoking during pregnancy are particularly high among Indigenous women. Learning about Indigenous women's experiences of smoking during pregnancy and associated smoking cessation needs is important to providing informed health care to them. The participants of interest were Indigenous women who smoked during a current or past pregnancy. The phenomena of interest were the experiences of smoking during pregnancy for Indigenous women and the smoking cessation needs of Indigenous women during pregnancy. The context was any community worldwide where pregnant Indigenous women live. Studies considered for this review were those in which qualitative data were gathered and analysed on the phenomena of interest, including mixed methods research. A comprehensive search was conducted for published studies in academic databases (i.e. PubMed, CINAHL, PsycINFO, Embase, Sociological Abstracts, SocINDEX, and Web of Science), unpublished studies in sources of gray literature (i.e. ProQuest Dissertations and Theses, OAIster, LILACS, MedNar, Google, Google Scholar, OpenGrey and relevant websites), and any additional studies in reference lists. Language and date limiters were not applied. The searches included all studies globally and were carried out on October 31, 2016. Studies that met the inclusion criteria were assessed for methodological quality by two reviewers independently, using the criteria of the Joanna Briggs Institute (JBI) Critical Appraisal Checklist for Qualitative Research. Descriptive details of each study accepted for this review were extracted in accordance with the elements of the JBI Data Extraction Form for Qualitative Research. The research findings that were relevant to the phenomena of interest and had participant voice were extracted from each included study and synthesized using the JBI meta-aggregative approach. The synthesized findings were assigned confidence scores in accordance with the JBI ConQual approach. Thirteen studies were included in this review following careful consideration of the methodological quality of each study. The studies yielded a total of 116 research findings, which were grouped into 19 categories and then aggregated to form five synthesized findings. Confidence in the findings was determined to be low to very low (see ConQual Summary of Findings). There is a small body of research evidence on Indigenous women's experiences of smoking during pregnancy and their smoking cessation needs. Confidence in the synthesized findings is constrained due to methodological limitations in many of the primary studies included in this review, along with mixed credibility of the research findings from across primary studies.",
+   "url": "",
+   "year": "2018",
+   "journal": "JBI database of systematic reviews and implementation reports",
+   "pmid": "29419622",
+   "doi": "10.11124/JBISRIR-2017-003377",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:30553183",
+   "engine": "pubmed",
+   "title": "The influence of bed-sharing on infant physiology, breastfeeding and behaviour: A systematic review.",
+   "text": "This review aimed to better understand the underlying physiology of the risks and benefits of bed-sharing. Eight databases were searched using terms relating to adult-infant/baby, bed-sharing/co-sleeping combined with outcome terms for physiology, sleep, cardiovascular, respiratory, temperature and behaviour. Of 836 papers identified, 59 papers representing 48 cohorts met inclusion criteria. Objective data using various methodologies were available in 27 papers and subjective data in 32 papers. Diverse measures were reported using variable definitions of bed-sharing. Identified physiological and behavioural differences between bed-sharing and cot-sleeping included increased behavioural arousals, warmer in-bed temperatures and increased breastfeeding duration in bedshare infants as well as differences in infant overnight sleep architecture, cardiorespiratory control and cortisol responses to stress. We concluded that many differences are context-specific, and dependent on the subjective view of the parents and their cultural values. Objective risk arises if the infant is unable to mount an appropriate physiological or behavioural response to their micro-environment. More studies in the bed-sharing setting are needed to identify infant risk, the potential benefits of a safer environment, and how bed-sharing interacts with infant care practices other than sleep.",
+   "url": "",
+   "year": "2019",
+   "journal": "Sleep medicine reviews",
+   "pmid": "30553183",
+   "doi": "10.1016/j.smrv.2018.10.007",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:31118025",
+   "engine": "pubmed",
+   "title": "Understanding the experiences, perspectives and values of indigenous women around smoking cessation in pregnancy: systematic review and thematic synthesis of qualitative studies.",
+   "text": "The prevalence of smoking during pregnancy among indigenous women approaches 50% and is associated with sudden infant death, pregnancy loss, preterm delivery, low birth weight, and anatomical deformity. This study aims to synthesise qualitative studies by reporting experiences, perceptions, and values of smoking cessation among pregnant indigenous women to inform potential interventions. A highly-sensitive search of MEDLINE, Embase, PsychINFO, and CINAHL, in conjunction with analysis of Google Scholar and reference lists of related studies was conducted in March 2018. We utilised two methods (thematic synthesis and an indigenous Māori analytical framework) in parallel to analyse data. Completeness of reporting in studies was evaluated using the Consolidated Criteria for Reporting Qualitative Studies (COREQ) framework. We included seven studies from Australia and New Zealand involving 250 indigenous women. Three themes were identified. Realising well-being and creating agency included giving the best start to baby, pride in being a healthy mum, female role models, and family support. Understanding the drivers for smoking included the impact of stress and chaos that hindered prioritisation of self-care, the social acceptability of smoking, guilt and feeling judged, and inadequate information about the risks of smoking. Indigenous women strongly preferred culturally responsive approaches to smoking cessation, placing value on programs designed specifically for and by indigenous people, that were accessible, and provided an alternative to smoking. Future interventions and smoking cessation programmes might be more effective and acceptable to indigenous women and families when they harness self-agency and the desire for a healthy baby, recognise the high value of indigenous peer involvement, and embed a social focus in place of smoking as a way to maintain community support and relationships. Development and evaluation of smoking cessation programs for pregnant indigenous women and families is warranted.",
+   "url": "",
+   "year": "2019",
+   "journal": "International journal for equity in health",
+   "pmid": "31118025",
+   "doi": "10.1111/apa.13494",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:16898673",
+   "engine": "pubmed",
+   "title": "Smoking and the sudden infant death syndrome.",
+   "text": "The aims of this review are (a) to critically examine the epidemiologic evidence for a possible association between smoking and the sudden infant death syndrome (SIDS), (b) to review the pathology and postulated physiological mechanism(s) by which smoking might be causally related to SIDS, and (c) to provide recommendations for SIDS prevention in relation to tobacco smoking. Over 60 studies have examined the relation between maternal smoking during pregnancy and risk of SIDS. With regard to prone-sleep-position intervention programs, the pooled relative risk associated with maternal smoking was RR = 2.86 (95% CI = 2.77, 2.95) before and RR = 3.93 (95% CI = 3.78, 4.08) after. Epidemiologically, to distinguish the effect of active maternal smoking during pregnancy from involuntary tobacco smoking by the infants of smoking mothers is difficult. Clear evidence for environmental tobacco smoke exposure can be obtained by examining the risk of SIDS from paternal smoking when the mother is a non-smoker. Seven such studies have been carried out. The pooled unadjusted RR was 1.49 (95% CI = 1.25, 1.77). Consideration of the pathological and physiological effects of tobacco suggests that the predominant effect from maternal smoking comes from the in utero exposure of the fetus to tobacco smoke. Assuming a causal association between smoking and SIDS, about one-third of SIDS deaths might have been prevented if all fetuses had not been exposed to maternal smoking in utero.",
+   "url": "",
+   "year": "2006",
+   "journal": "Reviews on environmental health",
+   "pmid": "16898673",
+   "doi": "10.1515/reveh.2006.21.2.81",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:21906619",
+   "engine": "pubmed",
+   "title": "Non-cancer effects of chemical agents on children's health.",
+   "text": "This paper provides an overview about the non-cancer health effects for children from relevant chemical agents in our environment. In addition, a meta-analysis was conducted on the association between sudden infant death syndrome (SIDS) and maternal smoking during pregnancy as well as postnatal exposure to environmental tobacco smoke (ETS). In children, birth deformities, neurodevelopment, reproductive outcomes and respiratory system are mainly affected by chemical exposures. According to recent systematic reviews, evidence is sufficient for cognitive impairments caused by low lead exposure levels. Evidence for neurotoxicity from prenatal methylmercury exposure is sufficient for high exposure levels and limited for low levels. Prenatal exposure to polychlorinated biphenyls (PCB) and related toxicants results in cognitive and motor deficits. Maternal smoking during pregnancy is a risk factor for preterm birth, foetal growth deficit and SIDS. The meta-analytic pooled risk estimate for SIDS based on 15 studies is 2.94 (95% confidence interval: 2.43-3.57). Postnatal exposure to ETS was found to increase the SIDS risk by a factor of 1.72 (95% CI: 1.28-2.30) based on six studies which took into account maternal smoking during pregnancy. Additionally, postnatal ETS exposure causes acute respiratory infections, ear problems, respiratory symptoms, more severe asthma, and it slows lung growth. These health effects are also of concern for postnatal exposure to ambient and indoor air pollution. Children differ from adults with respect to several aspects which are relevant for assessing their health risk. Thus, independent evaluation of toxicity in childhood populations is essential.",
+   "url": "",
+   "year": "2011",
+   "journal": "Progress in biophysics and molecular biology",
+   "pmid": "21906619",
+   "doi": "10.1016/j.pbiomolbio.2011.08.006",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  }
+ ],
+ "note": ""
+}

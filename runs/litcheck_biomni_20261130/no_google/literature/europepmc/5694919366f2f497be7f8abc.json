@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal education\"[tiab] OR income[tiab] OR Medicaid[tiab] OR \"neighborhood deprivation\"[tiab] OR \"area-level\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab]) AND (disparit*[tiab] OR inequalit*[tiab] OR trend*[tiab])",
+ "retrieved_at": "2026-12-01T01:39:32.817306Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

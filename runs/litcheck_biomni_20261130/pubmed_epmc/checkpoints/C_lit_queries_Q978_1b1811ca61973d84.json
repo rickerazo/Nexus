@@ -1,0 +1,24 @@
+{
+ "exposure_terms": [
+  "preconception care",
+  "pre-pregnancy health check",
+  "preconception health",
+  "prepregnancy checkup"
+ ],
+ "outcome_terms": [
+  "sudden unexpected infant death",
+  "SUID",
+  "sudden infant death",
+  "SIDS"
+ ],
+ "pubmed": [
+  "(\"preconception care\"[Mesh] OR \"preconception care\"[tiab] OR \"preconception health\"[tiab] OR \"pre-pregnancy health check\"[tiab] OR \"prepregnancy checkup\"[tiab] OR \"preconception visit\"[tiab]) AND (\"Sudden Infant Death\"[Mesh] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab])",
+  "(\"preconception care\"[tiab] OR \"preconception health\"[tiab] OR \"pre-pregnancy health check\"[tiab]) AND (\"infant mortality\"[tiab] OR \"infant death\"[tiab] OR \"sudden infant death\"[tiab] OR SUID[tiab])",
+  "(\"preconception care\"[tiab] OR \"preconception health\"[tiab] OR \"prenatal care\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab]) AND (PRAMS[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab] OR \"case registry\"[tiab])",
+  "(\"preconception care\"[tiab] OR \"preconception health\"[tiab]) AND (hypertension OR diabetes OR depression OR anxiety) AND (\"sudden infant death\"[tiab] OR SUID[tiab] OR \"infant mortality\"[tiab])"
+ ],
+ "web": [
+  "does preconception care or a pre-pregnancy health check lower the risk of sudden unexpected infant death SUID",
+  "mothers pre-pregnancy health check for diabetes, blood pressure, depression and sudden infant death SIDS risk"
+ ]
+}

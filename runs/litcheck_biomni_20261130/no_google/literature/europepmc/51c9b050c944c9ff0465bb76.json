@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal alcohol\"[tiab] OR \"prenatal alcohol\"[tiab] OR alcohol[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR \"infant mortality\"[tiab]) AND (\"Safe Passage\"[tiab] OR \"Northern Plains\"[tiab] OR \"American Indian\"[tiab] OR \"population-based\"[tiab])",
+ "retrieved_at": "2026-12-01T01:42:42.834043Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

@@ -1,0 +1,23 @@
+{
+ "exposure_terms": [
+  "maternal education",
+  "educational attainment",
+  "socioeconomic status"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "SIDS",
+  "sudden infant death"
+ ],
+ "pubmed": [
+  "(\"maternal education\"[tiab] OR \"educational attainment\"[tiab] OR \"socioeconomic status\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"Sudden Infant Death\"[MeSH])",
+  "(\"maternal education\"[tiab] OR \"educational attainment\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (risk factors[tiab] OR incidence[tiab] OR \"cohort\"[tiab] OR \"linked birth\"[tiab])",
+  "(\"maternal education\"[tiab] OR \"socioeconomic status\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (review[pt] OR meta-analysis[pt] OR \"systematic review\"[tiab])",
+  "(\"maternal education\"[tiab] OR \"educational attainment\"[tiab]) AND (SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab]) AND (\"safe sleep\"[tiab] OR \"bed sharing\"[tiab] OR \"prenatal care\"[tiab] OR disparities[tiab])"
+ ],
+ "web": [
+  "does maternal education affect SIDS risk",
+  "maternal education level and sudden unexpected infant death SUID rates"
+ ]
+}

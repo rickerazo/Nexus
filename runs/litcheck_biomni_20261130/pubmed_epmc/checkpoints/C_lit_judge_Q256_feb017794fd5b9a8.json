@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:32061407",
+   "quote": "Without adjustment, there was marked geographic variation in SUID rates, but the variation decreased after adjusting for covariates including known risk factors for SUID.",
+   "bears_on": "Directly tests geographic variation (state, latitude, longitude) in SUID across the US, using the national linked birth/infant death cohort"
+  },
+  {
+   "record_id": "pmid:32061407",
+   "quote": "After adjustment, nine states demonstrated significantly higher or lower SUID mortality than the national average.",
+   "bears_on": "State-level variation in SUID that remains after adjusting for known risk factors"
+  },
+  {
+   "record_id": "pmid:33730532",
+   "quote": "The increase in term IMR across county poverty and urban-rural classification was mostly driven by an increase in the rate of SUDI.",
+   "bears_on": "County socioeconomic factors and urban-rural setting as geographic drivers of sudden infant death"
+  },
+  {
+   "record_id": "pmid:24512860",
+   "quote": "The leading causes of excess Southern infant mortality were sudden unexpected infant death (SUID; 36%, range=12% in Florida to 90% in Kentucky)",
+   "bears_on": "Regional (US South) excess in SUID"
+  },
+  {
+   "record_id": "pmid:33495512",
+   "quote": "County of birth was used to estimate altitude.",
+   "bears_on": "An environmental geographic factor (altitude of birth county) and SUID risk"
+  },
+  {
+   "record_id": "pmid:39166449",
+   "quote": "These disparities are reflected in the spatial distribution of cases across neighborhoods.",
+   "bears_on": "Neighbourhood-level geographic variation in SUID linked to social vulnerability"
+  }
+ ],
+ "what_is_known": "A national US study using the CDC linked birth/infant death cohort (2005–2010) found marked state, latitude and longitude variation in SUID. Most of that variation went away after adjusting for known risk factors, and nine states still differed from the national average. Other studies show higher SUID rates in high-poverty and rural counties, in the US South and in disadvantaged neighbourhoods, with only a small effect of altitude.",
+ "what_remains_open": ""
+}

@@ -1,0 +1,110 @@
+{
+ "engine": "pubmed",
+ "query": "(\"infant feeding\"[tiab] OR breastfeeding OR \"formula feeding\"[tiab]) AND (SUID OR \"sudden unexpected infant death\"[tiab]) AND (duration OR exclusive OR dose-response)",
+ "retrieved_at": "2026-12-01T01:43:16.996200Z",
+ "total": 8,
+ "results": [
+  {
+   "id": "pmid:30828590",
+   "engine": "pubmed",
+   "title": "Effect of Education and Cardboard Bassinet Distribution on Newborn Bed-Sharing.",
+   "text": "Objective. This study sought to determine if infant sleep education plus a cardboard bassinet reduced bed-sharing, a risk factor for sudden infant death syndrome (SIDS) and sleep-related deaths (SRD), in the first week of life. Methods. Women delivered between 1/1/2015-11/15/2016 were interviewed by phone within 72 hours of discharge. Control 1 delivered through 10/31/2015 (previously reported); Control 2: 11/1/2015-2/7/2016; Intervention 1 received inpatient safe sleep education and delivered between 2/8/2016-5/4/2016; Intervention 2 also received a cardboard bassinet and delivered after 5/4/2016. Subjects self-reported bed-sharing, newborn sleep position, feeding method, and sleep environment; demographic data was obtained from medical records. Bayesian methodology compared bed-sharing rates between aggregated control and intervention groups; results were expressed as posterior rates, rate ratios, and 95% credible intervals (CredInt); the posterior probability that the rate ratio was > 1(Bayesian probability) was determined by calculation and simulation. Results. 5187 eligible subjects, 2763 (53%) completed the survey (Control 1: n=1264; Control 2: n=423; Intervention 1: n=391; Intervention 2: n=685). Bed-sharing rates: Control: 6.3% (5.2,7.4); Intervention: 4.7% (3.5,5.9). Rate ratio (Control/Intervention) was 1.36 (0.95,1.83) and the Bayesian probability that the rate ratio >1 was .96 and .97 by calculation and simulation, respectively. Bed-sharing rates for exclusively breastfed infants: Control: 11% (7.4, 14.6); Intervention: 5.9% (2.7, 9.2); Rate ratio was 2.00 (1.01, 3.15) and the Bayesian probability that the rate ratio >1 was .993. Conclusions. Infant sleep education plus a cardboard bassinet reduced the rate of bed-sharing in the first week of life, particularly among exclusively breastfeeding dyads.",
+   "url": "",
+   "year": "2019",
+   "journal": "Global pediatric health",
+   "pmid": "30828590",
+   "doi": "10.1542/peds.2016-1533",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40976581",
+   "engine": "pubmed",
+   "title": "Patterns of Infant Sleep and Care Practices: 2016-2020.",
+   "text": "The American Academy of Pediatrics (AAP) publishes evidence-based infant sleep recommendations to prevent sudden unexpected infant death (SUID). We defined common patterns of infant sleep and care practices in Illinois and assessed variation in patterns across demographic characteristics. We measured maternal report of AAP recommended practices in the 2016-2020 Illinois Pregnancy Risk Assessment Monitoring System, including breastfeeding greater than or equal to 8 weeks; no maternal smoking; and 4 aspects of the sleep environment for infant sleeping on back, on an approved surface, without items in sleep area, and without bed sharing. We applied nonhierarchical cluster analysis, coupled with knowledge of AAP recommendations, to define 6 mutually exclusive patterns of infant sleep and care practices. We produced weighted prevalence estimates for each individual practice and pattern and examined differences by maternal race and ethnicity, age, parity, education, and socioeconomic status using χ2 tests. Prevalence estimates for individual practices ranged from 49.6% for infants sleeping without items in sleep area to 90.8% for not smoking. When examining patterns, only 19.3% of new mothers reported all 6 recommended practices; this pattern varied significantly across all demographics examined. The prevalence of the other 5 patterns were as follows: 8.1% following all 4 sleep environment practices, 28.1% bed sharing and breastfeeding, 11.7% bed sharing and no breastfeeding, 25.1% no bed sharing and back sleep positioning, and 7.8% no bed sharing and no back sleep positioning. Examining common patterns of infant sleep and care practices provides improved understanding of how infant sleep recommendations are followed and may inform intervention strategies.",
+   "url": "",
+   "year": "2025",
+   "journal": "Pediatrics",
+   "pmid": "40976581",
+   "doi": "10.1016/j.jpeds.2017.06.069",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36257616",
+   "engine": "pubmed",
+   "title": "Challenges and Opportunities of Using a National Database to Evaluate Racial/Ethnic Disparities and Breastfeeding Effects on Sudden Unexpected Infant Death.",
+   "text": "Background: Sudden unexpected infant death (SUID) rates remain higher in American Indian/Alaska Native (AI/AN) and non-Hispanic Black (NHB) infants than other demographic groups. Racial disparities are also evident in breastfeeding, which is associated with reduced risk of SUID. Objective: To assess the relationship between racial/ethnic disparities in SUID and breastfeeding beyond the newborn period using U.S. nationally reported public databases. Methods: Data were extracted from Centers for Disease Control and Prevention Wide-ranging Online Data for Epidemiologic Research (WONDER) and the National Immunization Surveys (NISs) 2009-2017. WONDER data were restricted to full-term infants and sorted by death year, race/ethnicity, and other characteristics. NIS breastfeeding data included ever breastfed, breastfed at 6 months, and exclusive breastfeeding at 3 and 6 months. Breastfeeding rates and mortality data were aggregated based on race/ethnicity, and mortality rates were analyzed by weighted (number of births) multivariable linear regression. Results: SUID rates were highest among NHB and AI/AN infants who also had the lowest breastfeeding rates. When breastfeeding and race/ethnicity were included in the analyses, race/ethnicity confounded the relationship between breastfeeding and SUID. When race was excluded, ever breastfeeding and any breastfeeding at 6 months were associated with significantly decreased SUID rates. Conclusion: Race/ethnicity confounded the relationship between breastfeeding and SUID. Analysis was limited because individual SUID rates were available for maternal/birth characteristics but not for breastfeeding. Our study showed a need for adding additional data points to other national databases to better understand the role that breastfeeding plays in the racial/ethnic disparities in SUID.",
+   "url": "",
+   "year": "2022",
+   "journal": "Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine",
+   "pmid": "36257616",
+   "doi": "10.1089/bfm.2022.0097",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39787446",
+   "engine": "pubmed",
+   "title": "Use of Practices to Reduce of Sudden Unexpected Infant Death Among Caregivers of Opioid Exposed Newborns.",
+   "text": "Sudden unexpected infant death (SUID) occurs disproportionately among opioid exposed newborns (OENs) compared to those unexposed. The extent that primary caregivers of OENs adhere to SUID-reducing infant care practices is unknown. We examined rates of SUID-reducing practices (smoking cessation, breastfeeding, and safe sleep [supine sleep, room-sharing not bed-sharing, nonuse of soft bedding or objects]) in a pilot sample of caregivers of OENs. We surveyed 50 English-speaking mothers and other primary caregivers of OENs 1-6 months old between 02/2022 and 10/2023. We examined prenatal and postnatal cigarette smoking exposure, breastfeeding initiation and duration, and sleep position (side, back, or stomach), sleep location (bed-sharing, room-sharing not bed-sharing, or separate room), and soft bedding or objects in the infant sleep space. Thirty-six (72%) of 50 respondents were birth mothers and 14/50 (28%) were other caregivers. Sixty-one percent of infants were exposed to cigarette smoking prenatally (mothers only) and 34% postnatally (41% mothers vs 14% other caregivers). Sixty percent of infants received breast milk ≤4 weeks. Among respondents, 32% placed infants in nonsupine sleep position (36% mothers vs 21% other caregivers), 38% shared a bed with their infant for sleep (47% mothers vs 14% other caregivers), and 30% used soft bedding in the infant sleep space (33% among mothers vs 21% among other caregivers). Infant care practices associated with SUID were highly prevalent in our pilot sample of OENs and differed among mothers versus other caregivers. Further investigation and tailored approaches to this population are needed.",
+   "url": "",
+   "year": "2025 Jul-Aug 01",
+   "journal": "Journal of addiction medicine",
+   "pmid": "39787446",
+   "doi": "10.1097/ADM.0000000000001442",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27979582",
+   "engine": "pubmed",
+   "title": "Differences in Infant Care Practices and Smoking among Hispanic Mothers Living in the United States.",
+   "text": "To assess the association between maternal birth country and adherence to the American Academy of Pediatrics safe sleep recommendations in a national sample of Hispanic mothers, given that data assessing the heterogeneity of infant care practices among Hispanics are lacking. We used a stratified, 2-stage, clustered design to obtain a nationally representative sample of mothers from 32 US intrapartum hospitals. A total of 907 completed follow-up surveys (administered 2-6 months postpartum) were received from mothers who self-identified as Hispanic/Latina, forming our sample, which we divided into 4 subpopulations by birth country (US, Mexico, Central/South America, and Caribbean). Prevalence estimates and aORs were determined for infant sleep position, location, breastfeeding, and maternal smoking. When compared with US-born mothers, we found that mothers born in the Caribbean (aOR 4.56) and Central/South America (aOR 2.68) were significantly more likely to room share without bed sharing. Caribbean-born mothers were significantly less likely to place infants to sleep supine (aOR 0.41). Mothers born in Mexico (aOR 1.67) and Central/South America (aOR 2.57) were significantly more likely to exclusively breastfeed; Caribbean-born mothers (aOR 0.13) were significantly less likely to do so. Foreign-born mothers were significantly less likely to smoke before and during pregnancy. Among US Hispanics, adherence to American Academy of Pediatrics safe sleep recommendations varies widely by maternal birth country. These data illustrate the importance of examining behavioral heterogeneity among ethnic groups and have potential relevance for developing targeted interventions for safe infant sleep.",
+   "url": "",
+   "year": "2017",
+   "journal": "The Journal of pediatrics",
+   "pmid": "27979582",
+   "doi": "10.1016/j.jpeds.2016.11.053",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42490082",
+   "engine": "pubmed",
+   "title": "Safe Sleep Video Intervention via Text Messaging to Low-Income Families: The SMARTER Randomized Clinical Trial.",
+   "text": "Although safe sleep practices reduce the risk of sudden unexpected infant death, US rates of adherence remain low, particularly among low-income families. To evaluate the effectiveness of prenatal and postnatal text-delivered video safe sleep interventions for Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) participants. Unblinded 4-group randomized clinical trial of pregnant mothers recruited May 2022 through December 2024 at WIC and Federally Qualified Health Centers in 18 states, with 2 stages of randomization (at 34 weeks' gestation and at delivery) to safe sleep or control interventions. Short educational videos promoting safe sleep (intervention) or breastfeeding (control) were delivered via text messages in the prenatal period from 34 weeks' gestation, the postnatal period until 60 days after birth, or both. Primary outcomes were maternal report of 4 infant sleep practices (usual supine sleep position, usual room sharing without bed-sharing, soft bedding nonuse, any pacifier use) at 60 or more days after birth. Secondary outcomes included exclusive supine position and room sharing without bed-sharing (collected at ≥60 days), prenatal planned exclusive supine position and room sharing without bed-sharing (reported at 36 weeks' gestation), and time-to-initial-report of nonexclusive supine, nonexclusive room sharing without bedsharing, and soft bedding use (collected through weekly text queries). Of 1790 participants (86%) randomized, 1383 (77%) completed the 60+-day survey and were included in the analysis. Of these, 818 (59.1%) were aged 24 to 34 years; 323 (23.4%) were Black, 325 (23.5%) Hispanic, and 598 (43.2%) White. Participants were assigned to prenatal and postnatal intervention (n = 337), prenatal intervention alone (n = 344), postnatal intervention alone (n = 334), or control (n = 348); 12% of all participants received the intervention in Spanish. Among the primary outcomes, depending on the group, 87.6% to 92.2% of mothers reported usual supine position, 83.8% to 89.5% of mothers reported usual room sharing without bed-sharing, 75.6% to 84.5% reported no soft bedding use, and 72.5% to 76.0% reported pacifier use. There were no significant differences among groups for the primary outcomes. Among the 7 secondary outcomes, reported exclusive supine positioning at 60 days was higher among participants receiving the prenatal intervention than among controls (240/343 [70.6%] vs 212/348 [60.9%]; adjusted risk difference, 9.7% [95% CI, 3.8%-15.0%]). A text-delivered video intervention to promote safe sleep practices among low-income families in the prenatal and postnatal periods did not have significant effects on the primary outcomes. ClinicalTrials.gov Identifier: NCT04387552.",
+   "url": "",
+   "year": "2026",
+   "journal": "JAMA",
+   "pmid": "42490082",
+   "doi": "10.3389/fpubh.2023.1275776",
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Multicenter Study"
+   ]
+  },
+  {
+   "id": "pmid:42810612",
+   "engine": "pubmed",
+   "title": "Inconsistency in Maternal Report of Infant Sleep Characteristics: Results from a National Survey and Implications for Sudden Unexpected Infant Death.",
+   "text": "To evaluate infant sleep practices and risk factors for sudden unexpected infant death (SUID) and to explore the relationship of sleep practices with breastfeeding duration. Using national data from the Pregnancy Risk Assessment Monitoring System, 2016-2021, we evaluated infant sleep practices and tobacco use among 181 075 mothers of infants born at term. We compared how often mothers reported infants sleeping \"alone in their own crib,\" with their reports of \"usual\" sleep surface using descriptive statistics. Because of disparities in SUID by race and ethnicity, we used descriptive statistics to examine racial and ethnic differences in sleep practices, tobacco exposure, and exposure to safe sleep recommendations. We also performed a survival analysis examining breastfeeding cessation by alone/crib. Of mothers reporting \"often\" alone/crib, 39.4% reported usual infant sleep was on a bed. Among usual bed sleepers, 18.4% also usually slept on a sofa. Although a causal relationship cannot be inferred, descriptive statistics revealed that racial and ethnic differences in prone sleeping, sofa-sleeping, and smoking largely align with known differences in SUID rates, but differences in alone/crib and bed-sleeping do not. Having a health professional recommend supine sleep and separate sleep did not consistently correlate with how often these were practiced or with known racial and ethnic differences in SUID rates. Compared with those who \"never\" reported alone/crib, those who \"always\" reported alone/crib had a higher risk of breastfeeding cessation (adjusted hazard ratio, 1.74; 95% CI, 1.68-1.81). Mothers' reports of alone/crib are discordant with their reports of infants' sleeping in a bed, and the ascertainment of what mothers are doing is challenging. Mothers may not appreciate that sofa-sleeping is uniquely dangerous. Sleeping alone/crib is strongly associated with earlier breastfeeding cessation, which, if causal, has implications for the health of women and children.",
+   "url": "",
+   "year": "2026",
+   "journal": "The Journal of pediatrics",
+   "pmid": "42810612",
+   "doi": "10.1016/j.jpeds.2026.115354",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

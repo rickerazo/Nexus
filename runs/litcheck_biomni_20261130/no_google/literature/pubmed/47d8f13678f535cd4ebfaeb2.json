@@ -1,0 +1,42 @@
+{
+ "engine": "pubmed",
+ "query": "(\"preconception care\"[tiab] OR \"preconception health\"[tiab] OR \"prenatal care\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab]) AND (PRAMS[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab] OR \"case registry\"[tiab])",
+ "retrieved_at": "2026-12-01T01:46:17.708107Z",
+ "total": 2,
+ "results": [
+  {
+   "id": "pmid:21416390",
+   "engine": "pubmed",
+   "title": "The Black and White of infant back sleeping and infant bed sharing in Florida, 2004-2005.",
+   "text": "Not using the infant back sleep position is an established risk factor for sudden unexpected infant death (SUID). Infant bed sharing may also increase SUID risk, particularly under certain circumstances. Both of these infant sleeping behaviors are disproportionately higher among Black mothers. We explored the relationship between not using the infant back sleeping and infant bed sharing, developed separate risk factor profiles for these behaviors, and identified maternal characteristics contributing to racial differences in their practice. Merged 2004-2005 birth certificate and Pregnancy Risk Assessment Monitoring System data for 2,791 non-Hispanic Black and White Florida women were evaluated using univariable and multivariable analyses to develop risk factor profiles for infrequent back sleeping and frequent bed sharing. Cross-product interaction terms were introduced to identify factors contributing to racial differences. Infrequent back sleeping and frequent bed sharing were reported by two-thirds of Black women and one-third of White women. There was no association between the infant sleeping behaviors when adjusted for race (adjusted odds ratio [aOR], 1.04; 95% CI, 0.83-1.31). The infant sleeping behaviors shared no common independent maternal characteristics. Father acknowledgement on the birth certificate was a strong contributor to racial differences in infrequent back sleeping while breastfeeding, trimester of entry to prenatal care, and maternal depression revealed notable racial differences for bed sharing. Behavior-specific and race-specific public health messages may be an important public health strategy for reducing risky infant sleeping behaviors and decreasing SUIDs.",
+   "url": "",
+   "year": "2012",
+   "journal": "Maternal and child health journal",
+   "pmid": "21416390",
+   "doi": "10.1007/s10995-011-0768-y",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:15965622",
+   "engine": "pubmed",
+   "title": "Health departments do it better: prenatal care site and prone infant sleep position.",
+   "text": "Reduction of prone infant sleep position has been the main public health effort to reduce the incidence of Sudden Infant Death Syndrome (SIDS). Oregon Pregnancy Risk Assessment Monitoring System (PRAMS) surveys a stratified random sample of women after a live birth. In 1998-1999, 1867 women completed the survey (64.0% unweighted response; 73.5% weighted response). Overall, 9.2% of all women \"usually\" chose prone infant sleep position, while 24.2% chose side and 66.5% chose supine position. Women receiving care from private physicians or HMOs more often chose prone position (10.6%) than women receiving prenatal care from health department clinics (2.5%), hospital clinics (6.1%) or other sites (8.3%). Compared to health department prenatal clinic patients, private prenatal patients were more likely to choose prone infant sleep position, adjusted odds ratio = 4.78 (95% confidence interval [CI] 1.64-13.92). Health Department clinics have done a better job than private physicians in educating mothers about putting infants to sleep on their backs. Providers-especially private providers-should continue to stress the importance of supine sleep position for infants.",
+   "url": "",
+   "year": "2005",
+   "journal": "Maternal and child health journal",
+   "pmid": "15965622",
+   "doi": "10.1007/s10995-005-4868-4",
+   "pub_types": [
+    "Clinical Trial",
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  }
+ ],
+ "note": ""
+}

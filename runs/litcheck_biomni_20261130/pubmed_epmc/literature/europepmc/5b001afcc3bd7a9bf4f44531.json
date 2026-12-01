@@ -1,0 +1,314 @@
+{
+ "engine": "europepmc",
+ "query": "(\"pre-pregnancy\" OR prepregnancy OR preconception) AND (smoking OR obesity OR \"body mass index\" OR diabetes OR hypertension OR depression OR alcohol) AND (\"sudden unexpected infant death\" OR SUID OR \"sudden infant death\" OR SIDS)",
+ "retrieved_at": "2026-12-01T02:07:25.271042Z",
+ "total": 1658,
+ "results": [
+  {
+   "id": "pmid:42923640",
+   "engine": "europepmc",
+   "title": "The impact of group prenatal care on breastfeeding: A planned secondary analysis of the CRADLE randomized controlled trial.",
+   "text": "Background Despite providing both maternal and neonatal benefits, breastfeeding rates remain lower than goal targets. Prior observational studies suggest group prenatal care (GPNC) increases breastfeeding initiation compared to individual prenatal care (IPNC), but few randomized controlled trials (RCTs) have examined how GPNC impacts breastfeeding knowledge and self-efficacy. We aimed to determine if participating in GPNC impacts breastfeeding knowledge, breastfeeding self-efficacy, and breastfeeding prevalence postpartum. Materials and methods This is a planned secondary analysis of the Centering and Racial Disparities (CRADLE) RCT comparing the impact of GPNC versus IPNC on preterm birth. The CRADLE trial enrolled 2350 participants and randomized them to GPNC or IPNC. Eligibility requirements included age of 14-45 years, singleton pregnancy, entering prenatal care before 21 weeks' gestation, and low-risk pregnancy by institutional standards. Questionnaires assessed breastfeeding knowledge (adapted from the Infant Feeding Practices II Survey) and self-efficacy (adapted from Wells' 20-item Prenatal Breast-feeding Self-Efficacy Scale). A per-compliance approach was used, including participants who attended at least five sessions in their assigned group. The primary outcome was breastfeeding at hospital discharge. Secondary outcomes were breastfeeding knowledge, breastfeeding self-efficacy, and breastfeeding prevalence at the postpartum visit. Chi-square, Students' t -test, and multivariable logistic regression were applied. Additionally, a sensitivity analysis was conducted among nulliparous participants. Results Of the 2350 participants in the CRADLE study, 1561 were included in this secondary analysis. Participants self-identified as Black (38.3%), Hispanic (24.2%), White (36.2%), or another race and ethnicity (1.3%), and the majority were multiparous. GPNC participants reported higher rates of breastfeeding at hospital discharge compared to IPNC (72.8% IPNC vs. 78.2% GPNC; adjusted odds ratio [aOR], 1.32; 95% confidence interval [CI], 1.02-1.72). GPNC participants also had greater breastfeeding knowledge, scoring higher on the composite knowledge questionnaire (score 18.5, standard deviation [SD] 4.3) compared to IPNC participants (score 17.5, SD 4.4; p Conclusion GPNC increased breastfeeding knowledge and breastfeeding at hospital discharge but not breastfeeding at the postpartum visit. These findings suggest that education alone may be insufficient to create long-lasting changes in breastfeeding behavior.",
+   "url": "https://europepmc.org/article/MED/42923640",
+   "year": "2026",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42923640",
+   "doi": "10.1002/pmf2.70492",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39073792",
+   "engine": "europepmc",
+   "title": "Maternal Obesity and Risk of Sudden Unexpected Infant Death.",
+   "text": "Importance Rates of maternal obesity are increasing in the US. Although obesity is a well-documented risk factor for numerous poor pregnancy outcomes, it is not currently a recognized risk factor for sudden unexpected infant death (SUID). Objective To determine whether maternal obesity is a risk factor for SUID and the proportion of SUID cases attributable to maternal obesity. Design, setting, and participants This was a US nationwide cohort study using Centers for Disease Control and Prevention National Center for Health Statistics linked birth-infant death records for birth cohorts in 2015 through 2019. All US live births for the study years occurring at 28 weeks' gestation or later from complete reporting areas were eligible; SUID cases were deaths occurring at 7 to 364 days after birth with International Statistical Classification of Diseases, Tenth Revision cause of death code R95 (sudden infant death syndrome), R99 (ill-defined and unknown causes), or W75 (accidental suffocation and strangulation in bed). Data were analyzed from October 1 through November 15, 2023. Exposure Maternal prepregnancy body mass index (BMI; calculated as weight in kilograms divided by height in meters squared). Main outcome and measure SUID. Results Of 18 857 694 live births eligible for analysis (median [IQR] age: maternal, 29 [9] years; paternal, 31 [9] years; gestational, 39 [2] weeks), 16 545 died of SUID (SUID rate, 0.88/1000 live births). After confounder adjustment, compared with mothers with normal BMI (BMI 18.5-24.9), infants born to mothers with obesity had a higher SUID risk that increased with increasing obesity severity. Infants of mothers with class I obesity (BMI 30.0-34.9) were at increased SUID risk (adjusted odds ratio [aOR], 1.10; 95% CI, 1.05-1.16); with class II obesity (BMI 35.0-39.9), a higher risk (aOR, 1.20; 95% CI, 1.13-1.27); and class III obesity (BMI ≥40.0), an even higher risk (aOR, 1.39; 95% CI, 1.31-1.47). A generalized additive model showed that increased BMI was monotonically associated with increased SUID risk, with an acceleration of risk for BMIs greater than approximately 25 to 30. Approximately 5.4% of SUID cases were attributable to maternal obesity. Conclusions and relevance The findings suggest that infants born to mothers with obesity are at increased risk of SUID, with a dose-dependent association between increasing maternal BMI and SUID risk. Maternal obesity should be added to the list of known risk factors for SUID. With maternal obesity rates increasing, research should identify potential causal mechanisms for this association.",
+   "url": "https://europepmc.org/article/MED/39073792",
+   "year": "2024",
+   "journal": "JAMA pediatrics",
+   "pmid": "39073792",
+   "doi": "10.1001/jamapediatrics.2024.2455",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42936454",
+   "engine": "europepmc",
+   "title": "Cord blood lipid mediator profiles associated with maternal passive smoking during pregnancy.",
+   "text": "Background Maternal passive smoking (PS) during pregnancy remains a common environmental exposure associated with adverse perinatal outcomes. However, its effects on fetal lipid mediator profiles have not been fully characterized. Objective To investigate whether maternal PS during pregnancy is associated with alterations in umbilical cord blood lipid mediator profiles in term neonates. Methods We retrospectively analyzed umbilical cord blood samples from 56 term neonates, comprising 17 born to mothers with documented PS exposure and 39 born to mothers without PS exposure. Targeted lipid mediator profiling was performed using liquid chromatography-tandem mass spectrometry. Orthogonal partial least squares discriminant analysis, univariate analyses with Benjamini-Hochberg false discovery rate correction, receiver operating characteristic curve analysis, and exploratory multivariable linear regression were performed. Results Four lipid mediators showed nominal differences between the groups, with higher levels of 14,15-LTE₄, platelet-activating factor, and 13-HpODE and lower levels of oleoylethanolamide (OEA) in the PS-exposed group. However, none remained statistically significant after correction for multiple comparisons. OEA was subsequently evaluated in post-hoc exploratory multivariable analysis and remained associated with maternal PS exposure after adjustment for maternal pre-pregnancy BMI and diabetes mellitus. Conclusions This exploratory study identified several candidate cord blood lipid mediator signals related to maternal PS exposure, although none remained statistically significant after correction for multiple comparisons. These findings are hypothesis-generating but suggest that lipid mediator pathways involved in inflammatory and metabolic signaling may warrant further investigation in relation to prenatal tobacco smoke exposure.",
+   "url": "https://europepmc.org/article/MED/42936454",
+   "year": "2026",
+   "journal": "Toxicology reports",
+   "pmid": "42936454",
+   "doi": "10.1016/j.toxrep.2026.102359",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42757709",
+   "engine": "europepmc",
+   "title": "Incidence and risk factors for postpartum infections: A Norwegian cohort study, 2012-2020.",
+   "text": "Introduction Few epidemiological studies have examined postpartum infections in the Nordic countries. This study aimed to assess the incidence and risk factors for postpartum infections in Norway. Material and methods We conducted a historical cohort study including all deliveries in Norway from 2012 to 2020, using linked nationwide data from the Medical Birth Registry of Norway, the Norwegian Patient Registry, and Statistics Norway. We defined two outcomes: endometritis/puerperal sepsis (O85, International Classification of Diseases 10th version (ICD-10); the code does not differentiate between endometritis and puerperal sepsis, and endometritis predominates) and other postpartum infections (O86, ICD-10). Associations were estimated as relative risks (RR) with 95% confidence intervals (CI) using log-binomial regression. Results Among 516 874 deliveries, we identified 5942 cases (1.15%) of endometritis/puerperal sepsis (O85) and 8833 (1.71%) of other postpartum infections (O86). The incidence of endometritis/puerperal sepsis increased over time from 0.93% in 2012 to 1.38% in 2020 (test for trend, p O85 2.8; 95% CI 2.6-3.0/aRR O86 5.1; 95% CI 4.8-5.5) and postpartum hemorrhage (aRR O85 3.2; 2.9-3.4/aRR O86 2.0; 1.9-2.2). Risk factors not directly related to delivery, such as multifetal gestation, obesity, nulliparity and maternal single status, were also associated with both outcomes (aRRs in the range of 1.2-2.5). Chorioamnionitis lies on the same infectious continuum as postpartum endometritis and is treated with intrapartum antibiotics, usually discontinued after delivery unless persisting signs of infection. We found a strong association between chorioamnionitis/intrapartum infection and postpartum infections (aRR O85 5.7; 5.1-6.4/aRR O86 3.2; 2.9-3.6). Alongside the strong associations with postpartum infections, we also observed an increasing incidence over time in chorioamnionitis/intrapartum infection (p Conclusions Postpartum infections are common, and the incidence of endometritis/puerperal sepsis is increasing. For all postpartum infections, delivery-related factors demonstrate the strongest associations. Postpartum hemorrhage and chorioamnionitis/intrapartum infection may represent key targets for prevention/prevention of progression. Revision of the coding system is necessary to enable differentiation between puerperal sepsis and endometritis for better surveillance.",
+   "url": "https://europepmc.org/article/MED/42757709",
+   "year": "2026",
+   "journal": "Acta obstetricia et gynecologica Scandinavica",
+   "pmid": "42757709",
+   "doi": "10.1111/aogs.70355",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42701774",
+   "engine": "europepmc",
+   "title": "The Association Between Maternal Smoking During Pregnancy and Neonatal Intensive Care Unit Admission Among Full-Term Infants: A Finnish National Cohort Study.",
+   "text": "Purpose Maternal smoking during pregnancy (SDP) is associated with adverse neonatal outcomes, but the specific conditions contributing to morbidity among term infants are poorly characterized. We examined whether maternal SDP increases the risk of neonatal intensive care unit (NICU) admission and antibiotic treatment during the first week of life, and identified NICU diagnoses more common among exposed infants. Methods This register-based cohort study included all full-term (≥ 37+0 weeks' gestation) singleton births in Finland from 2006 to 2018, using data from the Finnish Medical Birth Register and Hospital Discharge Register (n = 795,836; 95.2% of singleton births). Maternal smoking was categorized as no smoking, quit smoking during the first trimester (early smoking), or continued smoking after the first trimester. Primary outcomes were NICU admission and antibiotic treatment during the first week of life. Secondary outcomes included neonatal diagnoses and perinatal mortality. Stillbirths and early neonatal deaths were excluded from the analyses of treatments and diagnoses. Adjusted odds ratios (aORs) were estimated using logistic regression, adjusting for maternal age, parity, prepregnancy BMI, mode of delivery, and year of delivery. Results Continued smoking was associated with increased odds of NICU admission (aOR 1.43) and antibiotic treatment (aOR 1.22), while early smoking was associated with more modest increases (aORs 1.17 and 1.19, respectively), compared with no exposure. Both smoking exposures were associated with an increased risk of bacterial sepsis or congenital pneumonia. Neonatal hypoglycemia was increased only with continued smoking. Continued smoking was also associated with an increased the risk stillbirth (aOR, 1.49) whereas early smoking was not associated with perinatal mortality. Conclusion Maternal smoking during pregnancy was associated with an increased risk of infections and metabolic disturbances requiring intensive care among term infants. Continued smoking also increased the risk of stillbirth. These findings further support the importance of smoking cessation during pregnancy.",
+   "url": "https://europepmc.org/article/MED/42701774",
+   "year": "2026",
+   "journal": "Clinical epidemiology",
+   "pmid": "42701774",
+   "doi": "10.2147/clep.s606988",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40111587",
+   "engine": "europepmc",
+   "title": "Association Between Infant-Mother Room-Sharing and Symptoms of Postpartum Depression: A Population-Based Study.",
+   "text": "Objectives This study aimed to (1) examine the relationship between infant-mother room-sharing and postpartum depression (PPD) symptoms and (2) determine whether the relationship between infant-mother room-sharing and PPD symptoms varies by other maternal or infant characteristics. Methods This cross-sectional study utilized de-identified secondary data from the 2016-2019 Pregnancy Risk Assessment and Monitoring System (PRAMS) (N=105,144). Frequencies and percentages were used to describe the characteristics of the study sample. Rao-Scott chi-square tests were used to examine differences in PPD symptoms and infant-mother room-sharing by maternal and infant characteristics. Multivariable logistic regression was performed to examine the independent association between infant sleeping arrangements and PPD symptoms. Pairwise interaction between infant sleeping arrangement and each covariate were included in the regression model, and stratified analyses were performed for variables with significant pairwise interactions. Results The prevalence of PPD symptoms was 11.7%, and 79.5% reported that their infant sleeps in the same room. Significant pairwise interactions were found between infant-mother room-sharing and marital status, education, insurance, and receipt of WIC food assistance on PPD symptoms. The odds of having PPD symptoms were higher in those whose infants shared the same room compared to those whose infants slept in a different room. However, the observed association was present only in the subgroups of participants who were married, had greater than a high school level of education, had private insurance, and did not receive WIC food assistance during pregnancy. Conclusions for practice Findings suggest that infant-mother room-sharing is independently associated with increased odds of PPD symptoms.",
+   "url": "https://europepmc.org/article/MED/40111587",
+   "year": "2025",
+   "journal": "Maternal and child health journal",
+   "pmid": "40111587",
+   "doi": "10.1007/s10995-025-04073-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42794859",
+   "engine": "europepmc",
+   "title": "Stressed, Stained, and Stored: The Impact of Maternal Distress and Smoking on Amniotic Biomarkers-A Scoping Review.",
+   "text": "This scoping review represents a comprehensive effort to conceptualize the mother, fetus, and amniotic fluid as a dynamic triad. The primary objective is to map the available literature and synthesize findings regarding how maternal mental health, psychiatric treatments, and environmental lifestyle exposures (specifically smoking) affect the biochemical composition of amniotic fluid in the context of metabolic programming. A systematic search was conducted using PubMed, Web of Science, and Embase in accordance with PRISMA Extension for Scoping Reviews guidelines. The quality (using the Quality Assessment Tool for Observational Cohort and Cross-Sectional Studies designed by the NIH) of all 30 original articles was assessed, and data regarding pregnancy and amniotic fluid findings were extracted for narrative synthesis. Chronic stress and maternal anxiety positively correlate with cortisol and corticotropin-releasing hormone levels in amniotic fluid. Psychiatric treatment with selective serotonin reuptake inhibitors was linked to elevated neuronal injury markers, such as S100B and activin A. Furthermore, smoking during pregnancy interferes with amniotic metabolic pathways, including those related to oxidative stress. The available evidence, despite limitations in examining amniotic fluid and the challenges of scientifically measuring maternal stress, supports the role of a dynamic triad between the mother, amniotic fluid, and the fetus and its interface in shaping fetal development and long-term health outcomes. Changes at the biochemical, hormonal, and genetic levels in amniotic fluid composition support the concept of metabolic programming. Understanding these pathways is crucial for recognizing early influences on fetal development and optimizing long-term health outcomes.",
+   "url": "https://europepmc.org/article/MED/42794859",
+   "year": "2026",
+   "journal": "International journal of molecular sciences",
+   "pmid": "42794859",
+   "doi": "10.3390/ijms27188434",
+   "pub_types": [
+    "Scoping Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42316120",
+   "engine": "europepmc",
+   "title": "The sequelae of the COVID-19 pandemic on maternal body mass index, gestational weight gain, and delivery-associated birth complications: a nationwide epidemiologic study.",
+   "text": "Background Evidence as to whether COVID-19-mitigating measures affected the metabolic status of pregnant women is lacking. This is the first study to analyze changes in pre-pregnancy weight, body mass index (BMI), gestational weight gain (GWG), the prevalence of overweight and obese women conceiving, and delivery-associated complications during the COVID-19 pandemic compared to pre-pandemic times. Methods This nationwide cohort study analyzed birth registry data from all obstetric departments in Austria. The period from 05 to 12/2020 was defined as the pandemic period (N = 30,806), whereas the period from 05-12/2015-2019 was defined as the pre-pandemic period (N = 162,463). Results The pre-pregnancy weight and BMI were 64 (57-73) kg and 23.03 (20.70-26.37) kg/m 2 during the COVID-19 pandemic versus 63 (56-72) kg and 22.7 (20.57-22.77) kg/m 2 during the pre-pandemic period (p 2 between the exposure and control periods (p = 0.69; p = 0.65). A multivariate analysis revealed that the COVID-19 pandemic had a significant impact on pre-pregnancy weight (OR 1.01; 95% CI 1.00-1.02; p Conclusions COVID-19-mitigating measures worsened the metabolic status of pregnant women. To counteract this, targeted intervention programs must be implemented immediately as an integral part of the pandemic recovery plan.",
+   "url": "https://europepmc.org/article/MED/42316120",
+   "year": "2026",
+   "journal": "BMC public health",
+   "pmid": "42316120",
+   "doi": "10.1186/s12889-026-28105-6",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40570200",
+   "engine": "europepmc",
+   "title": "Factors Associated With Not Smoking and Ceasing Smoking During Pregnancy Among Aboriginal and Torres Strait Islander Women.",
+   "text": "Introduction Smoking during pregnancy has been linked to serious adverse health outcomes for mother and baby. Aims and methods This study aims to examine the individual and pregnancy characteristics associated with not smoking or ceasing smoking during pregnancy among Aboriginal and Torres Strait Islander women in Australia. A cross-sectional secondary analysis of data was conducted. Records were included if the mother was Aboriginal and/or Torres Strait Islander and had smoking status recorded. The individual and pregnancy characteristics associated with not smoking or ceasing smoking during pregnancy were assessed using mixed model logistic regressions. Results A total of 49 651 women with a median age of 25 years were included. Overall, 56% (n = 27 782) reported not smoking during pregnancy and 13% reported ceasing smoking during pregnancy. The odds of not smoking were increased for those who were older, had fewer previous pregnancies, were married or in a de facto relationship, were private patients, had higher body mass index, were diagnosed with hypertension, attended more antenatal care visits, and began antenatal care earlier in pregnancy. The odds of ceasing smoking were higher for those who were married or in a de facto relationship, were private patients, began antenatal care earlier in pregnancy, had a lower number of pregnancies, and were diagnosed with hypertension. Conclusions A variety of sociodemographic, health, and antenatal care factors were associated with smoke-free pregnancies among Aboriginal and Torres Strait Islander women. These findings inform targeted interventions and policies to enhance efforts to promote smoke-free pregnancies among Aboriginal and Torres Strait Islander women. Implications Understanding the factors associated with not smoking among pregnant Aboriginal and Torres Strait Islander woman can inform the development of strategies to address the harmful effects of smoking during pregnancy. This secondary analysis found that considering strategies such as tailoring supports to those who are younger or not married, evaluating programs run by different jurisdictions, and addressing barriers to receiving early and consistent antenatal care may be useful for informing the development of targeted interventions and policies and tailoring cessation support approaches.",
+   "url": "https://europepmc.org/article/MED/40570200",
+   "year": "2026",
+   "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+   "pmid": "40570200",
+   "doi": "10.1093/ntr/ntaf126",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41826896",
+   "engine": "europepmc",
+   "title": "Placental DNA methylation dysregulation underlies fetal growth restriction associated with maternal pre-pregnancy underweight.",
+   "text": "BACKGROUND: While maternal obesity is a well-established risk factor for adverse fetal outcomes, the impact of pre-pregnancy underweight remains incompletely characterized. This study aimed to investigate the association between maternal pre-pregnancy underweight and fetal growth restriction (FGR) and, more critically, to elucidate the underlying mechanisms. METHODS: We conducted a retrospective cohort study of 7,504 singleton deliveries at a tertiary obstetric and gynecology hospital in Shanghai. Genome-wide DNA methylation profiling (using GM-seq, a bisulfite-free genomic methylation sequencing approach) and transcriptomic analysis (via RNA-seq) were conducted on placental samples obtained from FGR cases (n = 5) and healthy controls (n = 4). RESULTS: A significant dose-dependent association was observed between maternal pre-conception underweight (BMI (body mass index) < 18.5 kg/m2) and FGR, with an aOR (adjusted odds ratio) of 1.57 (95% confidence interval (CI): 1.31–1.88; p value < 0.001). We identified 128 DMRs (differentially methylated regions) specifically associated with FGR in the context of maternal pre-pregnancy underweight. Notably, expression levels of two DMR-associated genes TSTD1 and KCNG2, which are implicated in placental energy metabolism, were significantly dysregulated in FGR placentas from underweight mothers. CONCLUSIONS: These results demonstrated that DNA methylation and transcriptional alterations of genes involved in placental energy metabolism may link maternal pre-pregnancy underweight to FGR. Thus, our findings highlighted the importance of pre-conception nutritional interventions to optimize fetal development.",
+   "url": "https://europepmc.org/article/MED/41826896",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41826896",
+   "doi": "10.1186/s12884-026-08936-2",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42947952",
+   "engine": "europepmc",
+   "title": "A mobile health-assisted cardiovascular follow-up after pregnancy complications (MumCare): protocol for a randomized controlled trial.",
+   "text": "Objective A history of hypertensive disorders of pregnancy and/or gestational diabetes is associated with increased risk of long-term maternal cardiovascular (CV) disease. Despite recommendations for preventive strategies, few women receive CV follow-up postpartum. We have developed a personalized digital mobile Health companion, the MumCare (Mum's cardiovascular health for life) application, aiming at improving control of modifiable risk factors for CV disease and to bridge hospital and community health services. This paper describes the protocol for a MumCare randomized controlled trial in Norway. Methods Study participation is offered to women at Oslo University Hospital with a diagnosis of hypertensive disorders of pregnancy and/or gestational diabetes. Following informed consent (either during pregnancy or within 4 weeks postpartum), a block randomization process assigns participants to one of two groups (access to the Mum Care app or not). The app provides educational material, allows women to track modifiable risk factors, and prompts feedback to registered blood pressures. It also prompts the women to book the nationally recommended follow-up at their general practitioner's at 3-4 and 12 months postpartum. The primary study objective is to assess the effect of MumCare application access on 1-year follow-up rate with a general practitioner. Secondary objectives are to assess group differences at 14 months postpartum regarding: 1) satisfaction with the postpartum mHealth-assisted technology, 2) self-management evaluation, general self-efficacy; and at 14-18 months: 3) modifiable risk factors for CV disease (including hypertension, dyslipidemia, blood sugar control, smoking, weight and physical activity), CV non-invasive hemodynamics and CV-related biomarkers. Discussion This randomized controlled trial tests the effect of a mobile Health-assisted follow-up of modifiable risk factors after pregnancy complications associated with premature CV disease in women. A study limitation is a risk of underrepresentation of recently immigrated women due to the restricted language options offered in the app. Study protocols registration NCT05835596.",
+   "url": "https://europepmc.org/article/MED/42947952",
+   "year": "2026",
+   "journal": "Frontiers in global women's health",
+   "pmid": "42947952",
+   "doi": "10.3389/fgwh.2026.1889953",
+   "pub_types": [
+    "methods-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41795095",
+   "engine": "europepmc",
+   "title": "Perinatal outcomes of pregnant adolescents in rural Japan: a retrospective cohort study at a comprehensive perinatal center.",
+   "text": "BACKGROUND: Globally, even within developed nations, specific regions exhibit disproportionately high rates of adolescent pregnancy that require comprehensive perinatal medical care, including social interventions. We aimed to compare perinatal outcomes between pregnant adolescents and pregnant adults in rural Japan. METHODS: We conducted a retrospective cohort study of pregnant women between 2014 and 2025, categorizing participants into two groups based on maternal age: pregnant adolescents (< 20 years) and adults (20–34 years). Adjusted odds ratios (aORs) were calculated using logistic regression analysis. RESULTS: Of the 3157 singleton pregnant women identified, 142 (4.5%) were adolescents and 3015 (95.5%) were adults. Adolescent pregnancy was significantly associated with nulliparity (p < .001), shorter stature (p < .001), lower pre-pregnancy body weight (p < .001), lower body weight at delivery (p < .001), and lower pre-pregnancy body mass index (p = .0065). Adolescents were also more likely to smoke during pregnancy (p = .041), and to undergo pregnancy termination before 22 weeks of gestation (p < .001). Multivariable analysis revealed that the adolescent group had significantly higher risks for fetal growth restriction (aOR, 1.82; 95% confidence interval [CI], 1.00–3.30), preterm delivery (aOR, 1.86; 95% CI, 1.02–3.37), low birth weight (aOR, 1.51; 95% CI, 1.04–2.19), low Apgar score at 5 min (aOR, 4.21; 95% CI, 2.09–8.48), and admission to the neonatal intensive care unit (aOR, 1.46; 95% CI, 1.02–2.08). Conversely, the incidences of gestational diabetes mellitus (aOR, 0.50; 95% CI, 0.30–0.86), and cesarean delivery (aOR, 0.48; 95% CI, 0.33–0.69) were significantly lower in the adolescent group than those in the adult group. CONCLUSION: We found that adolescent pregnancy in rural Japan was associated with important adverse perinatal outcomes, including preterm delivery, low birth weight, low Apgar scores at 5 min, and neonatal intensive care unit admission. The present findings underscore the importance of providing targeted perinatal support and specialized obstetric care for pregnant adolescents to mitigate these risks.",
+   "url": "https://europepmc.org/article/MED/41795095",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41795095",
+   "doi": "10.1186/s12884-026-08895-8",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41492448",
+   "engine": "europepmc",
+   "title": "Safety of the BBIBP-CorV COVID-19 Vaccine in Relation to Adverse Clinical Outcomes in Newborns: A Prospective Cohort Study.",
+   "text": "Objective The aim of this study is to evaluate the safety of preconception inoculation with an inactivated SARS-CoV-2 vaccine with respect to adverse birth outcomes in newborns, to elucidate the potential association between inactivated COVID-19 vaccination and birth outcomes, and to provide scientific evidence to inform future vaccine policy development. Methods In this study, a prospective cohort design is adopted, including913 mother-infant pairs among 2243 pregnant and postpartum women who delivered between January 2023 and May 31, 2023, at You'ai Hospital and the Maternal and Child Health Hospital in Urumqi. On the basis of the number of preconception doses of an inactivated SARS-CoV-2 vaccine, Poisson regression models were used to analyse the safety of preconception vaccination in terms of adverse birth outcomes in newborns. Results Among 913 participants, 13.8% were unvaccinated (n=126), while 1-, 2-, and 3-dose BBIBP-CorV recipients accounted for 2.4% (n=22), 17.9% (n=163), and 65.9% (n=602), respectively. Stratified analysis revealed no increased risk of adverse neonatal outcomes in any vaccinated group vs unvaccinated group (1-dose: RR 1.07 [0.67-1.71]; 2-dose: 1.02 [0.80-1.31]; 3-dose: 1.03 [0.84-1.26]). Sensitivity analysis confirmed that there were no significant differences. Conclusion This study provides substantial evidence that prepregnancy BBIBP-CorV vaccination poses no safety concerns for neonatal outcomes. Clinically, these findings suggest that obstetricians should recommend COVID-19 vaccination during preconception counselling as a protective measure for future pregnancies. Public health implications include (1) supporting the integration of inactivated vaccines into prepregnancy health care programs to enhance immunity before gestation and (2) informing national policies to accelerate vaccine coverage among women of childbearing age, thereby reducing maternal-foetal risks in potential pandemics.",
+   "url": "https://europepmc.org/article/MED/41492448",
+   "year": "2025",
+   "journal": "International journal of women's health",
+   "pmid": "41492448",
+   "doi": "10.2147/ijwh.s539400",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41493782",
+   "engine": "europepmc",
+   "title": "Maternal Nativity, Race, and Ethnicity and Infant Mortality in the US.",
+   "text": "Importance Racial disparities in infant mortality in the US are well-established, but the associations among maternal nativity status, race, ethnicity, and infant mortality remain understudied. Objective To examine the associations among maternal nativity status and infant mortality by maternal race and ethnicity in the US, and to assess whether these associations differ by gestational age. Design, setting, and participants This retrospective, population-based cohort study used linked birth and infant death records for all recorded US live births from 2016 to 2022. Births to foreign residents and those with missing data on maternal nativity, race, ethnicity, or gestational age were excluded. Exposure Maternal nativity status (US born vs non-US born). Main outcomes and measures The primary outcome was infant mortality, defined as death within 364 days of life. Logistic regression was used to quantify the association between maternal nativity status and infant mortality, adjusting for maternal and infant characteristics. Leading causes of death among preterm ( Results Among 25 981 364 births, 20 141 084 (77.5%) were to US-born individuals, and 5 840 280 (22.5%) were to non-US-born individuals (mean [SD] age, 29.1 [5.8] years). US-born individuals had a higher infant mortality rate than non-US-born individuals (5.4 vs 4.0 deaths per 1000 births; adjusted odds ratio [aOR], 1.34; 95% CI, 1.32-1.36). This disparity was primarily seen for full-term births (aOR, 1.58; 95% CI, 1.54-1.63) and was less apparent among preterm births. Among full-term births, higher rates of infant mortality in US-born individuals were found among those identifying as Black (aOR, 1.55; 95% CI, 1.45-1.66), Hispanic (aOR, 1.39; 95% CI, 1.32-1.45), White (aOR, 1.45; 95% CI, 1.35-1.55), and more than 1 race (aOR, 1.33; 95% CI, 1.04-1.69). Leading causes of death differed by nativity and race and ethnicity, with US-born individuals having higher odds of sudden unexpected infant death compared with their non-US-born counterparts among full-term births (aOR, 2.90; 95% CI, 2.74-3.07). Conclusions and relevance This population-based cohort study found that US-born individuals had significantly higher odds of infant mortality compared with non-US-born individuals, particularly among full-term births and among those self-identifying as Black, Hispanic, White, or more than 1 race. Sudden unexpected infant death was a major contributor to these disparities. Investigation into the underlying factors contributing to these disparities is needed.",
+   "url": "https://europepmc.org/article/MED/41493782",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "41493782",
+   "doi": "10.1001/jamanetworkopen.2025.52230",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42930611",
+   "engine": "europepmc",
+   "title": "Associations of Objective Functional and Subjective Health Literacy with Reproductive Health Knowledge and Preconception Preparedness Among Pregnant Women in Hungary.",
+   "text": "Background/Objectives: Adequate reproductive health knowledge and preconception preparedness may support informed health-related decisions during pregnancy and before conception. Health literacy may influence the ability to access, understand, and use health information; however, its association with reproductive health knowledge and preconception preparedness among pregnant women remains insufficiently explored. This study assessed objective functional and subjective health literacy among pregnant women in Hungary and examined their associations with a composite measure of reproductive health knowledge and preconception preparedness after adjustment for sociodemographic and obstetric characteristics. Methods: This cross-sectional study included 346 pregnant women in Hungary. Objective functional and subjective health literacy were assessed using the Newest Vital Sign (NVS) and Brief Health Literacy Screening Tool (BRIEF), respectively. The primary outcome was a researcher-developed, non-validated composite measure comprising four theoretically distinct domains: nutrition and lifestyle knowledge during pregnancy, smoking-related knowledge, preconception preparedness, and knowledge of risks associated with advanced maternal and paternal age. Domain scores were standardised to a 0-100 scale and equally weighted. Associations were examined using chi-square tests, Kruskal-Wallis tests, analysis of variance, and hierarchical multiple linear regression. In the final model, BRIEF and NVS scores were entered simultaneously as continuous variables, with adjustment for age, educational attainment, residence, gestational age, parity, pregnancy planning, and financial situation. Results: Composite scores differed significantly across objective functional health literacy categories (F(2, 343) = 9.618; p 2 = 0.053), with higher scores observed among participants with adequate objective functional health literacy. Subjective health literacy was also associated with the composite score (F(2, 343) = 4.93; p = 0.008; η 2 = 0.028). In the fully adjusted hierarchical regression model, objective functional health literacy was positively associated with the composite outcome ((B = 1.732; SE = 0.553; β = 0.271; p = 0.001), whereas subjective health literacy was not statistically significantly associated with the outcome (B = 0.244; SE = 0.203; β = 0.088; p = 0.227). The simultaneous addition of both health literacy measures increased explained variance by 7.7 percentage points (ΔR 2 = 0.077; ΔF = 7.121; p = 0.003), with the final model explaining 15.1% of the variance. Conclusions: Objective functional health literacy was positively associated with the composite measure of reproductive health knowledge and preconception preparedness among pregnant women in Hungary, whereas subjective health literacy was not significantly associated with the outcome after simultaneous adjustment. The findings indicate that objective and subjective health literacy capture partly different aspects relevant to reproductive health-related knowledge and preparedness. Given the cross-sectional design and the non-validated, researcher-developed outcome measure, causal conclusions cannot be drawn. Further research using validated multidimensional instruments and longitudinal or intervention designs is warranted.",
+   "url": "https://europepmc.org/article/MED/42930611",
+   "year": "2026",
+   "journal": "Medical sciences (Basel, Switzerland)",
+   "pmid": "42930611",
+   "doi": "10.3390/medsci14060692",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41742094",
+   "engine": "europepmc",
+   "title": "A randomized digital behavioral intervention for prenatal and postpartum weight outcomes in women with overweight or obesity: the GROWell trial.",
+   "text": "Background Rising rates of overweight and obesity globally have led to an increasing number of women who enter pregnancy with excess weight, posing significant health risks to mothers and infants. Mobile health interventions, such as smartphone apps, may be a solution to improving pregnancy outcomes, however, limited randomized studies have examined this approach for gestational weight gain (GWG) and postpartum weight retention (PPWR). We report results from a double-blinded, randomized control trial of Goals for Reaching Optimal Wellness (GROWell), a mobile app and text-based intervention designed to improve diet quality and associated weight outcomes in pregnant and postpartum women. Methods Women living in California with BMI = 25-42 kg/m 2 and a singleton, uncomplicated pregnancy were recruited via social media or clinic in early pregnancy from January 2021 through March 2023. After completing a baseline survey, participants were randomized to GROWell or an educational control. Participants completed online surveys of diet quality and other health behaviors and self-weighed using study-provided Bluetooth scales. Modified Poisson regression tested for differences in excess GWG and 6-month PPWR. Results Using block randomization in permuted blocks of three based on prepregnancy BMI, race/ethnicity, and recruitment source) 453 racially and ethnically diverse participants (237 attention control, 216 intervention) were enrolled. Mean age was 33.6 ± 4.1 years and mean BMI was 30.9 ± 4.28 kg/m 2 . Excess GWG was observed in 36% of the control group and 35% of the intervention group. PPWR was observed in 26% of the control group and 23% of the intervention group. Conclusions Compared to an attention control, GROWell was not associated with lower rates of excess GWG or PPWR. However, study rates of excess GWG and PPWR were lower in both groups compared to averages in the US and several Western nations. Future studies should investigate the potential of text-based educational support on weight and other health indicators among childbearing women. Trial registration ClinicalTrials.gov identifier NCT04449432. Registered on June 26, 2020.",
+   "url": "https://europepmc.org/article/MED/41742094",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41742094",
+   "doi": "10.1186/s12884-026-08846-3",
+   "pub_types": [
+    "research-article",
+    "Randomized Controlled Trial",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42380925",
+   "engine": "europepmc",
+   "title": "Prevalence and trends of gestational diabetes in a large university hospital in Lebanon before and during the COVID-19 pandemic.",
+   "text": "Background The prevalence of gestational diabetes mellitus (GDM) is increasing worldwide in parallel with obesity, maternal age, improved screening methods and wider screening coverage. The objective of our study was to determine the prevalence of GDM in Lebanon and to evaluate its risk factors before and during the COVID-19 pandemic. Methods Records of 2595 pregnant women who gave birth at the Hôtel-Dieu de France Hospital in Beirut, were collected retrospectively from 2018 to 2022. GDM was determined by documentation in the maternity fileward. A univariate analysis was performed to assess the factors affecting GDM. The χ² test, Fisher's exact test, independent samples T-test, and ANOVA were used for this purpose. Results The mean age was 32.03 years (± 4.75). The mean BMI at the beginning of pregnancy was 24.86 kg/m² (± 8.99), and the mean gestational weight gain (GWG) was 12.17 kg (± 5.06). The overall prevalence of GDM was 4.1%, increasing significantly from 2.9% to 6.4% between 2018 and 2022 (p value = 0.007). The peak in 2020 was temporally associated with the onset of the COVID-19 pandemic and the compounding socioeconomic crises. The risk factors associated with GDM included older age (p = 0.003) and obesity (p = 0.004). Conclusion The increasing trend of GDM incidence emphasizes the importance of implementing evidence-based prevention, diagnostic, and treatment strategies.",
+   "url": "https://europepmc.org/article/MED/42380925",
+   "year": "2026",
+   "journal": "BMC public health",
+   "pmid": "42380925",
+   "doi": "10.1186/s12889-026-28267-3",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42752199",
+   "engine": "europepmc",
+   "title": "Promotion of long-term health in early life.",
+   "text": "Noncommunicable chronic diseases (NCDs) are on the rise in high-income countries, leading to substantial morbidity and mortality and contributing to increased resource demands and healthcare costs. Early-life exposures can initiate trajectories that culminate in NCDs later in life. Examples include the metabolic-endocrine pathway to obesity, diabetes, and cardiovascular diseases; the immune-mediated pathway to asthma and allergies; or the neurodevelopmental-psychological pathway to mental health problems. The interconnected trajectories involving microbiome composition, epigenetic signatures, nutrition, and psychological factors in early life can establish a basis for long-term health. While universal vaccination programs are in place to prevent infectious diseases, a coordinated effort to mitigate the rise of NCDs is missing. Examples of how to balance short- and long-term effects in early life include the use of appropriate medications, balanced healthcare interventions, optimized nutrition, and a nurturing care in early life. While these examples will not provide simple answers, they may stimulate important discussions and research into the overarching question: How can we deliver care in early life that achieves optimal short-term outcomes while promoting long-term health trajectories and well-being? While it is imperative to underscore the significance of subsequent periods to circumvent a deterministic conceptualization of a singular period as the primary catalyst for the development of physical and mental health, early life remains an underexploited window of opportunity fostering long-term health and mitigating the growing resource challenges faced by healthcare systems.",
+   "url": "https://europepmc.org/article/MED/42752199",
+   "year": "2026",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "pmid": "42752199",
+   "doi": "10.1073/pnas.2601943123",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42169457",
+   "engine": "europepmc",
+   "title": "Adverse pregnancy outcomes in women with type 1 diabetes: A nationwide, population-based study, 1999-2021.",
+   "text": "Introduction For the total population and for groups of non-immigrant and immigrant women, we examined the associations of maternal type 1 diabetes with adverse pregnancy outcomes among women who gave birth in Norway from 1999 to 2021. Further, we examined the associations between the two time periods 1999-2014 and 2015-2021 and adverse pregnancy outcomes, and whether these associations differed in women with or without type 1 diabetes. Material and methods In this nationwide population-based observational study, with data from the Medical Birth Registry of Norway and Statistics Norway 1999-2021, we used logistic regression to examine the associations between type 1 diabetes and adverse pregnancy outcomes. Moreover, differences in ORs for adverse pregnancy outcomes between those with and without type 1 diabetes were compared for the two time periods 1999-2014 and 2015-2021 using interaction analyses. Analyses were performed for the overall population, as well as separately for non-immigrant (n = 964 542) and immigrant women (n = 257 409). Results Women with type 1 diabetes (non-immigrant women n = 5067 and immigrant women n = 619) had higher ORs for almost all adverse pregnancy outcomes (OR 1.41-11.04) compared to women without diabetes in the period 1999-2021. In the time period 2015-2021, compared to 1999-2014, women with type 1 diabetes had a notably reduced OR of congenital malformations compared to those without diabetes (p interaction: 0.006). Immigrant women with type 1 diabetes had a higher OR in 2015-2021 vs. 1999-2014 of having large for gestational age infants (p interaction: 0.003). Conclusions Women with type 1 diabetes had higher odds of most of the examined adverse pregnancy outcomes, though improvements were observed from 2015 to 2021 compared to 1999-2014, particularly a reduction in congenital malformations. In contrast, immigrants had higher odds of large for gestational age. These findings highlight the continued need for targeted interventions to reduce the burden of adverse outcomes in all women with type 1 diabetes.",
+   "url": "https://europepmc.org/article/MED/42169457",
+   "year": "2026",
+   "journal": "Acta obstetricia et gynecologica Scandinavica",
+   "pmid": "42169457",
+   "doi": "10.1111/aogs.70215",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Observational Study"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"Sudden Infant Death\"[Mesh] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab] OR \"prenatal tobacco\"[tiab] OR (\"Smoking\"[Mesh] AND \"Pregnancy\"[Mesh])) AND (meta-analysis[pt] OR systematic[sb] OR review[pt])",
+ "retrieved_at": "2026-12-01T01:41:28.673282Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

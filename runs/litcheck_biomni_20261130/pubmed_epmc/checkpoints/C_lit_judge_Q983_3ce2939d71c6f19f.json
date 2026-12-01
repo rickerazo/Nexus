@@ -1,0 +1,32 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:25447630",
+   "quote": "Risk factors included maternal age <20 years, black, non-Hispanic race, smoking, increasing parity, inadequate prenatal care, prematurity and growth restriction.",
+   "bears_on": "A cohort of 37 million US births identifies inadequate prenatal care, a downstream marker of barriers to care, as a SIDS risk factor."
+  },
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Major modifiable risk factors include maternal and paternal smoking, drug use, alcohol use, and insufficient prenatal care.",
+   "bears_on": "A review of more than 85 studies names insufficient prenatal care as an established SIDS risk factor."
+  },
+  {
+   "record_id": "pmid:22110293",
+   "quote": "The potential factors that contribute to the occurrence of SIDS include inadequate prenatal care",
+   "bears_on": "A review agreeing that inadequate prenatal care is linked to SIDS."
+  },
+  {
+   "record_id": "pmid:42721075",
+   "quote": "most decedents were aged 0-3 months, male, Black or African American or White, born full-term, and insured by Medicaid",
+   "bears_on": "Describes the insurance mix of SUID cases in the CDC case registry, but gives no exposure-specific risk."
+  },
+  {
+   "record_id": "pmid:22836820",
+   "quote": "inadequate care was associated with increased risk of prematurity 3.75 (3.73 to 3.77), stillbirth 1.94 (1.89 to 1.99)",
+   "bears_on": "Inadequate prenatal care use is linked to higher infant mortality in general, not SUID specifically."
+  }
+ ],
+ "what_is_known": "Large cohort studies and reviews establish inadequate or insufficient prenatal care as a risk factor for SIDS/SUID. Medicaid insurance is common among SUID cases in the CDC case registry.",
+ "what_remains_open": "None of the records measures barriers to healthcare access during pregnancy directly (for example, self-reported cost, transport, insurance or appointment obstacles) and links them to SUID risk. The proposed study would estimate exposure-specific SUID rates by combining a case series with population exposure prevalence. That would test whether access barriers raise SUID risk beyond, or through, how much prenatal care the mother actually received."
+}

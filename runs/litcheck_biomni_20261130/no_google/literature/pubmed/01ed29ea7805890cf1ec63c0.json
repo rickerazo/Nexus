@@ -1,0 +1,225 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal mental illness\"[tiab] OR \"maternal psychiatric disorder\"[tiab] OR \"maternal depression\"[tiab] OR schizophrenia[tiab] OR \"bipolar disorder\"[tiab]) AND (\"sudden infant death syndrome\"[tiab] OR \"SIDS\"[tiab] OR \"infant mortality\"[tiab]) AND (cohort[tiab] OR registry[tiab] OR \"systematic review\"[pt] OR meta-analysis[pt])",
+ "retrieved_at": "2026-12-01T02:00:44.349708Z",
+ "total": 14,
+ "results": [
+  {
+   "id": "pmid:42684701",
+   "engine": "pubmed",
+   "title": "Perinatal Depression and Infant Mortality.",
+   "text": "Perinatal depression is the most common maternal morbidity, but few US studies have examined whether perinatal depression is associated with infant mortality. To examine the association between maternal depressive symptoms and infant mortality, assess heterogeneity by maternal and infant demographic and socioeconomic characteristics and risk factors, and explore heterogeneity across leading causes of infant mortality. This population-based retrospective cohort study used birth records from 2016 to 2020 linked to death records from 2016 to 2021 in New Jersey, which mandates screening for depressive symptoms in the immediate postpartum period. The cohort included singleton infants born in New Jersey between 2016 and 2020. Statistical analysis was performed between October 2025 and June 2026. Edinburgh Postnatal Depression Scale score of 10 or higher, which indicated maternal depressive symptoms. The primary outcome was infant death within 364 days after birth. Adjusted relative risk (ARR) of infant death was estimated using log-link generalized linear models. Among the 414 890 infants (212 760 males [51.3%]) with complete data included in the analysis, 413 984 (99.8%) did not die and 906 (0.2%) died. Their mothers had a mean (SD) age of 30.5 (5.7) years, and 63.0% were born in the US, 60.0% were privately insured, and 70.6% completed high school or college. The infant mortality rate was 7.2 per 1000 births for infants whose mothers had depressive symptoms and 2.0 per 1000 births for infants whose mothers did not have depressive symptoms. After statistical adjustment for covariates, the relative risk of death within 364 days after birth was higher for infants of mothers with depressive symptoms compared with infants of mothers without depressive symptoms (model 2: ARR, 2.89; 95% CI, 2.36-3.54). This association was consistent across maternal race and ethnicity, educational level, insurance status, and infant preterm birth. Associations were found between maternal depressive symptoms and infant deaths with these leading causes: prematurity-related conditions (ARR, 4.07; 95% CI, 2.82-5.87), perinatal conditions (ARR, 5.12; 95% CI, 3.39-7.73), congenital malformations and chromosomal abnormalities (ARR, 3.56; 95% CI, 2.14-5.94), and sudden infant death syndrome (ARR, 2.08; 95% CI, 1.11-3.89). In this cohort study, infants born to mothers with depressive symptoms had a higher risk of death before 1 year of age compared with infants whose mothers had no depressive symptoms. Expanding maternal depression screening and interventions for individuals with depressive symptoms is critical for improving maternal and infant health.",
+   "url": "",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42684701",
+   "doi": "10.1001/jamahealthforum.2025.3608",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:33386983",
+   "engine": "pubmed",
+   "title": "The impact of maternal prenatal mental health disorders on stillbirth and infant mortality: a systematic review and meta-analysis.",
+   "text": "Evidence about the association between maternal mental health disorders and stillbirth and infant mortality is limited and conflicting. We aimed to examine whether maternal prenatal mental health disorders are associated with stillbirth and/or infant mortality. MEDLINE, Embase, PsycINFO, and Scopus were searched for studies examining the association of any maternal prenatal (occurring before or during pregnancy) mental health disorder(s) and stillbirth or infant mortality. A random-effects meta-analysis was used to calculate pooled odds ratios (ORs) with 95% confidence intervals (CIs). The between-study heterogeneity was quantified using the I2 statistic. Subgroup analyses were performed to identify the source of heterogeneity. Of 4487 records identified, 28 met our inclusion criteria with 27 contributing to the meta-analyses. Over 60% of studies examined stillbirth and 54% of them evaluated neonatal or infant mortality. Thirteen studies investigated the association between maternal depression and anxiety and stillbirth/infant mortality, pooled OR, 1.42 (95% CI, 1.16-1.73; I2, 76.7%). Another 13 studies evaluated the association between severe maternal mental illness and stillbirth/infant mortality, pooled OR, 1.47 (95% CI, 1.28-1.68; I2, 62.3%). We found similar results for the association of any maternal mental health disorders and stillbirth/infant mortality (OR, 1.59; 95% CI, 1.43-1.77) and in subgroup analyses according to types of fetal/infant mortality. We found no significant evidence of publication bias. Maternal prenatal mental health disorders appear to be associated with a moderate increase in the risk of stillbirth and infant mortality, although the mechanisms are unclear. Efforts to prevent and treat these disorders may reduce the scale of stillbirth/infant deaths.",
+   "url": "",
+   "year": "2021",
+   "journal": "Archives of women's mental health",
+   "pmid": "33386983",
+   "doi": "10.1016/j.psyneuen.2016.11.036",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:15930050",
+   "engine": "pubmed",
+   "title": "Mortality in offspring of parents with psychotic disorders: a critical review and meta-analysis.",
+   "text": "Mortality risk in offspring of parents with psychotic disorders is a sensitive and important topic, but evidence on which to base plans for preventive services is limited. The authors synthesized evidence for mortality risk among offspring of parents with psychotic disorders and examined potential modifiers of risk such as offspring age and parental diagnosis. Electronic reference and citation databases were searched. Secondary analyses were carried out to generate relative risk estimates and perform post hoc statistical power calculations. A meta-analysis of the association between maternal psychotic disorder and fetal death/stillbirth was conducted. Most of the relevant studies investigated the relationship between exposure to maternal schizophrenia and perinatal or infant mortality outcomes but were not truly population-based and lacked adequate power. Studies published since 1960 generally indicated higher than expected mortality risk in exposed offspring. Meta-analysis indicated an almost twofold higher risk of fetal death/stillbirth among offspring of women with psychoses. Notable gaps in the existing evidence include outcome beyond the first year of life, cause-specific mortality, and effects of exposure to specific parental conditions other than schizophrenia and of exposure to paternal versus maternal disorder. Etiological mechanisms are not fully understood. Large-scale population-based studies are needed to understand mortality risk in offspring of parents with psychoses. In the absence of etiological evidence, only general preventive measures can be taken. Prevention of offspring mortality at an early age is most likely to be achieved by identification and treatment of maternal disorder and greater provision of support to these vulnerable families.",
+   "url": "",
+   "year": "2005",
+   "journal": "The American journal of psychiatry",
+   "pmid": "15930050",
+   "doi": "10.1176/appi.ajp.162.6.1045",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:17984401",
+   "engine": "pubmed",
+   "title": "Risk of sudden infant death syndrome with parental mental illness.",
+   "text": "Sudden infant death syndrome is the leading cause of postneonatal death in developed countries. Little is known about risks linked with parental mental illness per se or how such risks are modified by specific psychiatric conditions and by maternal vs paternal psychopathological abnormalities. To investigate cause-specific postneonatal death, including sudden infant death syndrome, in infants whose parents had been admitted as psychiatric inpatients. National cohort study. The entire Danish population. Patients All of the singleton live births registered from January 1, 1973, to December 31, 1998. Linkage to the national psychiatric register enabled identification of all of the parental admissions from April 1, 1969, onward. All of the cases of sudden infant death syndrome in the postneonatal period classified via national mortality registration between January 1, 1973, and December 31, 1998. Psychiatric admission history in either parent doubled the risk of sudden infant death syndrome, but there was no difference in risk whether infants were exposed to maternal or paternal admission. Risk was particularly high if both parents had been admitted for any psychiatric disorder (relative risk, 6.9; 95% confidence interval, 4.1-11.6). Among specific parental disorders, the greatest risk was associated with admission for alcohol- or drug-related disorders (mothers: relative risk, 5.0; 95% confidence interval, 3.4-7.5; fathers: relative risk, 2.5; 95% confidence interval, 1.7-3.8). Contrary to prior expectation, parental schizophrenia and related disorders did not confer higher risks than other parental disorders that resulted in admission. Infants whose parents have been admitted for psychiatric treatment are at greater risk for sudden infant death syndrome. However, risks may be lower than previously thought with maternal schizophrenia and related disorders. Clinicians should be aware of particularly high risks if both parents have received any psychiatric inpatient treatment or if either parent (but the mother especially) was admitted with an alcohol- or drug-related disorder.",
+   "url": "",
+   "year": "2007",
+   "journal": "Archives of general psychiatry",
+   "pmid": "17984401",
+   "doi": "10.1001/archpsyc.64.11.1323",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:24508009",
+   "engine": "pubmed",
+   "title": "Late prematurity: a systematic review.",
+   "text": "this study aimed to review the literature regarding late preterm births (34 weeks to 36 weeks and 6 days of gestation) in its several aspects. the MEDLINE, LILACS, and Cochrane Library databases were searched, and the references of the articles retrieved were also used, with no limit of time. numerous studies showed a recent increase in late preterm births. In all series, late preterm comprised the majority of preterm births. Studies including millions of births showed a strong association between late preterm birth and neonatal mortality. A higher mortality in childhood and among young adults was also observed. Many studies found an association with several neonatal complications, and also with long-term disorders and sequelae: breastfeeding problems, cerebral palsy, asthma in childhood, poor school performance, schizophrenia, and young adult diabetes. Some authors propose strategies to reduce late preterm birth, or to improve neonatal outcome: use of antenatal corticosteroids, changes in some of the guidelines for early delivery in high-risk pregnancies, and changes in neonatal care for this group. numerous studies show greater mortality and morbidity in late preterm infants compared with term infants, in addition to long-term disorders. More recent studies evaluated strategies to improve the outcomes of these neonates. Further studies on these strategies are needed.",
+   "url": "",
+   "year": "2014",
+   "journal": "Jornal de pediatria",
+   "pmid": "24508009",
+   "doi": "10.1016/j.jped.2013.08.012",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:39726725",
+   "engine": "pubmed",
+   "title": "Maternal and pregnancy factors contributing to the association between area deprivation and infant mortality in England: a retrospective cohort study.",
+   "text": "Socioeconomic inequality in infant mortality in the UK is rising. This study aims to identify contributory maternal and pregnancy factors that can explain the known association between area deprivation and infant mortality. A cohort study was conducted using Clinical Practice Research Datalink (CPRD) primary care data between 2004 and 2019 linked to the Index of Multiple Deprivation (IMD), and infant mortality from the Office for National Statistics death data. Potential maternal and pregnancy contributory factors included: maternal age, prior maternal health conditions, pregnancy lifestyle factors and complications, use of medications during pregnancy, and characteristics of birth. Counterfactual-based decomposition analysis was used to quantify the relative importance of equalising these factors to reduce inequalities in infant mortality. A total of 392,606 mother-child dyads were included in this study. The overall risk of infant mortality was greatest for individuals in the most deprived quintile (risk ratio 2.13 [95% CI 1.58-2.90]; risk difference 6.6 [3.8-8.8] per 10,000 live births) compared with the least deprived. Four contributory factors were identified as potentially important: preterm birth (Proportion eliminated [PE] 15.25% [95% CI 9.44-24.12%]), smoking during pregnancy (PE 13.61% [95% CI 3.96-80.97%]), maternal age <20 years at childbirth (PE 10.52% [95% CI 2.93-21.35%]) and maternal depression (PE 9.13% [95% CI 4.47-14.93%]). These collectively accounted for more than one-third of the socioeconomic inequality in mortality. Multifactorial interventions targeting maternal mental health, smoking, teenage pregnancy and preterm birth may mitigate a proportion of the effects of socioeconomic inequality but targeting these, alone, will not stem the rise in infant mortality. Structural efforts to reduce socioeconomic inequalities will also be required to prevent these excess infant deaths. UK Medical Research Council, Scottish Chief Scientist Office, Wellcome Trust.",
+   "url": "",
+   "year": "2024",
+   "journal": "The Lancet regional health. Europe",
+   "pmid": "39726725",
+   "doi": "10.1016/j.lanepe.2024.101075",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24068297",
+   "engine": "pubmed",
+   "title": "Preterm birth and mortality and morbidity: a population-based quasi-experimental study.",
+   "text": "Preterm birth is associated with increased mortality and morbidity. However, previous studies have been unable to rigorously examine whether confounding factors cause these associations rather than the harmful effects of being born preterm. To estimate the extent to which the associations between early gestational age and offspring mortality and morbidity are the result of confounding factors by using a quasi-experimental design, the sibling-comparison approach, and by controlling for statistical covariates that varied within families. A population-based cohort study, combining Swedish registries to identify all individuals born in Sweden from 1973 to 2008 (3,300,708 offspring of 1,736,735 mothers) and link them with multiple outcomes. Offspring mortality (during infancy and throughout young adulthood) and psychiatric (psychotic or bipolar disorder, autism, attention-deficit/hyperactivity disorder, suicide attempts, substance use, and criminality), academic (failing grades and educational attainment), and social (partnering, parenthood, low income, and social welfare benefits) outcomes through 2009. In the population, there was a dose-response relationship between early gestation and the outcome measures. For example, extreme preterm birth (23-27 weeks of gestation) was associated with infant mortality (odds ratio, 288.1; 95% CI, 271.7-305.5), autism (hazard ratio [HR], 3.2; 95% CI, 2.6-4.0), low educational attainment (HR, 1.7; 1.5-2.0), and social welfare benefits (HR, 1.3; 1.2-1.5) compared with offspring born at term. The associations between early gestation and mortality and psychiatric morbidity generally were robust when comparing differentially exposed siblings and controlling for statistical covariates, whereas the associations with academic and some social problems were greatly or completely attenuated in the fixed-effects models. The mechanisms responsible for the associations between preterm birth and mortality and morbidity are outcome-specific. Associations between preterm birth and mortality and psychiatric morbidity are largely independent of shared familial confounds and measured covariates, consistent with a causal inference. However, some associations, particularly predicting suicide attempt, educational attainment, and social welfare benefits, are the result of confounding factors. The findings emphasize the importance of both reducing preterm birth and providing wraparound services to all siblings in families with an offspring born preterm.",
+   "url": "",
+   "year": "2013",
+   "journal": "JAMA psychiatry",
+   "pmid": "24068297",
+   "doi": "10.1001/jamapsychiatry.2013.2107",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:34100558",
+   "engine": "pubmed",
+   "title": "Early postnatal discharge from hospital for healthy mothers and term infants.",
+   "text": "Length of postnatal hospital stay has declined dramatically in the past 50 years. There is ongoing controversy about whether staying less time in hospital is harmful or beneficial. This is an update of a Cochrane Review first published in 2002, and previously updated in 2009. To assess the effects of a policy of early postnatal discharge from hospital for healthy mothers and term infants in terms of important maternal, infant and paternal health and related outcomes. We searched the Cochrane Pregnancy and Childbirth Group's Trials Register, ClinicalTrials.gov, the WHO International Clinical Trials Registry Platform (ICTRP) (21 May 2021) and the reference lists of retrieved articles. Randomised controlled trials comparing early discharge from hospital of healthy mothers and term infants (at least 37 weeks' gestation and greater than or equal to 2500 g), with the standard care in the respective settings in which trials were conducted. Trials using allocation methods that were not truly random (e.g. based on patient number or day of the week), trials with a cluster-randomisation design and trials published only in abstract form were also eligible for inclusion. Two review authors independently assessed trials for inclusion and risk of bias, extracted and checked data for accuracy, and assessed the certainty of evidence using the GRADE approach. We contacted authors of ongoing trials for additional information. We identified 17 trials (involving 9409 women) that met our inclusion criteria. We did not identify any trials from low-income countries. There was substantial variation in the definition of 'early discharge', ranging from six hours to four to five days. The extent of antenatal preparation and midwifery home care offered to women following discharge in intervention and control groups also varied considerably among trials. Nine trials recruited and randomised women in pregnancy, seven trials randomised women following childbirth and one did not report whether randomisation took place before or after childbirth. Risk of bias was generally unclear in most domains due to insufficient reporting of trial methods. The certainty of evidence is moderate to low and the reasons for downgrading were high or unclear risk of bias, imprecision (low numbers of events or wide 95% confidence intervals (CI)), and inconsistency (heterogeneity in direction and size of effect). Infant outcomes Early discharge probably slightly increases the number of infants readmitted within 28 days for neonatal morbidity (including jaundice, dehydration, infections) (risk ratio (RR) 1.59, 95% CI 1.27 to 1.98; 6918 infants; 10 studies; moderate-certainty evidence). In the early discharge group, the risk of infant readmission was 69 per 1000 infants compared to 43 per 1000 infants in the standard care group. It is uncertain whether early discharge has any effect on the risk of infant mortality within 28 days (RR 0.39, 95% CI 0.04 to 3.74; 4882 infants; two studies; low-certainty evidence). Early postnatal discharge probably makes little to no difference in the number of infants having at least one unscheduled medical consultation or contact with health professionals within the first four weeks after birth (RR 0.88, 95% CI 0.67 to 1.16; 639 infants; four studies; moderate-certainty evidence). Maternal outcomes Early discharge probably results in little to no difference in women readmitted within six weeks postpartum for complications related to childbirth (RR 1.12, 95% CI 0.82 to 1.54; 6992 women; 11 studies; moderate-certainty evidence) but the wide 95% CI indicates the possibility that the true effect is either an increase or a reduction in risk. Similarly, early discharge may result in little to no difference in the risk of depression within six months postpartum (RR 0.80, 95% CI 0.46 to 1.42; 4333 women; five studies; low-certainty evidence) but the wide 95% CI suggests the possibility that the true effect is either an increase or a reduction in risk. Early discharge probably results in little to no difference in women breastfeeding at six weeks postpartum (RR 1.04, 95% CI 0.96 to 1.13; 7156 women; 10 studies; moderate-certainty evidence) or in the number of women having at least one unscheduled medical consultation or contact with health professionals (RR 0.72, 95% CI 0.43 to 1.20; 464 women; two studies; moderate-certainty evidence). Maternal mortality within six weeks postpartum was not reported in any of the studies. Costs Early discharge may slightly reduce the costs of hospital care in the period immediately following the birth up to the time of discharge (low-certainty evidence; data not pooled) but it may result in little to no difference in costs of postnatal care following discharge from hospital, in the period up to six weeks after the birth (low-certainty evidence; data not pooled). The definition of 'early discharge' varied considerably among trials, which made interpretation of results challenging. Early discharge probably leads to a higher risk of infant readmission within 28 days of birth, but probably makes little to no difference to the risk of maternal readmission within six weeks postpartum. We are uncertain if early discharge has any effect on the risk of infant or maternal mortality. With regard to maternal depression, breastfeeding, the number of contacts with health professionals, and costs of care, there may be little to no difference between early discharge and standard discharge but further trials measuring these outcomes are needed in order to enhance the level of certainty of the evidence. Large well-designed trials of early discharge policies, incorporating process evaluation and using standardized approaches to outcome assessment, are needed to assess the uptake of co-interventions. Since none of the evidence presented here comes from low-income countries, where infant and maternal mortality may be higher, it is important to conduct future trials in low-income settings.",
+   "url": "",
+   "year": "2021",
+   "journal": "The Cochrane database of systematic reviews",
+   "pmid": "34100558",
+   "doi": "10.1002/14651858.CD002958",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:35804094",
+   "engine": "pubmed",
+   "title": "Schizophrenia pregnancies should be given greater health priority in the global health agenda: results from a large-scale meta-analysis of 43,611 deliveries of women with schizophrenia and 40,948,272 controls.",
+   "text": "Women with schizophrenia and their newborns are at risk of adverse pregnancy, delivery, neonatal and child outcomes. However, robust and informative epidemiological estimates are lacking to guide health policies to prioritise and organise perinatal services. For the first time, we carried out a systematic review and meta-analysis to synthesise the accumulating evidence on pregnancy, delivery, neonatal complications, and infant mortality among women with schizophrenia and their newborns (N = 43,611) vs. controls (N = 40,948,272) between 1999 and 2021 (26 population-based studies from 11 high-income countries) using random effects. Women with schizophrenia had higher odds (OR) of gestational diabetes (2.35, 95% CI: [1.57-3.52]), gestational hypertension, pre-eclampsia/eclampsia (OR 1.55, 95% CI: [1.02-2.36]; 1.85, 95% CI: [1.52-2.25]), antepartum and postpartum haemorrhage (OR 2.28, 95% CI: [1.58-3.29]; 1.14, 95% CI: [1.04-1.24]), placenta abruption, threatened preterm labour, and premature rupture of membrane (OR 2.20, 95% CI: [2.02-2.39]; 2.91, 95% CI: [1.57-5.40]; 1.29, 95% CI: [1.06-1.58]), c-section (OR 1.33, 95% CI: [1.22-1.45]), foetal distress (OR 1.80, 95% CI: [1.43-2.26]), preterm and very preterm delivery (OR 1.79, 95% CI: [1.62-1.98]; 2.31, 95% CI: [1.78-2.98]), small for gestational age and low birth weight (OR 1.63, 95% CI: [1.48-1.80]; 1.75, 95% CI: [1.46-2.11]), congenital malformations (OR 1.86, 95% CI: [1.71-2.03]), and stillbirths (OR 2.06, 95% CI: [1.83-2.31]). Their newborns had higher odds of neonatal death (OR 1.41, 95% CI: [1.03-1.94]), post-neonatal death (OR 2.87, 95% CI: [2.11-3.89]) and infant mortality (OR 2.33, 95% CI: [1.81-3.01]). This large-scale meta-analysis confirms that schizophrenia is associated with a substantially increased risk of very preterm delivery, stillbirth, and infant mortality, and metabolic risk in mothers. No population-based study has been carried out in low- and middle-income countries in which health problems of women with schizophrenia are probably more pronounced. More research is needed to better understand the complex needs of women with schizophrenia and their newborns, determine how care delivery could be optimised, and define best practices. Study registration: PROSPERO CRD42020197446.",
+   "url": "",
+   "year": "2022",
+   "journal": "Molecular psychiatry",
+   "pmid": "35804094",
+   "doi": "10.1017/S0033291708004479",
+   "pub_types": [
+    "Systematic Review",
+    "Meta-Analysis",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:19357239",
+   "engine": "pubmed",
+   "title": "Relation of schizophrenia prevalence to latitude, climate, fish consumption, infant mortality, and skin color: a role for prenatal vitamin d deficiency and infections?",
+   "text": "Previous surveys found a large (>10-fold) variation in schizophrenia prevalence at different geographic sites and a tendency for prevalence to increase with latitude. We conducted meta-analyses of prevalence studies to investigate whether these findings pointed to underlying etiologic factors in schizophrenia or were the result of methodological artifacts or the confounding of sites' latitude with level of healthcare at those sites. We found that these patterns were still present after controlling for an index of healthcare--infant mortality--and focusing on 49 studies that used similar diagnostic and ascertainment methods. The tendencies for schizophrenia prevalence to increase with both latitude and colder climate were still large and significant and present on several continents. The increase in prevalence with latitude was greater for groups with low fish consumption, darker skin, and higher infant mortality--consistent with a role of prenatal vitamin D deficiency in schizophrenia. Previous research indicates that poor prenatal healthcare and nutrition increase risk for schizophrenia within the same region. These adverse conditions are more prevalent in developing countries concentrated near the equator, but schizophrenia prevalence is lowest at sites near the equator. This suggests that schizophrenia-producing environmental factors associated with higher latitude may be so powerful they overwhelm protective effects of better healthcare in industrialized countries. The observed patterns of correlations of risk factors with prevalence are consistent with an etiologic role for prenatal vitamin D deficiency and exposure to certain infectious diseases. Research to elucidate environmental factors that underlie variations in schizophrenia prevalence deserves high priority.",
+   "url": "",
+   "year": "2009",
+   "journal": "Schizophrenia bulletin",
+   "pmid": "19357239",
+   "doi": "10.1093/schbul/sbp023",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:36910592",
+   "engine": "pubmed",
+   "title": "Copy Number Variation and Structural Genomic Findings in 116 Cases of Sudden Unexplained Death between 1 and 28 Months of Age.",
+   "text": "In sudden unexplained death in pediatrics (SUDP) the cause of death is unknown despite an autopsy and investigation. The role of copy number variations (CNVs) in SUDP has not been well-studied. Chromosomal microarray (CMA) data are generated for 116 SUDP cases with age at death between 1 and 28 months. CNVs are classified using the American College of Medical Genetics and Genomics guidelines and CNVs in our cohort are compared to an autism spectrum disorder (ASD) cohort, and to a control cohort. Pathogenic CNVs are identified in 5 of 116 cases (4.3%). Variants of uncertain significance (VUS) favoring pathogenic CNVs are identified in 9 cases (7.8%). Several CNVs are associated with neurodevelopmental phenotypes including seizures, ASD, developmental delay, and schizophrenia. The structural variant 47,XXY is identified in two cases (2/69 boys, 2.9%) not previously diagnosed with Klinefelter syndrome. Pathogenicity scores for deletions are significantly elevated in the SUDP cohort versus controls (p = 0.007) and are not significantly different from the ASD cohort. The finding of pathogenic or VUS favoring pathogenic CNVs, or structural variants, in 12.1% of cases, combined with the observation of higher pathogenicity scores for deletions in SUDP versus controls, suggests that CMA should be included in the genetic evaluation of SUDP.",
+   "url": "",
+   "year": "2023",
+   "journal": "Advanced genetics (Hoboken, N.J.)",
+   "pmid": "36910592",
+   "doi": "10.1002/ggn2.202200012",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23280224",
+   "engine": "pubmed",
+   "title": "Selective serotonin reuptake inhibitors during pregnancy and risk of stillbirth and infant mortality.",
+   "text": "Maternal psychiatric disease is associated with adverse pregnancy outcomes. Use of selective serotonin reuptake inhibitors (SSRIs) during pregnancy has been associated with congenital anomalies, neonatal withdrawal syndrome, and persistent pulmonary hypertension of the newborn. However, the risk of stillbirth and infant mortality when accounting for previous maternal psychiatric disease remains unknown. To study risk of stillbirth and infant mortality associated with use of SSRIs during pregnancy. Population-based cohort study from all Nordic countries (Denmark, Finland, Iceland, Norway, and Sweden) at different periods from 1996 through 2007. The study included women with singleton births. We obtained information on maternal use of SSRIs from prescription registries. Maternal characteristics, pregnancy, and neonatal outcomes were obtained from patient and medical birth registries. We used logistic regression to estimate relative risks of stillbirth, neonatal death, and postneonatal death associated with SSRI use during pregnancy taking into account maternal characteristics and previous psychiatric hospitalization. Among 1,633,877 singleton births in the study, 6054 were stillbirths; 3609, neonatal deaths; and 1578, postneonatal deaths. A total of 29,228 (1.79%) of mothers had filled a prescription for an SSRI during pregnancy. Women exposed to an SSRI presented with higher rates of stillbirth (4.62 vs 3.69 per 1000, P = .01) and postneonatal death (1.38 vs 0.96 per 1000, P = .03) than those who did not. The rate of neonatal death was similar between groups (2.54 vs 2.21 per 1000, P = .24). Yet in multivariable models, SSRI use was not associated with stillbirth (adjusted odds ratio [OR], 1.17; 95% CI, 0.96-1.41; P = .12), neonatal death (adjusted OR, 1.23; 95% CI, 0.96-1.57; P = .11), or postneonatal death (adjusted OR, 1.34; 95% CI, 0.97-1.86; P = .08). Estimates were further attenuated when stratified by previous hospitalization for psychiatric disease. The adjusted OR for stillbirth in women with a previous hospitalization for psychiatric disease was 0.92 (95% CI, 0.66-1.28; P = .62) and was 1.07 (95% CI, 0.84-1.36; P = .59) for those who had not been previously hospitalized. The corresponding ORs for neonatal death were 0.89 (95% CI, 0.58-1.39; P = .62) for women who were hospitalized and 1.14 (95% CI, 0.84-1.56; P = .39) for women who were not. For postneonatal death, the ORs were 1.02 (95% CI, 0.61-1.69; P = .95) for women who were hospitalized and 1.10 (95% CI, 0.71-1.72; P = .66) for women who were not. Among women with singleton births in Nordic countries, no significant association was found between use of SSRIs during pregnancy and risk of stillbirth, neonatal mortality, or postneonatal mortality. However, decisions about use of SSRIs during pregnancy must take into account other perinatal outcomes and the risks associated with maternal mental illness.",
+   "url": "",
+   "year": "2013",
+   "journal": "JAMA",
+   "pmid": "23280224",
+   "doi": "10.1001/jama.2012.153812",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:30009089",
+   "engine": "pubmed",
+   "title": "The Effects of Preeclampsia on Perinatal Risks and Infant Temperaments Among Mothers With Antenatal Depression.",
+   "text": "Preeclampsia and depression are two most prevalent disorders known to affect pregnant women and unborn infant. However, few studies have prospectively examined the adverse influence of the in-utero exposures to the two disorders on the optimal development in their offspring, including mortality, adverse birth outcomes, and infant temperament styles. (1) To examine whether exposures to preeclampsia and antenatal depression were associated with developmental indices of offspring at birth and temperament at 3 months; and (2) To evaluate how preeclampsia and antenatal depression associated with offspring temperamental style. Prospective cohort study with regular assessment of mother's blood pressure at each prenatal visit: offspring were followed till 3 months. Two prenatal clinics, New York City, USA. A cohort of 233 pregnant women was followed throughout pregnancy. Of those, 141 provided ratings of infant temperament at three months. Diagnostic outcome of maternal depression by clinical interviewers blind to preeclampsia status, were ascertained using the Structured Clinical Interview for DSM-IV Axis I Disorders. The development of preeclampsia, defined by the onset of hypertension (> 140/90 mm HG) after 20 weeks' gestation, accompanied by 300 mg of protein, monitored via electronic medical records. Birth outcomes were assessed via standardized ratings at delivery. Infant temperament was reported by the mother at three months, using 91-item IBQ-R (Infant Behavioral Questionnaire-Revised). Preeclampsia was associated with an over 5-fold increased risk for fetal/infant mortality, a 3- to 7-fold increased risk for poorer birth outcomes, and flatter affect and distress in infants. Furthermore, infants born to preeclamptic mothers with co-occurring depression displayed lower levels of smile/laughter, high-intensity pleasure seeking behavior, perceptual sensitivity, and approach behavior. Preeclampsia was associated with a few difficult temperament styles in the first three months after birth. Moreover, its negative impact was amplified by mother's antenatal depression. Our findings regarding additive risk for negative infant outcomes in babies exposed to preeclampsia and antenatal depression suggests that the development of early detection programs to identify and monitor women who are at heightened risk for these conditions can potentially have a positive influence on long-term infant neurobehavioral development.",
+   "url": "",
+   "year": "2014",
+   "journal": "Psychology research (Libertyville, Ill.)",
+   "pmid": "30009089",
+   "doi": "10.17265/2159-5542/2014.06.005",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:10546089",
+   "engine": "pubmed",
+   "title": "[Mortality in schizophrenic patients. 3 years follow-up of a cohort].",
+   "text": "Although schizophrenia is not in itself a lethal illness, an overmortality in psychiatric patients in comparison to the reference population has been attested to for a long time. Until the use of antibiotics, this overmortality was mainly due to infectious diseases caused by the close quarters in mental institutions. At the present time this overmortality is mainly due to suicide but also with a noteworthy mortality by certain natural causes such as respiratory diseases and cardio-vascular and cerebro-vascular diseases. Some questions still persist as far as cancer is concerned because it represents the cause of death for which the results are the most contradictory and the most surprising. In France psychiatric case registers do not exist. At this moment, there is no systematic registration which allows us to study the mortality of psychiatric patients. If we want to know about the mortality of the mentally ill, we have to conduct special research. Consequently, a special research project concerning the mortality of schizophrenic patients taken into care in public psychiatric sectors was undertaken in 1993. We chose schizophrenic patients because of the greater reliability of the diagnosis and because they are a population affected by over-mortality, particularly by suicide. The importance of mortality studies remains twofold:--They are a good indicator of the quality of health care policy as is for instance the infant mortality rate which remains one of the best indicators of the quality of maternal and infant health care.--They enable the formulation of research hypotheses to be made if you point out specific causes of death in a sub-group like schizophrenics compared to the general population. METHOLOGY: The setting of the research was the public psychiatric sector. Public psychiatric sector is a geographical catchment area of about 70,000 adult inhabitants. The national territory is divided into 800 psychiatric sectors. Sectors volunteered to participate. A selection at random would have led to too many refusal to be pertinent. The sectors were contacted through associations like the French Epidemiologic Psychiatric Group, professional reviews, and telephone contacts. Sectors volunteered to participate but patients had to be included at random. All the patients seen within three months and who met the following inclusion criteria: schizophrenic (ICD10) seen as in-or-out patients, aged 18-64, residing in France and under care in public psychiatric sectors were eligible. Various observations concerning social and demographic characteristics, behavioural risks, physical health, access to private somatic care and psychotropic medication were been made by means of a questionnaire at the time of inclusion. Because we wanted to compare the access to private somatic care, one of the themes studied, consequently we excluded chronic patients, that is to say patients hospitalized for more than one year without interruption and whose access to private somatic care couldn't be comparable in a pertinent way to the general population access. every year at the anniversary of the inclusion of the patient we ask the sector if the patient is alive, dead or lost sight of. In the last two cases we send a letter to the City hall of their place of birth (procedure approved by National Commission for Informatics and Freedom) in order to know if they are alive or not and if they are dead to know the date of their death. For patients deceased we check then their causes of death in the French National Register of Deaths. For deceased patients we check also their causes of death near the sector. So we have a twofold means of checking up. 3,470 patients were included. These patients came from 122 sectors (15% of all the sectors) spread out over 73% of the territory. The sample did not present statistical differences in its sex and age distribution compared to a national sample. A longitudinal observation has been going on for thre",
+   "url": "",
+   "year": "1999",
+   "journal": "L'Encephale",
+   "pmid": "10546089",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:32304589",
+   "quote": "younger chronologic age at death was associated with maternal smoking and factors associated with lower socio-economic status",
+   "bears_on": "Maternal smoking shifts SUID age at death; the study also corrected age for gestation, which comes close to a postconceptional-age axis"
+  },
+  {
+   "record_id": "pmid:31818863",
+   "quote": "Maternal smoking during pregnancy was not a significant risk factor for deaths that occurred in the first 48 hours.",
+   "bears_on": "The smoking–SUID association differs by age at death (early neonatal vs. postperinatal)"
+  },
+  {
+   "record_id": "pmid:2293799",
+   "quote": "Maternal smoking also seemed to influence the time of death, as infants of smokers died at an earlier age.",
+   "bears_on": "Earlier death among infants of smoking mothers"
+  },
+  {
+   "record_id": "pmid:1415865",
+   "quote": "Neither the Missouri data nor the Cooperative Study data support a relationship between the age of occurrence of SIDS and smoking during pregnancy.",
+   "bears_on": "Conflicting evidence on whether smoking affects age at SIDS"
+  },
+  {
+   "record_id": "pmid:38684567",
+   "quote": "prenatal maternal smoking [2.25 (95% CI = 1.95-2.60), CE = hi",
+   "bears_on": "Overall association between prenatal smoking and SIDS (umbrella review)"
+  },
+  {
+   "record_id": "pmid:30858347",
+   "quote": "SUID risk more than doubled (adjusted odds ratio [aOR] = 2.44; 95% confidence interval [CI] 2.31-2.57) with any maternal smoking during pregnancy",
+   "bears_on": "Overall smoking–SUID association in US linked birth/infant death data"
+  }
+ ],
+ "what_is_known": "Several meta-analyses, an umbrella review and large US cohorts show that maternal smoking during pregnancy roughly doubles SIDS/SUID risk, with a dose-response. US linked-data studies report that smoking is tied to a younger age at SUID death, including after correcting for gestation, and is not a risk factor in the first 48 hours. Older studies disagree on whether smoking affects age at death.",
+ "what_remains_open": "No record reports SUID incidence rates, or smoking-specific relative risks, broken down by postconceptional age stage, so it is still unknown whether the size of the smoking effect changes across developmental milestones. A study would also need to resolve the conflicting findings on age at death."
+}

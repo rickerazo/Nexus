@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:38538469",
+   "quote": "This study confirms prematurity as a risk factor for SUID",
+   "bears_on": "French national SUID registry: SUID incidence was 0.60‰ in very premature infants and 0.18‰ in full-term infants, confirming the association."
+  },
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Infants at increased risk include males, premature infants, infants of low birth weight or growth-restricted infants, and infants in multiple gestations.",
+   "bears_on": "A review of more than 85 case-control and cohort studies lists prematurity as an established SIDS risk factor."
+  },
+  {
+   "record_id": "pmid:17446144",
+   "quote": "premature or low birth weight (<2500-g) infants have a 2- to 40-fold greater risk of dying of SIDS (depending on the sleep position) than infants born at term",
+   "bears_on": "Size of the increased SIDS risk in premature infants compared with term infants."
+  },
+  {
+   "record_id": "pmid:41475408",
+   "quote": "SUID disproportionately affects preterm infants and infants admitted to the neonatal intensive care unit (NICU).",
+   "bears_on": "A recent review states that preterm infants carry an excess SUID burden."
+  },
+  {
+   "record_id": "pmid:42963031",
+   "quote": "supporting epidemiological evidence that premature infants have a substantially increased risk of sudden unexpected infant death (SUID) during the first year of life",
+   "bears_on": "Describes the epidemiological evidence for higher SUID risk after preterm birth as established."
+  },
+  {
+   "record_id": "pmid:17103188",
+   "quote": "Prematurely born infants are at an increased risk of sudden infant death syndrome (SIDS), particularly when sleeping prone.",
+   "bears_on": "States the preterm–SIDS association as accepted background."
+  }
+ ],
+ "what_is_known": "Preterm birth is an established risk factor for SIDS and SUID. Registry data (France), a review of more than 85 observational studies and several other reviews all report higher risk in preterm infants, ranging from about 2-fold to 40-fold depending on sleep position, with the highest risk in very premature infants.",
+ "what_remains_open": ""
+}

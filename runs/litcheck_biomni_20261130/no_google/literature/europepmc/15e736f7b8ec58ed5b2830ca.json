@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal age\"[tiab] OR \"teenage mother\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[pt])",
+ "retrieved_at": "2026-12-01T02:02:07.907869Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

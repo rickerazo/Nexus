@@ -1,0 +1,27 @@
+{
+ "exposure_terms": [
+  "maternal depression",
+  "maternal mental illness",
+  "prenatal depression",
+  "perinatal mental health",
+  "antenatal anxiety",
+  "maternal psychiatric disorder"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "sudden infant death syndrome",
+  "SIDS",
+  "infant mortality"
+ ],
+ "pubmed": [
+  "(\"maternal depression\"[tiab] OR \"maternal mental illness\"[tiab] OR \"maternal psychiatric disorder\"[tiab] OR \"prenatal depression\"[tiab] OR \"perinatal mental health\"[tiab] OR \"Mental Disorders\"[Mesh]) AND (\"SUID\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death syndrome\"[tiab] OR \"SIDS\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+  "(\"prenatal depression\"[tiab] OR \"antenatal anxiety\"[tiab] OR \"perinatal mental health\"[tiab] OR \"maternal depression\"[tiab]) AND (\"Pregnancy\"[Mesh] OR pregnan*[tiab] OR antenatal[tiab]) AND (\"SUID\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"SIDS\"[tiab] OR \"infant mortality\"[tiab])",
+  "(\"maternal mental illness\"[tiab] OR \"maternal psychiatric disorder\"[tiab] OR \"maternal depression\"[tiab] OR schizophrenia[tiab] OR \"bipolar disorder\"[tiab]) AND (\"sudden infant death syndrome\"[tiab] OR \"SIDS\"[tiab] OR \"infant mortality\"[tiab]) AND (cohort[tiab] OR registry[tiab] OR \"systematic review\"[pt] OR meta-analysis[pt])",
+  "(\"maternal depression\"[tiab] OR \"perinatal mental health\"[tiab]) AND (\"SUID\"[tiab] OR \"sudden unexpected infant death\"[tiab]) AND (\"safe sleep\"[tiab] OR \"child death review\"[tiab] OR PRAMS[tiab])"
+ ],
+ "web": [
+  "does maternal depression during pregnancy increase risk of SIDS",
+  "maternal mental illness and sudden unexpected infant death SUID risk"
+ ]
+}

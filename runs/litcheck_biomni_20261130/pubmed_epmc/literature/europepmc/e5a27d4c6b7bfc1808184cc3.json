@@ -1,0 +1,311 @@
+{
+ "engine": "europepmc",
+ "query": "(\"gestational weight gain\" OR \"pregnancy weight gain\") AND (PRAMS OR \"birth certificate\") AND (missing OR completeness OR validity OR agreement OR \"sudden infant death\")",
+ "retrieved_at": "2026-12-01T02:19:38.843842Z",
+ "total": 481,
+ "results": [
+  {
+   "id": "pmid:42954142",
+   "engine": "europepmc",
+   "title": "Examining the Association Between Food Insecurity and Pregnancy Outcomes.",
+   "text": "Food insecurity (FI) is a critical yet under-identified social determinant of health among pregnant populations. Prior research links FI to adverse perinatal outcomes, but few studies have examined whether these associations are modified by participation in food assistance programs such as the USDA's Special Supplemental Nutrition Program for Women, Infants, and Children (WIC). This study assessed the association between prenatal FI and four perinatal outcomes-postpartum depression (PPD), gestational hypertension, gestational diabetes, and gestational weight gain (GWG)-and examined whether prenatal WIC participation moderated these relationships. We conducted a cross-sectional analysis using state-representative data from Phase 8 of the Pregnancy Risk Assessment Monitoring System (PRAMS). Ten states with relevant data were included. The sample was limited to WIC-eligible mothers (income < 185% of the federal poverty level or Medicaid enrollment). Logistic regression models estimated associations between FI and each outcome in unadjusted and adjusted models, with interaction terms used to assess moderation by WIC participation. Models adjusted for sociodemographic and pregnancy-related characteristics. Among WIC-eligible mothers, 13.65% reported FI during pregnancy. After adjustment, FI was associated with higher odds of PPD (OR: 2.47, 95% CI: 2.16-2.82), gestational diabetes (OR: 1.22, 95% CI: 1.00-1.49), gestational hypertension (OR: 1.38, 95% CI: 1.18-1.60), and GWG below recommendations (OR: 1.29, 95% CI: 1.09-1.52). Adjusting for depression before and during pregnancy attenuated associations. WIC participation did not significantly moderate these relationships. Prenatal FI remains associated with adverse perinatal outcomes, suggesting that while WIC provides nutritional support, additional stressors linked to food insecurity may persist.",
+   "url": "https://europepmc.org/article/MED/42954142",
+   "year": "2026",
+   "journal": "Maternal & child nutrition",
+   "pmid": "42954142",
+   "doi": "10.1111/mcn.70283",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42481248",
+   "engine": "europepmc",
+   "title": "Disability, race, and risk of perinatal intimate partner violence: Findings from a nationally representative U.S. sample.",
+   "text": "Background Intimate partner violence (IPV) during the perinatal period poses serious risks to maternal and infant health. Women with disabilities and those from racially and ethnically minoritized groups experience disproportionately high rates of IPV, yet little is known about how these identities intersect to shape risk. Objective To examine the association between race, ethnicity, disability, and perinatal IPV in a nationally representative sample of U.S. Respondents Methods This cross-sectional study analyzed 2018-2021 Pregnancy Risk Assessment Monitoring System data, including respondents with known IPV, race, ethnicity, and disability status. IPV was defined as self-reported violence in the 12 months prior to pregnancy and during pregnancy; given conceptual differences in timing, these periods were examined separately. Disability was assessed using the Washington Group Short Set. Logistic regression models estimated odds of IPV by race, ethnicity, and disability, with and without covariate adjustment for maternal age, insurance payer, and education. Results Our analysis included 39,914 respondents, with 2744 (7.0%) respondents reporting a disability. In adjusted models, disability remained a strong predictor of IPV in the 12 months prior to pregnancy and during pregnancy across all racial and ethnic groups. In the 12 months prior to pregnancy, compared to non-disabled respondents, Non-Hispanic American Indian/Alaska Native (aOR = 3.35; 95% CI 1.85-6.08), non-Hispanic White (aOR = 3.04; 95% CI 2.19-4.23), Hispanic (aOR = 2.75; 95% CI 1.62-4.66), and non-Hispanic Black (aOR = 2.77; 95% CI 1.83-4.19) respondents with disabilities faced a higher risk of IPV. During pregnancy, compared to non-disabled respondents, Non-Hispanic American Indian/Alaska Native (aOR = 4.13; 95% CI 2.19-7.78), non-Hispanic White (aOR = 2.97; 95% CI 1.92-4.57), Hispanic (aOR = 2.52; 95% CI 1.29-4.93), and non-Hispanic Black (aOR = 3.51; 95% CI 2.34, 5.26) respondents with disabilities faced a higher risk of IPV. Conclusions Respondents with disabilities experienced substantially higher risk of IPV across all racial and ethnic groups. Findings highlight the need for accessible, trauma-informed IPV screening and intervention strategies that address both ableism and racism within perinatal care systems.",
+   "url": "https://europepmc.org/article/MED/42481248",
+   "year": "2026",
+   "journal": "Disability and health journal",
+   "pmid": "42481248",
+   "doi": "10.1016/j.dhjo.2026.102122",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42419738",
+   "engine": "europepmc",
+   "title": "Impacts of Paid Family Leave on Perinatal Health: A Nationwide Quasi-Experimental Study.",
+   "text": "Objectives The United States remains the only high-income nation without a national paid family leave (PFL) policy. It also has persistently high maternal and infant mortality rates. Understanding PFL impacts on perinatal health is critical. We determined the impact of state PFL policies on perinatal health, with additional focus on socioeconomic disparities. Methods We analyzed live singleton births using 2016 to 2022 birth certificate data (N = 11 452 411). We conducted a quasi-experimental analysis using heterogeneity-robust differences in differences, comparing pre-post trends in a comprehensive set of perinatal outcomes in jurisdictions with (Connecticut; Washington, DC; Massachusetts; New York; and Washington) and non-South states without PFL. Analyses were additionally stratified by maternal race and ethnicity, education, insurance, and Special Supplemental Nutrition Program for Women, Infants, and Children participation and adjusted for individual- and state-level time-varying covariates. Results Hypertensive disorders of pregnancy risk decreased by 13% following PFL implementation, as did excess gestational weight gain. PFL implementation was associated with modest increases in small for gestational age (0.290 percentage points [pp]; 95% CI, -0.300 to -0.102), preterm birth (0.590 pp; 95% CI, 0.465-0.715), and lower mean birthweight (-5.205 g; 95% CI, -7.096 to -3.314). Socioeconomically disadvantaged subgroups saw higher risks of adverse birth outcomes but improved maternal outcomes. Conclusions This study adds to prior research that found that PFL is associated with improvements in parental health and breastfeeding in the United States. Our findings suggest that state PFL policies had mixed impacts on perinatal health; further investigation of policy parameters and mechanisms is warranted.",
+   "url": "https://europepmc.org/article/MED/42419738",
+   "year": "2026",
+   "journal": "Pediatrics",
+   "pmid": "42419738",
+   "doi": "10.1542/peds.2025-074791",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41633278",
+   "engine": "europepmc",
+   "title": "COVID-19 vaccination during or just prior to pregnancy and hypertensive disorders of pregnancy.",
+   "text": "Hypertensive disorders of pregnancy (HDP) are leading causes of maternal and fetal morbidity/mortality. To identify potential safety concerns, we evaluated whether COVID-19 vaccination during pregnancy or within 30 days of last menstrual period was associated with self-reported HDP. We also evaluated HDP risk associated with COVID-19 illness during pregnancy. We conducted a matched cohort study using data from the Centers for Disease Control and Prevention's COVID-19 Vaccine Pregnancy Registry (C19VPR; vaccinated) and Pregnancy Risk Assessment Monitoring System (PRAMS; unvaccinated). Participants included nulliparous women with singleton pregnancies ending in livebirth (C19VPR, December 2020-March 2022; PRAMS, 2019-2021). Participants were matched by age group, race/ethnicity, and gestational age at delivery. We estimated relative risk (RR) for self-reported HDP by vaccination status using Poisson regression, adjusting for confounders. We tested for effect modification by vaccine manufacturer and vaccination timing (<20 or ≥ 20 weeks' gestation). Among matched pairs with data on self-reported COVID-19 illness in pregnancy, we estimated risk of HDP by illness status. Of 8030 eligible C19VPR participants, 8024 (99.9%) were matched to a PRAMS participant. Most C19VPR participants delivered in 2021 (98.9%); PRAMS participants delivered predominantly in 2020 (54.5%) and 2019 (17.4%). Adjusted RR for HDP was 1.24 (95% confidence interval [CI]: 1.08, 1.43) among C19VPR versus PRAMS participants. We observed no effect modification. Results of an analysis restricted to matched pairs who delivered in 2021 (n = 2231) were similar. Among matched pairs (n = 4039) with data on COVID-19 illness in pregnancy, adjusted RR for HDP was 1.28 (95%CI: 1.02, 1.60) for those reporting illness compared with no illness. Risk of HDP was higher among COVID-19 vaccinated compared to unvaccinated women; however, the two groups were sampled from different cohorts. Risk was similar to those who reported COVID-19 illness. Given cohort differences, the associations observed cannot be considered causal; updated assessments of HDP risks after illness and vaccination would be useful.",
+   "url": "https://europepmc.org/article/MED/41633278",
+   "year": "2026",
+   "journal": "Vaccine",
+   "pmid": "41633278",
+   "doi": "10.1016/j.vaccine.2026.128268",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40111587",
+   "engine": "europepmc",
+   "title": "Association Between Infant-Mother Room-Sharing and Symptoms of Postpartum Depression: A Population-Based Study.",
+   "text": "Objectives This study aimed to (1) examine the relationship between infant-mother room-sharing and postpartum depression (PPD) symptoms and (2) determine whether the relationship between infant-mother room-sharing and PPD symptoms varies by other maternal or infant characteristics. Methods This cross-sectional study utilized de-identified secondary data from the 2016-2019 Pregnancy Risk Assessment and Monitoring System (PRAMS) (N=105,144). Frequencies and percentages were used to describe the characteristics of the study sample. Rao-Scott chi-square tests were used to examine differences in PPD symptoms and infant-mother room-sharing by maternal and infant characteristics. Multivariable logistic regression was performed to examine the independent association between infant sleeping arrangements and PPD symptoms. Pairwise interaction between infant sleeping arrangement and each covariate were included in the regression model, and stratified analyses were performed for variables with significant pairwise interactions. Results The prevalence of PPD symptoms was 11.7%, and 79.5% reported that their infant sleeps in the same room. Significant pairwise interactions were found between infant-mother room-sharing and marital status, education, insurance, and receipt of WIC food assistance on PPD symptoms. The odds of having PPD symptoms were higher in those whose infants shared the same room compared to those whose infants slept in a different room. However, the observed association was present only in the subgroups of participants who were married, had greater than a high school level of education, had private insurance, and did not receive WIC food assistance during pregnancy. Conclusions for practice Findings suggest that infant-mother room-sharing is independently associated with increased odds of PPD symptoms.",
+   "url": "https://europepmc.org/article/MED/40111587",
+   "year": "2025",
+   "journal": "Maternal and child health journal",
+   "pmid": "40111587",
+   "doi": "10.1007/s10995-025-04073-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41858426",
+   "engine": "europepmc",
+   "title": "Race/ethnicity, disability, and antenatal depression in the United States: population-level insights from machine learning.",
+   "text": "Objective Women with intersecting identities, such as being both Black and disabled, face heightened risk of antenatal depression, yet few studies examine its nuanced mechanisms. To capture complex, interactive associations among risk factors, we applied explainable machine learning to predict antenatal depression and identify key predictors among non-Hispanic Black (NHB) and non-Hispanic White (NHW) women with and without disabilities in the U.S. Methods Using 2019 Pregnancy Risk Assessment Monitoring System data merged with its disability supplement ( n = 23,104), we developed random forest models for four subgroups defined by race/ethnicity and disability status. Model performance was evaluated using repeated 10-fold cross-validation with AUC. Variable importance and its stability were assessed through 50 refits of the final models with optimal hyperparameters. Results NHW women and women with disabilities had higher rates of antenatal depression. Model performance was strong across subgroups (AUC: 0.79-0.89). Depression before pregnancy was the strongest predictor, followed by hypertension during pregnancy or smoking across subgroups. Having at least one disability contributed more strongly to prediction among NHB women, whereas depression screening was uniquely predictive among NHW women. Conclusions Antenatal depression risk is shaped by women's intersecting identities. Nuanced subgroup differences should inform more targeted and equitable prevention strategies.",
+   "url": "https://europepmc.org/article/MED/41858426",
+   "year": "2026",
+   "journal": "Preventive medicine reports",
+   "pmid": "41858426",
+   "doi": "10.1016/j.pmedr.2026.103437",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42570779",
+   "engine": "europepmc",
+   "title": "Gestational Weight Management in Underserved Mothers in the U.S.",
+   "text": "Introduction Underserved pregnant individuals experience a high risk for weight gain outside clinical guidelines and adverse perinatal outcomes. The federal Special Supplemental Nutrition Program for Women, Infants, and Children assists underserved pregnant individuals with supplemental nutrition. Special Supplemental Nutrition Program for Women, Infants, and Children is positioned to disseminate interventions that promote recommended gestational weight gain, increase access to efficacious programs, and complement clinical care. Methods Pregnant Special Supplemental Nutrition Program for Women, Infants, and Children participants were randomly assigned (2019-2023) to a codeveloped multicomponent electronic health intervention for gestational weight gain management or usual care between 10 and 16 weeks of gestation. The primary outcome (analyzed in 2025) was gestational weight gain guideline attainment. Secondary weight outcomes included study-observed weight gain, weekly weight gain, deviation from guidelines, fat mass gain, and change in energy balance behaviors. Adverse perinatal outcomes were explored. Results Pregnant participants (n=351; 57% non-Hispanic Black) were enrolled (179 intervention, 172 usual care) across 31 Special Supplemental Nutrition Program for Women, Infants, and Children clinics. The incidence of guideline attainment was not different between groups (both groups: 17%; OR=1.05; 95% CI=0.55, 2.01; p=0.89). Study-observed weight gain (adjusted mean difference= -1.4 kg; 95% CI= -2.8, -0.1; p=0.04), rate of weight gain (adjusted mean difference= -0.07 kg/wk; 95% CI= -0.13, -0.01; p=0.02), deviation from guidelines (adjusted mean difference= -0.05 kg/wk; 95% CI= -0.10, -0.00; p=0.03), and fat mass gain (adjusted mean difference= -1.3 kg; 95% CI= -2.1, -0.6; p Conclusions A remotely delivered lifestyle intervention concomitant with Special Supplemental Nutrition Program for Women, Infants, and Children care reduced gestational weight gain and fat mass gain. This approach demonstrates the potential for scalable interventions integrated into existing public health systems to expand access and inform public health strategies targeting maternal health disparities. Trial registration This study is registered at www. Clinicaltrials gov NCT04028843.",
+   "url": "https://europepmc.org/article/MED/42570779",
+   "year": "2026",
+   "journal": "American journal of preventive medicine",
+   "pmid": "42570779",
+   "doi": "10.1016/j.amepre.2026.108542",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41946424",
+   "engine": "europepmc",
+   "title": "The Impact of the 2021 Child Tax Credit on Perinatal Health: Evidence From the Expansion and Postexpiration Periods.",
+   "text": "Introduction The perinatal period is a pivotal life stage that profoundly influences lifelong health and well-being. In 2021, the U.S. temporarily expanded the Child Tax Credit, providing monthly payments during July-December 2021 and the remaining lump-sum payment during the 2022 tax season. This study examines the impact of the 2021 expansion on perinatal health among low-income families. Methods Data were drawn from national birth certificate data (January 2021-December 2022) and were restricted to women covered by Medicaid, who are likely to be low income. A quasi-experimental event-study design was used to compare perinatal outcomes over time between women with and without previous live births, who had different exposure patterns to the 2021 expansion (N=2,485,813). Analyses were conducted in January-May 2025. Results The Child Tax Credit expansion was associated with increased appropriate-for-gestational-age births and decreased small-for-gestational-age and large-for-gestational-age births. Effects were most pronounced immediately after expiration of monthly payments (1.17 percentage points; 95% CI=0.45, 1.88)-potentially reflecting the cumulative impact of 6 months of income support-and several months after the lump-sum distributions, waning by the end of 2022. For maternal outcomes, an increased likelihood of hypertensive disorders of pregnancy and a decreased likelihood of no/late prenatal care were observed during the monthly payments period and persisting through the end of 2022. Sensitivity analyses supported the robustness of the findings. Conclusions These results suggest that the expanded Child Tax Credit had positive effects on certain perinatal outcomes among low-income families, highlighting the potential of income support policies to reduce health inequities during a critical life stage and informing policymaking.",
+   "url": "https://europepmc.org/article/MED/41946424",
+   "year": "2026",
+   "journal": "American journal of preventive medicine",
+   "pmid": "41946424",
+   "doi": "10.1016/j.amepre.2026.108360",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42809573",
+   "engine": "europepmc",
+   "title": "Vaping during pregnancy and maternal, fetal, and infant health outcomes: A scoping review of human and animal studies.",
+   "text": "Background The prevalence of vaping, defined as the use of e-cigarettes, during pregnancy is increasing, but its effects on maternal, fetal, and infant health remain incompletely understood. Human studies are heterogeneous and largely observational with a primary focus on neonatal and infant outcomes and limited assessment of maternal physiology. In contrast, pre-clinical animal studies suggest potential biological effects across maternal vascular, respiratory, metabolic, and neurodevelopmental systems. A comprehensive mapping of the existing evidence is therefore needed to characterise the scope of research to date and identify key gaps in the literature. Objective To map the extent, range, and nature of human and animal studies examining the effects of vaping during pregnancy on maternal, fetal, and infant health outcomes, and to describe key methodological features and gaps to inform future research. Materials and methods A scoping review was conducted following Joanna Briggs Institute methodology and PRISMA-ScR guidelines. Electronic database searches for human and animal studies examining the effects of vaping during pregnancy were conducted in MEDLINE, EMBASE, CINAHL, CENTRAL, PsycInfo, and grey literature, which were completed September 10th, 2025. Data were extracted on study design, population, exposure definitions, outcome domains, and use of biochemical exposure validation. No formal risk-of-bias assessment was undertaken, consistent with scoping review methodology, instead study characteristics were mapped descriptively. Results 64 studies were included (34 animal, 30 human). Human studies were predominantly observational and varied in design. Most relied on retrospective self-report without biochemical validation, potentially contributing to contradictory findings. Outcomes were focused mainly on perinatal measures, with maternal outcomes limited to breastfeeding, postpartum depression, and gestational weight gain, and little or no assessment of maternal physiological outcomes such as vascular or autonomic function. In contrast, animal studies frequently investigated mechanistic outcomes, suggesting potential biological effects across multiple systems including metabolic, respiratory, neurobehavioural, and cardiovascular impairment, with greater severity in nicotine-exposed groups. However, exposure paradigms and species differences limit direct translation to human pregnancy. Conclusion The existing evidence base on vaping in pregnancy is characterised by substantial heterogeneity and notable gaps. In particular, there is a lack of prospective human studies incorporating objective exposure assessment and mechanistic maternal outcomes. Comparative analyses frequently evaluated vaping relative to combustible cigarette smoking. However, substantial variability in exposure classification, comparator groups, and adjustment for confounding limits interpretability. Animal studies more thoroughly examine mechanistic pathways and multiple organ systems. However physiological differences and unrealistic exposure models limit generalisability to human pregnancy. Overall, the current literature is insufficient to draw firm conclusions regarding risk. These findings highlight priorities for future research to strengthen the evidence base and improve understanding of the biological effects of vaping during pregnancy.",
+   "url": "https://europepmc.org/article/MED/42809573",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "42809573",
+   "doi": "10.1371/journal.pone.0356305",
+   "pub_types": [
+    "Scoping Review",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40075540",
+   "engine": "europepmc",
+   "title": "Perinatal Health and Healthcare Utilisation During the COVID-19 Pandemic: A Nationwide Interrupted Time Series Analysis.",
+   "text": "Background Perinatal health was profoundly affected as a result of the socioeconomic hardships and public health measures during the COVID-19 pandemic. Few studies have evaluated changes and disparities in perinatal health using population-based data and rigorous methods. Objective To examine changes related to the COVID-19 pandemic in perinatal health and healthcare utilisation. Methods Using population-based data from the 2016-2021 Pregnancy Risk Assessment Monitoring System (N = 116,170), we employed a Bayesian structural time-series approach to examine deviations in perinatal health and healthcare utilisation outcomes from predicted trends following the onset of the COVID-19 pandemic in March 2020, adjusting for covariates. Results The onset of the COVID-19 pandemic was associated with delayed prenatal care initiation (1.1%, 95% confidence interval [CI] 0.2, 2.0), reduced prenatal care (-2.8%, 95% CI -3.6, -1.7), reduced postpartum visits (-1.0%, 95% CI -1.5, -0.4), and increased gestational hypertension (11.1%, 95% CI 5.4, 16.7), gestational diabetes mellitus (GDM), (17.6%, 95% CI 10.1, 26.2), and prenatal depression (7.3%, 95% CI 1.9, 13.0). Stratified models showed that Black participants experienced earlier prenatal care initiation; Native American participants experienced lower prenatal care visits and greater increases in gestational hypertension and GDM; Asian/Pacific Islander participants experienced delayed prenatal care initiation and heightened prenatal depression and postnatal depressive symptoms; and Hispanic participants experienced higher GWG and reduced postpartum visits. Conclusions As perinatal health imparts enduring impacts for pregnant people and infants, this study provides insight into the pandemic's potentially long-lasting population health effects. Future work should examine longer-term trends and how pandemic-related policies contributed to disparate impacts.",
+   "url": "https://europepmc.org/article/MED/40075540",
+   "year": "2025",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "40075540",
+   "doi": "10.1111/ppe.70000",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40168835",
+   "engine": "europepmc",
+   "title": "Impact of the 2009 WIC revision on infant and maternal health: A quasi-experimental multi-state study.",
+   "text": "Improving food security and dietary quality during pregnancy is vital for maternal and infant health. Poor nutrition can lead to adverse fetal development and complications for women. In 2009, the Special Supplemental Nutrition Program for Women, Infant, and Children (WIC), a US safety net program for low-income pregnant, breastfeeding or postpartum women and young children, was revised to improve dietary quality, promoting intake of whole grains, fruits, and vegetables. Prior studies found the revision improved dietary quality, but its impact on downstream health is less understood. We analyzed 2008-2012 national birth certificate data (N = 11,855,417) and employed a quasi-experimental difference-in-differences analysis to examine pre-post trends in outcomes among women predicted to be to be eligible for WIC (treatment group) while \"differencing\" out pre-post trends among predicted WIC-ineligible women (control group). Outcomes include infant birth weight and size for gestational age, and maternal gestational-diabetes-mellitus (GDM) and gestational-weight gain (GWG). The 2009 WIC revision was associated with small reductions in birth weight (-3.52 g; 95 %CI, -4.75 to -2.30) and small-for-gestational-age (-0.08 % points; 95 %CI, -0.15, -0.01), and GWG (-0.05 pounds; 95 %CI, -0.09, -0.02). While the results were robust to most sensitivity tests, they were not for some and therefore should be interpreted cautiously. Disparities emerged in the impact on GDM and GWG across subgroups. The limited evidence of positive effects on infant and maternal health underscores the need for ongoing research to better understand the impact of the 2019 WIC revision, including implementation factors and program design, on downstream health.",
+   "url": "https://europepmc.org/article/MED/40168835",
+   "year": "2025",
+   "journal": "Social science & medicine (1982)",
+   "pmid": "40168835",
+   "doi": "10.1016/j.socscimed.2025.117974",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41351193",
+   "engine": "europepmc",
+   "title": "Trends in Gestational Weight Gain From 2007 to 2019: A Prospective Cohort Study.",
+   "text": "Background Gestational weight gain (GWG), the maternal weight gained between pre-pregnancy and delivery, is an important risk factor for adverse maternal and infant health outcomes. In 1990, the National Academy of Medicine released GWG recommendations based on pre-pregnancy body mass index (BMI). These guidelines were revised in 2009, yet few studies have assessed temporal trends in GWG following the change. Objectives To evaluate temporal trends in total GWG within a large, ongoing pregnancy cohort. Methods We used data from a prospective cohort in Boston, Massachusetts, of 3675 participants with deliveries between 2007 and 2019. Using 29,037 serial weight measures (median = 7/participant), we fit mixed-effect models to predict weight at delivery. Total GWG (kg) was defined as the difference between the model-predicted weight at delivery and self-reported pre-pregnancy weight. We categorised GWG as below, within or above the 2009 BMI-specific guidelines. We analysed proportional trends in GWG categories: (a) overall and (b) stratified by maternal characteristics (pre-pregnancy BMI, race/ethnicity, educational level and parity). We analysed trends in covariate-adjusted geometric mean (GMs) of GWG using multiple linear regression. Results The proportion of participants gaining weight within the GWG guidelines decreased from 46% in 2007-2008 to 24% in 2018-2019, which was driven by an increase in those gaining above the guidelines (40% to 73%). Across maternal characteristics, the largest increases of proportions above the guidelines were among those of normal pre-pregnancy BMI (19% to 62%) and of non-Hispanic Black (48% to 85%) or non-Hispanic White (37% to 74%) race/ethnicity. Consistently, GMs increased from 8.3 kg (95% confidence interval [CI] 6.3, 10.8) in 2007-2008 to 10.9 kg (95% CI 7.9, 14.9) in 2018-2019. Conclusions Results from this large cohort study provide evidence that fewer women have been meeting the revised GWG guidelines and more have been gaining above the recommendations.",
+   "url": "https://europepmc.org/article/MED/41351193",
+   "year": "2026",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "41351193",
+   "doi": "10.1111/ppe.70101",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42021189",
+   "engine": "europepmc",
+   "title": "Depression, anxiety, and stress across the perinatal period: longitudinal trends and associations with adverse outcomes : Article Type: Original Paper.",
+   "text": "BACKGROUND: Depression, anxiety, and stress are common during the perinatal period and may adversely affect maternal and neonatal outcomes. However, longitudinal data on their trajectories across pregnancy and the postpartum period, as well as their associations with adverse outcomes, remain limited. AIM: To assess the prevalence and longitudinal trends of depression, anxiety, and stress from the first trimester through three months postpartum and to examine their associations with adverse perinatal outcomes, along with sociodemographic and obstetric factors. METHODS: This prospective cohort study included 253 pregnant women followed from early pregnancy to three months postpartum at five time points. Psychological symptoms were assessed using the Depression, Anxiety and Stress Scale–21 (DASS-21). Longitudinal changes were analyzed using linear mixed-effects models. Associations with perinatal outcomes (cesarean delivery, postpartum hemorrhage, gestational diabetes mellitus, gestational hypertension, and selected neonatal outcomes) were examined using univariable and multivariable Firth penalized logistic regression. RESULTS: The prevalence of clinically relevant depressive symptoms ranged from 4.5% to 9.9%, anxiety symptoms from 18.2% to 28.3%, and stress symptoms from 12.3% to 20.3% across the study period. Depressive symptoms remained relatively stable across the perinatal period. After correction for multiple testing, only anxiety showed a significant decline after childbirth, while no consistent significant changes were observed for stress. In multivariable analyses, cesarean delivery was associated with BMI ≥ 25 kg/m² and a history of obstetric complications, whereas no significant associations were found for postpartum hemorrhage, small for gestational age, or gestational diabetes. CONCLUSIONS: Perinatal psychological symptoms show distinct longitudinal patterns, with a decline in anxiety after childbirth. Most associations with adverse outcomes were not statistically significant or were imprecise. Larger multicenter studies are needed to clarify these relationships.",
+   "url": "https://europepmc.org/article/MED/42021189",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "42021189",
+   "doi": "10.1186/s12884-026-09114-0",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42631046",
+   "engine": "europepmc",
+   "title": "Recurrent hypertensive disorders of pregnancy and subsequent maternal coronary heart disease, stroke, and all-cause mortality.",
+   "text": "Introduction Hypertensive disorders of pregnancy (HDP) complicate 5%-10% of pregancies, to maternal morbidity and mortality. HDP increases the risk of cardiovascular events later in life, but whether repeated HDP episodes confer cumulative risk remains unclear. We aimed to assess the association between recurrent HDP and subsequent maternal coronary heart disease (CHD), stroke, and all-cause mortality. Methods This retrospective cohort included women aged 12-49 with two or more singleton live births in South Carolina (2004-2016). Deliveries were evaluated for HDP (preeclampsia, eclampsia, gestational hypertension), defined by birth certificate and/or hospitalization/emergency department (ED) visit data. Women had recurrent, one, or no pregnancies with HDP. Outcomes were defined with hospitalization/ED visit and death certificate data. The association of recurrent HDP with CHD, stroke, and mortality were assessed with Cox models incorporating time-varying covariates. Results Of 163,579 women with two or more pregnancies (59.0% non-Hispanic White, 32.7% non-Hispanic Black, and 8.4% Hispanic), 4.8% had more than one (recurrent), one (15.2%), or no (80.0%) HDP pregnancy. CHD incidence rates (per 10,000 person-years) rose from 7.17 in women with no HDP pregnancies to 18.9 in women with one HDP pregnancy and 36.0 in women with recurrent HDP pregnancies as did stroke incidence rates (2.26, 5.22 and 11.1, respectively). All-cause mortality rates did not differ by HDP status. After adjustment, compared with women with no HDP pregnancy, the risk of CHD was increased for recurrent HDP (HR, 1.86; 95% CI, 1.51-2.29) and one HDP (HR, 1.72; 95% CI, 1.50-1.97). Stroke risk was also elevated for women with recurrent HDP pregnancies (HR, 1.89; 95% CI, 1.29-2.76) and one pregnancy (HR, 1.62; 95% CI, 1.26-2.09). However, women with recurrent HDP were at similar risk of CHD and stroke when compared to women with one HDP pregnancy. Conclusions CHD and stroke incidence rates roughly doubled with one and two or more HDP pregnancies while all-cause mortality did not differ. However, while the risks of CHD and stroke were higher in women with recurrent HDP than in women with one HDP pregnancy, the differences were not statistically significant.",
+   "url": "https://europepmc.org/article/MED/42631046",
+   "year": "2026",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42631046",
+   "doi": "10.1002/pmf2.70367",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41080919",
+   "engine": "europepmc",
+   "title": "Telephone-Based Health Coaching Focused on Healthy Eating in Pregnancy and Maternal Weight Outcomes.",
+   "text": "Objective To assess whether participation in a health system-administered, telephone-based health coaching program during pregnancy was associated with lower gestational weight gain or postpartum weight retention and whether associations differed by the number of sessions or timing of participation. Methods In this retrospective cohort study, we used electronic health record data to identify pregnant Kaiser Permanente Northern California members with referral to a telephone-based health coaching program focused on healthy eating during pregnancy (Wellness Coaching in Pregnancy) from 2020 to 2022. Outcomes of interest were total gestational weight gain and postpartum weight retention up to 14 months postpartum. We also assessed the number and trimester of completed sessions. Regression models, weighted by the inverse probability of treatment weights calculated using a propensity score model containing maternal demographic, behavioral, and health characteristics, were used to estimate associations of Wellness Coaching in Pregnancy participation with gestational weight gain categories based on Institute of Medicine (IOM, now known as the National Academy of Medicine) recommendations and continuous postpartum weight retention. We also examined results stratified by the number of sessions completed and by trimester of initiation of Wellness Coaching in Pregnancy. Results The final cohort consisted of 931 individuals with 935 pregnancies (four individuals had two pregnancies during the study period); 525 pregnant individuals (56.1%) participated in Wellness Coaching in Pregnancy after referral, with a median of two completed sessions. Overall, Wellness Coaching in Pregnancy was not associated with gestational weight gain or postpartum weight retention. In secondary analyses, completing the first session of Wellness Coaching in Pregnancy in the first trimester was associated with 40% lower odds of gestational weight gain above IOM recommendations (adjusted odds ratio 0.60; 95% CI, 0.39-0.94) and 2.2 kg lower adjusted mean difference in postpartum weight retention up to 14 months postpartum (95% CI, -3.7 to -0.7) compared with individuals who were referred but did not participate in Wellness Coaching in Pregnancy. The number of sessions completed was not associated with gestational weight gain or postpartum weight retention. Conclusion Within a large, integrated health care delivery system, an individualized health coaching program focused on healthy eating during pregnancy was not associated with gestational weight gain and postpartum weight retention overall. However, when health coaching was initiated in early pregnancy, it was beneficially associated with reduced excessive gestational weight gain and postpartum weight retention.",
+   "url": "https://europepmc.org/article/MED/41080919",
+   "year": "2025",
+   "journal": "O&G open",
+   "pmid": "41080919",
+   "doi": "10.1097/og9.0000000000000119",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41224672",
+   "engine": "europepmc",
+   "title": "The Association of Physical Activity During Pregnancy and Postpartum Weight Retention: A Retrospective Cohort Study.",
+   "text": "Objective This study aimed to identify physical activity trajectories through pregnancy and examine associations with postpartum weight retention. Methods We included pregnancies from one health care system from 2009 to 2020. Data were collected from electronic health records and physical activity from self-report before pregnancy and during each trimester. High, medium, and low physical activity groups were identified using discrete trajectory analysis. The outcome was the percentage of postpartum weight retention in the first year after pregnancy, measured as postpartum BMI as a percentage of prepregnancy BMI. All postpartum BMI measures from 21 through 365 days were analyzed using mixed effects regression models using R version 4.4.1. Results Among 58,828 pregnancies, 54.7% were in Hispanic participants, 24.8% White, 10.3% Asian/Pacific Islander, 9.0% Black, and 1.3% other. Mean BMI after delivery was 105.2% ± 8.9% of prepregnancy BMI. Physical activity trajectories were high (3.4%), medium (64.9%), and low (31.6%). Compared with the low and medium physical activity trajectories, individuals in the high physical activity trajectory had greater odds of achieving prepregnancy BMI (OR: 1.314; 95% CI: 1.172-1.472 and OR: 1.285; 95% CI: 1.149-1.436, respectively). Conclusions Individuals with high physical activity from preconception through pregnancy have less weight retention at 360 days post partum than women with lower physical activity.",
+   "url": "https://europepmc.org/article/MED/41224672",
+   "year": "2026",
+   "journal": "Obesity (Silver Spring, Md.)",
+   "pmid": "41224672",
+   "doi": "10.1002/oby.70080",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35317778",
+   "engine": "europepmc",
+   "title": "Validation of birth certificate and maternal recall of events in labor and delivery with medical records in the Iowa health in pregnancy study.",
+   "text": "Background Epidemiological research of events related to labor and delivery frequently uses maternal interview or birth certificates as a primary method of data collection; however, the validity of these data are rarely confirmed. This study aimed to examine the validity of birth certificate data and maternal interview of maternal demographics and events related to labor and delivery with data abstracted from medical records in a US setting. Methods Birth certificate and maternal recall data from the Iowa Health in Pregnancy Study (IHIPS), a population-based case-control study of risk factors for preterm and small-for-gestational age births, were linked to medical record data to assess the validity of events that occurred during labor and delivery along with reported maternal demographics. Sensitivity, specificity, positive and negative predictive values, and kappa scores were calculated. Results Postpartum maternal recall and birth certificate data were excellent for infant characteristics (birth weight, gestational age, infant sex) and variables related to labor and delivery (mode of delivery) when compared with medical records. Birth certificate data for labor induction had low sensitivity (46.3%) and positive predictive value (18.3%) compared to medical records. Compared to maternal interview, birth certificate data also had poor agreement for smoking and alcohol use during pregnancy. Agreement between all three methods of data collection was very low for pregnancy weight gain (kappa = 0.07-0.08). Conclusions Maternal interview and birth certificate data can be a valid source for collecting data on infant characteristics and events that occurred during labor and delivery. However, caution should be used if solely using birth certificate data to gather data on maternal demographic and/or lifestyle factors.",
+   "url": "https://europepmc.org/article/MED/35317778",
+   "year": "2022",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "35317778",
+   "doi": "10.1186/s12884-022-04581-7",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42040817",
+   "engine": "europepmc",
+   "title": "Interaction Between Maternal Smoking Cessation Timing and Preexisting Hypertension on Fetal Growth Restriction: A Nationwide Population-Based Cohort Study.",
+   "text": "Background Maternal smoking is a major preventable cause of fetal growth restriction (FGR). Although cessation reduces risk, the benefit depends on its timing, and the role of preexisting hypertension-sharing vascular-placental mechanisms-remains underexplored. Patients and methods We conducted a population-based retrospective cohort study using US birth data (2020-2024). Maternal smoking was divided as nonsmokers, quit before pregnancy, quit in the first trimester, quit in the second trimester, or persistent smokers. FGR was defined using birth-weight-based percentiles derived from the NICHD fetal growth standards ( Results Among 17,381,709 singleton live births, FGR-3rd incidence increased across groups (3.3%, 4.5%, 6.1%, 7.5%, and 10.0%, respectively), showing a dose-response gradient. Compared with nonsmokers, the IPTW-aRRs for FGR-3rd were 1.20 (95% CI:1.17-1.23), 1.61 (1.57-1.66), 2.03 (1.95-2.11) and 2.01 (1.99-2.04) for women who quit before pregnancy, in the first trimester, in the second trimester, and persistent smokers. Preexisting hypertension increased absolute FGR risk but modified associations on the multiplicative scale, with attenuated relative risks among hypertensive women. No meaningful interaction was observed on additive scale. Notably, hypertensive women who quit before pregnancy achieved FGR risks comparable to hypertensive nonsmokers (aRR=0.98, 0.88-1.08). Similar patterns were observed for Conclusion Earlier smoking cessation is associated with lower risk of FGR. Preexisting hypertension modifies associations on the multiplicative scale, where relative risks were attenuated among hypertensive women, but not on the additive scale, suggesting the independence on the additive scale (a lack of departure from risk additivity). These findings support integrating smoking cessation into preconception and antenatal care, especially for high-risk women.",
+   "url": "https://europepmc.org/article/MED/42040817",
+   "year": "2026",
+   "journal": "Clinical epidemiology",
+   "pmid": "42040817",
+   "doi": "10.2147/clep.s596174",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41623093",
+   "engine": "europepmc",
+   "title": "A mixed-methods investigation of race, income, food insecurity and maternal and infant health.",
+   "text": "Objective To examine how race, income and food insecurity (FI) interact during pregnancy and whether FI contributes to disparities in maternal and infant health outcomes. Design Observational cohort study employed sequential explanatory a mixed-methods design, with a survey phase (including Household Food Security Survey Module [HFSSM] six-item) and medical record abstraction followed by semi-structured interviews. Setting Online survey, virtual interviews. Participants The participants were individuals who gave birth in Louisiana, USA, between June 2020 and June 2021. The quantitative phase comprised 1691 individuals who completed the survey. A nested cohort of forty individuals (evenly split by race (Black v. White) and income (low v. high)) subsequently completed semi-structured interviews. Results Race and income were independently associated with both FI and maternal and infant health outcomes. When considering both income and FI, low-income individuals with FI were 1·73 times more likely to deliver low birthweight (LBW) infants (adjusted Odds Ratio [aOR] 95 % CI: 1·07, 2·82) and 1·43 times more likely to experience adverse infant outcomes (aOR 95 % CI: 1·02, 2·00) than high-income individuals without FI. Black individuals with FI were 2·49 times more likely to deliver LBW infants (aOR 95 % CI: 1·45, 4·29) than White individuals without FI. Interview findings revealed low-income individuals faced disproportionate barriers to accessing healthy food and making dietary choices, which were further complicated by pregnancy-related conditions. Conclusions The interplay between race, income and FI significantly increases the risk of adverse infant health outcomes, demonstrating a synergistic effect. Targeted efforts to address FI, particularly among low-income pregnant individuals, are essential to improving maternal and infant health outcomes.",
+   "url": "https://europepmc.org/article/MED/41623093",
+   "year": "2026",
+   "journal": "Public health nutrition",
+   "pmid": "41623093",
+   "doi": "10.1017/s1368980026101955",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:42032536",
+   "engine": "europepmc",
+   "title": "Risk factors for low birthweight among multinational mothers: results from the first population-based maternal and infant health monitoring system in the capital emirate of the United Arab Emirates.",
+   "text": "BACKGROUND: Low birth weight (LBW; <2500 g) remains a major contributor to neonatal morbidity and mortality. The United Arab Emirates (UAE) is a high-income country (HIC) with a developing economy. In the United Arab Emirates (UAE), population-level evidence on LBW determinants remains limited despite reported national prevalence being higher (13.9%) than in many high-income settings (Less than 7%). Using Phase one data from the Abu Dhabi Maternal and Infant Health Monitoring System, we examined factors associated with LBW and identified priorities for refinement for the monitoring system. METHODS: We analyzed 711 mother-infant pairs enrolled across four birthing hospitals in Abu Dhabi between July and October 2023. Mothers were interviewed within 48 h postpartum using a standardized questionnaire covering sociodemographic, clinical, healthcare access, family planning, mental health, and behavioral factors. Associations were examined using chi-square/Wilcoxon tests and multivariable logistic regression, with information-gain feature selection used as an additional exploratory method. RESULTS: Preterm birth was associated with LBW (aOR 27.94, 95% CI 15.18–54.60), as were maternal underweight (aOR 5.87, 95% CI 1.51–20.91) and hypertension during pregnancy (aOR 4.22, 95% CI 1.48–11.70). Pregnancies reported as occurring at the “right time” were also associated with higher odds of LBW (aOR 2.86, 95% CI 1.06–8.94). Among Emirati mothers, prior family-planning visits were associated with LBW (aOR 15.33, 95% CI 2.34–119.10). Information-gain feature selection additionally highlighted nationality and intake of multivitamins. CONCLUSIONS: In our sample, LBW was associated with preterm birth, underweight mothers, and hypertension during pregnancy. Clinical visits for family planning and birth control added extra risk of LBW, specifically for the Emirati population. The findings support strengthening preconception nutrition, antenatal hypertension surveillance, and collection of additional variables such as assisted reproductive technology, gestational weight gain, and parity in the scaled-up monitoring system, which is currently underway.",
+   "url": "https://europepmc.org/article/MED/42032536",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "42032536",
+   "doi": "10.1186/s12884-026-09045-w",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

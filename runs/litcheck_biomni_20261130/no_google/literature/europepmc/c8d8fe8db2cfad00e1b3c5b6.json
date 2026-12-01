@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(PRAMS[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (trends[tiab] OR \"Medicaid expansion\"[tiab] OR \"Affordable Care Act\"[tiab]) AND (\"Medicaid coverage\"[tiab] OR \"insurance coverage\"[tiab] OR uninsured[tiab])",
+ "retrieved_at": "2026-12-01T01:50:13.595384Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

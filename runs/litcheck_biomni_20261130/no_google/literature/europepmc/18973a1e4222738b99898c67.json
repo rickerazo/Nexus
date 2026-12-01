@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"air pollution\"[tiab] OR \"particulate matter\"[tiab] OR PM2.5[tiab] OR \"nitrogen dioxide\"[tiab] OR \"environmental pollutants\"[tiab] OR \"Air Pollution\"[Mesh] OR \"Particulate Matter\"[Mesh]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+ "retrieved_at": "2026-12-01T01:59:39.309415Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

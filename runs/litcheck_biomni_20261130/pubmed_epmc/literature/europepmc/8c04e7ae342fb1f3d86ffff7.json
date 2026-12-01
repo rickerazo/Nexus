@@ -1,0 +1,321 @@
+{
+ "engine": "europepmc",
+ "query": "(\"prenatal exposure\" OR pregnancy OR gestational OR maternal OR \"Prenatal Exposure Delayed Effects\") AND (\"air pollution\" OR \"particulate matter\" OR PM2.5 OR \"environmental pollutants\" OR pesticides OR \"heavy metals\") AND (\"sudden infant death\" OR SIDS OR SUID OR \"sudden unexpected infant death\")",
+ "retrieved_at": "2026-12-01T02:20:22.196239Z",
+ "total": 2561,
+ "results": [
+  {
+   "id": "pmid:42784097",
+   "engine": "europepmc",
+   "title": "The Impact of Climate Change on Pregnant Women's Health: A Scoping Review of Reviews.",
+   "text": "Background/Objectives : Records through early 2026 mark 2025 as the warmest year in over 170 years. Pregnant women are among the populations most vulnerable to climate change. The objective of this study was to conduct a review that synthesizes existing knowledge on how the different dimensions of climate change are affecting the vulnerable population of pregnant women. Methods : A scoping review of reviews (PROSPERO: CRD420261400815) was conducted in the Health Sciences databases: PubMed, SCOPUS, PsycInfo, CINAHL and WOS, with no time or language restriction until February 2026. A qualitative synthesis was carried out on data extracted from the different reviews, and a frequency mapping of reported maternal and perinatal outcomes was performed. The methodological quality of the individual reviews included in this review was evaluated using the CASPe tool. Results : Air pollution primarily links to developmental issues and gestational hypertension (four reviews), while extreme heat was most frequently reported in relation to preterm birth (eight reviews). Natural disasters mostly compromise maternal mental health (five reviews), vector-borne diseases were most frequently associated with perinatal complications like low birth weight and preterm delivery (three reviews), and chemical exposure is chiefly associated with gestational diabetes (two reviews). Conclusions : Given all the maternal and perinatal outcomes reported in relation to climate change, healthcare professionals play a key role in advising pregnant women on their actual and perceived knowledge, risk perception, affective evaluation, self-efficacy, intention to adopt protective behaviors, and subsequent information-seeking behavior.",
+   "url": "https://europepmc.org/article/MED/42784097",
+   "year": "2026",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "pmid": "42784097",
+   "doi": "10.3390/nursrep16090332",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42591739",
+   "engine": "europepmc",
+   "title": "Global trends, projections, and inequalities in neonatal sudden infant death syndrome mortality attributable to risk factors from 1990 to 2021.",
+   "text": "Background Sudden infant death syndrome (SIDS) remains a leading cause of infant mortality. The neonatal period, as a distinct stage within infancy, has been a focus due to its associated mortality burden. We evaluated the global mortality burden and temporal trends of neonatal SIDS attributable to each risk factor from 1990 to 2021, assessed socioeconomic inequalities across these risk factors, and projected these trends through 2035. Methods Data on neonatal SIDS deaths and the proportions attributable to risk factors were obtained from the Global Burden of Disease (GBD) 2021 study. Temporal trends in mortality rates were assessed using the average annual percent change (AAPC), socioeconomic inequalities were evaluated using the slope index of inequality (SII) and the concentration index, and future mortality burden through 2035 was projected using autoregressive integrated moving average (ARIMA) models. Results Behavioral risks, child and maternal malnutrition, and low birth weight and short gestation were the leading contributors to neonatal SIDS mortality, with the burden concentrated in lower sociodemographic index (SDI) regions. Between 1990 and 2021, mortality attributable to these risk factors declined globally but remained unevenly distributed across socioeconomic groups. Inequality analyses indicated a persistent concentration of deaths in disadvantaged settings. Projections to 2035 suggest continued declines for most risk factors, although environmental risks may decrease more slowly. Conclusions SIDS in the neonatal period remains a major global health challenge, particularly in low-SDI regions. Interventions targeting behavioral risks, child and maternal malnutrition, and low birth weight and short gestation are urgently needed.",
+   "url": "https://europepmc.org/article/MED/42591739",
+   "year": "2026",
+   "journal": "Translational pediatrics",
+   "pmid": "42591739",
+   "doi": "10.21037/tp-2026-0356",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42573050",
+   "engine": "europepmc",
+   "title": "A Mechanistic Review of Environmental Stressor to Decode Their Effect on Congenital Malformations: A Developmental Toxicity.",
+   "text": "Environmental toxicants (ENVOTOX) have emerged as critical risk factors for congenital malformations (CMFs) in the modern industrial era. Although epidemiological evidence underscores their adverse impact on pregnancy outcomes, the underlying molecular mechanisms remain insufficiently defined. This review consolidates current insights into exposome toxicity profiling, developmental pathway disruptions, and molecular mapping to identify potential biomarkers and mechanistic links between ENVOTOX and CMFs. Protein-protein interaction (PPI) network analysis identified 35 CMF-associated proteins, with ten fibroblast growth factors (FGFs: FGF4, FGF5, FGF8, FGF9, FGF10, FGF16, FGF17, FGF18, FGF20, and FGF22) prioritized as hub nodes. Molecular docking analysis showed high binding affinity of FGF9 and FGF4 toward dioxin-associated toxicants, with dibenzo-p-dioxin (DBPDO) exhibiting the strongest interaction (binding energy: -7.2 kcal/mol), followed by polychlorinated dibenzofurans (PCDBFs) (-6.7 kcal/mol) with FGF9. Notably, FGF9 exhibited mutagenic binding potential at ASN146, mediated through π-donor hydrogen bonding with DBPDO. Comparative toxicity data further highlighted the acute risks, as DBPDO demonstrated a lower LD 50 (2.26 mol/kg) relative to PCDBFs (4.134 mol/kg). Collectively, this review emphasizes the central role of FGFs in mediating ENVOTOX-induced teratogenicity and offers molecular-level perspectives to guide biomarker discovery and intervention strategies for mitigating CMF risk.",
+   "url": "https://europepmc.org/article/MED/42573050",
+   "year": "2026",
+   "journal": "Journal of biochemical and molecular toxicology",
+   "pmid": "42573050",
+   "doi": "10.1002/jbt.71067",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42422320",
+   "engine": "europepmc",
+   "title": "Maternal ambient air pollution exposure and risk of stillbirth in Georgia, USA.",
+   "text": "Background Evidence suggests maternal exposure to ambient air pollution increases the risk of stillbirth, but few studies conducted in the United States have evaluated temporally varying exposures or susceptibility across gestational windows. Moreover, the generalizability of existing findings is often limited by restricted geographic coverage or reliance on selected study populations. Methods Using Georgia vital records from 2005 to 2014, we conducted a matched case-control study including 8,384 stillbirths and 33,459 live birth controls matched on maternal county of residence and conception month. We used stratified Cox proportional hazards models with time-varying covariates to estimate hazard ratios (HRs) for 10 air pollutants across five exposure windows (first month, weekly, and first, second, and third trimester). Our primary analysis included all stillbirths combined, with subgroup analyses separating second- and third trimester losses. Results Stillbirths had a median gestational age of 27 weeks (interquartile range [IQR], 6.67) compared with 38 weeks for live births (IQR, 2.13). Particulate matter showed strong associations in the second trimester exposure window for all stillbirths (PM 10 : HR = 1.07; 95% confidence interval [CI] = 1.04, 1.11; PM 2.5 : HR = 1.05; 95% CI = 1.01, 1.09). This pattern was consistent for NO 2 and NH 4 , which also exhibited positive associations across early and entire pregnancy exposure windows (first month, first trimester, and weekly), with the strongest associations for the second trimester exposures. Associations were larger for second-trimester stillbirths, whereas estimates for third-trimester stillbirths were largely null or negative. Conclusions In this population-based study in Georgia, time-varying ambient air pollution exposures during pregnancy were associated with an increased risk of stillbirth, particularly for second-trimester exposures and for stillbirths occurring earlier in pregnancy. These findings highlight the importance of considering gestational timing when evaluating environmental risk factors for stillbirth.",
+   "url": "https://europepmc.org/article/MED/42422320",
+   "year": "2026",
+   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
+   "pmid": "42422320",
+   "doi": "10.1097/ee9.0000000000000505",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42639241",
+   "engine": "europepmc",
+   "title": "The fetal exposome: cellular and epigenetic programming of neonatal immune function.",
+   "text": "Fetal life represents a critical period in the development of the neonatal immune system. During this period of high epigenomic plasticity, environmental exposures, maternal health conditions and perinatal factors can have a lifelong impact on gene expression and function, influencing neonatal immune function and contributing to the later development of immune-mediated disease. We conducted a narrative review of human and translational evidence linking antenatal exposures with cellular and epigenetic regulation of neonatal immune function. Evidence was synthesised across maternal health, environmental and perinatal exposures, including the maternal microbiota as a potential exposome-epigenome interface, with a focus on immune-cell composition, cytokine and immunoglobulin profiles, functional immune responses and epigenetic mechanisms including DNA methylation, histone modification and microRNA regulation. Across diverse exposures, including maternal smoking, obesity, air pollution and heavy metals, antenatal factors were associated with altered neonatal immune-cell composition, dysregulated cytokine production and changes in innate and adaptive immune responses. Reported epigenetic alterations involved genes and pathways related to haematopoiesis, antigen presentation, cytokine regulation, immune-cell activation, metabolic signalling and inflammatory responses. The reviewed evidence suggests that the fetal exposome may shape neonatal immune development through epigenetic programming, with recurrent patterns including type 2 polarisation, impaired regulatory function and altered innate immune signalling. These effects may be particularly relevant in socially deprived populations, where multiple adverse exposures frequently cluster. However, evidence remains heterogeneous, and longitudinal studies integrating exposure assessment, multi-omic immune profiling and clinical follow-up are needed to define functional relevance and long-term disease risk.",
+   "url": "https://europepmc.org/article/MED/42639241",
+   "year": "2026",
+   "journal": "Frontiers in immunology",
+   "pmid": "42639241",
+   "doi": "10.3389/fimmu.2026.1896547",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40755394",
+   "engine": "europepmc",
+   "title": "Climate Change and Reproductive Health.",
+   "text": "Climate change is a major threat to the world's population and is due to global warming from human activities that increase atmospheric greenhouse gas levels-burning fossil fuels, industry emissions, vehicular exhaust, and aerosol chlorofluorocarbons-that trap heat in the Earth's atmosphere and adversely impact air quality. Resulting higher global temperatures, extreme weather events, and rising sea levels lead to greater frequency of wildfires and floods, which, in turn, result in population displacements and threaten air and water quality, food and water security, economic and public health infrastructures, and societal safety. Climate change has direct and indirect impacts on human health and well-being across the globe, with disproportionate impact on vulnerable populations including women, pregnant persons, the developing fetus, children, older adults, indigenous peoples, persons with disabilities, preexisting and/or chronic medical conditions, and low income and communities of color. As consequences of climate change, global mortality and noncommunicable diseases are mounting because of lack of progress to reverse current trends. Climate change effects on reproductive processes and outcomes have received less attention globally, despite huge consequences for human development, fertility, and pregnancy outcomes. This review provides evidence for direct and indirect effects of climate change on human health with a focus on reproductive processes and outcomes based on experimental models and epidemiologic data, and strategies to mitigate harms. The goal is to increase awareness about climate effects on reproductive health among clinicians, researchers, the public, and policymakers, and to engage all stakeholders to change the current trajectory of harm.",
+   "url": "https://europepmc.org/article/MED/40755394",
+   "year": "2025",
+   "journal": "Endocrine reviews",
+   "pmid": "40755394",
+   "doi": "10.1210/endrev/bnaf026",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42693684",
+   "engine": "europepmc",
+   "title": "Nicotine Exposure During Gestation: From Placental Dysfunction to Long-Term Neurobehavioral Outcomes.",
+   "text": "Background Prenatal nicotine exposure (PNE) remains a significant public health concern due to persistent tobacco use, electronic nicotine delivery systems, and second-hand exposure during pregnancy. Epidemiological and experimental evidence has demonstrated that nicotine can readily cross the placenta, disrupt placental development, and interfere with tightly regulated processes of fetal organogenesis. These early perturbations are increasingly recognized as initiating a cascade of structural, functional, and molecular alterations that extend beyond gestation and influence health trajectories across the lifespan. However, existing studies are often compartmentalized by developmental stage, limiting mechanistic integration across prenatal, natal, postnatal, and later-life outcomes. Methods This review aims to (i) synthesize evidence from placental biology, developmental toxicology, neurobiology, and epigenetics to propose an integrated, life-course cascade model of PNE; (ii) delineate how nicotine-induced placental dysfunction and fetal hypoxia during prenatal development transition into structural, physiological, perinatal autonomic, and cardiorespiratory vulnerability, contributing to adverse birth outcomes and increased risk of sudden infant death syndrome; and (iii) examine how early disruption of nicotinic acetylcholine receptor mediated signaling alters neuronal differentiation, synaptic maturation, neuroimmune interactions, and stress-response pathways, leading to persistent cognitive, behavioral, and psychiatric susceptibility in postnatal life and adulthood. Emerging evidence for epigenetic reprogramming, sex-specific vulnerability, and intergenerational transmission, including paternal contributions, is also evaluated. Results Evidence synthesized across placental biology, developmental toxicology, neurobiology, and epigenetics supports a cascade in which nicotine-induced placental dysfunction and fetal hypoxia contribute to structural, physiological, perinatal autonomic, and cardiorespiratory vulnerability, adverse birth outcomes, and increased risk of sudden infant death syndrome. Early disruption of nicotinic acetylcholine receptor-mediated signaling is associated with alterations in neuronal differentiation, synaptic maturation, neuroimmune interactions, and stress-response pathways, contributing to persistent cognitive, behavioral, and psychiatric susceptibility in postnatal life and adulthood. Emerging evidence also supports roles for epigenetic reprogramming, sex-specific vulnerability, and intergenerational transmission, including paternal contributions. Conclusion By integrating temporally distinct findings into a unified mechanistic framework, this review identifies critical developmental windows and molecular targets for intervention. Such an approach is essential for advancing preventive strategies, informing public health policy, and mitigating the long-term and transgenerational consequences of nicotine exposure.",
+   "url": "https://europepmc.org/article/MED/42693684",
+   "year": "2026",
+   "journal": "Birth defects research",
+   "pmid": "42693684",
+   "doi": "10.1002/bdr2.70115",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42714194",
+   "engine": "europepmc",
+   "title": "Breathing in harm: current insights into the effects of air pollution on cardiorespiratory health.",
+   "text": "Air pollution significantly contributes to cardiovascular and respiratory diseases, leading to increased morbidity and mortality. This review critically examines the mechanisms linking air pollution to higher cardiometabolic risk and cardiovascular death. It examines the impact of air pollution on respiratory health, specifically its role in exacerbating conditions such as heart failure, chronic obstructive pulmonary disease, and asthma. Special attention is given to vulnerable groups, including pregnant individuals, neonates, children, and patients with pre-existing cardiovascular or respiratory conditions, who are particularly susceptible and experience more severe health effects. Emerging evidence regarding the interactions between air pollution and coronavirus disease 2019 is also presented, showing how reductions in pollution levels during pandemic lockdowns were associated with improved cardiopulmonary health. Furthermore, the review discusses international differences in air quality standards and recent updates to exposure limits for air pollutants, as well as their implications for public health. It evaluates various mitigation strategies, including policy interventions, technological solutions, and approaches to reduce risk-based exposure. Lastly, the review emphasizes the need for comprehensive, evidence-based frameworks to minimize exposure and prevent diseases associated with pollution. Strengthening air quality management is essential for reducing the global burden of cardiovascular and respiratory diseases.",
+   "url": "https://europepmc.org/article/MED/42714194",
+   "year": "2027",
+   "journal": "Medical gas research",
+   "pmid": "42714194",
+   "doi": "10.4103/mgr.medgasres-d-25-00201",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42982494",
+   "engine": "europepmc",
+   "title": "Climate change as a modifier of paediatric lung-function trajectories.",
+   "text": "Lung function follows a life-course trajectory, rising through childhood and adolescence to a peak in early adulthood; a low peak is associated with later COPD, cardiovascular morbidity and premature mortality. Childhood and adolescence are therefore the key periods during which adult respiratory reserve is built. Climate change is relevant to paediatric respiratory health not only because it triggers acute symptoms, but because it intensifies, prolongs and reschedules exposures already known to affect the developing lung, including heat, air pollution, wildfire smoke, aeroallergens and indoor damp. In this mini-review, we use lung-function trajectories as the organising framework and examine how climate-sensitive exposures may shift them downwards through three developmental pathways. First, early developmental disruption, including gestational air pollution and ambient temperature, may lower the starting point of the trajectory through fetal growth restriction, preterm birth and possibly direct effects on developing airways. Second, sustained exposure to air pollution, heat and indoor dampness across childhood and adolescence may impair postnatal lung growth and reduce lung-function growth and the peak attained. Third, climate-sensitive triggers increasingly precipitate exacerbations followed by incomplete recovery, particularly in asthma and cystic fibrosis, resulting in exacerbation-related step-down events. Crucially, these trajectories are not fixed; evidence that improving air quality accelerates lung-function growth shows that respiratory reserve can still be protected. We translate this trajectory-centred evidence into practical, climate-aware paediatric care, shifting the focus from short-term symptom prevention to preserving the lung-function reserve children carry into adulthood.",
+   "url": "https://europepmc.org/article/MED/42982494",
+   "year": "2026",
+   "journal": "European respiratory review : an official journal of the European Respiratory Society",
+   "pmid": "42982494",
+   "doi": "10.1183/16000617.0222-2026",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39168593",
+   "engine": "europepmc",
+   "title": "Tobacco retailer density and its association with birth outcomes in the USA: 2000-2016.",
+   "text": "Introduction Significant progress has been made in reducing maternal exposure to tobacco smoke and subsequent adverse birth outcomes, however, reductions may require strategies that reduce the availability of tobacco retailers. In this study, we investigated the relationship between tobacco retailer density and birth outcomes across the USA and predicted the potential impact of a tobacco retailer density cap on these outcomes. Methods Annual US county (n=3105), rates of preterm birth, low birth weight, small-for-gestational age, all-cause infant mortality and sudden infant death syndrome (SIDS) were calculated using National Vital Statistics System data. Tobacco retailers were identified from the National Establishment Time-Series Database. We used Poisson regression to estimate the effect of capping retailer density at 1.4 retailers per 1000 population, controlling for county demographics and air pollution, using propensity score weighting. Results Tobacco retailer density was positively associated with most adverse birth outcomes. We estimate that a nationwide cap on tobacco retailer density, implemented in 2016, would have resulted in a reduction of 4275 (95% CI 2210 to 6392) preterm births, 6096 (95% CI 4421 to 7806) small-for-gestational-age births, 3483 (95% CI 2615 to 4378) low birthweight births, 538 (95% CI 345 to 733) all-cause infant deaths and 107 (95% CI 55 to 158) SIDS deaths in that year. Conclusion Higher rates of adverse birth outcomes were seen in counties with high tobacco retailer density compared with those with low density. These results provide further support for regulating tobacco retail density to reduce adverse health outcomes associated with tobacco use.",
+   "url": "https://europepmc.org/article/MED/39168593",
+   "year": "2025",
+   "journal": "Tobacco control",
+   "pmid": "39168593",
+   "doi": "10.1136/tc-2024-058779",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:40300246",
+   "engine": "europepmc",
+   "title": "Long-term exposure to criteria air pollutants and infant mortality: a systematic review and meta-analysis.",
+   "text": "Aim We conducted a systematic review/meta-analysis for epidemiologic evidence of the association between long-term criteria air pollution (nitrogen dioxide (NO 2 ), sulfur dioxide (SO 2 ), coarse particulate matter (PM 10 ), fine particulate matter (PM 2.5 ), ozone (O 3 ), carbon monoxide (CO)) exposure and all-cause, respiratory, and sudden infant death syndrome (SIDS) infant mortality. Methods Studies were identified through PubMed/Web of Science databases using comprehensive search terms, then screened using predefined criteria. For studies eligible for inclusion in meta-analyses, we applied a systematic rubric for evaluating study quality across domains: participant selection, outcome, exposure, confounding, analysis, selective reporting, sensitivity, overall quality. When ≥3 eligible studies provided effect estimates, we performed meta-analyses to estimate pooled odds ratios (ORs) and 95% confidence intervals (95% CI) for air pollutants and infant mortality. Results Of the 701 initial studies, we excluded 678 studies in the abstract screening and full text screening phases, leaving 23 studies for inclusion. Four studies included extractable effect estimates for PM 10 and seven for PM 2.5 . We could not conduct meta-analyses for CO, O 3 , NO 2 , or SO 2 because each had 3 increase in PM 10 concentration was 1.04 (1.02, 1.06) for all-cause, 1.11 (1.02, 1.21) for respiratory, and 1.05 (0.98, 1.13) for SIDS infant mortality. The pooled OR for a 5-μg/m 3 increase in PM 2.5 concentration was 1.02 (0.98, 1.05) for all-cause, 0.83 (0.30, 2.27) for respiratory, and 0.97 (0.88, 1.08) for SIDS infant mortality. Conclusions Long-term exposure to PM 10 is associated with all-cause and respiratory infant mortality across studies.",
+   "url": "https://europepmc.org/article/MED/40300246",
+   "year": "2025",
+   "journal": "International journal of hygiene and environmental health",
+   "pmid": "40300246",
+   "doi": "10.1016/j.ijheh.2025.114587",
+   "pub_types": [
+    "Meta-Analysis",
+    "research-article",
+    "Systematic Review",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42996647",
+   "engine": "europepmc",
+   "title": "Associations between air pollution and pediatric pneumonia incidence in Ulaanbaatar, Mongolia: age and sex susceptibility.",
+   "text": "Background Childhood pneumonia is a major public health issue in Mongolia and other low- and middle-income countries (LMIC). Identifying modifiable environmental risk factors and vulnerable populations is essential for developing effective prevention strategies. We investigated whether short-term exposure to ambient air pollutants was associated with daily outpatient visits for pneumonia among children under 5 years of age in Ulaanbaatar, Mongolia, and assessed whether age and sex modified these associations. Methods We conducted a time-series analysis from 2014 to 2019 using daily outpatient visits for pneumonia among children under 5 years of age and daily concentrations of particulate matter with an aerodynamic diameter ≤2.5 μm (PM 2.5 ), particulate matter with an aerodynamic diameter ≤1 μm (PM 1 ), particulate matter with an aerodynamic diameter ≤10 μm (PM 10 ), sulfur dioxide (SO 2 ), nitrogen dioxide (NO 2 ), and ozone (O 3 )in Ulaanbaatar. Associations between ambient air pollutants and daily pneumonia outpatient visits were estimated using generalized additive models (GAMs) with a quasi-Poisson distribution. The models estimated relative risks (RRs) per interquartile range (IQR) increase in pollutant concentrations while adjusting for long-term trends, seasonality, temperature, humidity, day of the week (DOW), holidays, and raw coal ban policy. We examined pollutant effects across different lag periods, assessed effect modification by age and sex, and evaluated the robustness of associations using multi-pollutant models. Results A total of 48,488 outpatient visits for pneumonia were recorded. At lag day 2, each IQR increase in pollutant concentration was associated with an increased risk of outpatient visits: PM 2.5 [RR =1.057; 95% confidence interval (CI): 1.015-1.100], PM 1 (1.065; 1.025-1.106), SO 2 (1.136; 1.023-1.261), and NO 2 (1.383; 1.108-1.726). PM 10 and O 3 showed positive but non-significant associations. We observed effects based on age and sex where infants under 1 year old demonstrated significant effect on pneumonia outpatient visits at lag day 0 for NO 2 (RR =1.565; 95% CI: 1.161-2.110) and PM 1 (RR =1.098; 95% CI: 1.046-1.152) and male exhibited a greater effect size for PM 2.5 , PM 1 and NO 2 . In multi-pollutant models, PM 2.5 and NO 2 remained positively associated with pneumonia outpatient visits after adjustment for co-pollutants, whereas the associations for PM 1 were attenuated. Conclusions Short-term exposure to ambient air pollution, particularly NO 2 , PM 1 , SO 2 and PM 2.5 , was associated with increased risk of daily outpatient visits for clinically diagnosed pneumonia among children under 5 years of age in Ulaanbaatar. The consistency of PM 2.5 and NO 2 associations in multi-pollutant models suggests that these pollutants may represent important independent contributors to childhood pneumonia risk. Boys and infants appeared to be more susceptible, highlighting vulnerable populations that may benefit from targeted air pollution mitigation strategies.",
+   "url": "https://europepmc.org/article/MED/42996647",
+   "year": "2026",
+   "journal": "Journal of thoracic disease",
+   "pmid": "42996647",
+   "doi": "10.21037/jtd-2026-1940",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41248709",
+   "engine": "europepmc",
+   "title": "Gestational exposure to PM<sub>2.5</sub> impaired cardiac development through ANGPTL4-mediated mitochondrial metabolic dysfunction.",
+   "text": "Introduction Increasing epidemiological studies suggested that maternal exposure to fine particulate matter (PM 2.5 ) was associated with congenital heart defects (CHD) in fetuses, while the exact mechanisms were still unclear. Objective This study aimed to investigate PM 2.5 -induced effects on cardiac development and elucidate the implicated mechanisms. Methods and results In the present study, we first identified that angiopoietin-like 4 (ANGPTL4), sirtuin 3 (SIRT3), and D2-hydroxyglutarate (D2-HG) may be potential biomarkers for PM 2.5 -related cardiac defects in human umbilical cord serum samples. Moreover, in utero exposure to PM 2.5 resulted in increased left ventricular wall thickness, mitochondrial dysfunction, and metabolic changes in the hearts of the offspring mice, while knockout of ANGPTL4 could attenuate PM 2.5 -induced pathological changes. Furthermore, in vitro investigations revealed that ANGPTL4 may directly bind to a mitochondria-located deacetylase SIRT3 and inhibit its deacetylation capacity. Reduced SIRT3 subsequently enhanced the acetylation of lon peptidase 1 (LONP1), a quality-control protease that was indispensable in maintaining mitochondrial function. More importantly, mitochondrial dysfunction caused by loss of LONP1 further reduced the expression of D2-hydroxyglutarate dehydrogenase (D2HGDH), which disrupted the conversion of D2HG to α-ketoglutarate (α-KG) and impeded energy generation in mitochondria. Conclusion These findings suggested that PM 2.5 may impair cardiac development through ANGPTL4-mediated mitochondrial dysfunction, which provided a mechanistic basis for further investigation and prevention of PM 2.5 -related birth defects.",
+   "url": "https://europepmc.org/article/MED/41248709",
+   "year": "2026",
+   "journal": "Journal of advanced research",
+   "pmid": "41248709",
+   "doi": "10.1016/j.jare.2025.11.022",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41268498",
+   "engine": "europepmc",
+   "title": "Estimating the global burden of infant mortality attributable to ambient particulate pollution: Analysis using a nonlinear exposure-response function that combines multinational linear effect estimates.",
+   "text": "Fine particulate matter (PM 2.5 ) is a major contributor to infant mortality. However, the attributable global burden remains unclear due to the absence of a nonlinear exposure-response function that links all-cause infant mortality to various PM 2.5 concentrations. In this study, we systematically reviewed the literature on PM 2.5 exposure and under-five child mortality, then conducted multicenter epidemiological analyses using Demographic and Health Survey (DHS) data with fixed-effects logit regression. We integrated literature-derived estimates with local PM 2.5 -mortality associations across multiple regions. Using meta-regression, we quantified per unit exposure effects to develop a nonlinear exposure-response function, subsequently extrapolated to 189 countries (1998-2019) to estimate the global infant mortality burden attributable to PM 2.5 exposure. The results showed that prenatal exposure was more strongly associated with increased infant mortality in both linear and nonlinear analyses. The local effect of prenatal exposure was higher at the low-concentration end ( 3 ) than at the high-concentration end (>20 μg/m 3 ). The attributable deaths declined from 2.22 to 1.44 million, yet the attributable fraction rose from 32.6% to 39.3%, indicating persistent PM 2.5 risks despite child health improvements. These findings suggest that, although the improved child health partially mitigated the adverse effects of worsening air quality between 1998 and 2019, prenatal PM 2.5 exposure remained a significant risk factor.",
+   "url": "https://europepmc.org/article/MED/41268498",
+   "year": "2025",
+   "journal": "Innovation (Cambridge (Mass.))",
+   "pmid": "41268498",
+   "doi": "10.1016/j.xinn.2025.101041",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "url:europepmc/PMC/PMC12556176",
+   "engine": "europepmc",
+   "title": "The effect of ambient air pollutants on cardiac arrhythmia hospital admissions in Ireland",
+   "text": "",
+   "url": "https://europepmc.org/article/PMC/PMC12556176",
+   "year": "2025",
+   "journal": "European journal of public health",
+   "pmid": null,
+   "doi": null,
+   "pub_types": [
+    "Other"
+   ]
+  },
+  {
+   "id": "url:europepmc/PMC/PMC12556558",
+   "engine": "europepmc",
+   "title": "A low-cost approach to ambient fine particulate matter monitoring - the case of Grenada",
+   "text": "",
+   "url": "https://europepmc.org/article/PMC/PMC12556558",
+   "year": "2025",
+   "journal": "European journal of public health",
+   "pmid": null,
+   "doi": null,
+   "pub_types": [
+    "Other"
+   ]
+  },
+  {
+   "id": "pmid:39975822",
+   "engine": "europepmc",
+   "title": "Climate change and its environmental and health effects from 2015 to 2022: A scoping review.",
+   "text": "Background The rise in environmental pollutants has become a pressing global concern of international magnitude. Substantial evidence now demonstrates that escalating global temperatures and rising sea levels might exacerbate release of chemical pollutants into the environment which amplifies their toxicity. Existing research underscores the linkage between climate change and air pollution as driving forces, with increased mortality and morbidity. Purpose of review This review explores the reciprocal relationship between climate change and its impact on health, as well as the environment. We conducted an in-depth analysis of all relevant published studies, encompassing studies conducted across various regions worldwide, including the Eastern Mediterranean Regional Office (EMRO) 1 region. Summary The environmental consequences of climate change have widespread impacts on various health systems and populations. Knowledge gaps remain in understanding the full scope of climate change effects, particularly through environmental pollution. The findings of this review highlight the need for global strategies to mitigate diverse health risks to protect from the growing threats of climate change.",
+   "url": "https://europepmc.org/article/MED/39975822",
+   "year": "2025",
+   "journal": "Heliyon",
+   "pmid": "39975822",
+   "doi": "10.1016/j.heliyon.2025.e42315",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40787009",
+   "engine": "europepmc",
+   "title": "Global, regional, and national burden of sudden infant death syndrome and the impact of COVID-19: a trend and health inequality analysis based on the global burden of disease study 2021.",
+   "text": "Background Current sudden infant death syndrome (SIDS) epidemiological patterns and COVID-19 impacts remain uncertain. We therefore conducted this global, regional, and national epidemiological study using data from the Global Burden of Disease Study (GBD) 2021. Methods This study analyzed GBD-based population data on SIDS disability-adjusted life years (DALYs). Age-standardized DALY rates (ASDR; per 100,000 population) with 95% uncertainty intervals (UIs) were calculated for 204 countries and territories, stratified by age, location, and socio-demographic index (SDI). Results In 2021, the ASDR of SIDS accounted for 44.16 (95% UI: 25.70-59.26) per 100,000 population globally, which was a 58.97% decrease from 1990. The low and low-middle SDI quintiles exhibited a disproportionately higher disease burden of SIDS among the five SDI quintiles in 2021. Higher sociodemographic status showed an inverse association with SIDS burden, with high-SDI countries demonstrating a greater reduction compared to low-SDI counterparts from 1990 to 2021 based on age-period-cohort analysis. Although the global burden of SIDS had maintained a sustained downward trend prior to the pandemic, COVID-19 disruptions may have attenuated mitigation progress, with trend analysis suggesting a possible plateau in SIDS burden during this period rather than continued decline. Study findings indicate that although the global incidence of SIDS has shown a steady decline, persistent regional disparities underscore long-standing public health challenges. Conclusion The burden of SIDS-related DALYs remains substantial, and its post-pandemic evolution trends necessitate dynamic tracking through robust epidemiological surveillance systems.",
+   "url": "https://europepmc.org/article/MED/40787009",
+   "year": "2025",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "40787009",
+   "doi": "10.3389/fped.2025.1623238",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41749131",
+   "engine": "europepmc",
+   "title": "Effect of non-optimal ambient temperature on preterm birth and its heterogeneity in various social sub-groups: a report from the Indo Gangetic Plains of India.",
+   "text": "BACKGROUND: Profound impact of meteorological variables on adverse pregnancy outcomes like preterm birth are known from evidence generated in high-income nations. But, a significant knowledge gap in this domain prevails in countries like India. Lack of local data, amidst tremendous regional heterogeneity of this relationship, impedes evidence-based localized policymaking. Therefore, we aimed to estimate the relationship between exposure to non-optimal temperature during pregnancy and the risk of preterm birth among Indian women living in the Indo-Gangetic Plains (IGP)—a highly climate-vulnerable, densely-populated, agrarian belt in the country with high poverty—and examine the relationship in different social sub-groups. METHODS: Data was from the National Family Health Survey-5 (NFHS-5), 2019–2021, comprising 36,851 women from middle and lower IGP: Uttar Pradesh, Bihar, and part of West Bengal who have given birth to a live child in last 5 years. Preterm birth was defined as live birth prior to 37 completed weeks of gestation. Monthly cluster-wise average temperature was arranged to construct the exposure to average gestational temperature (AGT). Non-linear AGT-preterm birth relationship was visualized and effects of exposure across quintiles of AGT were estimated after adjusting for socio-economic disadvantages. RESULT: The 3rd quintile (25.9–26.5 °C) of AGT corresponded to lowest preterm birth risk, hence used as the reference category. All non-optimal quintiles showed greater risk of preterm birth. Adjusted Risk Ratios for 1st and 2nd quintiles were 2.26 (95% CI 2.07,2.46) and 1.07 (95% CI 0.96,1.18) and for 4th and 5th quintiles 1.26 (95% CI :1.14,1.39) and 2.26 (95% CI :2.07,2.46) respectively. The effects of exposure to cold AGT varied across rich/poor. CONCLUSION: Exposure to non-optimal AGT, both hot and cold, is associated with increased risk of preterm birth in the middle and lower IGP. Despite the relatively mild and shorter winter there, the significantly increased risk of preterm birth when women were exposed to colder AGT may be ascribed to hazardous air pollution in winter—a unique feature of this climate-vulnerable region — although this study could not empirically test pollution as a mediator, which remains a limitation. Poor were more intensely affected by colder AGT than their richer counterparts, perhaps because of their greater exposure to both indoor and outdoor environmental pollution during winter. The evidence points to a clear need for demand-targeted climate adaptation and air-quality reforms to protect pregnant women in the IGP, with priority attention to heightened cold-season risks faced by disadvantaged communities.",
+   "url": "https://europepmc.org/article/MED/41749131",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41749131",
+   "doi": "10.1186/s12884-026-08843-6",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42110160",
+   "engine": "europepmc",
+   "title": "Extreme Weather Events, Air Pollution, and Cardiovascular Health: Mechanisms and Challenges.",
+   "text": "Extreme weather events and air pollution are becoming increasingly frequent and severe, posing complex challenges to human health. Although the adverse effects of these environmental stressors on cardiovascular disease are widely acknowledged, the underlying mechanisms remain incompletely understood. This review examines these mechanisms from a physiological perspective, considering both pathways that act directly on the heart and those mediated through non-cardiac organs. Airborne particulate pollutants from dust storms, wildfires, and haze days can pass through the respiratory system and reach the heart, resulting in cardiac injury. Meanwhile, extreme weather events, including heatwaves, cold spells, hurricanes, and even earthquakes, can increase cardiovascular disease risk by affecting traditional risk factors, autonomic nervous system responses, oxidative stress, inflammation, coagulation disturbances, and behavioral factors. Hence, by providing a comprehensive overview, this review aims to enhance our understanding of the cardiovascular risks associated with climate hazards.",
+   "url": "https://europepmc.org/article/MED/42110160",
+   "year": "2026",
+   "journal": "Reviews in cardiovascular medicine",
+   "pmid": "42110160",
+   "doi": "10.31083/rcm47388",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

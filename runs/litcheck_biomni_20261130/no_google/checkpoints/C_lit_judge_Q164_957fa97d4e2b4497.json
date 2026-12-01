@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:12666457",
+   "quote": "The following have been consistently identified across studies as independent risk factors for SIDS: prone sleep position, sleeping on a soft surface, maternal smoking during pregnancy, young maternal age",
+   "bears_on": "Review stating that young maternal age is a consistently identified independent SIDS risk factor"
+  },
+  {
+   "record_id": "pmid:9279146",
+   "quote": "the relative risk for maternal age < 20 years v maternal age 25-29 changed from 2.5 (95% confidence interval 2.0 to 3.2) to 7.0",
+   "bears_on": "Population data from Norway, 1967-93, showing young maternal age linked to SIDS incidence and changing over time"
+  },
+  {
+   "record_id": "pmid:7069877",
+   "quote": "confirms the inverse association of SIDS occurrence with maternal age, which has been reported repeatedly from previous cross-sectional analyses",
+   "bears_on": "Longitudinal confirmation of an inverse maternal age gradient in SIDS"
+  },
+  {
+   "record_id": "pmid:34572203",
+   "quote": "infants with mothers aged <20 years had 2.81 times higher risk of SIDS",
+   "bears_on": "Nationwide cohort study in Taiwan linking maternal age to SIDS risk"
+  },
+  {
+   "record_id": "pmid:34956982",
+   "quote": "Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age",
+   "bears_on": "US state-level data (North Carolina) linking young maternal age to SIDS"
+  },
+  {
+   "record_id": "pmid:32822352",
+   "quote": "the odds ratio (95% confidence interval) of mother's age ≤19 years was 11.1 (6.9-17.7) compared with ages 30-39",
+   "bears_on": "Sudden unexpected death in infancy (SUDI) in Japan: teenage mothers carry the risk"
+  }
+ ],
+ "what_is_known": "Many studies from different countries (US, Norway, Sweden, the Netherlands, Taiwan, Japan, Brazil, Australia) agree that younger mothers, especially teenagers, have higher SIDS/SUID risk. A review lists young maternal age among the risk factors identified consistently across studies. One study (CESDI) found the association weakened once cases and controls were matched on deprivation. Another found that mothers aged 40 or older were linked to the very early postnatal collapse subtype of SUID.",
+ "what_remains_open": ""
+}

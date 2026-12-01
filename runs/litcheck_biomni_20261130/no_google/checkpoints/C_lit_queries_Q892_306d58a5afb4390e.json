@@ -1,0 +1,28 @@
+{
+ "exposure_terms": [
+  "PRAMS",
+  "Pregnancy Risk Assessment Monitoring System",
+  "Phase 7",
+  "Phase 8",
+  "questionnaire revision",
+  "question wording"
+ ],
+ "outcome_terms": [
+  "prenatal counseling",
+  "provider counseling",
+  "preventive practices",
+  "health care provider discussion",
+  "postpartum counseling",
+  "anticipatory guidance"
+ ],
+ "pubmed": [
+  "(\"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\") AND (\"prenatal counseling\" OR \"provider counseling\" OR \"health care provider discussion\" OR \"preventive practices\" OR \"postpartum counseling\" OR \"anticipatory guidance\")",
+  "(\"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\") AND (\"Phase 7\" OR \"Phase 8\" OR \"questionnaire revision\" OR \"question wording\" OR trends[tiab]) AND (\"prenatal counseling\" OR \"provider counseling\" OR \"preventive practices\" OR \"health care provider discussion\")",
+  "(\"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\") AND (\"prenatal counseling\" OR \"provider counseling\" OR \"preventive practices\") AND (smoking[tiab] OR alcohol[tiab] OR \"folic acid\"[tiab] OR breastfeeding[tiab] OR \"intimate partner violence\"[tiab] OR \"safe sleep\"[tiab] OR depression[tiab])",
+  "(\"Pregnancy Risk Assessment Monitoring System\" OR \"PRAMS\") AND (\"postpartum counseling\" OR \"anticipatory guidance\" OR \"health care provider discussion\") AND (comparability[tiab] OR \"question wording\" OR \"questionnaire revision\" OR validity[tiab])"
+ ],
+ "web": [
+  "PRAMS Phase 7 vs Phase 8 questionnaire changes prenatal counseling preventive practices",
+  "PRAMS survey how many mothers report provider counseling during prenatal care over time"
+ ]
+}

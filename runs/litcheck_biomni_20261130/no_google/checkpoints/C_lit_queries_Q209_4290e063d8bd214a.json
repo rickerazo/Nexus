@@ -1,0 +1,25 @@
+{
+ "exposure_terms": [
+  "prenatal alcohol",
+  "alcohol",
+  "drinking",
+  "fetal alcohol"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden infant death",
+  "SIDS",
+  "sudden unexpected infant death",
+  "infant mortality"
+ ],
+ "pubmed": [
+  "(\"prenatal alcohol\"[tiab] OR \"maternal alcohol\"[tiab] OR alcohol[tiab] OR drinking[tiab] OR \"Alcohol Drinking\"[MeSH] OR \"Prenatal Exposure Delayed Effects\"[MeSH]) AND (\"Sudden Infant Death\"[MeSH] OR \"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+  "(\"prenatal alcohol\"[tiab] OR \"maternal alcohol\"[tiab] OR \"binge drinking\"[tiab] OR \"periconceptional alcohol\"[tiab] OR \"fetal alcohol\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (pregnancy[tiab] OR trimester[tiab] OR cohort[tiab] OR \"case-control\"[tiab])",
+  "(alcohol[tiab] OR drinking[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (\"systematic review\"[pt] OR \"meta-analysis\"[pt] OR review[tiab] OR meta-analysis[tiab])",
+  "(\"maternal alcohol\"[tiab] OR \"prenatal alcohol\"[tiab] OR alcohol[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR \"infant mortality\"[tiab]) AND (\"Safe Passage\"[tiab] OR \"Northern Plains\"[tiab] OR \"American Indian\"[tiab] OR \"population-based\"[tiab])"
+ ],
+ "web": [
+  "does drinking alcohol during pregnancy increase the risk of SIDS",
+  "prenatal alcohol and sudden infant death study"
+ ]
+}

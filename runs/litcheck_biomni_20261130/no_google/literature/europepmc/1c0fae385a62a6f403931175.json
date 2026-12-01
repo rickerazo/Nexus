@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"child death review\"[tiab] OR \"SUID Case Registry\"[tiab] OR \"National Fatality Review\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (missing[tiab] OR completeness[tiab] OR \"data quality\"[tiab] OR maternal[tiab] OR prenatal[tiab])",
+ "retrieved_at": "2026-12-01T01:58:42.516747Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

@@ -1,0 +1,324 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal mental illness\" OR \"maternal psychiatric disorder\" OR \"maternal depression\" OR schizophrenia OR \"bipolar disorder\") AND (\"sudden infant death syndrome\" OR \"SIDS\" OR \"infant mortality\") AND (cohort OR registry OR \"systematic review\" OR meta-analysis)",
+ "retrieved_at": "2026-12-01T02:21:19.814660Z",
+ "total": 1436,
+ "results": [
+  {
+   "id": "pmid:42684701",
+   "engine": "europepmc",
+   "title": "Perinatal Depression and Infant Mortality.",
+   "text": "Importance Perinatal depression is the most common maternal morbidity, but few US studies have examined whether perinatal depression is associated with infant mortality. Objectives To examine the association between maternal depressive symptoms and infant mortality, assess heterogeneity by maternal and infant demographic and socioeconomic characteristics and risk factors, and explore heterogeneity across leading causes of infant mortality. Design, setting, and participants This population-based retrospective cohort study used birth records from 2016 to 2020 linked to death records from 2016 to 2021 in New Jersey, which mandates screening for depressive symptoms in the immediate postpartum period. The cohort included singleton infants born in New Jersey between 2016 and 2020. Statistical analysis was performed between October 2025 and June 2026. Exposures Edinburgh Postnatal Depression Scale score of 10 or higher, which indicated maternal depressive symptoms. Main outcomes and measures The primary outcome was infant death within 364 days after birth. Adjusted relative risk (ARR) of infant death was estimated using log-link generalized linear models. Results Among the 414 890 infants (212 760 males [51.3%]) with complete data included in the analysis, 413 984 (99.8%) did not die and 906 (0.2%) died. Their mothers had a mean (SD) age of 30.5 (5.7) years, and 63.0% were born in the US, 60.0% were privately insured, and 70.6% completed high school or college. The infant mortality rate was 7.2 per 1000 births for infants whose mothers had depressive symptoms and 2.0 per 1000 births for infants whose mothers did not have depressive symptoms. After statistical adjustment for covariates, the relative risk of death within 364 days after birth was higher for infants of mothers with depressive symptoms compared with infants of mothers without depressive symptoms (model 2: ARR, 2.89; 95% CI, 2.36-3.54). This association was consistent across maternal race and ethnicity, educational level, insurance status, and infant preterm birth. Associations were found between maternal depressive symptoms and infant deaths with these leading causes: prematurity-related conditions (ARR, 4.07; 95% CI, 2.82-5.87), perinatal conditions (ARR, 5.12; 95% CI, 3.39-7.73), congenital malformations and chromosomal abnormalities (ARR, 3.56; 95% CI, 2.14-5.94), and sudden infant death syndrome (ARR, 2.08; 95% CI, 1.11-3.89). Conclusions and relevance In this cohort study, infants born to mothers with depressive symptoms had a higher risk of death before 1 year of age compared with infants whose mothers had no depressive symptoms. Expanding maternal depression screening and interventions for individuals with depressive symptoms is critical for improving maternal and infant health.",
+   "url": "https://europepmc.org/article/MED/42684701",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42684701",
+   "doi": "10.1001/jamanetworkopen.2026.31364",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43003672",
+   "engine": "europepmc",
+   "title": "Glucagon-like peptide-1 receptor agonists in schizophrenia spectrum disorders: A systematic review and meta-analysis of efficacy, safety and mental health outcomes.",
+   "text": "Aims The purpose of this study is to evaluate efficacy, safety and mental-health outcomes of glucagon-like peptide-1 (GLP-1) receptor agonists in adults with overweight or obesity and antipsychotic-treated schizophrenia-spectrum disorders. Methods PubMed/MEDLINE, Embase, PsycINFO, CENTRAL, Virtual Health Library (VHL) (Biblioteca Virtual em Saúde, BVS), Scopus, Web of Science and trial registries were searched on 28 August 2026. Random-effects models pooled mean difference (MD) or standardized mean difference (SMD) with 95% Wald intervals; Hartung-Knapp-Sidik-Jonkman (HKSJ) intervals were computed in parallel. Missing change-score SDs were imputed at r = 0.50 (sensitivity r = 0.25 and 0.75). Binary safety outcomes used Mantel-Haenszel risk ratios with a 0.5 continuity correction for zero cells. Results Six trials (n = 446) were pooled; three (n = 102) informed the primary outcome. The primary outcome of total symptom severity was imprecise (SMD - 0.21, 95% CI -0.60 to 0.19; HKSJ -1.02 to 0.61). Functioning, Alcohol Use Disorders Identification Test (AUDIT), Schizophrenia Quality of Life Scale (SQLS) and Brief Assessment of Cognition in Schizophrenia (BACS) were likewise imprecise; all intervals included the null. Secondary mental-health analyses were exploratory and unadjusted for multiplicity. Glucagon-like peptide-1 receptor agonists (GLP-1 RAs) reduced body weight (MD - 7.42 kg, -11.52 to -3.33; I 2 = 94%), body mass index (BMI, -2.77 kg m -2 ), waist circumference (-5.53 cm) and HbA1c (-0.36%). Gastrointestinal events were more frequent; serious adverse events were not. Weight heterogeneity tracked agent, dose, duration and antipsychotic background. Conclusions GLP-1 RAs were associated with improvements in cardiometabolic measures over 12-36 weeks, although certainty for body weight was limited by heterogeneity and risk of bias. Mental-health estimates were imprecise and did not allow a clear conclusion regarding benefit or harm. Cardiovascular events were not assessed, and no conclusions can be drawn regarding cardiovascular outcomes in this population.",
+   "url": "https://europepmc.org/article/MED/43003672",
+   "year": "2026",
+   "journal": "British journal of clinical pharmacology",
+   "pmid": "43003672",
+   "doi": "10.1002/bcp.70892",
+   "pub_types": [
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42693684",
+   "engine": "europepmc",
+   "title": "Nicotine Exposure During Gestation: From Placental Dysfunction to Long-Term Neurobehavioral Outcomes.",
+   "text": "Background Prenatal nicotine exposure (PNE) remains a significant public health concern due to persistent tobacco use, electronic nicotine delivery systems, and second-hand exposure during pregnancy. Epidemiological and experimental evidence has demonstrated that nicotine can readily cross the placenta, disrupt placental development, and interfere with tightly regulated processes of fetal organogenesis. These early perturbations are increasingly recognized as initiating a cascade of structural, functional, and molecular alterations that extend beyond gestation and influence health trajectories across the lifespan. However, existing studies are often compartmentalized by developmental stage, limiting mechanistic integration across prenatal, natal, postnatal, and later-life outcomes. Methods This review aims to (i) synthesize evidence from placental biology, developmental toxicology, neurobiology, and epigenetics to propose an integrated, life-course cascade model of PNE; (ii) delineate how nicotine-induced placental dysfunction and fetal hypoxia during prenatal development transition into structural, physiological, perinatal autonomic, and cardiorespiratory vulnerability, contributing to adverse birth outcomes and increased risk of sudden infant death syndrome; and (iii) examine how early disruption of nicotinic acetylcholine receptor mediated signaling alters neuronal differentiation, synaptic maturation, neuroimmune interactions, and stress-response pathways, leading to persistent cognitive, behavioral, and psychiatric susceptibility in postnatal life and adulthood. Emerging evidence for epigenetic reprogramming, sex-specific vulnerability, and intergenerational transmission, including paternal contributions, is also evaluated. Results Evidence synthesized across placental biology, developmental toxicology, neurobiology, and epigenetics supports a cascade in which nicotine-induced placental dysfunction and fetal hypoxia contribute to structural, physiological, perinatal autonomic, and cardiorespiratory vulnerability, adverse birth outcomes, and increased risk of sudden infant death syndrome. Early disruption of nicotinic acetylcholine receptor-mediated signaling is associated with alterations in neuronal differentiation, synaptic maturation, neuroimmune interactions, and stress-response pathways, contributing to persistent cognitive, behavioral, and psychiatric susceptibility in postnatal life and adulthood. Emerging evidence also supports roles for epigenetic reprogramming, sex-specific vulnerability, and intergenerational transmission, including paternal contributions. Conclusion By integrating temporally distinct findings into a unified mechanistic framework, this review identifies critical developmental windows and molecular targets for intervention. Such an approach is essential for advancing preventive strategies, informing public health policy, and mitigating the long-term and transgenerational consequences of nicotine exposure.",
+   "url": "https://europepmc.org/article/MED/42693684",
+   "year": "2026",
+   "journal": "Birth defects research",
+   "pmid": "42693684",
+   "doi": "10.1002/bdr2.70115",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41835709",
+   "engine": "europepmc",
+   "title": "Maternal Thyroid Disorders and Their Effects on the Metabolic Profile of Breast Milk: A Systematic Review.",
+   "text": "Human breast milk composition is inextricably linked to maternal physiology, yet the impact of thyroid dysfunction on this biological matrix remains undercharacterized. Given that lactation serves as the primary metabolic conduit for the neonate, alterations in the milk metabolic profile could have profound developmental consequences. This study investigates metabolomic and proteomic differentiations in breast milk associated with maternal thyroid abnormalities to evaluate their potential implications for infant growth and neurodevelopment. A systematic search was conducted across PubMed, Embase, Web of Science, and Scopus to identify studies investigating the impact of maternal thyroid disorders on the metabolomic and proteomic composition of human breast milk. The Newcastle-Ottawa Scale was utilized to assess the risk of bias in the selected studies. The study was also registered in the International Prospective Register of Systematic Reviews (ID: CRD420261296307). Nine studies were included in the review. The most consistent finding was a significant alteration of the milk lipidome, characterized by an increase in saturated fatty acids and a depletion of neurocritical lipids, such as glycerophospholipids and nervonic acid. Hypothyroidism was associated with reduced total protein content and downregulation of membrane proteins, including adipophilin and butyrophilin. Additionally, thyroid dysfunction correlated with decreased levels of sialylated oligosaccharides. Conversely, specific immune modulators, such as the Ig gamma-3 chain, were upregulated. Although the primary complement system components remained unchanged, a significant increase was observed in CD59, an inhibitor of complement activation. Maternal thyroid dysfunction induces profound metabolomic and proteomic alterations in breast milk, fundamentally compromising its nutritional and structural integrity. The specific depletion of neurocritical lipids and immunomodulatory oligosaccharides, along with enzymatic downregulation, suggests a mechanism underlying impaired neurodevelopment, immune susceptibility, and digestive dysfunction in the neonate. These compositional defects may drive adverse \"metabolic programming,\" predisposing offspring to immediate complications and long-term risks, including cognitive deficits and metabolic disorders. Consequently, strict management of maternal thyroid health is essential to preserve the biological quality of breast milk and optimize neonatal outcomes.",
+   "url": "https://europepmc.org/article/MED/41835709",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "41835709",
+   "doi": "10.7759/cureus.103353",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42215270",
+   "engine": "europepmc",
+   "title": "Birth outcomes for women with pre-existing mental health problems: a systematic review and meta-analysis.",
+   "text": "Objectives To synthesise evidence on the association between any diagnosed or self-reported mental health problems prior to pregnancy (pre-existing mental health problems) and birth outcomes including preterm birth (PTB), low birth weight (LBW), small for gestational age (SGA), neonatal unit (NNU) admission and mode of birth (instrumental birth, planned or unplanned caesarean section). Methods Systematic searches were conducted in MEDLINE, CINAHL, Embase and PsycINFO in December 2024 for studies examining the association between any pre-existing mental health problems and PTB, LBW, SGA, NNU admission and mode of birth. Only articles published in English were included with no restriction on year of publication. Two reviewers independently screened studies and extracted data. Study quality was assessed using the Newcastle-Ottawa Scale and Joanna Briggs Institute checklists. Random-effects meta-analyses were conducted to pool crude and adjusted ORs (aORs) and risk ratios (aRR) with 95% CIs. ORs and RRs were analysed separately. Between-study heterogeneity was quantified using the I 2 statistic. Results Of 15 467 records screened, 33 studies met the inclusion criteria. Women with any pre-existing mental health problems had higher odds and risks of adverse birth outcomes, including PTB (aOR 1.41, 95% CI 1.27 to 1.56) (aRR 1.36, 95% CI 1.21 to 1.51), LBW (aOR 1.28, 95% CI 1.22 to 1.33) (aRR 1.32, 95% CI 1.04 to 1.68), SGA (aOR 1.27, 95% CI 1.07 to 1.51) (aRR 1.34, 95% CI 1.19 to 1.51) and NNU admission (aOR 1.44, 95% CI 1.19 to 1.74). Adjusted estimates were based on multivariable models that commonly controlled for maternal age, parity and socio-demographic factors. No consistent associations were observed between pre-existing mental health problems and mode of birth. Conclusions Pre-existing mental health problems were associated with increased risks and odds of several adverse birth outcomes. These findings highlight the importance of early identification and targeted support for women with mental health problems before pregnancy to strengthen preconception and maternity care planning. Prospero registration number CRD42023485834.",
+   "url": "https://europepmc.org/article/MED/42215270",
+   "year": "2026",
+   "journal": "BMJ open",
+   "pmid": "42215270",
+   "doi": "10.1136/bmjopen-2025-106566",
+   "pub_types": [
+    "Meta-Analysis",
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42684698",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence Against Women and Mortality Among Children Younger Than 5 Years: A Systematic Review and Meta-Analysis.",
+   "text": "Importance Intimate partner violence (IPV) against women is a persistent global public health concern with lasting impacts on the health of affected women and their children. Although previous studies suggest a potential link between IPV and mortality among children younger than 5 years (under-5 mortality [U5M]), the evidence remains inconclusive. Objective To examine whether different forms of IPV are associated with under-5, infant, and neonatal mortality. Data sources Seven databases (MEDLINE, EMBASE, Global Health, PsycINFO, Scopus, Web of Science, and CINAHL) were searched from database inception to April 22, 2026. Study selection Studies were included if they examined the association between forms of IPV (any IPV or subtypes such as physical, sexual, emotional violence, or partner control behavior) and under-5, infant, and neonatal mortality. Two reviewers independently conducted study selection. Data extraction and synthesis The Preferred Reporting Items for Systematic Reviews and Meta-Analyses reporting guideline was followed. Risk of bias was assessed using the Risk of Bias in Non-randomized Studies of Exposures tool. Random-effects meta-analyses were conducted to estimate pooled odds ratios (ORs) and 95% CIs. Results Twenty-eight studies comprising 684 065 participants were included in the systematic review, of which 25 were included in the meta-analyses. IPV was associated with higher odds of U5M (OR, 1.10; 95% CI, 1.05-1.16), infant mortality (OR, 1.32; 95% CI, 1.11-1.57), and neonatal mortality (OR, 1.36; 95% CI, 1.19-1.55). Physical IPV (OR, 1.37; 95% CI, 1.17-1.61), sexual IPV (OR, 1.70; 95% CI, 1.33-2.17), and emotional IPV (OR, 1.29; 95% CI, 1.07-1.56) were associated with higher odds of neonatal mortality. Physical IPV was also associated with higher odds of infant mortality (OR, 1.20; 95% CI, 1.01-1.44). No statistically significant associations were observed between IPV subtypes and U5M. Conclusions and relevance In this systematic review and meta-analysis, IPV against women was associated with higher odds of under-5, infant, and neonatal mortality. These findings suggest the importance of addressing IPV within child health strategies.",
+   "url": "https://europepmc.org/article/MED/42684698",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42684698",
+   "doi": "10.1001/jamanetworkopen.2026.31794",
+   "pub_types": [
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42476512",
+   "engine": "europepmc",
+   "title": "COVID-19 and Global Perinatal Health: Lessons Learned on Maternal-Neonatal Outcomes, Infant Feeding Practices, and Health Care Economics across Income Settings.",
+   "text": "The coronavirus disease 2019 (COVID-19) pandemic fundamentally disrupted health care systems worldwide, with disproportionate consequences for maternal and newborn health. Pregnant individuals and neonates faced both direct clinical consequences of severe acute respiratory syndrome-coronavirus-2 (SARS-CoV-2) infection and indirect effects of health system disruption. This narrative review synthesizes global evidence on the pandemic's impact on perinatal outcomes, neonatal care, breastfeeding practices, and financial burden on health care institutions, contrasting high-income countries (HICs) and low- and middle-income countries (LMICs). PubMed, the World Health Organization (WHO), the American Academy of Pediatrics (AAP), and the Centers for Disease Control and Prevention (CDC) databases were searched for peer-reviewed publications through early 2026. The pandemic increased maternal mortality, stillbirth, and neonatal morbidity, particularly in LMICs, alongside paradoxical preterm birth reductions in some HICs. Vertical SARS-CoV-2 transmission remained infrequent. Neonatal admissions fell while acuity and length of stay increased. Breastfeeding was profoundly disrupted by inconsistent separation policies and infection control measures. Health care institutions absorbed substantial additional costs from screening programs and care pathway reorganization. COVID-19 exposed and exacerbated existing global health inequities in maternal and neonatal care. Evidence-based, context-sensitive policies from the WHO, AAP, and CDC are essential to preserve perinatal care quality during future health emergencies. · COVID-19 worsened maternal and neonatal outcomes, with LMICs bearing the greatest burden.. · Separation policies disrupted breastfeeding; breast milk was confirmed safe and protective.. · Vaccination in pregnancy reduced hospitalization by 62% and stillbirth risk by up to 45%..",
+   "url": "https://europepmc.org/article/MED/42476512",
+   "year": "2026",
+   "journal": "American journal of perinatology",
+   "pmid": "42476512",
+   "doi": "10.1055/a-2918-3933",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42463522",
+   "engine": "europepmc",
+   "title": "Foehn wind as a biometeorological stressor: effects on somatic and mental health - a narrative review.",
+   "text": "This review summarizes research on foehn wind as a complex biometeorological stressor affecting somatic and neuropsychological health with particular attention to time-lagged effects and vulnerable populations. Foehn, warm and dry winds descending mountains, are linked to decreased mental well-being and are colloquially termed \"suicide winds\" in regional folklore; however, such interpretations require scientific verification. A structured literature search and narrative review of PubMed, Web of Science, Scopus, Researchgate and Google Scholar databases, using \"foehn\", \"halny\" and \"health\" keywords in Polish and English, was conducted. Scientific articles, clinical reports, and reviews were analyzed. Studies, though limited in number, feature long observation periods and numerous participants. Research indicates a correlation between halny occurrences and increased suicide rates, aggression, and mental health deterioration, especially in predisposed individuals. Halny appears to exacerbate psychopathology during mental health crises, with stronger effects correlating with more pronounced winds. Effects are observed pre- and post-halny. While studies show a correlation between halny and worsened mental health, a direct causal link is not definitively established. Further detailed research is necessary to confirm causality and understand the mechanisms involved. This research would facilitate effective preventive measures, crucial given potential increases in halny frequency due to climate change.",
+   "url": "https://europepmc.org/article/MED/42463522",
+   "year": "2026",
+   "journal": "International journal of biometeorology",
+   "pmid": "42463522",
+   "doi": "10.1007/s00484-026-03274-6",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42708018",
+   "engine": "europepmc",
+   "title": "The Takotsubo Syndrome: Where the Sympathetic Stress Reflex and the Dive Reflex Conflict.",
+   "text": "Understanding of the pathophysiology of Takotsubo syndrome (TTS) remains incomplete. This is a hypothesis-driven editorial, proposing a new autonomic mechanism that may explain several important and puzzling features of TTS. Rather than involving a single reflex pathway, we suggest that TTS may result from the interaction and conflict of two evolutionarily conserved autonomic reflex responses. The first is the sympathetic stress response (SSR), a cardiovascular predominantly sympathomimetic reaction characterised by heightened adrenergic activity, tachycardia and cardiovascular stress. The second is the mammalian dive response (DR), a predominantly parasympathetic reflex characterised by bradycardia, peripheral vasoconstriction, and redistribution of blood flow to vital organs. Usually activated by facial wetting and afferent input through the trigeminal nerve, the DR may be initiated and certainly is moderated from the carotid bodies by way of the glossopharyngeal nerves. We propose that elements of both the SSR and the DR may be sequentially activated in TTS, producing both augmented and physiologically opposing autonomic effects. This model may help explain several recognised features of the syndrome, including the occurrence of dissecting aneurysms, particularly of the coronary arteries; the prominence of pulmonary congestion and dyspnoea; and the variability in pulse rate, with some patients presenting with bradycardia while others have tachycardia. Other aspects of the disorder remain unexplained, particularly why some persons are afflicted while others, suffering the same stress, remainsymptom-free. The TTS retains both its mystery and its evocative name.",
+   "url": "https://europepmc.org/article/MED/42708018",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42708018",
+   "doi": "10.7759/cureus.114143",
+   "pub_types": [
+    "Editorial"
+   ]
+  },
+  {
+   "id": "pmid:41200509",
+   "engine": "europepmc",
+   "title": "Psychotropic prescribing patterns during pregnancy in two South African mental health clinics.",
+   "text": "Background Given that there is a significant burden of mental illness during pregnancy, psychotropic polypharmacy during this period is commonly found in clinical practice. In South Africa, however, there is a paucity of data on the use of psychotropics during pregnancy. Methods This was a retrospective descriptive study of 303 pregnant women attending two specialised maternal mental health clinics from presentation to six weeks postpartum. Demographic data, psychiatric history, medical comorbidity, pregnancy-related, and prescription data were collected and tabulated at treatment-as-usual visits. Polypharmacy prevalence was defined as the prescription of two or more psychotropics for at least 90 days. Results A majority of the study group was diagnosed with major depressive disorder ( n = 161, 53.1%), and non-tricyclic antidepressants were the most prescribed medication class ( n = 195, 64.4%). One-third of the participants received prescriptions in all three trimesters. Polypharmacy criteria were met in 18.8% ( n = 57) of the sample population. Conclusion The prescription patterns in the study sample appeared to be in line with current international protocols. Prescribing psychotropics during pregnancy remains challenging because of the need to weigh up the potential risks of medication-related effects on the mother and baby against those of discontinuing treatment. Contribution This study may raise awareness and assist medical professionals regarding the rational use of psychotropic medication during pregnancy.",
+   "url": "https://europepmc.org/article/MED/41200509",
+   "year": "2025",
+   "journal": "Journal of the colleges of medicine of South Africa",
+   "pmid": "41200509",
+   "doi": "10.4102/jcmsa.v3i1.188",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42384052",
+   "engine": "europepmc",
+   "title": "Prenatal exposure to nicotine and postpartum depression: a systematic review and meta-analysis.",
+   "text": "Purpose Postpartum Depression (PPD) is the most common mental health complication of childbirth, and has short-term and long-term consequences for mother, child, and the entire family. PPD is a function of several factors. Prenatal exposure to nicotine (PEN) by Active Tobacco Smoking (ATS), Secondhand Smoking (SHS), or Electronic Nicotine Products (ENPs) is a major potential risk factor. This systematic review and meta-analysis aim to summarize and evaluate all evidence regarding the association between PEN and PPD. Methods We searched the following databases, PubMed, Medline, Cochrane, EMBASE, and CINHAL, for studies published between Jan.1st ,2000&Sep.19th ,2024, with the outcome PPD. Studies quality was assessed using the Newcastle-Ottawa Scale. Pooled Prevalence (PP) was calculated using the Freeman-Tukey Double Arcsine Transformation method. Pooled Odds Ratio (pooled-OR) was estimated using a random-effects model. Sensitivity analysis was conducted using the leave-one-out technique. Results Of 29 studies in the systematic review, 26 included in the meta-analysis. PP of PPD was 0.15,(95% CI[0.12-0.17]; I 2 = 99.80%,p Conclusion This meta-analysis reveals that the accumulated evidence shows a significant association between prenatal PEN and PPD; though this final finding should be interpreted cautiously due to the high heterogeneity. Therefore, the exposure-stratified estimates represent the principal findings of this meta-analysis. The findings indicates a significant association between prenatal ATS and PPD, but no clear conclusion could be drawn about prenatal SHS or ENPs use due to the limited number of studies. There is a need for future studies that prospectively assess the impact of SHS and ENP on PPD.",
+   "url": "https://europepmc.org/article/MED/42384052",
+   "year": "2026",
+   "journal": "Archives of women's mental health",
+   "pmid": "42384052",
+   "doi": "10.1007/s00737-026-01739-6",
+   "pub_types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41666148",
+   "engine": "europepmc",
+   "title": "Interventions to support parents, families and caregivers in caring for preterm or low birth weight infants at home: A systematic review and meta-analysis.",
+   "text": "The aim of this study was to determine what interventions, approaches, or strategies to support mothers/fathers/caregivers and families in caring for preterm (<37 gestational weeks) or low birthweight (<2,500g) infants in the home have been effective in improving outcomes. We conducted a systematic review and meta-analysis. A comprehensive search of relevant electronic databases, including MEDLINE, Embase, CINAHL and Cochrane Central Register of Controlled Trials was completed in September 2024. Studies were included if they utilised interventions which focused on providing support to participants (mother/father/parents, families or caregivers) to care for their infants in the home. Two reviewers independently screened papers in Covidence and extracted data. Random effects meta-analyses were undertaken. Quality of studies and certainty of evidence were assessed using CASP and GRADE, respectively. Critical outcomes based on WHO preterm and low birthweight criteria comprised infant mortality, morbidity, growth and neurodevelopment. Priority outcomes comprised breastfeeding, care seeking, parent-infant interaction, mother-child attachment and parental health and wellbeing. Forty-seven studies were included. There is some evidence that support interventions may improve outcomes related to infant mortality, improvements in infant growth, exclusive breastfeeding, infant cognitive development, immunisation uptake, and reduction in maternal stress and depression. However, the overall certainty of evidence is low or very low in the majority of studies. We conclude that interventions providing support for parents to care for infants in the home may improve outcomes for this population. There is a need for well-considered large scale support interventions, prioritised and developed with women and families.",
+   "url": "https://europepmc.org/article/MED/41666148",
+   "year": "2026",
+   "journal": "PLOS global public health",
+   "pmid": "41666148",
+   "doi": "10.1371/journal.pgph.0005690",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42719046",
+   "engine": "europepmc",
+   "title": "Transcranial direct current stimulation combined with cognitive-behavioral interventions for depressive disorders: a systematic review and meta-analysis of sham-controlled randomized trials.",
+   "text": "Introduction Depressive disorders are a prevalent psychiatric condition; major depressive disorder (MDD) specifically affects approximately 5.7% of adults worldwide and is associated with high levels of disability and disease burden. Although effective interventions are available, some patients do not achieve adequate remission or response rates. In such cases, clinicians often combine interventions to enhance outcomes. This systematic review evaluated whether adding transcranial direct current stimulation (tDCS) to cognitive-behavioral interventions (CBIs) reduces depressive symptoms and improves response and remission rates versus sham tDCS in a sample of patients with depressive disorders. Methods We searched ClinicalTrials.gov, Embase, Scopus, PubMed, Web of Science, Cochrane, PsycINFO, and Ovid from inception to October 2025. The primary outcome was reduction in depressive symptoms; response and remission rates were secondary outcomes. Standardized mean difference (SMD) and risk ratio (RR) were used as effect measures for continuous and dichotomous outcomes, respectively, within a random-effects model. Only randomized controlled trials (RCTs) selected according to the PICO framework were included. Results Ten RCTs comprising 321 patients were included. Primary analysis showed no significance between intervention and control in a sample with MDD as primary diagnosis (SMD: -0.05; 95% CI: -0.44 to 0.34; I² = 26%). Secondary analysis did not demonstrate a significant advantage over the control group for any reported outcome: depressive symptoms (SMD = -0.03; 95% CI -0.30 to 0.23; I² = 6%), response (RR = 1.08; 95% CI 0.67 to 1.74; I² = 0%), or remission (RR = 1.33; 95% CI 0.74 to 2.38; I² = 0%). Subgroup analyses of cognitive behavioral therapy (CBT) and cognitive control training (CCT) also showed no significant advantage. Conclusions In sham-controlled trials, current evidence does not demonstrate a reliable incremental benefit of adjunctive tDCS over sham when paired with heterogeneous CBIs in patients with depressive disorders. These findings should be interpreted with caution because of methodological heterogeneity in intervention parameters and insufficient statistical power. Systematic review registration https://osf.io/bf4qt/overview, identifier, 10.17605/OSF.IO/BF4QT.",
+   "url": "https://europepmc.org/article/MED/42719046",
+   "year": "2026",
+   "journal": "Frontiers in psychiatry",
+   "pmid": "42719046",
+   "doi": "10.3389/fpsyt.2026.1899231",
+   "pub_types": [
+    "Systematic Review",
+    "systematic-review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39802306",
+   "engine": "europepmc",
+   "title": "Maternal and neonatal complications of pregnant women with bipolar disorder: a systematic review and meta-analysis.",
+   "text": "Background Confidence in pregnancy outcome data for women with bipolar disorder is compromised by small cohort sizes. However, comprehensive national data have been published over the last decade, but no quantitative synthesis has been established to determine the factors associated with complications in these women. Our goal is to summarise the evidence of population-based data on obstetric complications and neonatal outcomes in women with bipolar disorder compared to women without bipolar disorder. Methods Following the Preferred Reporting Items for Systematic Reviews and Meta-analyses (PRISMA) guidelines, a comprehensive search was conducted of PubMed/MEDLINE, Embase, PsycINFO, Web of Science, and Google Scholar from inception to September 26th, 2024. Thirty-six outcomes were extracted from eligible articles for consideration. The study protocol was registered on PROSPERO (CRD42023369031). Findings Fourteen population-based retrospective cohort studies from six high-income countries (Australia, Canada, Hong-Kong, Sweden, Taiwan, and USA) involving 47,954 women with bipolar disorder and their newborns compared to 11,896,577 women without bipolar disorder, published between 2005 and 2024, were identified. During pregnancy, women with bipolar disorders seemed to exhibit an increased risk of gestational diabetes OR = 1.46, (95% Confidence Interval [1.06-2.03]; I 2 = 87%), gestational hypertension OR = 1.19 (95% CI [1.02-1.40]; I 2 = 41%), antepartum haemorrhage OR = 2.02 (95% CI [1.30-3.13]; I 2 = 67%), and pre-eclampsia or eclampsia OR = 1.20 (95% CI [1.05-1.36]; I 2 = 67%). At delivery, women with bipolar disorder were observed to face a higher risk of caesarean section OR = 1.35 (95% CI [1.26-1.45]; I 2 = 56%), and postpartum haemorrhage OR = 1.39 (95% CI [1.20-1.62]; I 2 = 0%). Their newborns also appear to be at high risks of very prematurity OR = 1.84 (95% CI [1.32-2.57]; I 2 = 74%), infant death OR = 1.77 (95% CI [1.01-3.13]; I 2 = 41%), low birth weight OR = 1.54 (95% CI [1.19-1.99]; I 2 = 70%), preterm birth OR = 1.49 (95% CI [1.29-1.72]; I 2 = 87%), small for gestational age OR = 1.28 (95% CI [1.14-1.45]; I 2 = 57%), and congenital malformations OR = 1.29 (95% CI [1.09-1.53]; I 2 = 42%). According to the AMSTAR 2 tool, these results correspond to moderate-quality evidence. Interpretation Despite substantial heterogeneity observed, our findings suggest the presence of a broad spectrum of complications that may affect both pregnant women with bipolar disorder and their newborns. These results can serve as a basis for the development of guidelines for the prevention and management of these complications. We need additional data from other countries, particularly from low-to-moderate income countries. Funding The 'Jeunes Espoirs de la Psychiatrie' (Young Hopes of Psychiatry) doctoral programme is supported by the Fondamental Foundation and sponsored by the Bettencourt Schueller Foundation.",
+   "url": "https://europepmc.org/article/MED/39802306",
+   "year": "2025",
+   "journal": "EClinicalMedicine",
+   "pmid": "39802306",
+   "doi": "10.1016/j.eclinm.2024.103007",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41712116",
+   "engine": "europepmc",
+   "title": "Environmental Chemicals and Maternal Depression During and After Pregnancy: a Scoping Review.",
+   "text": "Purpose of review There is increasing evidence that several environmental exposures may pose a risk for depression, including maternal depression. We conducted a scoping review of epidemiological evidence regarding maternal exposure to environmental chemicals and perinatal depression. Recent findings We searched PubMed, Embase, Web of Science, Dimensions, and Scopus, and summarized the findings from 27 articles that examined environmental chemical exposures and maternal depression. Studies of ambient air pollutants (N = 11) showed exposure to NO 2 and PM 10 to be most consistently associated with antenatal or postnatal depression. Studies of endocrine-disrupting chemicals, including phthalates (n = 6), per- and polyfluoroalkyl substances (PFAS, n = 6), polybrominated diphenyl ethers (PBDE, n = 3), organophosphate esters flame retardants (OPE, n = 2), and pesticides (n = 1), reported positive links with maternal depression, particularly from exposures to phthalates and PBDE. Studies of the individual and mixture of metals (n = 3) have reported mixed results. Maternal exposures to certain airborne pollutants, and chemicals from contaminated household products and food sources, are associated with maternal depression. If these findings are confirmed, reducing environmental risks may represent a promising strategy for the primary prevention of maternal depression.",
+   "url": "https://europepmc.org/article/MED/41712116",
+   "year": "2026",
+   "journal": "Current environmental health reports",
+   "pmid": "41712116",
+   "doi": "10.1007/s40572-026-00529-7",
+   "pub_types": [
+    "Scoping Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41504974",
+   "engine": "europepmc",
+   "title": "Which therapy works best for maternal depressive symptoms? A network meta-analysis of psychotherapeutic interventions.",
+   "text": "Purpose Maternal depression is a significant public health concern that can adversely affect both mothers and their children. Although various psychotherapeutic interventions have been proposed, their relative comparative efficacy remains unclear. This network meta-analysis (NMA) aimed to evaluate and compare the efficacy of different psychotherapeutic interventions in reducing maternal depressive symptoms. Methods A systematic search was conducted in the Web of Science Core Collection (Science Citation Index Expanded and Social Sciences Citation Index) to identify randomized controlled trials (RCTs) published between 1 February 2021 and 1 February 2025. Eligible studies included mothers aged ≥ 18 years who were assessed for maternal depressive symptoms using the Edinburgh Postnatal Depression Scale (EPDS) and received any form of psychotherapy. Data were extracted using a predefined format (PROSPERO ID: CRD420251010916). Random-effects models were used to perform the NMA in R, reporting mean differences (MD) with 95% confidence intervals (CIs) and P-scores. Results A total of 8 RCTs involving 2,919 participants were included. Cognitive behavioral therapy (CBT) was the only intervention that showed a statistically significant reduction in depressive symptoms compared to treatment as usual (TAU) (MD = -3.22, 95%CI: -5.91 to -0.54; p = 0.019; P-score = 0.92). Other interventions showed trends toward improvement, but these were not statistically significant (p > 0.05). Conclusion CBT emerged as the most efficacious psychotherapeutic approach in both direct and indirect comparisons, supported by statistical evidence from the NMA.",
+   "url": "https://europepmc.org/article/MED/41504974",
+   "year": "2026",
+   "journal": "Archives of women's mental health",
+   "pmid": "41504974",
+   "doi": "10.1007/s00737-025-01658-y",
+   "pub_types": [
+    "research-article",
+    "Systematic Review",
+    "Network Meta-Analysis",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40004654",
+   "engine": "europepmc",
+   "title": "The Influence of Heat on Pediatric and Perinatal Health: Risks, Evidence, and Future Directions.",
+   "text": "Children, particularly infants and those with chronic conditions, are highly vulnerable to heat-induced health risks, similarly to the elderly. This narrative review synthesizes current evidence on the impact of heat exposure on pediatric and perinatal health. A systematic literature search was conducted using PubMed/MEDLINE and manual reference checks, focusing on studies from 2000 to 2024. Findings indicate that maternal heat exposure is associated with adverse pregnancy outcomes, including pre-eclampsia, gestational diabetes, hypertension, and increased hospital admissions. Additionally, prenatal heat stress correlates with preterm birth, low birth weight, birth defects, and stillbirth. In childhood, heat-related health consequences range from heatstroke and dehydration to renal impairment, respiratory diseases, and gastrointestinal infections. Psychosocial effects, including cognitive impairment, sleep disturbances, and mental health issues, have also been reported in school-age children and adolescents. Despite strong epidemiological evidence, critical knowledge gaps remain, including the exact temperature thresholds that increase disease risk and how these thresholds vary by age and underlying health conditions. Urgent public health measures are required to mitigate these risks, while further research is needed to define exposure-response relationships and effective interventions. Addressing the rising burden of heat-related pediatric illness is essential in the context of climate change and increasing global temperatures.",
+   "url": "https://europepmc.org/article/MED/40004654",
+   "year": "2025",
+   "journal": "Journal of clinical medicine",
+   "pmid": "40004654",
+   "doi": "10.3390/jcm14041123",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43047838",
+   "engine": "europepmc",
+   "title": "Whole-genome association scans and meta-analysis identify deletions or excess homozygosity associated with head and neck cancer susceptibility.",
+   "text": "Because currently identified genetic variants and exogenous risk factors explain only a modest proportion of susceptibility to head and neck squamous cell carcinoma (HNSCC) and because deletion variants and copy number variants remain largely understudied for human complex diseases, we attempt to identify additional common genetic variants that influence HNSCC susceptibility by performing a whole-genome analysis of the association between deletions or excess homozygosity and susceptibility to HNSCC. The design of the standard genome-wide association studies is a point-wise approach to finding individual disease-associated SNPs. In contrast, we propose to use segment-wise approaches to finding small chromosomal segments of varying sizes that influence HNSCC susceptibility. We conducted two distinct whole-genome scans of associations using 733,202 SNPs, with 1,154 cases and 1,542 controls in batch 1 and 1,031 cases and 2,965 controls in batch 2, as well as the meta-analysis that synthesizes the association summary statistics from each batch. The method is designed for examining statistical evidence of marginal association of one SNP at a time in the first stage, followed by a cluster-based approach that combines the overall assessment of individual marginal associations of neighboring SNPs in distinct genomic regions in the second stage. We identified nine short candidate deleted segments in which at least 2 neighboring top SNPs (with p-value ≤1 × 10 -4 ) were overly aggregated on chromosomes 3p22.2 (batch 1), 1p31.1, 5q33.2, 11q12.3 (batch 2), 5p15.2, 6p22.2, 9q21.31, 12q12, and 12q13.12 (from meta-analysis) at a corrected 0.05 nominal significance level, adjusted for multiple comparison procedures. These short segments contain or overlap several genes: SCN5A, AK5, CARMIL1, and MUC19, which are associated with various diseases, including cardiac events, sudden infant death syndrome, colon cancer, liver cancer, HNSCC, and Crohn's disease.",
+   "url": "https://europepmc.org/article/MED/43047838",
+   "year": "2026",
+   "journal": "Frontiers in genetics",
+   "pmid": "43047838",
+   "doi": "10.3389/fgene.2026.1882302",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41941452",
+   "engine": "europepmc",
+   "title": "Maternal obesity and prenatal alcohol exposure are associated with child development: Results from the Safe Passage Study.",
+   "text": "A large body of evidence supports the role of the prenatal environment in shaping childhood development. The relative contributions of prenatal alcohol use (PAE), maternal socioeconomic, and nutritional status on child development vary in high- versus low-income settings. We analyzed data from a prospective cohort study among mother-infant dyads from Cape Town (CT), South Africa and the Northern Plains (NP), USA. The Mullen Scales of Early Learning were administered by trained assessors to evaluate cognitive, motor, and language development of 1-year old children. We used multiple linear regression models to assess standardized mean differences in development scores by (1) maternal prenatal factors, (2) delivery factors and (3) child factors within each study site. 1,728 infants from CT and 1,140 infants from the NP were included in the analyses. In CT, infants with moderate-to-high PAE had 0.17 SD (95% CI -0.30, -0.04) lower cognitive and 0.15 SD (-0.29, -0.2) lower expressive language scores compared to infants without PAE. In the NP, maternal obesity (BMI > 30 kg/m2) was significantly associated with -0.21 SD (-0.36, -0.06), and -0.13 SD (-0.27, -0.02) reductions in cognitive, and expressive language scores, respectively. Household crowding, lower levels of maternal educational attainment, prenatal maternal depression, low birthweight, admission to neonatal intensive care unit, and male sex had significant negative associations with cognitive and language development in both sites with effects ranging from -0.32 to -0.11 SDs. These results highlight the importance of assessing risk factors by populations across diverse social and cultural environments and emphasize the imperative to formulate intervention packages tailored to the local context.",
+   "url": "https://europepmc.org/article/MED/41941452",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41941452",
+   "doi": "10.1371/journal.pone.0345406",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40991263",
+   "engine": "europepmc",
+   "title": "Parental Mental Disorders and Offspring Mortality up to Middle Age.",
+   "text": "Importance Parental mental disorders are associated with increased risks of infant mortality and with several developmental, mental, and somatic health outcomes, yet their associations with long-term morality in offspring remain unknown. Objective To investigate the associations between parental mental disorders and the risk of mortality in offspring up to middle age. Design, setting, and participants This nationwide register-based cohort study used data for individuals born in Sweden from January 1973 to December 2014. Data were analyzed from October 2024 to March 2025. Exposure Parental mental disorders identified from the Patient Register. Main outcomes and measures The outcomes were offspring mortality, including deaths due to any, natural, and unnatural causes, from birth up to December 31, 2023. Cox proportional hazard models were used to estimate hazard ratios (HRs) and 95% CIs for offspring mortality according to parental mental disorders. Cousin comparison analysis was performed to assess familial confounding due to genetic and shared environmental factors. Results Among 3 548 788 offspring, 1 818 232 were male (51.2%; 635 213 exposed to parental mental disorders) and 1 730 556 were female (48.8%; 605 935 exposed to parental mental disorders). The mean (SD) age at index parental diagnosis was 15.8 (13.3) years. During a median (IQR) follow-up of 20.1 (11.5-32.5) years (age range at end of follow-up, 9-51 years), there were 12 725 deaths (7.93 per 10 000 person-years) among offspring exposed to parental mental disorders and 30 087 deaths (3.55 per 10 000 person-years) among unexposed offspring. Offspring exposed to parental mental disorders had increased risks of all-cause mortality (HR, 2.13; 95% CI, 2.08-2.18) and death due to natural (HR, 1.88; 95% CI, 1.83-1.95) and unnatural causes (HR, 2.45; 95% CI, 2.37-2.54). All major types of parental mental disorders were associated with increased risks of offspring mortality, with the HRs ranging from 1.58 (95% CI, 1.40-1.79) for eating disorders to 2.22 (95% CI, 1.89-2.62) for intellectual disability. The associations were strongest if both parents were diagnosed with mental disorders and did not differ significantly according to the affected parents' sex and the child's age at parental diagnosis. The observed associations remained similar in the cousin comparison analyses. Conclusions and relevance Offspring of parents with mental disorders had an increased risk of mortality up to the age of 51 years. The associations were observed for all major types of parental mental disorders and were strongest in case of unnatural deaths, especially when both parents were diagnosed with mental disorders. These findings emphasize the importance of providing support for families with parents with mental disorders; further studies are needed to investigate whether such support may reduce the risk of premature death in affected offspring.",
+   "url": "https://europepmc.org/article/MED/40991263",
+   "year": "2025",
+   "journal": "JAMA psychiatry",
+   "pmid": "40991263",
+   "doi": "10.1001/jamapsychiatry.2025.2572",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,305 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab]) AND (SUID[tiab] OR SIDS[tiab] OR \"sudden unexpected infant death\"[tiab]) AND (\"birth cohort\"[tiab] OR \"linked birth\"[tiab] OR \"dose-response\"[tiab] OR \"population attributable\"[tiab])",
+ "retrieved_at": "2026-12-01T01:38:51.372257Z",
+ "total": 25,
+ "results": [
+  {
+   "id": "pmid:36879656",
+   "engine": "pubmed",
+   "title": "Dose-response association between maternal smoking during pregnancy and the risk of infant death: a nationwide, population-based, retrospective cohort study.",
+   "text": "Association of timing and intensity of maternal smoking during pregnancy with all-cause and cause-specific infant death remains inconclusive. We aimed to examine the dose-response association of maternal smoking during each of the three trimesters of pregnancy with all-cause and cause-specific infant death. In this nationwide, population-based, retrospective cohort study, data were extracted from the U.S. National Vital Statistics System, 2015-2019. We included mother-infant pairs after excluding twin or multiple births, newborns with gestation age <37 weeks and those with low birthweight, mothers aged <18 years or ≥50 years, mothers with pre-existing hypertension or diabetes, and those with missing values for variables of interest. Poisson regression models were used to examine the association of different intensities and doses of maternal smoking during each of the three trimesters of pregnancy with all-cause and cause-specific infant death attributed to congenital anomalies, preterm birth, other perinatal conditions, sudden unexpected infant death, and infection. A total of 13,524,204 mother-infant pairs were included in our analyses. Maternal smoking during the entire pregnancy was associated with infant all-cause death (relative risk [RR] 1.88, 95% confidence interval [95% CI] 1.79-1.97), cause-specific death due to preterm birth (1.57, 1.25-1.98), perinatal conditions excluding preterm birth (1.35, 1.10-1.65), sudden unexpected infant death (2.56, 2.40-2.73), and infection (1.51, 1.20-1.88). The risk of infant all-cause death (RR values from 1.80 to 2.15) and cause-specific infant death by preterm birth (RR values from 1.42 to 1.74), perinatal conditions excluding preterm birth (RR values from 1.46 to 1.53), sudden unexpected infant death (RR values from 2.37 to 3.04), and infection (RR values from 1.48 to 2.69) increased with the intensity of maternal cigarette use during the entire pregnancy from 1-5 to ≥11 cigarettes. Compared with mothers who smoked during their entire pregnancy, those who smoked in the first trimester and then quit smoking in the second or third trimesters of pregnancy had a reduced risk of infant all-cause death (0.71, 0.65-0.78) and sudden unexpected infant death (0.64, 0.57-0.72). There was a dose-response association of maternal cigarette use during each of the three trimesters of pregnancy with all-cause and cause-specific infant death. In addition, mothers who are smokers in the first trimester and then quit smoking in the subsequent two trimesters are at decreased risk of infant all-cause mortality and sudden unexpected infant death compared with those who smoked during the entire pregnancy. These findings suggest that there is no safe level of maternal smoking in any trimester of pregnancy and maternal smokers should stop smoking during pregnancy to improve the survival of infants. Youth Team of Humanistic and Social Science and the Innovation Team of the \"Climbing\" Program of Shandong University (20820IFYT1902).",
+   "url": "",
+   "year": "2023",
+   "journal": "EClinicalMedicine",
+   "pmid": "36879656",
+   "doi": "10.1016/j.eclinm.2023.101858",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41911268",
+   "engine": "pubmed",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1097/JAN.0000000000000347",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:31818863",
+   "engine": "pubmed",
+   "title": "Distinct Populations of Sudden Unexpected Infant Death Based on Age.",
+   "text": "In most recent studies, authors combine all cases of sudden infant death syndrome, other deaths from ill-defined or unknown causes, and accidental suffocation and strangulation in bed as a single population to analyze sudden unexpected infant death (SUID). Our aim with this study is to determine if there are statistically different subcategories of SUID that are based on the age of death of an infant. In this retrospective, cross-sectional analysis, we analyzed the Centers for Disease Control and Prevention Birth Cohort Linked Birth/Infant Death Data Set (2003-2013: 41 125 233 births and 37 624 SUIDs). Logistic regression models were developed to identify subpopulations of SUID cases by age of death, and we subsequently analyzed the effects of a set of covariates on each group. Two groups were identified: sudden unexpected early neonatal deaths (SUENDs; days 0-6) and postperinatal SUIDs (days 7-364). These groups significantly differed in the distributions of assigned International Classification of Diseases, 10th Revision code, live birth order, marital status, age of mother, birth weight, and gestational length compared to postperinatal SUIDs (days 7-364). Maternal smoking during pregnancy was not a significant risk factor for deaths that occurred in the first 48 hours. SUEND should be considered as a discrete entity from postperinatal SUID in future studies. These data could help improve the epidemiological understanding of SUEND and SUID and provide clues to a mechanistic understanding underlying the causes of death.",
+   "url": "",
+   "year": "2020",
+   "journal": "Pediatrics",
+   "pmid": "31818863",
+   "doi": "10.1542/peds.2019-1637",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:30858347",
+   "engine": "pubmed",
+   "title": "Maternal Smoking Before and During Pregnancy and the Risk of Sudden Unexpected Infant Death.",
+   "text": "Maternal smoking during pregnancy is an established risk factor for sudden unexpected infant death (SUID). Here, we aim to investigate the effects of maternal prepregnancy smoking, reduction during pregnancy, and smoking during pregnancy on SUID rates. We analyzed the Centers for Disease Control and Prevention Birth Cohort Linked Birth/Infant Death Data Set (2007-2011: 20 685 463 births and 19 127 SUIDs). SUID was defined as deaths at <1 year of age with International Classification of Diseases, 10th Revision codes R95 (sudden infant death syndrome), R99 (ill-defined or unknown cause), or W75 (accidental suffocation or strangulation in bed). SUID risk more than doubled (adjusted odds ratio [aOR] = 2.44; 95% confidence interval [CI] 2.31-2.57) with any maternal smoking during pregnancy and increased twofold between no smoking and smoking 1 cigarette daily throughout pregnancy. For 1 to 20 cigarettes per day, the probability of SUID increased linearly, with each additional cigarette smoked per day increasing the odds by 0.07 from 1 to 20 cigarettes; beyond 20 cigarettes, the relationship plateaued. Mothers who quit or reduced their smoking decreased their odds compared with those who continued smoking (reduced: aOR = 0.88, 95% CI 0.79-0.98; quit: aOR = 0.77, 95% CI 0.67-0.87). If we assume causality, 22% of SUIDs in the United States can be directly attributed to maternal smoking during pregnancy. These data support the need for smoking cessation before pregnancy. If no women smoked in pregnancy, SUID rates in the United States could be reduced substantially.",
+   "url": "",
+   "year": "2019",
+   "journal": "Pediatrics",
+   "pmid": "30858347",
+   "doi": "10.1542/peds.2018-3325",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:36271297",
+   "engine": "pubmed",
+   "title": "Racial differences in the impact of maternal smoking on sudden unexpected infant death.",
+   "text": "Prenatal smoking increases the risk of Sudden Unexpected Infant Death (SUID). Whether exposure patterns and associations differ by race requires further study. Determine if patterns of exposure and associations between SUID and maternal smoking before and during pregnancy differ by race. Using U.S. National Center for Health Statistics linked birth/infant death files 2012-2013, we documented SUID by smoking duration and race. Maternal smoking history: never, pre-pregnancy only, and pre-pregnancy plus first, first, second, or all trimesters. Smoking was more common in non-Hispanic White (NHW) than non-Hispanic Black (NHB) mothers and more evident for both in SUID cases. The most common exposure duration is from before and throughout pregnancy (SUID: 78.3% NHW, 66.9% NHB; Survivors: 60.22% and 53.96%, respectively). NHB vs. NHW SUID rates per 1000 live births were 1.07 vs. 0.34 for non-smokers and 3.06 and 1.79 for smokers, ORs trended upward for both with increasing smoking duration. Fewer NHB mothers smoked, but both NHB and NHW groups exhibited a dose-response relationship between smoking duration and SUID. The most common duration was from before to the end of pregnancy, suggesting difficulty in quitting and a need for effective interventions.",
+   "url": "",
+   "year": "2023",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "36271297",
+   "doi": "10.1093/jnen/nlz062",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:27734747",
+   "engine": "pubmed",
+   "title": "Maternal and obstetrical predictors of sudden infant death syndrome (SIDS).",
+   "text": "Public Health initiatives, such as the \"Safe to Sleep\" campaign, have traditionally targeted infants' risk factors for the prevention of Sudden Infant Death Syndrome (SIDS). However, controversy remains regarding maternal and obstetrical risk factors for SIDS. In our study, we sought out to determine both modifiable and non-modifiable obstetrical and maternal risk factors associated with SIDS. We conducted a population-based cohort study using the CDC's Linked Birth-Infant Death data from the United States for the year 2010. The impact of several obstetrical and maternal risk factors on the risk of overall infant mortality and SIDS was estimated using unconditional regression analysis, adjusting for relevant confounders. Our cohort consisted of 4,007,105 deliveries and 24,174 infant deaths during the first year of life, of which 1991 (8.2%) were due to SIDS. Prominent risk factors for SIDS included (OR [95% CI]): black race, 1.89 [1.68-2.13]; maternal smoking, 3.56 [3.18-3.99]; maternal chronic hypertension, 1.73 [1.21-2.48]; gestational hypertension, 1.51 [1.23-1.87]; premature birth <37 weeks, 2.16 [1.82-2.55]; IUGR, 2.46 [2.14-2.82]; and being a twin, 1.81 [1.43-2.29], p < 0.0001. Relative to a cohort of infants who died of other causes, risk factors with a predilection for SIDS were maternal smoking, 2.48 [2.16-2.83] and being a twin, 1.52 [1.21-1.91], p < 0.0001. Conclusions for practice: While certain socio-demographic and gestational characteristics are important risk factors, maternal smoking remains the strongest prenatal modifiable risk factor for SIDS. We recommend the continuation of Public Health initiatives that promote safe infant sleeping practices and smoking cessation during and after pregnancy.",
+   "url": "",
+   "year": "2017",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "27734747",
+   "doi": "10.1080/14767058.2016.1247265",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32818512",
+   "engine": "pubmed",
+   "title": "Decreasing smoking during pregnancy: Potential economic benefit of reducing sudden unexpected infant death.",
+   "text": "Sudden Unexpected Infant Death (SUID) remains the leading cause of death among U.S. infants age 1-12 months. Extensive epidemiological evidence documents maternal prenatal cigarette smoking as a major risk factor for SUID, but leaves unclear whether quitting reduces risk. This Commentary draws attention to a report by Anderson et al. (Pediatrics. 2019, 143[4]) that represents a breakthrough on this question and uses their data on SUID risk reduction to delineate potential economic benefits. Using a five-year (2007-11) U.S. CDC Birth Cohort Linked Birth/Infant Death dataset, Anderson et al. demonstrated that compared to those who continued smoking, women who quit or reduced smoking by third trimester decreased the adjusted odds of SUID risk by 23% (95% CI, 13%-33%) and 12% (95% CI, 2%-21%), respectively. We applied these reductions to the U.S. Department of Health and Human Services' recommended value of a statistical life in 2020 ($10.1 million). Compared to continued smoking during pregnancy, the economic benefits per woman of quitting or reducing smoking are $4700 (95% CI $2700-$6800) and $2500 (95% CI, $400-$4300), respectively. While the U.S. obtained aggregate annual economic benefits of $0.58 (95% CI, 0.35-0.82) billion from pregnant women who quit or reduced smoking, it missed an additional $1.16 (95%CI 0.71-1.60) billion from the women who continued smoking. Delineating the health and economic impacts of decreasing smoking during pregnancy using large epidemiological studies like Anderson et al. is critically important for conducting meaningful economic analyses of the benefits-costs of developing more effective interventions for decreasing smoking during pregnancy.",
+   "url": "",
+   "year": "2020",
+   "journal": "Preventive medicine",
+   "pmid": "32818512",
+   "doi": "10.1093/aje/154.4.322",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:32304589",
+   "engine": "pubmed",
+   "title": "Factors associated with age of death in sudden unexpected infant death.",
+   "text": "This study aimed to systematically analyse the pregnancy, birth and demographic-related factors associated with age of death in sudden unexpected infant death (SUID). Data were analysed from the Centers for Disease Control and Prevention's Cohort Linked Birth/Infant Death data set (2011-2013; 11 737 930 live births). SUID was defined as deaths from sudden infant death syndrome, ill-defined causes, or accidental suffocation and strangulation in bed. There were 9668 SUID cases (7-364 days; gestation >28 weeks; 0.82/1000 live births). The odds of death at different ages were compared to determine which variables significantly affect the SUID age of death. Forty-three features indicated a significant change in age of death with two main patterns: (a) younger chronologic age at death was associated with maternal smoking and factors associated with lower socio-economic status, and (b) older age was associated with low birthweight, prematurity and admission to the neonatal intensive care unit. However, when age was corrected for gestation, these factors were associated with younger age. Factors that varied with age of death are well-documented risk factors for SUID. The majority of these risk factors were associated with younger age at death after allowing for gestational age at birth.",
+   "url": "",
+   "year": "2021",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+   "pmid": "32304589",
+   "doi": "10.1111/apa.15308",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:35620144",
+   "engine": "pubmed",
+   "title": "Maternal Smoking, Alcohol and Recreational Drug Use and the Risk of SIDS Among a US Urban Black Population.",
+   "text": "Rates of sudden infant death syndrome (SIDS) are twice as high among Black infants compared to white infants in the US. While the contribution of sleep environment factors to this disparity is known, little is known about the risk of SIDS among Black infants in relation to maternal prenatal smoking, alcohol and drug use as well as infant smoke exposure. To assess the contribution of maternal substance use during pregnancy and the potential interactions with infant bedsharing in a high-risk, urban Black population. The Chicago Infant Mortality Study (CIMS) collected data on 195 Black infants who died of SIDS and 195 controls matched on race, age and birthweight. Risk of SIDS was calculated for maternal smoking, alcohol and drug use, adjusting for potential confounding variables and other risk factors for SIDS. Interactions between these substance use variables and bedsharing were also calculated. Infants were more likely to die from SIDS if the mother smoked during pregnancy (aOR 3.90, 95% CI 1.37-3.30) and post-pregnancy (aOR 2.49, 95% CI 1.49-4.19). There was a dose response seen between amount smoked during pregnancy and risk of SIDS. Use of alcohol (aOR 2.89, 95% CI 1.29-6.99), cocaine (aOR 4.78, 95% CI 2.45-9.82) and marijuana (aOR 2.76, 95% CI 1.28-5.93) were associated with increased risk of SIDS. In the final, multivariable model controlling for sociodemographic factors and covariates, maternal smoking (aOR 3.03, 95% CI 1.03-8.88) and cocaine use (aOR 4.65, 95% CI 1.02-21.3) during pregnancy remained significant. There were significant, positive interactions between bedsharing and maternal smoking during pregnancy and post-pregnancy, alcohol use and cocaine use. Maternal use of tobacco, alcohol and cocaine during pregnancy is associated with significantly increased risk of SIDS in a Black, urban population. Reducing substance use and eliminating disparities in SIDS, sudden unexpected infant death (SUID) (also known as sudden unexpected death in infancy or SUDI) and infant mortality need to involve more than individual level education, but instead will require a comprehensive examination of the role of social determinants of health as well as a multi-pronged approach to address both maternal and infant health and wellbeing.",
+   "url": "",
+   "year": "2022",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "35620144",
+   "doi": "10.1080/10810730.2011.551990",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:22708221",
+   "engine": "pubmed",
+   "title": "Maternal smoking and alcohol consumption during pregnancy as risk factors for sudden infant death.",
+   "text": "A population based case control study was conducted to examine alcohol consumption and maternal smoking during pregnancy and the risk of SIDS in an Irish population. Each SIDS case (n = 287) was compared with control infants (n = 832) matched for date and place of birth for infants born from 1994 to 2001. Conditional logistic regression was used to investigate differences between Cases and Controls establishing Odds Ratio's (OR) and 95% Confidence Intervals (CI). Mothers who smoked were 3 times more likely to have a SIDS Case, and a dose response effect was apparent, with mothers smoking 1-10 cigarettes/day OR 2.93 (CI 1.50-5.71), and those smoking > 10 cigarettes/day OR 4.36 (CI 2.50-7.61). More Case mothers consumed alcohol during pregnancy than Control mothers and, within drinkers, the amount of alcohol consumed was also greater (p < 0.05). A dose response with frequency of drinking was apparent. The adjusted odds ratio for those consuming alcohol in all three trimesters was 3.59 (CI:1.40-9.20). Both of these risk factors are modifiable and need to be incorporated into antenatal education from a SIDS point of view.",
+   "url": "",
+   "year": "2012",
+   "journal": "Irish medical journal",
+   "pmid": "22708221",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:20547278",
+   "engine": "pubmed",
+   "title": "Infant morbidity and mortality attributable to prenatal smoking in the U.S.",
+   "text": "Although prenatal smoking continues to decline, it remains one of the most prevalent preventable causes of infant morbidity and mortality in the U.S. The aim of this study was to estimate the proportion of preterm deliveries, term low birth weight deliveries, and infant deaths attributable to prenatal smoking. Associations were estimated for prenatal smoking and preterm deliveries, term low birth weight (<2500 g) deliveries, sudden infant death syndrome (SIDS), and preterm-related deaths among 3,352,756 singleton, live births using the U.S. Linked Birth/Infant Death Data Set, 2002 birth cohort. The 2002 data set is the most recent, in which 49 states used the same standardized smoking-related question on the birth certificate. Logistic regression models estimated ORs of prenatal smoking for each outcome, and the prenatal smoking population attributable fraction was calculated for each outcome. Prenatal smoking (11.5% of all births) was significantly associated with very (AOR=1.5, 95% CI=1.4, 1.6); moderate (AOR=1.4, 95% CI=1.4, 1.4); and late (AOR=1.2, 95% CI=1.2, 1.3) preterm deliveries; term low birth weight deliveries (AOR=2.3, 95% CI=2.3, 2.5); SIDS (AOR=2.7, 95% CI=2.4, 3.0); and preterm-related deaths (AOR=1.5, 95% CI=1.4, 1.6). It was estimated that 5.3%-7.7% of preterm deliveries, 13.1%-19.0% of term low birth weight deliveries, 23.2%-33.6% of SIDS, and 5.0%-7.3% of preterm-related deaths were attributable to prenatal smoking. Assuming prenatal smoking rates continued to decline after 2002, these PAFs would be slightly lower for 2009 (4.4%-6.3% for preterm-related deaths, 20.2%-29.3% for SIDS deaths). Despite recent declines in the prenatal smoking prevalence, prenatal smoking continues to cause a substantial number of infant deaths in the U.S.",
+   "url": "",
+   "year": "2010",
+   "journal": "American journal of preventive medicine",
+   "pmid": "20547278",
+   "doi": "10.1016/j.amepre.2010.03.009",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:11236409",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome, maternal smoking during pregnancy, and the cost-effectiveness of smoking cessation intervention.",
+   "text": "This study analyzed the relationship between prenatal maternal smoking and sudden infant death syndrome (SIDS) and examined the cost-effectiveness of smoking cessation interventions. All recorded US singleton SIDS deaths from the 1995 birth cohort with birthweight exceeding 500 g were investigated. Infants with available maternal smoking data were matched with controls who survived to 1 year. Conditional logistic regression was used to estimate SIDS risks and accompanying cost-effectiveness. A total of 23.6% of singleton SIDS deaths appear to be attributable to prenatal maternal smoking. Typical cessation services available to all pregnant smokers could avert 108 SIDS deaths annually, at an estimated cost of $210,500 per life saved. Typical prenatal smoking cessation programs are highly cost-effective but have limited impact on the population incidence of SIDS.",
+   "url": "",
+   "year": "2001",
+   "journal": "American journal of public health",
+   "pmid": "11236409",
+   "doi": "10.2105/ajph.91.3.432",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:25447630",
+   "engine": "pubmed",
+   "title": "Incidence and determinants of sudden infant death syndrome: a population-based study on 37 million births.",
+   "text": "The objective of our study is to measure the incidence of sudden infant death syndrome (SIDS), estimate the birth to death interval, and identify associated maternal and infant risk factors. We carried out a population-based cohort study on 37 418 280 births using data from the Centers for Disease Control and Prevention's \"Linked Birth-Infant Death\" and \"Fetal Death\" data files from 1995 to 2004. Descriptive statistics and cox-proportional hazard models were used to estimate the adjusted effect of maternal and newborn characteristics on the risk of SIDS. There were 24 101 cases of SIDS identified for an overall 10-year incidence of 6.4 cases per 10 000 births. Over the study period, the incidence decreased from 8.1 to 5.6 per 10 000 and appeared to be most common among infants aged 2-4 months. Risk factors included maternal age <20 years, black, non-Hispanic race, smoking, increasing parity, inadequate prenatal care, prematurity and growth restriction. While the incidence of SIDS in the US has declined, it currently remains the leading cause of post-neonatal mortality, highlighting an important public health priority. Educational campaigns should be targeted towards mothers at increased risk in order to raise their awareness of modifiable risk factors for SIDS such as maternal smoking and inadequate prenatal care.",
+   "url": "",
+   "year": "2015",
+   "journal": "World journal of pediatrics : WJP",
+   "pmid": "25447630",
+   "doi": "10.1007/s12519-014-0530-9",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:10791657",
+   "engine": "pubmed",
+   "title": "Maternal pre-eclampsia/eclampsia and the risk of sudden infant death syndrome in offspring.",
+   "text": "To determine whether maternal exposure to pre-eclampsia/eclampsia during pregnancy increases the risk of sudden infant death syndrome (SIDS) in offspring, we conducted a population-based case-control study using the California linked birth and death certificate data. All infants who died of SIDS (ICD-9 code 798.0) during 1989-91 were identified as cases. More than 96% of the identified SIDS cases were diagnosed through autopsy. Ten controls who did not die from SIDS were randomly selected for each case from the birth certificate matched to the case on the year of birth. Among 2,029 cases and 21,037 controls included in the final analysis, mothers of 49 cases (2.4%) and 406 controls (1.9%) had a diagnosis of either pre-eclampsia or eclampsia noted on the birth certificate. After adjustment for maternal age, prenatal smoking, race/ethnicity, parity, maternal education, gestational age at the initial visit for prenatal care, infant year of birth and infant sex, maternal pre-eclampsia/ eclampsia during pregnancy was associated with a 50% increased risk of SIDS in the offspring (odds ratio = 1.5, 95% confidence interval 1.1, 2.0). Potential under-reporting of pre-eclampsia/eclampsia on the birth certificates was likely to be non-differential and is unlikely to explain the finding. Fetal hypoxia resulting from pre-eclampsia/ eclampsia or immunological aetiology affecting the risk of both pre-eclampsia/eclampsia and SIDS may explain the finding.",
+   "url": "",
+   "year": "2000",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "10791657",
+   "doi": "10.1046/j.1365-3016.2000.00245.x",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:8921481",
+   "engine": "pubmed",
+   "title": "Smoking during pregnancy and poor antenatal care: two major preventable risk factors for sudden infant death syndrome.",
+   "text": "In this case-control study on sudden infant death syndrome (SIDS), the magnitude of the risk factors 'maternal smoking during pregnancy' and 'poor antenatal care' was assessed and the attributable proportions of SIDS incidence estimated. Perinatal data from 190 SIDS cases, who died between 1986 and 1990 at age > 7 days and had a diagnosis of SIDS confirmed by autopsy, were compared to 5920 controls. Adjusted odds ratios (OR) and 95% confidence intervals (CI) were computed by unconditional logistic regression. The attributable risk per cent among the exposed (AR%) and the population attributable risk per cent (PAR%) were calculated. Maternal smoking during pregnancy was associated with a more than twofold risk of SIDS (OR = 2.4; 95% CI: 1.7-3.4) and showed a significant dose-response. Low numbers of antenatal care visits were also associated with an increased risk of SIDS: OR = 1.6 (95% CI: 1.1-2.3) for 4.8 consultations and 2.9 (95% CI: 1.4-5.8) for 0-3 consultations; reference: > 8 consultations. Maternal smoking during pregnancy yielded an AR% of 58% (95% CI: 42-70) and a PAR% of 28% (95% CI: 16-40). The AR% for < or = 8 antenatal care visits versus > 8 consultations was 41% (95% CI: 16-59); the PAR% 10% (95% CI: 3-17). Assuming causality, our data suggest that a reduction of the prevalence of either risk factor by population-based interventions may yield a worthwhile public health impact in terms of a substantially lower SIDS incidence.",
+   "url": "",
+   "year": "1996",
+   "journal": "International journal of epidemiology",
+   "pmid": "8921481",
+   "doi": "10.1093/ije/25.5.959",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29115964",
+   "engine": "pubmed",
+   "title": "The MATEX cohort - a Finnish population register birth cohort to study health effects of prenatal exposures.",
+   "text": "The prevalence of chronic diseases, such as immune, neurobehavioral, and metabolic disorders has increased in recent decades. According to the concept of Developmental Origin of Health and Disease (DOHaD), developmental factors associated with environmental exposures and maternal lifestyle choices may partly explain the observed increase. Register-based epidemiology is a prime tool to investigate the effects of prenatal exposures over the whole life course. Our aim is to establish a Finnish register-based birth cohort, which can be used to investigate various (prenatal) exposures and their effects during the whole life course with first analyses focusing on maternal smoking and air pollution. In this paper we (i) review previous studies to identify knowledge gaps and overlaps available for cross-validation, (ii) lay out the MATEX study plan for register linkages, and (iii) analyse the study power of the baseline MATEX cohort for selected endpoints identified from the international literature. The MATEX cohort is a fully register-based cohort identified from the Finnish Medical Birth Register (MBR) (1987-2015). Information from the MBR will be linked with other Finnish health registers and the population register to link the cohort with air quality data. Epidemiological analyses will be conducted for maternal smoking and air pollution and a range of health endpoints. The MATEX cohort consists of 1.75 million mother-child pairs with a maximum follow up time of 29 years. This makes the cohort big enough to reach sufficient statistical power to investigate rare outcomes, such as birth anomalies, childhood cancers, and sudden infant death syndrome (SIDS). The linkage between different registers allows for an extension of the scope of the cohort and a follow up from the prenatal period to decades later in life.",
+   "url": "",
+   "year": "2017",
+   "journal": "BMC public health",
+   "pmid": "29115964",
+   "doi": "10.1016/j.legalmed.2012.10.007",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:2293799",
+   "engine": "pubmed",
+   "title": "Cigarette smoking as a risk factor for sudden infant death syndrome: a population-based study.",
+   "text": "Risk factors for sudden infant death syndrome (SIDS) were examined in a prospective study based on Swedish births between 1983 and 1985. All infants surviving the first week of life were included (279,938). The overall rate of SIDS was 0.7 per 1,000 first week survivors. Elevated relative risks were associated with low maternal age, multiparity, maternal smoking, and male infants. Smoking doubled the risk and a clear dose-response relation by amount smoked was observed. Maternal smoking also seemed to influence the time of death, as infants of smokers died at an earlier age. In countries like Sweden, smoking may be the single most important preventable risk factor for sudden infant death syndrome.",
+   "url": "",
+   "year": "1990",
+   "journal": "American journal of public health",
+   "pmid": "2293799",
+   "doi": "10.2105/ajph.80.1.29",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:1415865",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and maternal smoking.",
+   "text": "Data from Missouri for the period 1980 to 1985 suggest a dose-response relationship between smoking during pregnancy and the incidence of sudden infant death syndrome (SIDS). However, data from the National Institute of Child Health and Human Development SIDS Cooperative Epidemiological Study did not support a dose-response relationship. Neither the Missouri data nor the Cooperative Study data support a relationship between the age of occurrence of SIDS and smoking during pregnancy.",
+   "url": "",
+   "year": "1992",
+   "journal": "American journal of public health",
+   "pmid": "1415865",
+   "doi": "10.2105/ajph.82.10.1380",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:11343040",
+   "engine": "pubmed",
+   "title": "A competing risk model of sudden infant death syndrome incidence in two US birth cohorts.",
+   "text": "To compare changing incidence and changing risk factors associated with sudden infant death syndrome (SIDS) in the 1989 and 1996 US birth cohorts. All available singleton births over 500 g from the 1989 linked birth-infant death file and the 1996 and 1997 Perinatal Mortality files were examined. A log-logistic survival model was used to explicitly account for declining competing risks among low birth weight infants. Controlling for maternal prenatal smoking and other confounders, SIDS incidence declined by >33% between the 2 survey years (adjusted odds ratio = 0.628 with 95% CI [0.598, 0.660]). Self-reported declines in maternal prenatal smoking were also associated with significant declines in SIDS incidence. African American infants and infants born weighing <1000 g experienced increased relative risk compared with non-Hispanic white infants born weighing >2500 g. Hispanic/Latino infants had significantly lower SIDS risk than non-Hispanic white infants in both years. Accounting for declining competing risks and other factors, relative SIDS risks among infants born between 500 and 1000 g increased over the study period. SIDS incidence sharply declined between 1989 and 1996. High incidence of SIDS in African Americans and increased relative SIDS risk for infants born weighing <1000 g require increased attention from clinicians and public health policy makers.",
+   "url": "",
+   "year": "2001",
+   "journal": "The Journal of pediatrics",
+   "pmid": "11343040",
+   "doi": "10.1067/mpd.2001.112248",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:9623395",
+   "engine": "pubmed",
+   "title": "A case-control study of smoking and sudden infant death syndrome in the Scandinavian countries, 1992 to 1995. The Nordic Epidemiological SIDS Study.",
+   "text": "To establish whether smoking is an independent risk factor for sudden infant death syndrome (SIDS), if the effect is mainly due to prenatal or postnatal smoking, and the effect of smoking cessation. The analyses were based on data from the Nordic epidemiological SIDS study, a case-control study with 244 cases and 869 controls. Odds ratios were computed by conditional logistic regression analysis. Smoking emerged as an independent risk factor for SIDS, and the effect was mainly mediated through maternal smoking in pregnancy (crude odds ratio 4.0 (95% confidence interval 2.9 to 5.6)). Maternal smoking showed a marked dose-response relation. There was no effect of paternal smoking if the mother did not smoke. Stopping or even reducing smoking was beneficial. SIDS cases exposed to tobacco smoke were breast fed for a shorter time than non-exposed cases, and feeding difficulties were also more common. Smoking is an independent risk factor for SIDS and is mainly mediated through maternal smoking during pregnancy. Stopping smoking or smoking less may be beneficial in reducing the risk of SIDS.",
+   "url": "",
+   "year": "1998",
+   "journal": "Archives of disease in childhood",
+   "pmid": "9623395",
+   "doi": "10.1136/adc.78.4.329",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  }
+ ],
+ "note": ""
+}

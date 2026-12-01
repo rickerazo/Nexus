@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal education\"[tiab] OR \"socioeconomic status\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (review[pt] OR meta-analysis[pt] OR \"systematic review\"[tiab])",
+ "retrieved_at": "2026-12-01T01:48:32.242385Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

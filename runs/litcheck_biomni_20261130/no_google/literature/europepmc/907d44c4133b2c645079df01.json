@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal age\"[tiab] OR \"teenage mother\"[tiab] OR \"teenage mothers\"[tiab] OR \"young maternal age\"[tiab] OR \"adolescent pregnancy\"[tiab] OR \"Pregnancy in Adolescence\"[MeSH Terms]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab]) AND (\"risk factors\"[MeSH Terms] OR \"risk factor\"[tiab] OR \"case-control\"[tiab] OR cohort[tiab])",
+ "retrieved_at": "2026-12-01T02:01:44.643454Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

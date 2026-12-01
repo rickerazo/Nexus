@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"preterm infant\"[tiab] OR \"premature\"[tiab]) AND (\"SIDS\"[tiab] OR \"SUID\"[tiab]) AND (\"safe sleep\" OR \"sleep position\" OR NICU)",
+ "retrieved_at": "2026-12-01T01:47:38.718409Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

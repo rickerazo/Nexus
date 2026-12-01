@@ -1,0 +1,314 @@
+{
+ "engine": "europepmc",
+ "query": "(PRAMS OR \"Pregnancy Risk Assessment Monitoring System\") AND (trends OR \"Medicaid expansion\" OR \"Affordable Care Act\") AND (\"Medicaid coverage\" OR \"insurance coverage\" OR uninsured)",
+ "retrieved_at": "2026-12-01T02:12:16.117970Z",
+ "total": 259,
+ "results": [
+  {
+   "id": "pmid:42774999",
+   "engine": "europepmc",
+   "title": "Marketplace coverage during pregnancy: what can we learn from state-level variation?",
+   "text": "Introduction Little is known about the role of the Affordable Care Act Marketplaces in providing health insurance coverage for pregnant women. Methods Using PRAMS survey data from 2018-2019 from 36 states and Washington, DC, we estimated the percentage of women with a pregnancy resulting in live birth who had Marketplace coverage during pregnancy, overall, by state, by federal poverty level (FPL) categories, and by state-based vs federal Marketplace status. We also describe the preconception and postpartum insurance status and sociodemographic and health characteristics of pregnant Marketplace enrollees. Results Overall, 4.9% of women who had a live birth had Marketplace coverage during pregnancy in 2018-2019. This percentage varied by state (1.6% in Iowa to 13.1% in Maryland) and was significantly higher in state-based Marketplaces vs federally-run/facilitated Marketplaces (8.0% vs 3.5%) and among premium subsidy-eligible women (ie, Conclusion Marketplace coverage is a small, but important coverage source for women who had a live birth, insuring 1 in 20 women in our sample. The extent to which pandemic-era and recent policies affected Marketplace coverage of this population merits further investigation.",
+   "url": "https://europepmc.org/article/MED/42774999",
+   "year": "2026",
+   "journal": "Health affairs scholar",
+   "pmid": "42774999",
+   "doi": "10.1093/haschl/qxag233",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41329885",
+   "engine": "europepmc",
+   "title": "New York's Basic Health Program Increased Subsidized Insurance Coverage From Preconception To The Postpartum Period.",
+   "text": "Prepregnancy access to care and continuous health insurance coverage from preconception to postpartum are modifiable drivers of maternal health. The Basic Health Program (BHP) provision of the Affordable Care Act (ACA) allows states to provide low-income people with earnings above the Medicaid income threshold with insurance coverage that is more affordable than Marketplace plans. This study used data from the Pregnancy Risk Assessment Monitoring System from the period 2015-20 and a difference-in-differences design to evaluate the impact of New York's BHP on two insurance outcomes: preconception coverage through New York's state BHP or Marketplace and continuous publicly subsidized coverage during and after pregnancy following prepregnancy BHP or Marketplace coverage. Compared with coverage in comparison states with no BHP, New York's BHP increased preconception BHP and Marketplace coverage by 8.8 percentage points and increased continuous publicly subsidized coverage pre- to postpregnancy by 6.9 percentage points. The BHP was not associated with a change in preconception uninsurance. The BHP could be an important state-level policy to improve coverage affordability and stability from preconception to the postpartum period, especially given the present uncertainty of federal funding for Medicaid and Marketplace coverage.",
+   "url": "https://europepmc.org/article/MED/41329885",
+   "year": "2025",
+   "journal": "Health affairs (Project Hope)",
+   "pmid": "41329885",
+   "doi": "10.1377/hlthaff.2025.00773",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:41698447",
+   "engine": "europepmc",
+   "title": "Racial Inequities in Postpartum Coverage During Medicaid Continuous Coverage: Evidence From Affordable Care Act Expansion Versus Nonexpansion States.",
+   "text": "Introduction Extending pregnancy Medicaid coverage to 12 months after delivery is a key strategy to reduce maternal morbidity and mortality and may be most impactful among states that did not expand Medicaid as part of the Affordable Care Act. The continuous Medicaid coverage provision enacted at the onset of the COVID-19 pandemic provides a natural experiment to test the impact of postpartum Medicaid extension policies. Methods A cross-sectional pre-post design was used to estimate changes in postpartum insurance after the introduction of continuous Medicaid coverage. Using 2016-2023 American Community Survey data, non-Hispanic Black and non-Hispanic White respondents aged 19-50 years who gave birth in the previous 12 months were included (N=157,016). Postpartum insurance was categorized as Medicaid, private, or uninsured. Linear regression models compared expansion with nonexpansion states within Black and White respondents for each year before and after continuous coverage, with 2019 as the reference year. Covariate-adjusted regressions included respondents' age, employment status, and household income. Results Prepandemic uninsurance rates among Black women were 16.5% in nonexpansion states and 6.4% in expansion states, and among White women, they were 11.1% and 5.4%, respectively. Among Black women, uninsurance decreased after continuous coverage in nonexpansion states only. For example, in 2023, Black postpartum uninsurance decreased in nonexpansion states by 5.2 percentage points more (95% CI= -8.9, -1.5) than in expansion states; this was driven by a 3.9 percentage points larger gain in Medicaid in nonexpansion states than in expansion states (95% CI= -1.8, 9.6). Among White women, uninsurance decreases in 2021-2023 were also larger in nonexpansion states but were driven by gains in private insurance. As a result, Black-White disparities in postpartum uninsurance remained unchanged. Conclusions Postpartum uninsurance decreased among Black women in nonexpansion states after continuous coverage, but racial inequities persisted.",
+   "url": "https://europepmc.org/article/MED/41698447",
+   "year": "2026",
+   "journal": "American journal of preventive medicine",
+   "pmid": "41698447",
+   "doi": "10.1016/j.amepre.2026.108320",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41758525",
+   "engine": "europepmc",
+   "title": "Medicaid Continuous Coverage Requirement and Postpartum Hospitalization.",
+   "text": "Importance In 2020, all US states adopted the Families First Coronavirus Response Act Medicaid continuous coverage requirement (CCR), which prevented disenrollment from Medicaid. This policy effectively extended pregnancy-related Medicaid eligibility beyond the previous end date of 60 days post partum. Objective To determine whether the CCR was associated with a change in postpartum hospitalization rates for mothers covered by Medicaid during their delivery. Design, setting, and participants This cohort study was conducted from December 2023 to March 2025 at all nonfederal acute care hospitals in 20 states using data from the Healthcare Cost and Utilization Project's State Inpatient Databases from 2018 through 2021. Participants included mothers aged 18 to 55 years who had Medicaid-paid deliveries (based on the primary expected payer) from January 2018 to June 2021; they were followed up for 180 days post partum. Exposures State-level postpartum uninsured rate among mothers with Medicaid-paid deliveries that occurred from 2018 to 2019 (before the CCR was implemented in 2020). Residency in states with an uninsured rate above the median was considered to be high exposure (ie, a greater share of the state population had the potential to benefit from the CCR) and residency in states with a preperiod uninsured rate below the median was considered low exposure. Main outcomes and measures Probability of a mother being hospitalized 1 to 60 days post partum (covered under previous Medicaid eligibility rules) and 61 to 180 days post partum (newly covered under the CCR). Results A total of 2 024 214 mothers (mean age, 27.5 [95% CI, 27.5-27.5] years) with Medicaid-paid deliveries were identified. The sample included 550 881 deliveries by Hispanic mothers (27.2%), 490 586 deliveries by non-Hispanic Black mothers (24.2%), 744 945 deliveries by non-Hispanic White mothers (36.8%), 200 639 deliveries by mothers of other races and ethnicities (9.9%), and 37 163 deliveries by mothers with missing race and ethnicity data (1.8%). Among the full sample, 931 452 mothers (mean age, 27.1 [95% CI, 27.71-27.2] years) resided in high-exposure states and 1 092 762 mothers (mean age, 27.8 [95% CI, 27.8-27.8] years) resided in low-exposure states. In adjusted difference-in-differences models, the rate of hospitalization per 1000 Medicaid-paid deliveries at 61 to 180 days post partum decreased (adjusted β coefficient, -1.4; 95% CI, -2.5 to -0.3) in high-exposure states compared with low-exposure states, a 10.9% decrease relative to the preperiod mean (12.9; 95% CI, 12.6 to 13.2) in high-exposure states. The analogous estimate for the hospitalization rates 1 to 60 days post partum was not statistically significant (-0.7 [95% CI, -2.0 to 0.5] per 1000 Medicaid-paid deliveries). Conclusions and relevance Findings of this study suggest that residency in high-exposure states was associated with a reduction in hospitalizations for mothers 61 to 180 days post partum (the period newly covered by extended Medicaid coverage). Extended Medicaid coverage may help to improve postpartum health and reduce adverse events among mothers with low income.",
+   "url": "https://europepmc.org/article/MED/41758525",
+   "year": "2026",
+   "journal": "JAMA health forum",
+   "pmid": "41758525",
+   "doi": "10.1001/jamahealthforum.2025.6872",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41140112",
+   "engine": "europepmc",
+   "title": "Teenage Pregnancy Insurance Access, Outcome Disparities, and State Medicaid Expansion.",
+   "text": "Teenagers who give birth in the United States have known risks for morbidity. This population often has limited access to care. This study examined the association of state Medicaid expansion with insurance attainment, adequate prenatal care, maternal hypertension, and maternal diabetes, and investigated racial and ethnic disparities, using a cross-sectional 2019 national database. Multivariable logistic regression analyses were performed. Teenagers in Medicaid expansion states were more likely to acquire insurance during pregnancy ( P < .001). State Medicaid expansion status was not associated with prenatal care adequacy, maternal hypertension, or diabetes, but significant racial/ethnic disparities existed. Compared with non-Hispanic white teenagers, non-Hispanic black teenagers had increased odds of inadequate prenatal care (odds ratio [OR] = 1.77, 95% confidence interval [CI] = 1.02, 3.05) and hypertension (OR = 2.18, 95% CI = 1.23, 3.86), and Hispanic teenagers had increased odds of diabetes (OR = 3.72, 95% CI = 1.05, 13.13). Focused efforts to improve perinatal health among pregnant teenagers are important for this high-risk group.",
+   "url": "https://europepmc.org/article/MED/41140112",
+   "year": "2026",
+   "journal": "Clinical pediatrics",
+   "pmid": "41140112",
+   "doi": "10.1177/00099228251383841",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42638264",
+   "engine": "europepmc",
+   "title": "Abortion Policy as Structural Sexism: An Analysis of Shame-Inducing Counseling Laws and Birth Outcomes.",
+   "text": "Both pre- and post- Dobbs research has found that policies restricting abortion access are associated with an increased risk of adverse maternal and fetal outcomes. Previous research demonstrates stigma within reproductive health as a fundamental cause of health inequalities. In this study, we differentiate between state-level policies that restrict access to care compared to policies that foster uncertainty, stigmatize, or induce shame among abortion seekers through mandated counseling. Using data from the Pregnancy Risk Assessment Monitoring System survey (2011-2019), we estimate general linear models (N = 307,692) showing that for each additional shame-inducing abortion policy in a state's mandated counseling laws, birthing people were 3% more likely to have a preterm birth (risk ratio [RR] = 1.03; p p < 0.001). We argue that the association between shame-inducing policy measures and adverse birth outcomes reflects an understudied feature of structural sexism that shapes reproductive health outcomes.",
+   "url": "https://europepmc.org/article/MED/42638264",
+   "year": "2026",
+   "journal": "Journal of health and social behavior",
+   "pmid": "42638264",
+   "doi": "10.1177/00221465261475141",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42985654",
+   "engine": "europepmc",
+   "title": "Maternal Health Trends and Disparities in Hawai'i: Visualizing Pregnancy Risk Assessment Monitoring System Data Through an Interactive Shiny Web Application.",
+   "text": "Significant racial and socioeconomic disparities persist in maternal health outcomes in Hawai'i, particularly among Native Hawaiian, Pacific Islander, and other historically marginalized populations. While the Pregnancy Risk Assessment Monitoring System (PRAMS) offers robust maternal health surveillance data, few tools exist to dynamically explore this information at the state level. The objective of this study was to develop and deploy an interactive data visualization tool using Hawai'i PRAMS data to examine maternal health patterns stratified by race, education level, and socioeconomic status. The authors developed an R Shiny web application using publicly available PRAMS data from 2000 to 2022 (Phases 4-8). The application includes a trend-display tab using survey-weighted estimates and a logistic regression tab examining adjusted associations between demographic factors and maternal outcomes. Both features account for the complex survey design. A total of 32 710 responses were analyzed. The application displayed differences across racial, educational, and socioeconomic groups, while cross-phase comparisons were treated as exploratory because questionnaire items and coding changed over time. Multivariable logistic regression identified associations between demographic characteristics and selected maternal health outcomes. This tool offers an accessible platform for exploring maternal health data in Hawai'i and supports hypothesis generation and data-informed discussion among researchers, public health professionals, and policymakers.",
+   "url": "https://europepmc.org/article/MED/42985654",
+   "year": "2026",
+   "journal": "Hawai'i journal of health & social welfare",
+   "pmid": "42985654",
+   "doi": "10.62547/dbyw5314",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42824065",
+   "engine": "europepmc",
+   "title": "More expansive state supplemental nutrition assistance program eligibility, intimate partner violence, and mental health during the preconception, prenatal, and postpartum periods.",
+   "text": "Background Intimate partner violence (IPV) and depressive symptoms are major public health concerns during the preconception, prenatal, and postpartum periods and are shaped by both interpersonal and structural conditions, including economic hardship and food insecurity. State-level Supplemental Nutrition Assistance Program (SNAP) eligibility policies, including eliminating the SNAP asset test and increasing the SNAP income limit under broad-based categorical eligibility (BBCE), influence access to food assistance and may be associated with maternal well-being. Methods We conducted a repeated cross-sectional analysis of data from 66,677 women with lower income in the 2016-2020 Pregnancy Risk Assessment Monitoring System. We categorized states as having two BBCE policies, one BBCE policy, or no BBCE policies, reflecting more expansive SNAP eligibility. We conducted log-binomial regression with generalized estimating equations to calculate adjusted prevalence ratios (PRs) and 95% confidence intervals (CIs), estimating associations of state BBCE policies with preconception and prenatal physical IPV and postpartum depressive symptoms. Results Compared to women in states with no BBCE policies, those in states with both BBCE policies had a lower prevalence of preconception and prenatal physical IPV (PR: 0.79, 95% CI: 0.66-0.94) and postpartum depressive symptoms (PR: 0.83, 95% CI: 0.75-0.93). Estimates for states with one BBCE policy were smaller and less precise but also suggested a decreased prevalence of preconception and prenatal physical IPV and postpartum depressive symptoms compared to states with no BBCE policies (PR = 0.80, 95% CI: 0.64-1.00; PR = 0.91, 95% CI: 0.81-1.03, respectively). Conclusions Results suggest that structural conditions shaping access to economic resources may represent a pathway through which risk for IPV and maternal mental health challenges can be prevented.",
+   "url": "https://europepmc.org/article/MED/42824065",
+   "year": "2026",
+   "journal": "SSM - population health",
+   "pmid": "42824065",
+   "doi": "10.1016/j.ssmph.2026.101969",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42297238",
+   "engine": "europepmc",
+   "title": "Disparities in Longer-term Breastfeeding Practices and Postpartum Mental Health After the 2022 Formula Crisis.",
+   "text": "Objective To evaluate the longer-term impacts of the 2022 infant formula crisis on breastfeeding and mental health among historically socioeconomically disadvantaged groups. Methods We used 2017-2022 national serial cross-sectional data from the US Pregnancy Risk Assessment Monitoring System (N=193,383) to compare changes in breastfeeding initiation, breastfeeding duration, and postpartum depressive symptoms before (January 2017-January 2022) versus after (February-December 2022) the infant formula crisis. We compared pre-post trends among participants versus non-participants in the Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) and by race and ethnicity, akin to a difference-in-differences study design. Results Trends (i.e., slopes) in the outcomes were similar among WIC participants and non-participants and by race and ethnicity before the formula crisis occurred. However, among WIC participants (relative to non-participants), the formula crisis was associated with increased breastfeeding initiation (3.2 percentage point [pp]; 95% CI: 2.4, 4.0) and duration (0.46 weeks; 95% CI: 0.24, 0.69), and no change in depressive symptoms. Among non-Hispanic Black respondents (relative to non-Hispanic White respondents), there was an increase in breastfeeding initiation (4.9pp; 95% CI: 3.7, 6.0), duration (0.61 weeks; 95% CI: 0.30, 0.92), and depressive symptoms (0.10-points; 95% CI: 0.02, 0.18). Conclusion The formula crisis resulted in increased breastfeeding among historically marginalized groups, likely because it differentially disrupted access to formula among these populations. However, the concurrent rise in postpartum depressive symptoms suggests that this was a disproportionately stressful exposure for these individuals, highlighting the need for more comprehensive family support systems and policies in the postpartum period.",
+   "url": "https://europepmc.org/article/MED/42297238",
+   "year": "2026",
+   "journal": "Academic pediatrics",
+   "pmid": "42297238",
+   "doi": "10.1016/j.acap.2026.103349",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42596936",
+   "engine": "europepmc",
+   "title": "Targeted regulation of abortion providers and infant mortality.",
+   "text": "Introduction Abortion restrictions on pregnant people, such as those that limit gestational age or ban abortion altogether, have been associated with infant mortality, but little is known about whether laws restricting abortion providers and clinics providing abortions have similar associations. This study examines the association between laws that restrict abortion providers, known as TRAP (targeted regulations of abortion providers) laws, and infant mortality on a state level. Methods This cross-sectional analysis was performed utilizing 2016-2021 Phase 8 data from the Pregnancy Risk Assessment Monitoring System (PRAMS). PRAMS data were linked with Guttmacher Institute data about state TRAP laws from 2016 to 2021. Infant death rates were calculated using PRAMS data of self-reported infant deaths. Multivariable Poisson regression testing the association between the existence of TRAP laws in a state and infant mortality was performed, adjusting for individual-level sociodemographic factors available in PRAMS. The exposure was defined as the existence of at least one TRAP law in a state during the study period. Results Among 178,210 participants, representing a weighted population of 9,099,586 birthing people, 47.5% people lived in states ( n = 19) that had at least one TRAP law during the study period. Overall, 0.4% of participants reported an infant death. In adjusted analysis, there was a 36% greater likelihood of infant mortality (adjusted incident rate ratio [aIRR], 1.36; 95% confidence interval [CI], 1.13-1.63) in states with TRAP laws in comparison to those without TRAP laws. Conclusions TRAP laws are associated with a greater likelihood of infant mortality, even after accounting for potential individual-level confounders. Restricted access to abortion may result in people with high-risk maternal or fetal health conditions continuing pregnancy rather than receiving desired abortion services.",
+   "url": "https://europepmc.org/article/MED/42596936",
+   "year": "2026",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42596936",
+   "doi": "10.1002/pmf2.70320",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40716104",
+   "engine": "europepmc",
+   "title": "State Public Coverage of Pregnant Undocumented Immigrants and Prenatal Insurance Uptake.",
+   "text": "Policy Points Twenty-four states and the District of Columbia offer public insurance to pregnant undocumented immigrants who are income eligible for Medicaid. We found that residing in a state with public coverage of pregnant undocumented immigrants was associated with increased prenatal Medicaid coverage among immigrants and was not associated with corresponding reductions in private or other insurance coverage. Offering state public insurance to pregnant undocumented immigrants could increase immigrants' access to insurance coverage and recommended care during pregnancy. Context Health insurance coverage increases access to recommended pregnancy care, but undocumented immigrants are not eligible for pregnancy Medicaid coverage without state uptake of alternative policy options. Twenty-four states and the District of Columbia (DC) offer public insurance to undocumented immigrants who are income eligible for pregnancy Medicaid through the Children's Health Insurance Program From-Conception-to-End-of-Pregnancy option or state funds. Our objective was to examine the association between residing in a state with public insurance coverage for pregnant undocumented immigrants and prenatal insurance coverage among low-income immigrants. Methods We used 2016 to 2021 Pregnancy Risk Assessment Monitoring System responses linked to maternal nativity from birth certificate records from 19 states and DC. We compared the prevalence of any insurance, Medicaid insurance, and private or other insurance coverage of prenatal care between Medicaid income-eligible immigrants and nonimmigrants. We then estimated the association between state public coverage policy and prenatal insurance coverage among immigrants using linear regression models. Findings The study included 47,370 adults (13,271 immigrants and 34,099 nonimmigrants) who were income eligible for pregnancy Medicaid. In the ten included states with public coverage of pregnant undocumented immigrants, the proportion of immigrants with any insurance for prenatal care was 16.9 percentage points higher (95% CI, 14.9-18.9) compared with the proportion of immigrants in states without such coverage. In policy-adopting states, the proportion of immigrants with Medicaid for prenatal care was also 16.9 percentage points higher (95% CI, 14.1-19.7) compared with immigrants in nonpolicy-adopting states. We did not find differences by state coverage policy in having had private insurance coverage for prenatal care. Conclusions Providing state public insurance coverage to undocumented immigrants during pregnancy may increase overall prenatal insurance coverage by expanding access to Medicaid. We did not find evidence that extending public coverage to this population crowds out other insurance options.",
+   "url": "https://europepmc.org/article/MED/40716104",
+   "year": "2025",
+   "journal": "The Milbank quarterly",
+   "pmid": "40716104",
+   "doi": "10.1111/1468-0009.70040",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:41001595",
+   "engine": "europepmc",
+   "title": "Association of Insurance Changes With Postpartum Prescription Contraception Uptake.",
+   "text": "Objective To assess the association between postpartum insurance churn and postpartum contraception, with specific attention to race, ethnicity, language, and Medicaid expansion status. Methods We conducted a retrospective cohort study with Pregnancy Risk Assessment Monitoring System survey data (2012-2020) from 42 states. Insurance status, assessed more than 2 months after childbirth, was categorized as continuous insurance, insurance loss, discontinuous Medicaid-to-private, discontinuous private-to-Medicaid, continuous uninsurance, and gain of insurance. We used logistic regression to estimate odds ratios with 95% CIs for insurance status and use of prescription contraception methods, compared with nonprescription and no method, and adjusted for age, race and ethnicity, language, marital status, percent of federal poverty level, education, and birth year. We considered the interaction between state Medicaid expansion and insurance status and stratified analyses by race, ethnicity, and language. Results Of 223,430 respondents, 78.9% held continuous insurance from childbirth to more than 2 months postpartum and 10.2% lost insurance. Compared with continuous insurance, the adjusted odds ratio (95% CI) for prescription postpartum contraception was 0.74 (0.71-0.78) for insurance loss, 0.90 (0.84-0.97) for discontinuous private-to-Medicaid, and 1.04 (0.98-1.10) for discontinuous Medicaid-to-private. There was no evidence for an interaction between living in states with Medicaid expansion and insurance status. Of respondents without Medicaid expansion, 14.0% (95% CI, 13.6-14.3) experienced insurance loss compared with 6.8% (95% CI, 6.6-7.0) with Medicaid expansion. There was a significant interaction between insurance discontinuity and race, ethnicity, and language. Nearly half of the Hispanic Spanish-language respondents (47.5%) experienced insurance loss postpartum. Conclusion Insurance loss more than 2 months postpartum was associated with decreased odds of prescription contraception. Populations that experience higher rates of insurance loss include respondents in states without Medicaid expansion and Hispanic Spanish-language respondents. Medicaid and insurance policies have important roles in enabling coverage for contraceptive access across racial and ethnic groups during the postpartum period.",
+   "url": "https://europepmc.org/article/MED/41001595",
+   "year": "2024",
+   "journal": "O&G open",
+   "pmid": "41001595",
+   "doi": "10.1097/og9.0000000000000047",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41050852",
+   "engine": "europepmc",
+   "title": "Did the Medicaid expansion improve immunization among U.S. pregnant women?",
+   "text": "Objectives Affordable Care Act (ACA) Medicaid expansion increased financial eligibility of low-income individuals. Its effects are mixed on influenza vaccination and unknown for Tetanus, Diphtheria, and Acellular Pertussis (Tdap) vaccination among pregnant women in the United States. We aim to address mixed and missing evidence in literature. Methods We merged 44,320 pregnant women from 2011 to 15 Pregnancy Risk Assessment Monitoring System with National Welfare Data by residency. Treatment group included Medicaid enrollees in post-ACA expansion states. Control included non-Medicaid enrollees in expansion states and all individuals in non-expansion states. We employed triple-difference method to estimate Medicaid expansion treatment effects on individual vaccination probabilities, and associations with socioeconomics and demographics. Results Treatment group did not differ from control to vaccinate due to Medicaid expansion. Additionally, post-ACA Medicaid enrollees were 4.5-9 % less likely to vaccinate than pre-ACA non-Medicaid enrollees. Medicaid enrollees in expansion states were 2.5 % less likely to vaccinate against influenza than non-Medicaid enrollees in non-expansion states. African Americans were 4-5 % less likely, while Native Americans were 3-7 % more likely, to vaccinate than counterparts. Those with low parity and college education were 3.2-5.4 % and 4.8-10.6 % more likely to vaccinate. Individuals in high-poverty states were 0.6 % less likely to receive the influenza vaccine. Conclusions We contributed different national data on understudied populations and the triple-difference method to the literature. Income-based Medicaid expansion did not increase the likelihood of vaccination among pregnant women. Non-income-based policies may target Medicaid-enrolled pregnant women in expansion states for influenza vaccination. Future interventions may target high-parity, low-education, and African American pregnant women in high-poverty non-expansion states.",
+   "url": "https://europepmc.org/article/MED/41050852",
+   "year": "2025",
+   "journal": "Preventive medicine reports",
+   "pmid": "41050852",
+   "doi": "10.1016/j.pmedr.2025.103214",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40135503",
+   "engine": "europepmc",
+   "title": "Association of COVID-19 Continuous Enrollment With Self-Reported Postpartum Medicaid Continuity and Coverage Inequities.",
+   "text": "Objective To examine the impact of extended postpartum Medicaid eligibility under the Families First Coronavirus Response Act (FFCRA) on self-reported postpartum insurance status among prenatal Medicaid recipients, and differences by state Medicaid expansion status and race, and ethnicity. Study setting and design We used a global polynomial linear regression discontinuity design (RDD) approach to estimate the effect of extended postpartum Medicaid eligibility during the FFCRA on changes in self-reported postpartum Medicaid, private coverage, and uninsurance. This approach compares individuals who gave birth before FFCRA exposure with those who gave birth during extended postpartum Medicaid eligibility, using birth timing to determine FFCRA exposure. We estimated RDD models overall, by state Medicaid expansion status, and by race and ethnicity. Data sources and analytic sample This study used 2018-2021 Pregnancy Risk Assessment Monitoring System data, a multi-state survey of individuals with a recent live birth, and a sample of prenatal Medicaid recipients age 20 or older in 29 study jurisdictions. Principal findings In adjusted RDD models, extended Medicaid eligibility was associated with a 10.7 percentage point (pp) (95% CI: 8.7, 12.6) increase in postpartum Medicaid, a 3.5 pp (95% CI: -5.2, -1.8) decrease in postpartum private coverage, and a 6.5 pp (95% CI: -8.0, -5.0) decrease in postpartum uninsurance. In stratified RDD models, we found larger increases in postpartum Medicaid and larger decreases in uninsurance in non-expansion states than in Medicaid expansion states. In RDD models by race and ethnicity, we found similar increases in postpartum Medicaid and similar decreases in postpartum uninsurance among non-Hispanic Black respondents, Hispanic respondents, and non-Hispanic White respondents. Conclusions We found significant improvements in postpartum Medicaid continuity and reductions in uninsurance during extended postpartum Medicaid eligibility. Postpartum Medicaid extensions under the American Rescue Plan could help maintain some coverage gains under the FFCRA.",
+   "url": "https://europepmc.org/article/MED/40135503",
+   "year": "2025",
+   "journal": "Health services research",
+   "pmid": "40135503",
+   "doi": "10.1111/1475-6773.14618",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41236742",
+   "engine": "europepmc",
+   "title": "Medicaid Coverage of Dental Services and Dental Hygiene During Pregnancy.",
+   "text": "",
+   "url": "https://europepmc.org/article/MED/41236742",
+   "year": "2025",
+   "journal": "JAMA network open",
+   "pmid": "41236742",
+   "doi": "10.1001/jamanetworkopen.2025.44148",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39402851",
+   "engine": "europepmc",
+   "title": "Effects of the continuous Medicaid coverage provision of the family first coronavirus response act on postpartum Medicaid coverage, depression symptoms, and birth control use.",
+   "text": "Objective The 2020 Family First Coronavirus Response Act (FFCRA) extended Medicaid coverage for enrollees without rechecking eligibility. Before that, women were eligible for Medicaid coverage up to 60 days postpartum. We examine the FFCRA's effect on Medicaid postpartum coverage, depression symptoms, and birth control use beyond 60 days after delivery. Data sources and setting We use data from the 2016-2021 Pregnancy Risk Assessment Monitoring System (PRAMS). The primary sample includes 56,828 women who were income eligible up to 60 days postpartum or beyond in their state. Study design We employ a difference-in-differences design comparing outcomes before and after the FFCRA between women who were not income eligible for Medicaid coverage beyond 60 days postpartum in their state and those who were income eligible. We estimate models without and with controlling for state-specific trends in outcomes over time. Data collection/extraction methods N/A. Principal findings There is an 8.1 percentage-point increase in the likelihood of having Medicaid coverage without controlling for state-specific trends, and 5.4 percentage-points when controlling for state-specific trends (both p Conclusion Following the FFCRA, there was an increase in Medicaid coverage beyond 60 days postpartum among women who would have been income ineligible for Medicaid after 60 days. However, there is a less pronounced effect on likelihood of being uninsured, which might be partly due to some switching from private to Medicaid coverage. There were no discernable effects on depression symptoms and birth control use. Examining additional health and health care utilization measures over a longer postpartum period is needed to further understand the FCCRA effects on these outcomes.",
+   "url": "https://europepmc.org/article/MED/39402851",
+   "year": "2025",
+   "journal": "Health services research",
+   "pmid": "39402851",
+   "doi": "10.1111/1475-6773.14395",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42081137",
+   "engine": "europepmc",
+   "title": "Barriers and Needs for Postpartum Contraception.",
+   "text": "OBJECTIVES: Family planning after childbirth can address postpartum individuals’ contraceptive needs and preferences for birth spacing. Our study explored the reasons for not using postpartum contraception and identified opportunities to remove contraceptive barriers. METHODS: This study used the 2019–2021 Pregnancy Risk Assessment Monitoring System survey of individuals with a recent live birth in 40 states, New York City, and the District of Columbia. We used mixed-methods to analyze categorical and free-text responses on the reasons for not using postpartum contraception. Descriptive and bivariate analysis were applied to characterize the data and explain the relationship between variables. Qualitative data was processed by manual coding procedures. RESULTS: Among the 115,917 sample respondents, 22.9% reported not using contraception in the postpartum period. The most common responses were not wanting to use birth control (39.3%) and concerns about contraceptive side effects (32.2%). There were 4,508 postpartum people who completed a free-text response and primarily reported not using contraception due to difficulties with appointment processes and/or not enough time, and infertility or trouble conceiving. CONCLUSIONS FOR PRACTICE: We find that postpartum people predominantly reported not wanting to use birth control, contraceptive side effects, infertility, and appointment processes, as reasons for not taking actions to prevent pregnancy. These findings suggest a need for additional counseling about side effects and benefits of contraception and can inform policies and practices that promote reproductive health equity in the postpartum period.",
+   "url": "https://europepmc.org/article/MED/42081137",
+   "year": "2026",
+   "journal": "Maternal and child health journal",
+   "pmid": "42081137",
+   "doi": "10.1007/s10995-026-04265-0",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42596999",
+   "engine": "europepmc",
+   "title": "State reproductive rights policies and unintended pregnancy.",
+   "text": "Objective States' reproductive health policies may have consequences for the rate of unintended pregnancy. This study analyzed the association of states' reproductive rights policies with the likelihood of respondents reporting unintended (wanted later and unwanted pregnancies) and unwanted pregnancy. Study design This was a cross-sectional analysis of the Pregnancy Risk Assessment Monitoring System using 2016-2019 data from 43 states and DC. Institute for Women's Policy Research state reproductive rights rankings were used to categorize states as having restricted, some protection, or protected reproductive rights. Poisson regressions were used to estimate the associations of state reproductive rights rankings with unintended and unwanted pregnancies, controlling for individual-level sociodemographic characteristics. A sensitivity analysis restricted to Medicaid-covered births was performed. Results A total of 154,062 respondents represented a weighted population of 7,826,006 of whom 25.6% reported an unintended and 6.6% an unwanted pregnancy. When compared to states with protected reproductive rights, states with restricted reproductive rights had a 6% higher likelihood of unintended pregnancy (IRR 1.07, 95% CI 1.04, 1.10). This association was amplified when limited to a Medicaid population (13% higher likelihood, IRR 1.13, 95% CI 1.08, 1.17). Conclusion State reproductive rights rankings were associated with unintended and unwanted pregnancies. Further restricting reproductive rights at the state level may increase this already major health and economic burden.",
+   "url": "https://europepmc.org/article/MED/42596999",
+   "year": "2025",
+   "journal": "Pregnancy (Hoboken, N.J.)",
+   "pmid": "42596999",
+   "doi": "10.1002/pmf2.12043",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41819564",
+   "engine": "europepmc",
+   "title": "Maternal adherence to safe infant sleep recommendations in the USA: trends and disparities from PRAMS 2016-2022.",
+   "text": "Purpose Sleep-related infant deaths in the USA have plateaued despite long-standing evidence-based recommendations for safe sleep. Understanding maternal patterns of adherence and associated disparities is critical to improving infant safety. Using nationally representative Pregnancy Risk Assessment Monitoring System (PRAMS) Phase 8 surveillance data (2016-2022), we estimated adherence to four safe sleep recommendations, examined temporal trends and assessed sociodemographic and behavioural correlates of non-adherence. Methods We analysed 125 931 weighted maternal responses (weighted count: 6 372 445) on infant sleep position, location, surface and bedding. Temporal trends were assessed using log-linear regression and expressed as the average annual percentage change (APC). Disparities were examined using multiple logistic regression, reporting adjusted ORs (AORs) and 95% CIs. Results Adherence was highest for supine sleep position (79.8%; 95% CI 79.4 to 80.2) and lowest for safe bedding (32.8%; 95% CI 32.4 to 33.2). Significant improvements were observed in adherence to safe bedding (APC=11.5%) and safe sleep surfaces (APC=2.8%). Compared with non-Hispanic white mothers, non-Hispanic black mothers had substantially higher odds of unsafe practices, including non-supine position (AOR 3.4; 95% CI 3.2 to 3.7), infant bed-sharing (AOR 2.4; 95% CI 2.3 to 2.6), unsafe sleep surfaces (AOR 1.5; 95% CI 1.4 to 1.6) and loose bedding (AOR 3.6; 95% CI 3.3 to 3.9). Elevated risks were also seen among Hispanic mothers, Medicaid or uninsured, unmarried, smokers and those not receiving healthcare worker advice. Conclusion Maternal adherence to safe sleep recommendations remains low, with persistent sociodemographic disparities. These findings highlight the need for stronger integration of safe sleep counselling within antenatal and postpartum care.",
+   "url": "https://europepmc.org/article/MED/41819564",
+   "year": "2026",
+   "journal": "BMJ paediatrics open",
+   "pmid": "41819564",
+   "doi": "10.1136/bmjpo-2025-004382",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38881220",
+   "engine": "europepmc",
+   "title": "Perinatal care among Hispanic birthing people: Differences by primary language and state policy environment.",
+   "text": "Objective The study aims to examine maternal care among Hispanic birthing people by primary language and state policy environment. Data sources and study setting Pooled data from 2016 to 2020 Pregnancy Risk Assessment Monitoring System surveys from 44 states and two jurisdictions. Study design Using multivariable logistic regression, we calculated adjusted predicted probabilities of maternal care utilization (visit attendance, timeliness, adequacy) and quality (receipt of guideline-recommended care components). We examined outcomes by primary language (Spanish, English) and two binary measures of state policy environment: (1) expanded Medicaid eligibility to those Data collection/extraction methods Survey responses from 35,779 postpartum individuals with self-reported Hispanic ethnicity who gave birth during 2016-2020. Principal findings Compared to English-speaking Hispanic people, Spanish-speaking individuals reported lower preconception care attendance and worse timeliness and adequacy of prenatal care. In states without Medicaid expansion and immigrant Medicaid coverage, Hispanic birthing people had, respectively, 2.3 (95% CI:0.6, 3.9) and 3.1 (95% CI:1.6, 4.6) percentage-point lower postpartum care attendance and 4.2 (95% CI:2.1, 6.3) and 9.2 (95% CI:7.2, 11.2) percentage-point lower prenatal care quality than people in states with these policies. In states with these policies, Spanish-speaking Hispanic people had 3.3 (95% CI:1.3, 5.4) and 3.0 (95% CI:0.9, 5.1) percentage-point lower prenatal care adequacy, but 1.3 (95% CI:-1.1, 3.6) and 2.7 (95% CI:0.2, 5.1) percentage-point higher postpartum care quality than English-speaking Hispanic people. In states without these policies, those same comparisons were 7.3 (95% CI:3.8, 10.8) and 7.9 (95% CI:4.6, 11.1) percentage-points lower and 9.6 (95% CI:5.5, 13.7) and 5.3 (95% CI:1.8, 8.9) percentage-points higher. Conclusions Perinatal care utilization and quality vary among Hispanic birthing people by primary language and state policy environment. States with Medicaid expansion and immigrant Medicaid coverage had greater equity between Spanish-speaking and English-speaking Hispanic people in adequate prenatal care and postpartum care quality among those who gave birth.",
+   "url": "https://europepmc.org/article/MED/38881220",
+   "year": "2024",
+   "journal": "Health services research",
+   "pmid": "38881220",
+   "doi": "10.1111/1475-6773.14339",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

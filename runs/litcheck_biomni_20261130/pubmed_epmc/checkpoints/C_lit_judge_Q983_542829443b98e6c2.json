@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Major modifiable risk factors include maternal and paternal smoking, drug use, alcohol use, and insufficient prenatal care.",
+   "bears_on": "A review of more than 85 case-control and cohort studies lists insufficient prenatal care, a proxy for barriers to care, as a SIDS risk factor."
+  },
+  {
+   "record_id": "pmid:22110293",
+   "quote": "The potential factors that contribute to the occurrence of SIDS include inadequate prenatal care",
+   "bears_on": "A review names inadequate prenatal care as a SIDS risk factor."
+  },
+  {
+   "record_id": "pmid:30136404",
+   "quote": "Our findings suggest that risk factors cluster in high-prevalence populations, many are linked to poverty and discrimination",
+   "bears_on": "Poor prenatal care is examined as a SUID/SIDS risk factor tied to structural inequity."
+  },
+  {
+   "record_id": "pmid:31243626",
+   "quote": "lack of prenatal care, male infant, multiple birth, high birth order) continue to be associated with both overall ASSB",
+   "bears_on": "National data link lack of prenatal care to accidental suffocation and strangulation in bed (ASSB), one subtype of SUID."
+  },
+  {
+   "record_id": "pmid:28806464",
+   "quote": "include factors that often receive less attention (ie, prenatal care, maternal smoking, alcohol and drug use, and childhood vaccinations)",
+   "bears_on": "AAP guidance includes prenatal care among the factors for reducing SIDS risk."
+  },
+  {
+   "record_id": "pmid:42721075",
+   "quote": "born full-term, and insured by Medicaid",
+   "bears_on": "In the CDC case registry, most SUID cases were insured by Medicaid, which bears on insurance and access."
+  }
+ ],
+ "what_is_known": "Reviews and national studies consistently report that inadequate, insufficient or absent prenatal care is a risk factor for SIDS/SUID. SUID is also concentrated among low-income, Medicaid-insured and structurally disadvantaged populations.",
+ "what_remains_open": "None of the retrieved records measures self-reported or structural barriers to healthcare access during pregnancy (cost, transport, insurance gaps, appointment availability) as the exposure, separately from how much prenatal care was used. None estimates SUID rates specific to that exposure by combining a case series with a population reference prevalence, as the proposed design would."
+}

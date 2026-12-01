@@ -1,0 +1,289 @@
+{
+ "engine": "pubmed",
+ "query": "(\"geographic variation\"[tiab] OR region[tiab] OR state[tiab] OR county[tiab] OR rural[tiab] OR urban[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death syndrome\"[tiab] OR SIDS[tiab])",
+ "retrieved_at": "2026-12-01T01:52:05.929103Z",
+ "total": 902,
+ "results": [
+  {
+   "id": "pmid:29289380",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome, attention-deficit/hyperactivity disorder and vaccines: Longitudinal population analyses.",
+   "text": "Concerns about a potential link between sudden infant death syndrome (SIDS), attention deficit and hyperactivity disorder (ADHD) and vaccination are unsupported by longitudinal evidence. The analyses employed a multivariate mixed-effects model analyzing data from the National Immunization Survey, School Vaccination Assessment Reports, National Vital Statistics and National Children's Health Survey. We found that state-level childhood vaccine uptake for age appropriate vaccines was neither associated with the decline in the incidence of SIDS nor rise in the prevalence of ADHD. Our findings provide current and evidence-based information to assist providers counseling vaccine-hesitant parents.",
+   "url": "",
+   "year": "2018",
+   "journal": "Vaccine",
+   "pmid": "29289380",
+   "doi": "10.1016/j.vaccine.2017.12.065",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38617004",
+   "engine": "pubmed",
+   "title": "Sudden Infant Death Syndrome (SIDS): State of the Art and Future Directions.",
+   "text": "Sudden infant death syndrome (SIDS) is a type of death that occurs suddenly and without any apparent explanation, affecting infants between 28 days of life and up to a year. Recognition of this entity includes performing an autopsy to determine if there is another explanation for the event and performing both an external and internal examination of the different tissues to search for possible histopathological findings. Despite the relative success of awareness campaigns and the implementation of prevention measures, SIDS still represents one of the leading causes of death among infants worldwide. In addition, although the development of different techniques has made it possible to make significant progress in the characterization of the etiopathogenic mechanisms underlying SIDS, there are still many unknowns to be resolved in this regard and the integrative consideration of this syndrome represents an enormous challenge to face both from a point of view scientific and medical view as humanitarian. For all these reasons, this paper aims to summarize the most relevant current knowledge of SIDS, exploring from the base the characterization and recognition of this condition, its forensic findings, its risk factors, and the main prevention measures to be implemented. Likewise, an attempt will be made to analyze the causes and pathological mechanisms associated with SIDS, as well as potential approaches and future paths that must be followed to reduce the impact of this condition.",
+   "url": "",
+   "year": "2024",
+   "journal": "International journal of medical sciences",
+   "pmid": "38617004",
+   "doi": "10.7150/ijms.89490",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:36135215",
+   "engine": "pubmed",
+   "title": "Sudden Infant Death Syndrome, Pulmonary Edema, and Sodium Toxicity: A Grounded Theory.",
+   "text": "Sudden Infant Death Syndrome (SIDS) occurs unexpectedly in an otherwise healthy infant with no identifiable cause of death following a thorough investigation. A general hypervolemic state has been identified in SIDS, and fluid in the lungs suggests the involvement of pulmonary edema and hypoxia as the cause of death. The present perspective paper reviews pathophysiological, epidemiological, and dietary evidence in SIDS. A grounded theory is presented that proposes an association of SIDS with sodium toxicity from excessive sodium chloride intake, mediated by noncardiogenic pulmonary edema, hypoxia, and alveolar damage. The peak of SIDS cases occurs in infants 2-4 months of age, who are less efficient in excreting excessive dietary sodium load. Evidence implicating sodium toxicity in SIDS includes increased levels of sodium associated with fever and with inflammatory/immune responses in the lungs. Conditions in near-miss SIDS cases are linked to dysregulated sodium, and increased sodium dietary intake suggests that sodium toxicity from a high-salt diet potentially mediates the association of seasonality and socioeconomic status with SIDS incidence. In addition, exposure to sodium toxicity meets three main criteria of the triple risk model of SIDS. The proposed pathophysiological effects of pulmonary edema related to sodium toxicity in SIDS merit further investigations.",
+   "url": "",
+   "year": "2022",
+   "journal": "Diseases (Basel, Switzerland)",
+   "pmid": "36135215",
+   "doi": "10.1161/JAHA.119.014575",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41851818",
+   "engine": "pubmed",
+   "title": "Differences in heart DNA methylation between sudden infant death syndrome and other sudden deaths.",
+   "text": "Sudden Infant Death Syndrome (SIDS) remains a leading cause of infant mortality worldwide, yet its underlying mechanisms are largely unknown. SIDS etiology is complex and involves the interplay between a vulnerable infant, a critical developmental period, and external stressors. Cardiac function, including cardiorespiratory autonomic control, is considered a major contributor to SIDS. Emerging evidence suggests that epigenetic modifications of heart tissue, particularly DNA methylation (DNAm), may contribute to SIDS risk. We conducted an epigenome-wide association study (EWAS) to determine if DNA methylation patterns of post-mortem heart tissue differ between SIDS cases and non-SIDS controls, and to evaluate the role of DNAm in timing of SIDS events. Using a case-control study design, we generated DNA methylation data using Illumina EPIC Methylation V2 arrays and performed single site EWAS, differentially methylated region (DMR), and epigenome network cluster analyses to assess differential DNA methylation between SIDS cases and non-SIDS controls. Post-mortem heart tissues from 324 infants (202 SIDS cases) were obtained from the Chicago Infant Mortality Study (CIMS) and the NIH NeuroBioBank (NBB). Inclusion criteria required SIDS cases to meet standardized SIDS definitions, as determined from a through case investigation (i.e., autopsy, death scene examination, and clinical history). Seven CpG sites were differentially methylated between SIDS cases and non-SIDS control (adjusted (adj.) p < 0.05). Two were located within DTNB (cg1703363; adj. p = 0.02) and NDUFS8 (cg12070987; adj. p = 0.02). There were two differentially methylated regions overlapping the KRTCAP3 and RUNX3 genes. Of the top ten most significant CpG-SIDS diagnosis interactions, two of them were located within mitochondrial genes, ACSL1 and AK2. This study identified differentially methylated CpG sites and regions from heart tissue in SIDS cases versus controls, notably in DTNB, NDUFS8, KRTCAP3, and RUNX3. Our findings highlight pathways enriched for mitochondrial function, immune cell regulation, and cardiac dysfunction, which indicate the heterogenous nature of SIDS and supports the need for larger multi-tissue collaborative studies to identify SIDS subtypes, underlying pathologies, and determine the causal nature of such findings.",
+   "url": "",
+   "year": "2026",
+   "journal": "Clinical epigenetics",
+   "pmid": "41851818",
+   "doi": "10.1186/s13059-016-1066-1",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34764460",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome revisited: serotonin transporter gene, polymorphisms and promoter methylation.",
+   "text": "Based on findings in the brain stems of SIDS victims, the serotonin transporter (5-HTT) gene has been discussed to be associated with SIDS. In the largest study to date, we investigated the promoter length (5-HTTLPR) and intron 2 VNTR polymorphisms in 274 cases and 264 controls and the Ile425Val polymorphism in 65 cases and 64 controls. Moreover, the methylation of the internal promoter region was investigated in 35 cases and 14 controls. For 5-HTTLPR, we observed a trend towards an association of allele L (58.8% vs. 53.4%) with SIDS and significant results were observed after stratifying for age, season at death, and prone position. Nevertheless, when pooling all published data, a significant association of allele L with SIDS is confirmed (p: 0.001). For the intron 2 VNTR polymorphism, no significant differences were observed. After pooling, a significant accumulation of the rare allele 9 was observed in SIDS (2.1% vs. 0.6%; p: 0.018). For the Ile425Val polymorphism, no differences were observed. We conclude that genetic variation at this gene might be of some importance in SIDS. Epigenetic analysis of the internal promoter, however, revealed no influence on the relative risk to succumb to SIDS. This is the largest study published up to now on 5-HTT gene polymorphisms and SIDS. Polymorphisms in the 5-HTT gene appear to contribute (although to a small degree) to the risk to die from SIDS. There is no evidence that a methylation of the promoter region is of impact for the etiology of SIDS.",
+   "url": "",
+   "year": "2022",
+   "journal": "Pediatric research",
+   "pmid": "34764460",
+   "doi": "10.1038/nn.4086",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39484885",
+   "engine": "pubmed",
+   "title": "Collaboration to Reduce Sudden Unexpected Infant Death With Child Fatality Review and Outreach.",
+   "text": "Sudden unexpected infant death (SUID) is the leading cause of postneonatal infant mortality in the United States, with disproportionately high rates in Baltimore City and Baltimore County in Maryland. This Advocacy Case Study describes the collaboration between the City and County Child Fatality Review teams to decrease infant mortality. B'more for Healthy Babies, formed in 2009 by the Bureau of Maternal Child Health in Baltimore City with the goal of reducing infant mortality through policy change, service improvements, community mobilization, and behavior change has had a sustained effort to respond to SUID. Recognizing that infants born in Baltimore City often reside in Baltimore County (and vice versa), collaboration with Baltimore County has been essential to increasing B'more for Healthy Babies' scope, reach, and effectiveness. Public health messaging campaigns, creation, and dissemination of a \"SLEEP SAFE\" testimonial video, and Safe Sleep Summits have involved caregivers, healthcare providers, and community partners. Outcomes of this ongoing collaboration demonstrate a decrease in sleep-related infant mortality rates. Our findings also highlight the need for continued, real time monitoring of sleep-related infant mortality trends with a coordinated, multidisciplinary, and crossjurisdictional response. This initiative can serve as a model of cross-sector communication that can be replicated in other similar geographic locations to further reduce SUID.",
+   "url": "",
+   "year": "2024",
+   "journal": "Pediatrics",
+   "pmid": "39484885",
+   "doi": "10.1542/peds.2024-067043I",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:42332249",
+   "engine": "pubmed",
+   "title": "A quest for a histaminergic or orexinergic biomarker for sudden infant death syndrome.",
+   "text": "Sudden infant death syndrome (SIDS) occurs predominantly during sleep between 2 and 6 months of age, suggesting impaired maturation of arousal pathways. The neurobiological mechanisms involved remain unclear. We investigated the role of wake-promoting Orexin (Ox) and Histamine (HA) neurons in SIDS. Cerebrospinal fluid (CSF) Ox levels were measured in 61 living controls and 70 Sudden Unexpected Death Infants (SUDI: 38 SIDS, 32 explained deaths (ED)). HA and tele-methylhistamine (t-MeHA) were analyzed in an additional 46 SUDI (34 SIDS, 12 ED) and 42 controls. Immunohistochemistry was performed on hypothalamic tissue from 11 SIDS and 8 ED cases to quantify Ox and HA neuron numbers. CSF Ox levels did not differ overall between groups but were higher in SUDI infants aged 2-6 months. HA and t-MeHA levels were elevated in SUDI, likely reflecting postmortem release. Ox neuron numbers were increased in rostral hypothalamic region in SIDS compared with EDs, whereas HA neuron numbers were unchanged. SIDS is associated with increased Ox neuronal activity during the peak risk period, possibly reflecting a homeostatic upregulation in response to arousal deficit or repeated stress or hypoxia, while the role of HA system remains to be clarified with more sensitive biomarkers. First study evaluating orexin and histamine systems in SIDS using CSF and postmortem brain tissue. Identifies elevated orexin activity in SIDS infants, particularly in the 2-6 month risk window. No evidence to date for direct histamine involvement; need for more sensitive biomarkers. Suggests orexin system as a potential biomarker for SIDS risk stratification. Highlights the importance of combined neurobiological approaches for prevention.",
+   "url": "",
+   "year": "2026",
+   "journal": "Pediatric research",
+   "pmid": "42332249",
+   "doi": "10.1523/JNEUROSCI.16-04-01523.1996",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33495512",
+   "engine": "pubmed",
+   "title": "Altitude and risk of sudden unexpected infant death in the United States.",
+   "text": "The effect of altitude on the risk of sudden infant death syndrome (SIDS) has been reported previously, but with conflicting findings. We aimed to examine whether the risk of sudden unexpected infant death (SUID) varies with altitude in the United States. Data from the Centers for Disease Control and Prevention (CDC)'s Cohort Linked Birth/Infant Death Data Set for births between 2005 and 2010 were examined. County of birth was used to estimate altitude. Logistic regression and Generalized Additive Model (GAM) were used, adjusting for year, mother's race, Hispanic origin, marital status, age, education and smoking, father's age and race, number of prenatal visits, plurality, live birth order, and infant's sex, birthweight and gestation. There were 25,305,778 live births over the 6-year study period. The total number of deaths from SUID in this period were 23,673 (rate = 0.94/1000 live births). In the logistic regression model there was a small, but statistically significant, increased risk of SUID associated with birth at > 8000 feet compared with < 6000 feet (aOR = 1.93; 95% CI 1.00-3.71). The GAM showed a similar increased risk over 8000 feet, but this was not statistically significant. Only 9245 (0.037%) of mothers gave birth at > 8000 feet during the study period and 10 deaths (0.042%) were attributed to SUID. The number of SUID deaths at this altitude in the United States is very small (10 deaths in 6 years).",
+   "url": "",
+   "year": "2021",
+   "journal": "Scientific reports",
+   "pmid": "33495512",
+   "doi": "10.1016/j.bcmd.2011.12.004",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:33391159",
+   "engine": "pubmed",
+   "title": "Revisiting the Neuropathology of Sudden Infant Death Syndrome (SIDS).",
+   "text": "Background: Sudden infant death syndrome (SIDS) is one of the leading causes of infant mortality in the United States (US). The extent to which SIDS manifests with an underlying neuropathological mechanism is highly controversial. SIDS correlates with markers of poor prenatal and postnatal care, generally rooted in the lack of access and quality of healthcare endemic to select racial and ethnic groups, and thus can be viewed in the context of health disparities. However, some evidence suggests that at least a subset of SIDS cases may result from a neuropathological mechanism. To explain these issues, a triple-risk hypothesis has been proposed, whereby an underlying biological abnormality in an infant facing an extrinsic risk during a critical developmental period SIDS is hypothesized to occur. Each SIDS decedent is thus thought to have a unique combination of these risk factors leading to their death. This article reviews the neuropathological literature of SIDS and uses machine learning tools to identify distinct subtypes of SIDS decedents based on epidemiological data. Methods: We analyzed US Period Linked Birth/Infant Mortality Files from 1990 to 2017 (excluding 1992-1994). Using t-SNE, an unsupervised machine learning dimensionality reduction algorithm, we identified clusters of SIDS decedents. Following identification of these groups, we identified changes in the rates of SIDS at the state level and across three countries. Results: Through t-SNE and distance based statistical analysis, we identified three groups of SIDS decedents, each with a unique peak age of death. Within the US, SIDS is geographically heterogeneous. Following this, we found low birth weight and normal birth weight SIDS rates have not been equally impacted by implementation of clinical guidelines. We show that across countries with different levels of cultural heterogeneity, reduction in SIDS rates has also been distinct between decedents with low vs. normal birth weight. Conclusions: Different epidemiological and extrinsic risk factors exist based on the three unique SIDS groups we identified with t-SNE and distance based statistical measurements. Clinical guidelines have not equally impacted the groups, and normal birth weight infants comprise more of the cases of SIDS even though low birth weight infants have a higher SIDS rate.",
+   "url": "",
+   "year": "2020",
+   "journal": "Frontiers in neurology",
+   "pmid": "33391159",
+   "doi": "10.1093/aje/kwj117",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32690066",
+   "engine": "pubmed",
+   "title": "The multiagency approach to Sudden Unexpected Infant Deaths (SUID): eleven years' experience in the Tuscany Region.",
+   "text": "The Sudden Unexpected Infant Death Syndrome (SUID) is one of the leading causes of mortality in the first year of life. The aim of this work was the retrospective evaluation of the incidence of SUID and the effectiveness of the multiagency approach to this phenomenon in the Tuscany Region. Data were obtained from the regional registry of SUID cases in the period 2009-2019. The registry contains both sudden unexpected deaths in the first week of life (Sudden Unexpected Early Neonatal Deaths - SUEND), and those occurring after the first week up to 1 year of age (SUID). In this timeframe a total of 73 sudden unexpected deaths occurred in our region; 32 were Unexplained (i.e. Sudden Infant Death Syndrome - SIDS), 24 Explained, 10 Undetermined, and 7 SUEND. Autopsies were performed in 91% of cases, and in 95% of these by three groups of selected pathologists according to our protocol. We found a low incidence of SUID (0.21 ‰), and SIDS deaths accounted for 0.1‰ of live births (48% of cases) with a high prevalence of infants of non-Italian ethnicity (38% of cases). Bereaved families were able to receive psychological support from mental health professionals and have contact with the family association, Seeds for SIDS. Audits were organized when post-mortem examinations were not carried out or carried out incorrectly in procedural terms, and when the diagnosis was particularly uncertain. This paper first provides data on SUID mortality based on complete post-mortems in an Italian region. According to these findings we can state that our approach is effective both in terms of correctly performed autopsies and support for bereaved families. Future efforts are necessary to further reduce the incidence of SUID especially among non- Italian infants. An improvement action is also recommended for ensuring a more accurate and consistent picture of the circumstances of death. The final approval of the National Protocol for the management of SUID cases is therefore strongly advocated in order to improve surveillance in this specific field and abolish disparities among the Italian regions.",
+   "url": "",
+   "year": "2020",
+   "journal": "Italian journal of pediatrics",
+   "pmid": "32690066",
+   "doi": "10.1073/pnas.1617374114",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:7069877",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and maternal age: etiologic implications.",
+   "text": "During a 12-year period (1969 through 1980), 431 episodes of sudden infant death syndrome (SIDS) occurred in King County, Washington. Longitudinal analysis of these data confirms the inverse association of SIDS occurrence with maternal age, which has been reported repeatedly from previous cross-sectional analyses. Risk of SIDS increases with increasing birth order, but the inverse maternal age gradient remains constant within each birth-order category. Available evidence suggests that maternal age may be a more important clue to SIDS causation than previously supposed. Assessment of established SIDS risk factors in relation to maternal age deserves further attention. The role of nutrition of pregnancy in relation to maternal age and SIDS risk may also be a productive avenue for future investigation.",
+   "url": "",
+   "year": "1982",
+   "journal": "JAMA",
+   "pmid": "7069877",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:39216622",
+   "engine": "pubmed",
+   "title": "County-Level Structural Vulnerabilities in Maternal Health and Geographic Variation in Infant Mortality.",
+   "text": "To evaluate whether community factors that differentially affect the health of pregnant people contribute to geographic differences in infant mortality across the US. This retrospective cohort study sought to characterize the association of a novel composite measure of county-level maternal structural vulnerabilities, the Maternal Vulnerability Index (MVI), with risk of infant death. We evaluated 11 456 232 singleton infants born at 22 0 of 7 through 44 6 of 7 weeks' gestation from 2012 to 2014. Using county-level MVI, which ranges from 0 to 100, multivariable mixed effects logistic regression models quantified associations per 20-point increment in MVI, with odds of death clustered at the county level and adjusted for state, maternal, and infant covariates. Secondary analyses stratified by the social, physical, and health exposures that comprise the overall MVI score. Outcome was also stratified by cause of death. Rates of death were higher among infants from counties with the greatest maternal vulnerability (0.62% in highest quintile vs 0.32% in lowest quintile, [P < .001]). Odds of death increased 6% per 20-point increment in MVI (aOR: 1.06, 95% CI 1.04, 1.07). The effect estimate was highest with theme of Mental Health and Substance Abse (aOR 1.08; 95% CI 1.06, 1.09). Increasing vulnerability was associated with 6 of 7 causes of death. Community-level social, physical, and healthcare determinants indicative of maternal vulnerability may explain some of the geographic variation in infant death, regardless of cause of death. Interventions targeted to county-specific maternal vulnerabilities may reduce infant mortality.",
+   "url": "",
+   "year": "2025",
+   "journal": "The Journal of pediatrics",
+   "pmid": "39216622",
+   "doi": "10.1016/j.jpeds.2024.114274",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:30382004",
+   "engine": "pubmed",
+   "title": "Sudden unexpected infant death characteristics in the French region of West Provence-Alpes-Côte d'Azur.",
+   "text": "Background: Although the incidence of sudden unexpected infant death (SUID) has decreased since the 'Back to Sleep' campaign in English-speaking countries and other preventive campaigns, the circumstances of such deaths remain unclear. Aim: To analyse infant deaths recorded at the referral centre for sudden infant death of the West Provence-Alpes-Côte d'Azur region of France (West PACA) and the forensic medicine department of Marseille University Hospital. Methods: Information on all SUID cases from 2000 to 2017 was extracted from the referral centre for sudden infant deaths in West PACA and the forensic medicine department of Marseille. Results: The study included 130 infants over the 17 years with a very similar distribution. There was a marked male preponderance, with 61.6% of boys whatever the age at death (sex ratio 1.6). Half of the deaths occurred in the first 6 months of life and the majority (61%) of infants died during autumn and winter. Nearly one-third (33.2%) had presented with minor infections and 21% had been seen by a doctor or had been admitted to hospital. Most deaths (86.4%) occurred during sleep (night or day). Nearly half of the infants (47.7%) were discovered in a prone position. A large majority of parents (90.7%) agreed to a post-mortem examination. Only 6.2% of deaths led to legal proceedings. Nearly 16.9% remained unexplained after compiling all the data included in the protocol and 9.2% remained unexplained because of incomplete investigation, including refusal of post-mortem examination. Abuse was involved in 2.3% of cases. Conclusions: Asymptomatic infectious conditions were associated with a high proportion of SUID cases. Non-supine sleep positions were still practised. There is a need to increase SUID prevention campaigns. Abbreviations: HAS, Haute Autorité de Santé: French National Health Authority; NICHD, National Institute of Child Health and Human Development; PACA, Provence-Alpes-Côte d'Azur region of France; SUID, sudden unexpected infant death; SIDS, sudden infant death syndrome; CépiDc, Centre d'Epidémiologie sur les Causes Médicales de Décès/Center for Epidemiology on the Medical Causes of Death.",
+   "url": "",
+   "year": "2019",
+   "journal": "Paediatrics and international child health",
+   "pmid": "30382004",
+   "doi": "10.1080/20469047.2018.1533734",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:1774554",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome. Comparison of incidence in four urban Florida counties.",
+   "text": "The observed incidence of sudden infant death syndrome (SIDS) in Hillsborough County is significantly higher than corrected rates in three other metropolitan areas of the state which have common demographic features. An eight year analysis of data (1979-1986) demonstrates the consistency of the observation. Since SIDS is a postmortem diagnosis of exclusion utilized for deaths of infants for whom no anatomic or biochemical cause can be determined and represents a large segment of deaths between 28 days and one year of age, there is a need to assure that all areas of the state utilize similar criteria for assignment of the diagnosis.",
+   "url": "",
+   "year": "1991",
+   "journal": "The Journal of the Florida Medical Association",
+   "pmid": "1774554",
+   "doi": null,
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37947954",
+   "engine": "pubmed",
+   "title": "Characteristics Associated with Sudden Unexpected Infant Death in a Rural Hispanic Population: A Case-Control Study.",
+   "text": "Sudden unexpected infant death (SUID) is the leading cause of death among U.S. infants aged 28 days to 1 year. In Kansas, Hispanic infant mortality is nearly 50% higher than non-Hispanic White. Further, the SUID rate did not change between 2005-2018, while rates for non-Hispanic Black and White infants decreased significantly. This study sought to identify characteristics and behaviors of Hispanic birthing persons related to SUID. Linked Kansas birth/death vital statistics data (2005-2018) identified Hispanic birthing persons with a singleton birth who experienced SUID. To reduce confounding effects, greedy nearest neighbor matching paired each SUID case sequentially with the four nearest controls based on age, race, payor source and parity. Matching procedures, likelihood-ratio χ2, Fisher exact test and multiple logistic regression model with Firth's penalized maximum likelihood estimation were computed. Of 86,052 Hispanic singleton births, 66 involved SUID and were matched with 264 controls. No differences were related to marital status, population density of residence, education level, language spoken, prenatal BMI, weight gained during pregnancy, adequacy of prenatal care, enrollment in WIC, or state immunization registry participation (all p>0.05). However, tobacco use during pregnancy contributed to a three times greater risk of SUID (OR=3.208; 95% CI=1.438 to 7.154). Multivariable models for behavioral variables revealed low predictive accuracy with area under the ROC curve=0.6303. This study suggests SUID deaths to rural Hispanic families are likely multifaceted. Study results inform educational programs on the importance of addressing tobacco cessation in SUID risk reduction interventions for Hispanic families.",
+   "url": "",
+   "year": "2025",
+   "journal": "Journal of racial and ethnic health disparities",
+   "pmid": "37947954",
+   "doi": "10.1007/s40615-023-01854-5",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:8673958",
+   "engine": "pubmed",
+   "title": "Vagal nerve complex in normal development and sudden infant death syndrome.",
+   "text": "Although the pathogenesis of sudden infant death syndrome (SIDS) is not understood, one of the major hypotheses is that a subtle defect in respiratory circuitry is an important underlying factor. The vagus nerve is a critical component of respiratory control, but its neuroanatomic complexity has limited its investigation in human disease. Correlating developmental studies on different parts of the vagus nerve allows a more comprehensive assessment of its maturation process. Comparison of the normal developing vagus nerve with nerves examined in SIDS patients suggests alterations in the nucleus tractus solitarius and dorsal vagal nucleus as well as in the peripheral vagus nerve. The persistence of dendritic spines and lack of appropriate axonal growth implies delays in vagal maturation. Since nodose ganglia can be examined in vitro from autopsy material, perturbation to this system can be explored to evaluate further the mechanism involved in terminal vagal maturation. Although the reason for the delayed vagal maturation in SIDS is not apparent, the presence of astrogliosis in the region of the vagal nuclei is consistent with an exposure to hypoxic-ischemic events some time before death.",
+   "url": "",
+   "year": "1996",
+   "journal": "The Canadian journal of neurological sciences. Le journal canadien des sciences neurologiques",
+   "pmid": "8673958",
+   "doi": "10.1017/s0317167100039147",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:9251707",
+   "engine": "pubmed",
+   "title": "Housing and sudden infant death syndrome. The New Zealand Cot Death Study Group.",
+   "text": "This paper examined factors relating to the infants' place of domicile to see whether they increased the risk of sudden infant death syndrome (SIDS) beyond social and environmental effects previously published. A case control study was undertaken in New Zealand between the years 1987-90. From all sudden infant death syndrome diagnoses over this time, parents of 393 (81%) sudden infant death syndrome infants consented to participate and these derive the cases. Controls were ascertained by randomly sampling 1800 infants from all babies born over 78% of the country. Parents of 1592 (88%) control infants consented to participate in the study. The relative risk of sudden infant death for infants usually residing in houses rented from the government (State houses) was 1.73 (95% CI: 1.13, 2.66) times that of infants with parents owning their house, after adjusting for likely social, economic and environmental confounding factors. However, the type of housing, construction of housing, heating and age of housing was not associated with sudden infant death syndrome. Although house size, measured in terms of bedroom numbers, was similar for sudden infant death syndrome and control infants (chi 2 = 0.40, df = 2, p = 0.82), the number of people normally residing within these houses was different. Sudden infant death syndrome infants' houses were less likely to have two adults and more likely to have more children normally resident. Density calculations (derived by calculating the children and/or adult numbers divided by bedroom numbers) revealed a non significant increase in relative risk, suggesting that housing overcrowding was not associated with sudden infant death syndrome in New Zealand. Infants domiciled in State houses are more likely to experience sudden infant death syndrome. However, this increased relative risk for sudden infant death syndrome appears to have little to do with the house per se and, perhaps, more to do with socioeconomic characteristics.",
+   "url": "",
+   "year": "1997",
+   "journal": "The New Zealand medical journal",
+   "pmid": "9251707",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:8678041",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and local meteorologic temperature in North Carolina.",
+   "text": "The association between meteorologic temperature and sudden infant death syndrome was investigated in the 1982-1983 North Carolina birth cohort. Maximum daily temperatures recorded at weather stations in the subject's county of residence for each day of the first year of life were entered into hazards models as time-dependent covariates. Risk ratios for a maximum temperature of < or = 53 degrees F (12 degrees C) 5 days before the event compared with a maximum temperature of > 53 degrees F were 2.3 (95% confidence interval 1.6-3.3) for blacks and 1.5(95% confidence interval 1.0-2.1) for whites. Similar results were found for minimum daily temperature. The analysis controlled for season of birth, sex, maternal age, maternal education, parity, and birth weight.",
+   "url": "",
+   "year": "1996",
+   "journal": "American journal of epidemiology",
+   "pmid": "8678041",
+   "doi": "10.1093/oxfordjournals.aje.a008897",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:1111439",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome: plasma vitamin E levels and dietary factors.",
+   "text": "Vitamin E and selenium deficiency have previously been suggested to be responsible for the Sudden Infant Death Syndrome (SIDS). New experimental data reveal that this is not the case since vitamin E as well as plasma selenium levels of SID infants are approximately equal to those of normal controls. Although breast feeding was believed to have a protective effect against SIDS, a statistical study of groups of SID- and control infants in San Diego County indicate no such correlation. Totally or partially breast-fed SID infants actually died at an earlier age than those fed by formula only (p=0.02). Compared to matched normal controls, SID infants appear to have received a less varied diet with a lower incidence of extradietary vitamin supplementation (p=0.02). There is also a somewhat greater prevalence of mothers smoking during pregnancy in the SID group (one-tail p=0.05).",
+   "url": "",
+   "year": "1975",
+   "journal": "Annals of clinical and laboratory science",
+   "pmid": "1111439",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  }
+ ],
+ "note": ""
+}

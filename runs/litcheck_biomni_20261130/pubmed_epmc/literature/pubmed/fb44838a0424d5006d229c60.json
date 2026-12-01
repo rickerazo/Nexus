@@ -1,0 +1,308 @@
+{
+ "engine": "pubmed",
+ "query": "(\"prenatal exposure\"[tiab] OR pregnancy[tiab] OR gestational[tiab] OR maternal[tiab] OR \"Prenatal Exposure Delayed Effects\"[Mesh]) AND (\"air pollution\"[tiab] OR \"particulate matter\"[tiab] OR PM2.5[tiab] OR \"environmental pollutants\"[tiab] OR pesticides[tiab] OR \"heavy metals\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+ "retrieved_at": "2026-12-01T01:59:40.967284Z",
+ "total": 22,
+ "results": [
+  {
+   "id": "pmid:30779928",
+   "engine": "pubmed",
+   "title": "Molecular mechanisms for nicotine intoxication.",
+   "text": "Nicotine, one of the more than 4700 ingredients in tobacco smoke, is a neurotoxin and once used as pesticides in agriculture. Although its use in agriculture is prohibited in many countries, nicotine intoxication is still a problem among the workers in tobacco farms, and young children as well as adults due to the accidental or suicidal ingestions of nicotine products. Understanding the mechanism of nicotine intoxication is important not only for the prevention and treatment but also for the appropriate regulatory approaches. Here, we review pharmacokinetics of nicotine and the molecular mechanisms for acute and chronic intoxication from nicotine that might be relevant to the central and the peripheral nervous system. We include green tobacco sickness, acute intoxication from popular nicotine products, circadian rhythm changes, chronic intoxication from nicotine through prenatal nicotine exposure, newborn behaviors, and sudden infant death syndrome.",
+   "url": "",
+   "year": "2019",
+   "journal": "Neurochemistry international",
+   "pmid": "30779928",
+   "doi": "10.1016/j.neuint.2019.02.006",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:32290393",
+   "engine": "pubmed",
+   "title": "Infant Mortality Related to NO2 and PM Exposure: Systematic Review and Meta-Analysis.",
+   "text": "Background: We conducted this systematic review and meta-analysis to address the crucial public health issue of the suspected association between air pollution exposure during pregnancy and the risk of infant mortality. Methods: We searched on MEDLINE ® databases among articles published until February, 2019 for case-control, cohort, and ecological studies assessing the association between maternal exposure to Nitrogen Dioxide (NO2) or Particular matter (PM) and the risk of infant mortality including infant, neonatal, and post-neonatal mortality for all-and specific-causes as well. Study-specific risk estimates were pooled according to random-effect and fixed-effect models. Results: Twenty-four articles were included in the systematic review and 14 of the studies were taken into account in the meta-analysis. We conducted the meta-analysis for six combinations of air pollutants and infant death when at least four studies were available for the same combination. Our systematic review has revealed that the majority of studies concluded that death risk increased with increased exposure to air pollution including PM10, PM2.5, and NO2. Our meta-analysis confirms that the risk of post-neonatal mortality all-causes for short-term exposure to PM10 increased significantly (pooled-OR = 1.013, 95% CI (1.002, 1.025). When focusing on respiratory-causes, the risk of post-neonatal death related to long-term exposure to PM10 reached a pooled-OR = 1.134, 95% CI (1.011, 1.271). Regarding Sudden Infant Death Syndrome (SIDS), the risk also increased significantly: pooled-OR = 1.045, 95% CI (1.01, 1.08) per 10 µg/m3), but no specific gestational windows of exposure were identified. Conclusion: In spite of a few number of epidemiological studies selected in the present literature review, our finding is in favor of a significant increase of infant death with the increase of air pollution exposure during either the pregnancy period or the first year of a newborn's life. Our findings have to be interpreted with caution due to weaknesses that could affect the strength of the associations and then the formulation of accurate conclusions. Future studies are called to overcome these limitations; in particular, (i) the definition of infant adverse outcome, (ii) exposure assessment, and (iii) critical windows of exposure, which could affect the strength of association.",
+   "url": "",
+   "year": "2020",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "32290393",
+   "doi": "10.1007/s40572-018-0175-2",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:16496293",
+   "engine": "pubmed",
+   "title": "Environmental tobacco smoke and sudden infant death syndrome: a review.",
+   "text": "Environmental tobacco smoke (ETS), containing the developmental neurotoxicant, nicotine, is a prevalent component of indoor air pollution. Despite a strong association with active maternal smoking and sudden infant death syndrome (SIDS), information on the risk of SIDS due to prenatal and postnatal ETS exposure is relatively inconsistent. This literature review begins with a discussion and critique of existing epidemiologic data pertaining to ETS and SIDS. It then explores the biologic plausibility of this association, with comparison of the known association between active maternal smoking and SIDS, by examining metabolic and placental transfer issues associated with nicotine, and the biologic responses and mechanisms that may follow exposure to nicotine. Evidence indicates that prenatal and postnatal exposures to nicotine do occur from ETS exposure, but that the level of exposure is often substantially less than levels induced by active maternal smoking. Nicotine also has the capacity to concentrate in the fetus, regardless of exposure source. Experimental animal studies show that various doses of nicotine are capable of affecting a neonate's response to hypoxic conditions, a process thought to be related to SIDS outcomes. Mechanisms contributing to deficient hypoxia response include the ability of nicotine to act as a cholinergic stimulant through nicotinic acetylcholine receptor (nAChR) binding. The need for future research to investigate nicotine exposure and effects from non-maternal tobacco smoke sources in mid to late gestation is emphasized, along with a need to discourage smoking around both pregnant women and infants.",
+   "url": "",
+   "year": "2006",
+   "journal": "Birth defects research. Part B, Developmental and reproductive toxicology",
+   "pmid": "16496293",
+   "doi": "10.1002/bdrb.20068",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:39168593",
+   "engine": "pubmed",
+   "title": "Tobacco retailer density and its association with birth outcomes in the USA: 2000-2016.",
+   "text": "Significant progress has been made in reducing maternal exposure to tobacco smoke and subsequent adverse birth outcomes, however, reductions may require strategies that reduce the availability of tobacco retailers. In this study, we investigated the relationship between tobacco retailer density and birth outcomes across the USA and predicted the potential impact of a tobacco retailer density cap on these outcomes. Annual US county (n=3105), rates of preterm birth, low birth weight, small-for-gestational age, all-cause infant mortality and sudden infant death syndrome (SIDS) were calculated using National Vital Statistics System data. Tobacco retailers were identified from the National Establishment Time-Series Database. We used Poisson regression to estimate the effect of capping retailer density at 1.4 retailers per 1000 population, controlling for county demographics and air pollution, using propensity score weighting. Tobacco retailer density was positively associated with most adverse birth outcomes. We estimate that a nationwide cap on tobacco retailer density, implemented in 2016, would have resulted in a reduction of 4275 (95% CI 2210 to 6392) preterm births, 6096 (95% CI 4421 to 7806) small-for-gestational-age births, 3483 (95% CI 2615 to 4378) low birthweight births, 538 (95% CI 345 to 733) all-cause infant deaths and 107 (95% CI 55 to 158) SIDS deaths in that year. Higher rates of adverse birth outcomes were seen in counties with high tobacco retailer density compared with those with low density. These results provide further support for regulating tobacco retail density to reduce adverse health outcomes associated with tobacco use.",
+   "url": "",
+   "year": "2025",
+   "journal": "Tobacco control",
+   "pmid": "39168593",
+   "doi": "10.1177/10901981211008390",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:31489898",
+   "engine": "pubmed",
+   "title": "Ambient Air Pollution and Sudden Infant Death Syndrome in Korea: A Time-Stratified Case-Crossover Study.",
+   "text": "Sudden infant death syndrome (SIDS) is an occasional cause of unexpected mortality in infancy. While various etiological factors have been hypothesized, air pollution has been consistently presented as an environmental factor. In this study, we aimed to estimate the risk of SIDS in relation to exposure to air pollution and the effects of its modifying factors. A mortality dataset with supplementary infant mortality survey data from Statistics Korea was used and combined the concentration of ambient air pollution data from AirKorea based on the date of death and residential addresses of the SIDS cases. Odds ratios (ORs) were estimated according to birthweight, gestational age, maternal age, and infant age using a time-stratified case-crossover study design. The risk of exposure to particulate matter of less than 10 μm in diameter (PM10), nitrogen dioxide (NO2), carbon monoxide (CO), and sulfur dioxide was estimated. The number of deaths due to SIDS was 454 (253 males and 201 females). The OR per 27.8 µg/m3 increment of PM10 was 1.14 (95% confidence interval [CI]: 1.03-1.25) and that per 215.8 ppb of CO was 1.20 (95% CI: 1.03-1.40) in all infants. In females, an increase in NO2 and CO levels was associated with a higher risk of SIDS in low-birthweight and preterm infants. The OR per 15.7 ppb increment in NO2 was highest among preterm infants, with a value of 5.12 (95% CI: 1.27-20.63), and low-birthweight individuals, with a value of 4.11 (95% CI: 1.74-9.72), at a moving average of 0 to 3 days. In males, however, no significant association was found. In the present study, exposure to air pollution was associated with an increased risk of SIDS. This association was more evident in susceptible infants with a low-birthweight or in cases of preterm birth.",
+   "url": "",
+   "year": "2019",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "31489898",
+   "doi": "10.1097/01.ede.0000181315.18836.9d",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:17496756",
+   "engine": "pubmed",
+   "title": "Identifying infants at risk for sudden infant death syndrome.",
+   "text": "This review examines recent research relevant to the underlying pathophysiology and risk factors for sudden infant death syndrome. Current research focuses on the linkage between known risk factors and vulnerability, genetic contributions, and the role of dysfunctional brainstem neurotransmission in the pathogenesis of this syndrome. While social inequalities, prematurity, maternal smoking, infant sleeping practices and sleep environment, arousal failures and environmental pollutants remain important risk factors, new evidence is emerging that certain genetic polymorphisms may contribute to vulnerability. New neuropathological studies have provided strong support for abnormal brainstem serotonergic function. Since serotonin influences a wide range of physiological systems including breathing, the cardiovascular system, temperature, and sleep-wake cycles, this finding strongly supports the hypothesis that sudden infant death syndrome is the result of dysregulation of the autonomic nervous system and provides biological plausibility for certain risk reduction strategies. Despite a putative diagnostic shift, sudden infant death syndrome remains the most common cause of death from 1 month to 1 year of age. Recent studies confirmed established risk factors and have suggested new genetic vulnerabilities. Finally, new evidence supports a key role for abnormalities in brainstem serotonin systems in the pathophysiology of this syndrome.",
+   "url": "",
+   "year": "2007",
+   "journal": "Current opinion in pediatrics",
+   "pmid": "17496756",
+   "doi": "10.1097/MOP.0b013e32808373b6",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:27110690",
+   "engine": "pubmed",
+   "title": "Sudden unexpected infant death in Jordan and the home environment.",
+   "text": "The aim of this study was to evaluate maternal common practice for infant sleep care and the home environment, in order to explore the major risk factors associated with sudden unexpected infant death in Jordan. Data were collected via semi-structured questionnaire interview to investigate the sociodemographic features, infant sleep practices and home environments. The sample included 604 mothers with infants <1 year old. Descriptive statistics were generated. Sleep practices were identified as leading factors in unexpected infant death. They included infant head covering (84%), heavy bedding with multiple quilts (81%) or blankets (67%), and co-bedding (66%). Environmental risk factors included high incidence of smoking, exposure to toxic solid fuel heaters during winter and inadequate room ventilation. Factors leading to unexpected infant death were high in Jordan. Unsafe infant sleeping practices and poor environmental factors put infants at high risk of sudden death. Lack of awareness of risk factors increases the risk.",
+   "url": "",
+   "year": "2016",
+   "journal": "Pediatrics international : official journal of the Japan Pediatric Society",
+   "pmid": "27110690",
+   "doi": "10.1111/ped.13016",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:28450386",
+   "engine": "pubmed",
+   "title": "Update on congenital heart disease and sudden infant/perinatal death: from history to future trends.",
+   "text": "During the 20th century, expert pathologists contributed an in-depth characterisation of the anatomical pathology and associated pathophysiology of congenital heart disease (CHD). Starting in the 1970s, the reported CHD birth prevalence has been increasing, owing to advances in diagnostic methods. Over the years, surgical treatments have been associated with an enormous reduction of CHD mortality. Advances also have been made in understanding the developmental biology and molecular pathogenesis of CHD. In developed countries, sudden infant death syndrome (SIDS) is the most frequent form of death during the first year of life, with a death rate of 0.42 every 1000 births. Unexpected stillbirth has a six- to eightfold greater incidence than that of SIDS and remains unexplained in 40-80% of cases even after autopsy. Specific environmental risk factors, such as maternal smoking, air and water pollution, food contamination, pesticides, etc, can interact with the genetic constitution in complex ways, which may lead to polymorphisms and/or mutations of specific genes, such as polymorphisms in the serotonin transporter gene 5-HTT, the regulator of the synaptic serotonin concentration. Current directions of research in this area are reviewed.",
+   "url": "",
+   "year": "2017",
+   "journal": "Journal of clinical pathology",
+   "pmid": "28450386",
+   "doi": "10.1136/jclinpath-2017-204326",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:29121205",
+   "engine": "pubmed",
+   "title": "Pregnancy and Lifetime Exposure to Fine Particulate Matter and Infant Mortality in Massachusetts, 2001-2007.",
+   "text": "Many studies have found associations between particulate matter having an aerodynamic diameter of ≤2.5 μm (PM2.5) and adult mortality. Comparatively few studies evaluated particles and infant mortality, although infants and children are particularly vulnerable to pollution. Moreover, existing studies mostly focused on short-term exposure to larger particles. We investigated PM2.5 exposure during pregnancy and lifetime and postneonatal infant mortality. The study included 465,682 births with 385 deaths in Massachusetts (2001-2007). Exposures were estimated from PM2.5-prediction models based on satellite imagery. We applied extended Cox proportional hazards modeling with time-dependent covariates to total, respiratory, and sudden infant death syndrome mortality. Exposure was calculated from birth to death (or end of eligibility for outcome, at age 1 year) and pregnancy (gestation and each trimester). Models adjusted for sex, birth weight, gestational length, season of birth, temperature, relative humidity, and maternal characteristics. Hazard ratios for total, respiratory, and sudden infant death syndrome mortality per-interquartile-range increase (1.3 μg/m3) in lifetime PM2.5 exposure were 2.66 (95% confidence interval (CI): 2.11, 3.36), 3.14 (95% CI: 2.39, 4.13), and 2.50 (95% CI: 1.56, 4.00), respectively. We did not observe a statistically significant relationship between gestational exposure and mortality. Our findings provide supportive evidence that lifetime exposure to PM2.5 increases risk of infant mortality.",
+   "url": "",
+   "year": "2017",
+   "journal": "American journal of epidemiology",
+   "pmid": "29121205",
+   "doi": "10.1093/aje/kwx015",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:18197308",
+   "engine": "pubmed",
+   "title": "Air pollution and postneonatal infant mortality in the United States, 1999-2002.",
+   "text": "Our goal was to evaluate the relationship between cause-specific postneonatal infant mortality and chronic early-life exposure to particulate matter and gaseous air pollutants across the United States. We linked county-specific monitoring data for particles with aerodiameter of < or = 2.5 microm (PM2.5) and < or = 10 microm (PM10), ozone, sulfur dioxide, and carbon monoxide to birth and death records for infants born from 1999 to 2002 in U.S. counties with > 250,000 residents. For each infant, we calculated the average concentration of each pollutant over the first 2 months of life. We used logistic generalized estimating equations to estimate odds ratios of postneonatal mortality for all causes, respiratory causes, sudden infant death syndrome (SIDS), and all other causes for each pollutant, controlling for individual maternal factors (race, marital status, education, age, and primiparity), percentage of county population below poverty, region, birth month, birth year, and other pollutants. This analysis includes about 3.5 million births, with 6,639 postneonatal infant deaths. After adjustment for demographic and other factors and for other pollutants, we found adjusted odds ratios of 1.16 [95% confidence interval (CI), 1.06-1.27] for a 10-mug/m3 increase in PM10 for respiratory causes and 1.20 (95% CI, 1.09-1.32) for a 10-ppb increase in ozone and deaths from SIDS. We did not find relationships with other pollutants and for other causes of death (control category). This study supports particulate matter air pollution being a risk factor for respiratory-related postneonatal mortality and suggests that ozone may be associated with SIDS in the United States.",
+   "url": "",
+   "year": "2008",
+   "journal": "Environmental health perspectives",
+   "pmid": "18197308",
+   "doi": "10.1289/ehp.10370",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:18470797",
+   "engine": "pubmed",
+   "title": "Epidemiologic evidence of relationships between reproductive and child health outcomes and environmental chemical contaminants.",
+   "text": "This review summarizes the level of epidemiologic evidence for relationships between prenatal and/or early life exposure to environmental chemical contaminants and fetal, child, and adult health. Discussion focuses on fetal loss, intrauterine growth restriction, preterm birth, birth defects, respiratory and other childhood diseases, neuropsychological deficits, premature or delayed sexual maturation, and certain adult cancers linked to fetal or childhood exposures. Environmental exposures considered here include chemical toxicants in air, water, soil/house dust and foods (including human breast milk), and consumer products. Reports reviewed here included original epidemiologic studies (with at least basic descriptions of methods and results), literature reviews, expert group reports, meta-analyses, and pooled analyses. Levels of evidence for causal relationships were categorized as sufficient, limited, or inadequate according to predefined criteria. There was sufficient epidemiological evidence for causal relationships between several adverse pregnancy or child health outcomes and prenatal or childhood exposure to environmental chemical contaminants. These included prenatal high-level methylmercury (CH(3)Hg) exposure (delayed developmental milestones and cognitive, motor, auditory, and visual deficits), high-level prenatal exposure to polychlorinated biphenyls (PCBs), polychlorinated dibenzofurans (PCDFs), and related toxicants (neonatal tooth abnormalities, cognitive and motor deficits), maternal active smoking (delayed conception, preterm birth, fetal growth deficit [FGD] and sudden infant death syndrome [SIDS]) and prenatal environmental tobacco smoke (ETS) exposure (preterm birth), low-level childhood lead exposure (cognitive deficits and renal tubular damage), high-level childhood CH(3)Hg exposure (visual deficits), high-level childhood exposure to 2,3,7,8-tetrachlorodibenzo-p-dioxin (TCDD) (chloracne), childhood ETS exposure (SIDS, new-onset asthma, increased asthma severity, lung and middle ear infections, and adult breast and lung cancer), childhood exposure to biomass smoke (lung infections), and childhood exposure to outdoor air pollutants (increased asthma severity). Evidence for some proven relationships came from investigation of relatively small numbers of children with high-dose prenatal or early childhood exposures, e.g., CH(3)Hg poisoning episodes in Japan and Iraq. In contrast, consensus on a causal relationship between incident asthma and ETS exposure came only recently after many studies and prolonged debate. There were many relationships supported by limited epidemiologic evidence, ranging from several studies with fairly consistent findings and evidence of dose-response relationships to those where 20 or more studies provided inconsistent or otherwise less than convincing evidence of an association. The latter included childhood cancer and parental or childhood exposures to pesticides. In most cases, relationships supported by inadequate epidemiologic evidence reflect scarcity of evidence as opposed to strong evidence of no effect. This summary points to three main needs: (1) Where relationships between child health and environmental exposures are supported by sufficient evidence of causal relationships, there is a need for (a) policies and programs to minimize population exposures and (b) population-based biomonitoring to track exposure levels, i.e., through ongoing or periodic surveys with measurements of contaminant levels in blood, urine and other samples. (2) For relationships supported by limited evidence, there is a need for targeted research and policy options ranging from ongoing evaluation of evidence to proactive actions. (3) There is a great need for population-based, multidisciplinary and collaborative research on the many relationships supported by inadequate evidence, as these represent major knowledge gaps. Expert groups faced with evaluating epidemiologic evidence of potential causal relationships repeatedly encounter problems in summarizing the available data. A major driver for undertaking such summaries is the need to compensate for the limited sample sizes of individual epidemiologic studies. Sample size limitations are major obstacles to exploration of prenatal, paternal, and childhood exposures during specific time windows, exposure intensity, exposure-exposure or exposure-gene interactions, and relatively rare health outcomes such as childhood cancer. Such research needs call for investments in research infrastructure, including human resources and methods development (standardized protocols, biomarker research, validated exposure metrics, reference analytic laboratories). These are needed to generate research findings that can be compared and subjected to pooled analyses aimed at knowledge synthesis.",
+   "url": "",
+   "year": "2008",
+   "journal": "Journal of toxicology and environmental health. Part B, Critical reviews",
+   "pmid": "18470797",
+   "doi": "10.1080/10937400801921320",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:16675438",
+   "engine": "pubmed",
+   "title": "Fine particulate matter (PM2.5) air pollution and selected causes of postneonatal infant mortality in California.",
+   "text": "Studies suggest that airborne particulate matter (PM) may be associated with postneonatal infant mortality, particularly with respiratory causes and sudden infant death syndrome (SIDS). To further explore this issue, we examined the relationship between long-term exposure to fine PM air pollution and postneonatal infant mortality in California. We linked monitoring data for PM<or=2.5 microm in aerodynamic diameter (PM2.5) to infants born in California in 1999 and 2000 using maternal addresses for mothers who lived within 5 miles of a PM2.5 monitor. We matched each postneonatal infant death to four infants surviving to 1 year of age, by birth weight category and date of birth (within 2 weeks). For each matched set, we calculated exposure as the average PM2.5 concentration over the period of life for the infant who died. We used conditional logistic regression to estimate the odds of postneonatal all-cause, respiratory-related, SIDS, and external-cause (a control category) mortality by exposure to PM2.5, controlling for the matched sets and maternal demographic factors. We matched 788 postneonatal infant deaths to 3,089 infant survivors, with 51 and 120 postneonatal deaths due to respiratory causes and SIDS, respectively. We found an adjusted odds ratio for a 10-microg/m3 increase in PM2.5 of 1.07 [95% confidence interval (CI), 0.93-1.24] for overall postneonatal mortality, 2.13 (95% CI, 1.12-4.05) for respiratory-related postneonatal mortality, 0.82 (95% CI, 0.55-1.23) for SIDS, and 0.83 (95% CI, 0.50-1.39) for external causes. The California findings add further evidence of a PM air pollution effect on respiratory-related postneonatal infant mortality.",
+   "url": "",
+   "year": "2006",
+   "journal": "Environmental health perspectives",
+   "pmid": "16675438",
+   "doi": "10.1289/ehp.8484",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:2316225",
+   "engine": "pubmed",
+   "title": "[Air pollution and sudden infant death in Graz 1982 to 1987].",
+   "text": "We correlated the incidence of the sudden infant death syndrome (SIDS) and the degree of air pollution in each district of Graz over a time period of five years. The degree of air pollution was derived from a mapping of epiphytical lichen vegetation by Grill et al. (1988). We found an increased incidence of SIDS in districts with poor air quality. Although this result is not statistically significant a possible increase in SIDS risk because of air pollution cannot be excluded. Some pathophysiological explanations are discussed.",
+   "url": "",
+   "year": "1990",
+   "journal": "Wiener klinische Wochenschrift",
+   "pmid": "2316225",
+   "doi": null,
+   "pub_types": [
+    "English Abstract",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:21906619",
+   "engine": "pubmed",
+   "title": "Non-cancer effects of chemical agents on children's health.",
+   "text": "This paper provides an overview about the non-cancer health effects for children from relevant chemical agents in our environment. In addition, a meta-analysis was conducted on the association between sudden infant death syndrome (SIDS) and maternal smoking during pregnancy as well as postnatal exposure to environmental tobacco smoke (ETS). In children, birth deformities, neurodevelopment, reproductive outcomes and respiratory system are mainly affected by chemical exposures. According to recent systematic reviews, evidence is sufficient for cognitive impairments caused by low lead exposure levels. Evidence for neurotoxicity from prenatal methylmercury exposure is sufficient for high exposure levels and limited for low levels. Prenatal exposure to polychlorinated biphenyls (PCB) and related toxicants results in cognitive and motor deficits. Maternal smoking during pregnancy is a risk factor for preterm birth, foetal growth deficit and SIDS. The meta-analytic pooled risk estimate for SIDS based on 15 studies is 2.94 (95% confidence interval: 2.43-3.57). Postnatal exposure to ETS was found to increase the SIDS risk by a factor of 1.72 (95% CI: 1.28-2.30) based on six studies which took into account maternal smoking during pregnancy. Additionally, postnatal ETS exposure causes acute respiratory infections, ear problems, respiratory symptoms, more severe asthma, and it slows lung growth. These health effects are also of concern for postnatal exposure to ambient and indoor air pollution. Children differ from adults with respect to several aspects which are relevant for assessing their health risk. Thus, independent evaluation of toxicity in childhood populations is essential.",
+   "url": "",
+   "year": "2011",
+   "journal": "Progress in biophysics and molecular biology",
+   "pmid": "21906619",
+   "doi": "10.1016/j.pbiomolbio.2011.08.006",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:12634139",
+   "engine": "pubmed",
+   "title": "An investigation of unexplained infant deaths in houses contaminated with methyl parathion.",
+   "text": "In Lorain County, Ohio, unexplained infant deaths in homes sprayed with methyl parathion (MP), an organophosphate (OP) pesticide, prompted an investigation to determine whether infants living in treated homes are at higher risk for unexplained death. A case was defined as any death of an infant (12 months of age) in Lorain County between 1 January 1990 and 31 December 1994, attributed to sudden infant death syndrome (SIDS) or other unknown natural causes. For each case infant, birth certificate data were used to identify two control infants matched with regard to date of birth, sex, city of residence, and maternal race and educational level. Wipe samples from the home address listed on the birth certificate of control infants or the death certificate of case infants were analyzed for MP. Birth certificates provided additional risk factor information. The relationship between MP contamination and unexplained death was analyzed by exact conditional logistic regression. Wipe samples were collected from the residences of 34 case infants and 72 control infants. MP (>0.02 mg/100 cm2) was detected in five homes, three of which had been occupied by case infants. Case infants were 4.6 times more likely than control infants to have lived in MP-treated homes, but the confidence interval (CI) was wide (95% CI: 0.2, 274.7) and included 1. Maternal smoking, young maternal age, and the presence of other siblings in the family were each independently predictive of case status. In a multivariate model adjusting for these other variables and the matching variables, the estimated risk associated with MP exposure was 13.0 (95% CI: 0.2, 2,685.0). Although this association was not statistically significant and should be interpreted cautiously, it suggests an increased risk for unexplained death among infants living in MP-contaminated homes. The relationship between children's health and exposure to OP pesticides including MP should be evaluated further.",
+   "url": "",
+   "year": "2002",
+   "journal": "Environmental health perspectives",
+   "pmid": "12634139",
+   "doi": "10.1289/ehp.02110s61053",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:19030365",
+   "engine": "pubmed",
+   "title": "Ambient air pollution and children's health: A systematic review of Canadian epidemiological studies.",
+   "text": "There is growing concern about the health effects of ambient air pollution (AP) in children. The present article summarizes and compares local information regarding the adverse effects of AP on the health of Canadian children with reports from elsewhere. PUBMED, MEDLINE and EMBASE databases were searched for epidemiological studies, published between January 1989 and December 2004, on the adverse health effects of criteria air pollutants among Canadian children. Eleven studies investigated the association between AP and various respiratory health outcomes, while one study assessed the effect of AP on sudden infant death syndrome. Another study examined the effects of AP on pregnancy outcomes. Most of the available information was from Ontario and British Columbia. Despite inconsistencies among study results and data from elsewhere, evidence from Canadian studies suggest that AP may cause adverse respiratory health effects in children and adverse pregnancy outcomes, and may contribute to infant mortality in Canada. AP has detrimental health effects among Canadian children. Paediatricians and other health care workers with an interest in child health should encourage parents and children to adhere to smog (AP) advisories. Existing regulatory practices should be reviewed to reduce current levels of ambient air pollutants in Canada.",
+   "url": "",
+   "year": "2007",
+   "journal": "Paediatrics & child health",
+   "pmid": "19030365",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32768726",
+   "engine": "pubmed",
+   "title": "Association between prenatal exposure to PM2.5 and the increased risk of specified infant mortality in South Korea.",
+   "text": "Findings from previous studies on the association between exposure to fine particulate matter (PM2.5) and the risk of infant mortality were inconsistent. Thus, two main objectives of our study were to examine the association between exposure to PM2.5 and specified infant mortality and to identify critical trimesters. We retrospectively created a birth cohort of singleton full-term infants born in South Korea between 2010 and 2015 using national birth and infant mortality data. The specified causes of infant mortality were circulatory and respiratory diseases, perinatal conditions, congenital anomalies, and sudden infant death syndrome. We performed 1:10 propensity score matching for various exposure windows: each trimester, prenatal, and postnatal (up to age 1). Conditional logistic regression was applied to estimate odds ratios (ORs) and 95% confidence intervals (CIs), while accounting for gestational age, birth weight, maternal education level, season of birth, and regions (metropolitan areas/provinces). We also conducted sex-stratified analyses and used different matching ratios for sensitivity analyses. A total of 2,501,836 births and 761 deaths (0.03%) were identified in the birth cohort. We found an increased risk of infant mortality per 10 µg/m3 increase in PM2.5 exposure during the prenatal period (OR: 1.29, 95% CI: 1.07-1.55). Exposure in the 1st and 2nd trimesters was linked to an elevated risk (OR: 1.19, 95% CI: 1.02-1.37; OR: 1.21, 95% CI: 1.04-1.40). However, no association was shown in the third trimester. PM2.5 exposure in the 1st and 2nd trimesters was associated with elevated male infant mortality, but did not reach statistical significance in female infants. The use of different matching ratios did not significantly affect the results. The study findings suggest that exposure to PM2.5 could affect infant mortality differently by the timing of exposure and sex, which suggests a relation to fetal development. However, further investigations are warranted.",
+   "url": "",
+   "year": "2020",
+   "journal": "Environment international",
+   "pmid": "32768726",
+   "doi": "10.1016/j.envint.2020.105997",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29115964",
+   "engine": "pubmed",
+   "title": "The MATEX cohort - a Finnish population register birth cohort to study health effects of prenatal exposures.",
+   "text": "The prevalence of chronic diseases, such as immune, neurobehavioral, and metabolic disorders has increased in recent decades. According to the concept of Developmental Origin of Health and Disease (DOHaD), developmental factors associated with environmental exposures and maternal lifestyle choices may partly explain the observed increase. Register-based epidemiology is a prime tool to investigate the effects of prenatal exposures over the whole life course. Our aim is to establish a Finnish register-based birth cohort, which can be used to investigate various (prenatal) exposures and their effects during the whole life course with first analyses focusing on maternal smoking and air pollution. In this paper we (i) review previous studies to identify knowledge gaps and overlaps available for cross-validation, (ii) lay out the MATEX study plan for register linkages, and (iii) analyse the study power of the baseline MATEX cohort for selected endpoints identified from the international literature. The MATEX cohort is a fully register-based cohort identified from the Finnish Medical Birth Register (MBR) (1987-2015). Information from the MBR will be linked with other Finnish health registers and the population register to link the cohort with air quality data. Epidemiological analyses will be conducted for maternal smoking and air pollution and a range of health endpoints. The MATEX cohort consists of 1.75 million mother-child pairs with a maximum follow up time of 29 years. This makes the cohort big enough to reach sufficient statistical power to investigate rare outcomes, such as birth anomalies, childhood cancers, and sudden infant death syndrome (SIDS). The linkage between different registers allows for an extension of the scope of the cohort and a follow up from the prenatal period to decades later in life.",
+   "url": "",
+   "year": "2017",
+   "journal": "BMC public health",
+   "pmid": "29115964",
+   "doi": "10.1016/j.legalmed.2012.10.007",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:25665709",
+   "engine": "pubmed",
+   "title": "Occurrence of specific environmental risk factors in brain tissues of sudden infant death and sudden intrauterine unexpected death victims assessed with gas chromatography-tandem mass spectrometry.",
+   "text": "Sudden infant death syndrome (SIDS) and sudden intrauterine unexpected death syndrome (SIUDS) are an unresolved teaser in the social-medical and health setting of modern medicine and are the result of multifactorial interactions. Recently, prenatal exposure to environmental contaminants has been associated with negative pregnancy outcomes, and verification of their presence in fetal and newborn tissues is of crucial importance. A gas chromatography-tandem mass spectrometry (MS/MS) method, using a triple quadrupole analyzer, is proposed to assess the presence of 20 organochlorine pesticides, two organophosphate pesticides, one carbamate (boscalid), and a phenol (bisphenol A) in human brain tissues. Samples were collected during autopsies of infants and fetuses that died suddenly without any evident cause. The method involves a liquid-solid extraction using n-hexane as the extraction solvent. The extracts were purified with Florisil cartridges prior to the final determination. Recovery experiments using lamb brain spiked at three different concentrations in the range of 1-50 ng g(-1) were performed, with recoveries ranging from 79 to 106%. Intraday and interday repeatability were evaluated, and relative standard deviations lower than 10% and 18%, respectively, were obtained. The selectivity and sensitivity achieved in multiple reaction monitoring mode allowed us to achieve quantification and confirmation in a real matrix at levels as low as 0.2-0.6 ng g(-1). Two MS/MS transitions were acquired for each analyte, using the Q/q ratio as the confirmatory parameter. This method was applied to the analysis of 14 cerebral cortex samples (ten SIUDS and four SIDS cases), and confirmed the presence of several selected compounds.",
+   "url": "",
+   "year": "2015",
+   "journal": "Analytical and bioanalytical chemistry",
+   "pmid": "25665709",
+   "doi": "10.1007/s00216-015-8492-x",
+   "pub_types": [
+    "Evaluation Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:11002598",
+   "engine": "pubmed",
+   "title": "Infant mortality and air pollution: a comprehensive analysis of U.S. data for 1990.",
+   "text": "This paper uses U.S. linked birth and death records to explore associations between infant mortality and environmental factors, based on spatial relationships. The analysis considers a range of infant mortality end points, regression models, and environmental and socioeconomic variables. The basic analysis involves logistic regression modeling of individuals; the cohort comprises all infants born in the United States in 1990 for whom the required data are available from the matched birth and death records. These individual data include sex, race, month of birth, and birth weight of the infant, and personal data on the mother, including age, adequacy of prenatal care, and smoking and education in most instances. Ecological variables from Census and other sources are matched on the county of usual residence and include ambient air quality, elevation above sea level, climate, number of physicians per capita, median income, racial and ethnic distribution, unemployment, and population density. The air quality variables considered were 1990 annual averages of PM10, CO, SO2, SO4(2-), and \"non-sulfate PM10\" (NSPM10--obtained by subtracting the estimated SO4(2-) mass from PM10). Because all variables were not available for all counties (especially maternal smoking), it was necessary to consider various subsets of the total cohort. We examined all infant deaths and deaths by age (neonatal and postneonatal), by birth weight (normal and low [< 2500 g]), and by specific causes within these categories. Special attention was given to sudden infant death syndrome (SIDS). For comparable modeling assumptions, the results for PM10 agreed with previously published estimates; however, the associations with PM10 were not specific to probable exposures or causes of death and were not robust to changes in the model and/or the locations considered. Significant negative mortality associations were found for SO4(2-). There was no indication of a role for outdoor PM2.5, but possible contributions from indoor air pollution sources cannot be ruled out, given higher SIDS rates in winter, in the north and west, and outside of large cities.",
+   "url": "",
+   "year": "2000",
+   "journal": "Journal of the Air & Waste Management Association (1995)",
+   "pmid": "11002598",
+   "doi": "10.1080/10473289.2000.10464168",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  }
+ ],
+ "note": ""
+}

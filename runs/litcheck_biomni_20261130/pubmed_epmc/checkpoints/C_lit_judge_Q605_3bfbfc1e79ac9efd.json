@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:21669892",
+   "quote": "Breastfeeding is protective against SIDS, and this effect is stronger when breastfeeding is exclusive.",
+   "bears_on": "Meta-analysis of 18 case-control studies: feeding method (any/exclusive breastfeeding vs not) and SIDS risk"
+  },
+  {
+   "record_id": "pmid:29084835",
+   "quote": "Any breastfeeding ≥2 months was protective, with greater protection seen with increased duration",
+   "bears_on": "IPD meta-analysis: dose-response of breastfeeding duration and exclusivity with SIDS"
+  },
+  {
+   "record_id": "pmid:40754214",
+   "quote": "exclusive BF or ever BF was associated with lower risks of sudden infant death syndrome [OR: 0.63; 95% confidence interval (CI): 0.54, 0.73]",
+   "bears_on": "Umbrella review grading breastfeeding-SIDS association as convincing evidence"
+  },
+  {
+   "record_id": "pmid:11138219",
+   "quote": "bottle-fed infants were twice as likely to die from SIDS (pooled OR = 2.11; 95% CI 1.66-2.68)",
+   "bears_on": "Meta-analysis comparing bottle-feeding vs breastfeeding for SIDS"
+  },
+  {
+   "record_id": "pmid:36257616",
+   "quote": "When race was excluded, ever breastfeeding and any breastfeeding at 6 months were associated with significantly decreased SUID rates.",
+   "bears_on": "Feeding method and SUID (broader outcome) in US national data"
+  },
+  {
+   "record_id": "pmid:17764214",
+   "quote": "a history of breastfeeding was associated with a reduction in the risk of",
+   "bears_on": "Systematic evidence review including SIDS in developed countries"
+  }
+ ],
+ "what_is_known": "Multiple meta-analyses, an individual-participant data meta-analysis and an umbrella review show that breastfeeding, especially exclusive breastfeeding and breastfeeding lasting at least 2 months, is associated with lower SIDS risk. Bottle-fed infants have roughly twice the risk. US national ecological data also link breastfeeding to lower SUID rates.",
+ "what_remains_open": ""
+}

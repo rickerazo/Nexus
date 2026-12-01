@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"inadequate prenatal care\"[tiab] OR \"late prenatal care\"[tiab] OR \"Kotelchuck index\"[tiab] OR \"prenatal care\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (\"risk factors\"[tiab] OR cohort[tiab] OR \"case-control\"[tiab] OR \"linked birth\"[tiab])",
+ "retrieved_at": "2026-12-01T01:45:34.614782Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

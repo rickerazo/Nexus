@@ -1,0 +1,305 @@
+{
+ "engine": "pubmed",
+ "query": "(prematurity[tiab] OR \"preterm birth\"[tiab] OR preterm[tiab]) AND (SIDS[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[tiab])",
+ "retrieved_at": "2026-12-01T01:44:57.481195Z",
+ "total": 84,
+ "results": [
+  {
+   "id": "pmid:39294908",
+   "engine": "pubmed",
+   "title": "Overview of secondary immunodeficiency.",
+   "text": "In contrast to inborn errors of immunity (IEI), which are inherited disorders of the immune system that predispose to infections, malignancy, atopy, and immune dysregulation, secondary immunodeficiencies and immune dysregulation states (SID) are acquired impairments in immune cell function and/or regulation, and may be transient, reversible, or permanent. SIDs can derive from a variety of medical comorbidities, including protein-losing conditions, malnutrition, malignancy, certain genetic syndromes, prematurity, and chronic infections. Medications, including immunosuppressive and chemotherapeutic drugs, can have profound effects on immunity and biologic agents used in rheumatology, neurology, and hematology/oncology practice are increasingly common causes of SID. Iatrogenic factors, including surgical procedures (thymectomy, splenectomy) can also contribute to SID. A thorough case history, medication review, and laboratory evaluation are necessary to identify the primary driver and determine proper management of SID. Careful consideration should be given to whether a primary IEI could be contributing to autoimmunity, malignancy, and posttreatment complications (e.g., antibody deficiency). SID management consists of addressing the driving condition and/or removing the offending agent if feasible. If SID is suspected to be permanent, then antibiotic prophylaxis, additional immunization, and immunoglobulin replacement should be considered.",
+   "url": "",
+   "year": "2024",
+   "journal": "Allergy and asthma proceedings",
+   "pmid": "39294908",
+   "doi": "10.2500/aap.2024.45.240063",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:17908730",
+   "engine": "pubmed",
+   "title": "Swaddling: a systematic review.",
+   "text": "Swaddling was an almost universal child-care practice before the 18th century. It is still tradition in certain parts of the Middle East and is gaining popularity in the United Kingdom, the United States, and The Netherlands to curb excessive crying. We have systematically reviewed all articles on swaddling to evaluate its possible benefits and disadvantages. In general, swaddled infants arouse less and sleep longer. Preterm infants have shown improved neuromuscular development, less physiologic distress, better motor organization, and more self-regulatory ability when they are swaddled. When compared with massage, excessively crying infants cried less when swaddled, and swaddling can soothe pain in infants. It is supportive in cases of neonatal abstinence syndrome and infants with neonatal cerebral lesions. It can be helpful in regulating temperature but can also cause hyperthermia when misapplied. Another possible adverse effect is an increased risk of the development of hip dysplasia, which is related to swaddling with the legs in extension and adduction. Although swaddling promotes the favorable supine position, the combination of swaddling with prone position increases the risk of sudden infant death syndrome, which makes it necessary to warn parents to stop swaddling if infants attempt to turn. There is some evidence that there is a higher risk of respiratory infections related to the tightness of swaddling. Furthermore, swaddling does not influence rickets onset or bone properties. Swaddling immediately after birth can cause delayed postnatal weight gain under certain conditions, but does not seem to influence breastfeeding parameters.",
+   "url": "",
+   "year": "2007",
+   "journal": "Pediatrics",
+   "pmid": "17908730",
+   "doi": "10.1542/peds.2006-2083",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:38520695",
+   "engine": "pubmed",
+   "title": "Surviving birth at high altitude.",
+   "text": "This Symposium Review examines challenges to surviving birth and infancy at high altitudes. Chronic exposure to the environmental hypoxia of high altitudes increases the incidence of maternal vascular disorders of pregnancy characterized by placental insufficiency, restricted fetal growth and preterm delivery, and impairs pulmonary vascular health during infancy. While each condition independently contributes to excess morbidity and mortality in early life, evidence indicates vascular disorders of pregnancy and infantile pulmonary vascular dysfunction are intertwined. By integrating our recent scientific and clinical observations in Bolivia with existing literature, we propose potential avenues to reduce the infant mortality burden at high altitudes and reduce pulmonary vascular disease in highland neonates, and emphasize the need for further research to address unresolved questions.",
+   "url": "",
+   "year": "2024",
+   "journal": "The Journal of physiology",
+   "pmid": "38520695",
+   "doi": "10.1113/JP284554",
+   "pub_types": [
+    "Journal Article",
+    "Review",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:33421331",
+   "engine": "pubmed",
+   "title": "An overview of developmental dysregulation of autonomic control in infants.",
+   "text": "In this short review, we provide an overview of developmental disorders causing autonomic nervous system dysregulation. We briefly discuss perinatal conditions that adversely impact developmental outcomes including apnea of prematurity, sudden infant death syndrome, and Rett syndrome. We provide a brief clinical description, an overview of known or hypothesized mechanisms for the disorder, and current standard of practice for treatment of each condition. Additionally, we consider preventative measures and complications of these disorders to provide further insight into the pathogenesis of specific autonomic dysregulation in neonates. The goal of this short review is to provide an updated understanding of the impact of autonomic dysregulation on development of brainstem circuits and to briefly highlight promising future treatment options and controversies.",
+   "url": "",
+   "year": "2021",
+   "journal": "Birth defects research",
+   "pmid": "33421331",
+   "doi": "10.1002/bdr2.1855",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:31369874",
+   "engine": "pubmed",
+   "title": "Respiratory rhythm generation, hypoxia, and oxidative stress-Implications for development.",
+   "text": "Encountered in a number of clinical conditions, repeated hypoxia/reoxygenation during the neonatal period can pose both a threat to immediate survival as well as a diminished quality of living later in life. This review focuses on our current understanding of central respiratory rhythm generation and the role that hypoxia and reoxygenation play in influencing rhythmogenesis. Here, we examine the stereotypical response of the inspiratory rhythm from the preBötzinger complex (preBötC), basic neuronal mechanisms that support rhythm generation during the peri-hypoxic interval, and the physiological consequences of inspiratory network responsivity to hypoxia and reoxygenation, acute and chronic intermittent hypoxia, and oxidative stress. These topics are examined in the context of Sudden Infant Death Syndrome, apneas of prematurity, and neonatal abstinence syndrome.",
+   "url": "",
+   "year": "2019",
+   "journal": "Respiratory physiology & neurobiology",
+   "pmid": "31369874",
+   "doi": "10.1523/JNEUROSCI.3644-12.2014",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:36983176",
+   "engine": "pubmed",
+   "title": "Perinatal Psychoactive Substances Use: A Rising Perinatal Mental Health Concern.",
+   "text": "A significant increase in psychoactive drugs use was observed in women of childbearing age and during the perinatal period worldwide. Yet, the use of illicit drugs, alcohol and tobacco during pregnancy is a serious health risk for the mother, developing fetus and newborn. This review of current trends and consequences of psychoactive substance use in the general population and in pregnant women was conducted using the English and French literature published during the years 2000 to 2022, supplemented by guidelines, meta-analyses and reviews. According to current rates of prenatal substances use, it was calculated that 380,000 offspring were exposed to illicit substances, more than 500,000 to alcohol and over one million to tobacco during uterine life. Alarmingly, drug-related pregnancy-associated mortality has shown a staggering 190% rise between 2010 and 2019 in the USA. Different drugs of abuse, when used during pregnancy, increase the risk of stillbirth, neonatal abstinence syndrome and sudden infant death. Adverse effects on pregnancy include premature rupture of membranes, placental abruption, preterm birth, low birth space? weight and small-for-gestational-age infants. There is also an increased risk of morbidity and mortality for the pregnant women. Long-term negative adverse effects of perinatal exposure to substances also include a number of neurocognitive, behavioral and emotional dysfunctions in infants. Each type of substance has its own specificities, which will be briefly summarized. All childbearing age women must be informed about the potential harm of the prenatal use of psychoactive substances and should be encouraged to stop their use when pregnancy is planned and, at least, when pregnancy is known. Questioning women about their alcohol consumption should be systematic at the first prenatal visit and then at every prenatal visit until delivery. Multidisciplinary prevention approaches as well as intervention measures targeted to each type of psychoactive substance can save mothers' lives and mitigate serious adversities to the offspring.",
+   "url": "",
+   "year": "2023",
+   "journal": "Journal of clinical medicine",
+   "pmid": "36983176",
+   "doi": "10.15761/COGRM.1000223",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:38988625",
+   "engine": "pubmed",
+   "title": "Infant and child mortality in Afghanistan: A scoping review.",
+   "text": "Since 1990, global child and infant mortality rates have typically stabilized or decreased due to improved healthcare, vaccination rollouts, and international funding. However, Afghanistan continues to face the highest child and infant mortality rates globally, with 43 deaths per 1000 live births. This study aims to examine the factors contributing to this high mortality rate and propose interventions to address the issue. A comprehensive literature search was conducted using databases such as Google Scholar and PubMed, focusing on articles published in English within the last 10 years (2013-2023). The search terms included \"Child mortality,\" \"Infant mortality,\" \"SIDS,\" \"COVID-19,\" and \"Afghanistan.\" Original studies, systematic reviews, case studies, and reports meeting the inclusion criteria were selected for analysis. Additional sources from organizations such as UNICEF, the World Bank Group, WHO, and EMRO were also reviewed. The study findings reveal significant challenges contributing to Afghanistan's high infant and child mortality rates. These challenges include birth defects, preterm birth, malnutrition, sudden infant death syndrome (SIDS), traumatic injuries, fatal infections, infanticide, and abuse. The ongoing conflict, insecurity, and humanitarian crises further exacerbate the situation, leading to increased child casualties. Despite efforts by international agencies like UNICEF to provide vaccines and maternal education, the infant mortality rate remains high. In conclusion, Afghanistan's child and infant mortality rates are of significant concern, and it is imperative that action be taken to reduce the incidence of child and infant mortality rates.",
+   "url": "",
+   "year": "2024",
+   "journal": "Health science reports",
+   "pmid": "38988625",
+   "doi": "10.1002/hsr2.2224",
+   "pub_types": [
+    "Journal Article",
+    "Scoping Review"
+   ]
+  },
+  {
+   "id": "pmid:41046298",
+   "engine": "pubmed",
+   "title": "A Review Study of Causes of Sudden Infant Death Syndrome.",
+   "text": "The Sudden Infant Death Syndrome (SIDS) is the unexpected death of an apparently healthy infant for which no reason can be found after a postmortem examination. The primary causes of SIDS have not been determined. The purpose of this study was to examine the primary causes of this syndrome by reviewing the research results and new theories and in view of recent experimental findings. The theories on SIDS were reviewed. The results of computer simulations of this disorder using an isomorphic model that were published in the past were compared to new experimental results and hypotheses. The most important factors contributing to periodic breathing and prolonged apneic spells in infants were confirmed to be the factors related to the development of the respiratory control system, including the maturity factors of arterial and central receptors in response to carbon dioxide, the maturity factor of arterial receptors to oxygen, as well as the lung functional residual capacity (FRC), which is affected by the infant's age. The lung shunt ratio in preterm infants and poor gas exchange in the lungs were also significant factors, but to a lesser degree. SIDS is primarily caused by the prematurity of arterial and central respiratory receptors during a developmental period and the size of FRC. Infants who are at high risk of SIDS may be monitored using pulse oximetry during sleep. Low oxygen levels in those infants can be detected and trigger an alarm, which may save the lives of those infants.",
+   "url": "",
+   "year": "2025",
+   "journal": "Annals of biomedical engineering",
+   "pmid": "41046298",
+   "doi": "10.1016/j.earlhumdev.2021.105457",
+   "pub_types": [
+    "Review",
+    "Letter"
+   ]
+  },
+  {
+   "id": "pmid:30582312",
+   "engine": "pubmed",
+   "title": "[INTERVENTIONS FOR SUPPORTING WOMEN TO STOP SMOKING IN PREGNANCY].",
+   "text": "Smoking during pregnancy is a public health problem because of the many adverse effects associated with it. These include intrauterine growth restriction, placenta previa, abruptio placentae, decreased maternal thyroid function, preterm premature rupture of membranes, low birth weight, perinatal mortality, and ectopic pregnancy. An estimated 5-8% of pre-term deliveries, 13-19% of term deliveries of infants with low birth weight, 23-34% cases of sudden infant death syndrome (SIDS), and 5-7% of preterm-related infant deaths can be attributed to prenatal maternal smoking. The risks of smoking during pregnancy extend beyond pregnancy-related complications. Children born to mothers who smoke during pregnancy are at an increased risk of asthma, infantile colic, and childhood obesity. Cigarette smoking and tobacco use during pregnancy have been associated with adverse pregnancy outcomes, including spontaneous pregnancy loss, placental abruption, preterm delivery and low birth weight. In addition, smoking during pregnancy impacts fetal and neonatal development, increase infections rate and is associated with an increased risk for long term pediatric cardiovascular morbidity of the offspring. Identifying maternal tobacco product use allows for targeted interventions. Cessation of tobacco use and prevention of secondhand smoke exposure are key clinical intervention strategies during pregnancy and are recommended by obstetrical guidelines. Inquiry into tobacco use and smoke exposure should be a routine part of the prenatal visit and clinicians should provide pregnancy-tailored counseling for those who smoke. National guidelines from Australia, the UK, New Zealand and Canada recommend the use of nicotine replacement therapy (NRT) by pregnant women who have been unable to quit smoking without medication. According to the American College of Obstetrics and Gynecology, nicotine replacement therapy use in pregnancy has not been sufficiently evaluated to determine safety or efficacy and should only be used under supervision, after a risk benefit analysis. The aim of this review is to provide an overview of current guidelines regarding NRT use in pregnancy, considering the existing evidence base on safety, efficacy and effectiveness.",
+   "url": "",
+   "year": "2018",
+   "journal": "Harefuah",
+   "pmid": "30582312",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:23873977",
+   "engine": "pubmed",
+   "title": "Smoking and adverse maternal and child health outcomes in Brazil.",
+   "text": "Numerous studies from high-income countries document the causal relationship between cigarette smoking during pregnancy and adverse maternal and child health (MCH) outcomes. Less research has been conducted in low and middle income countries, but a burgeoning literature can be found for Brazil. We review Brazilian studies of the prevalence of maternal smoking, the relative risk of smoking-attributable adverse MCH outcomes, and present new estimates for these outcomes, using the attributable fraction method. We found that Brazilian studies of the relative risks of smoking-attributable adverse MCH outcomes were broadly consistent with previous reviews. Based on a comparison of maternal smoking over time, smoking during pregnancy has declined by about 50% over the last 20 years in Brazil. For 2008, we estimate that 5,352 cases of spontaneous abortion, 10,929 cases of preterm birth, 20,717 cases of low birth weight, and 29 cases of sudden infant death syndrome are attributable to maternal smoking. Between 1989 and 2008, the percent of smoking-attributable adverse MCH outcomes in Brazil was at least halved. The results show that over a 20-year period, during which Brazil implemented numerous effective tobacco control measures, the country experienced a dramatic decrease in both maternal smoking prevalence and smoking-attributable adverse MCH outcomes. Countries that implement effective tobacco control measures can expect to reduce both maternal smoking and adverse MCH outcomes, thereby improving the public health.",
+   "url": "",
+   "year": "2013",
+   "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+   "pmid": "23873977",
+   "doi": "10.1093/ntr/ntt073",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:28378502",
+   "engine": "pubmed",
+   "title": "Infant pacifiers for reduction in risk of sudden infant death syndrome.",
+   "text": "Sudden infant death syndrome (SIDS) has been most recently defined as the sudden unexpected death of an infant less than one year of age, with onset of the fatal episode apparently occurring during sleep, that remains unexplained after a thorough investigation, including the performance of a complete autopsy and a review of the circumstances of death and clinical history. Despite the success of several prevention campaigns, SIDS remains a leading cause of infant mortality. In 1994, a 'triple risk model' for SIDS was proposed that described SIDS as an event that results from the intersection of three factors: a vulnerable infant; a critical development period in homeostatic control (age related); and an exogenous stressor. The association between pacifier (dummy) use and reduced incidence of SIDS has been shown in epidemiological studies since the early 1990s. Pacifier use, given its low cost, might be a cost-effective intervention for SIDS prevention if it is confirmed effective in randomised controlled trials. To determine whether the use of pacifiers during sleep versus no pacifier during sleep reduces the risk of SIDS. We used the standard search strategy of the Cochrane Neonatal Review Group to search the Cochrane Central Register of Controlled Trials (CENTRAL 2016, Issue 2), MEDLINE via PubMed, Embase, and CINAHL to 16 March 2016. We also searched clinical trials databases, conference proceedings, and the reference lists of retrieved articles for randomised controlled trials and quasi-randomised trials. Published and unpublished controlled trials using random and quasi-random allocations of infants born at term and at preterm (less than 37 weeks' gestation) or with low birth weight (< 2500 g). Infants must have been randomised by one month' postmenstrual age. We planned to include studies reported only by abstracts, and cluster and cross-over randomised trials. Two review authors independently reviewed studies from searches. We found no eligible studies. We identified no randomised controlled trials examining infant pacifiers for reduction in risk of SIDS. We found no randomised control trial evidence on which to support or refute the use of pacifiers for the prevention of SIDS.",
+   "url": "",
+   "year": "2017",
+   "journal": "The Cochrane database of systematic reviews",
+   "pmid": "28378502",
+   "doi": "10.1002/14651858.CD001069.pub5",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:15167018",
+   "engine": "pubmed",
+   "title": "New concepts in abnormalities of respiratory control in children.",
+   "text": "Respiratory control disorders such as apnea of prematurity, apparent life-threatening events, sudden infant death syndrome, and central hypoventilation are relatively frequent conditions in the pediatric age range and are associated with substantial morbidity and mortality. The explosion of technological breakthroughs in biology and medicine has facilitated our understanding of the fundamental mechanisms that govern the development of brain regions underlying respiratory control functions. Recent critically important discoveries encompass the identification of neurons that constitute the central respiratory rhythm generator in the brainstem, the conceptual framework allowing for many neurons located in multiple strategic regions within the brain to coordinate central chemosensitivity, the discovery of long-term and short-term plasticity in hypoxic ventilatory regulation, and the recent uncovering of specific gene mutations in children affected with congenital central hypoventilation syndrome. While the developmental aspects of control breathing are only now being actively explored in the context of our current understanding, it is likely that such efforts will yield important novel approaches to the clinical and pharmacologic management of these disorders in the near future.",
+   "url": "",
+   "year": "2004",
+   "journal": "Current opinion in pediatrics",
+   "pmid": "15167018",
+   "doi": "10.1097/01.mop.0000127159.74908.27",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:8059626",
+   "engine": "pubmed",
+   "title": "Cocaine use in pregnancy.",
+   "text": "Cocaine use during pregnancy has many deleterious effects on both the mother and the fetus, including the following: preterm labor (< 37 weeks' gestation), congenital anomalies, intrauterine growth retardation (IUGR), abruptio placenta, low-birth-weight infants (< 2500 g), neonatal death, and sudden infant death syndrome (SIDS). Potentially catastrophic maternal outcomes include a pre-eclampsia-like syndrome, acute pulmonary edema, seizures, cardiac arrhythmia, and sudden death. Family physicians who practice obstetrics might encounter cocaine-abusing women as part of their primary care practice. This article reviews the current knowledge regarding the pharmacology, pathophysiology, prevalence, demographics, and methods of detecting cocaine use in pregnancy. Material for this paper came from a MEDLINE review of the literature from 1988 to the present. Family physicians who practice obstetrics, especially those who practice in urban minority settings, are likely to encounter pregnant women who are abusing cocaine. Signs of maternal cocaine use are dilated pupils and increased heart rate, blood pressure, respirations, and reflexes. Other signs include agitated sensorium, arrhythmias, and seizures. Preterm labor, pre-eclampsia, and acute pulmonary edema can all be caused by maternal cocaine use. Methods of testing for cocaine are urine or meconium drug screening. Hair analysis is presently being researched but is not yet at a level of clinical reliability. Getting the patient into prenatal care as early as possible has been shown to improve birth outcomes.",
+   "url": "",
+   "year": "1994",
+   "journal": "The Journal of the American Board of Family Practice",
+   "pmid": "8059626",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:28814262",
+   "engine": "pubmed",
+   "title": "Update on the Evaluation and Management of Brief Resolved Unexplained Events (Previously Apparent Life-Threatening Events).",
+   "text": "The thirty-year-old term \"apparent life-threatening event\" (ALTE) is difficult to apply in clinical practice and research. The American Academy of Pediatrics now defines these events as brief resolved unexplained events (BRUEs), stratifies infants based on the risk of recurrence or of a serious underlying condition, and offers evidence-based management recommendations for infants at lower-risk. To review recent ALTE literature as it relates to BRUEs. Articles were identified by searching several clinical databases. English-language articles from January 2006 to August 2016 that address ALTEs or BRUEs were included. Significant variation exists in the evaluation and management of patients diagnosed with BRUE. Research demonstrates low utility of most diagnostic testing, including prolonged cardiorespiratory monitoring, in the well-appearing infant without an obvious etiology. Risk factors for recurrent adverse events or significant underlying pathology include young age, prematurity, and presence of multiple events. There is little evidence to provide guidance for the management of higher-risk infants. BRUE is a diagnosis of exclusion to be applied when there is no apparent etiology after performing an appropriate history and physical examination. Lower-risk infants should not undergo routine diagnostic testing and should not be admitted solely for cardiorespiratory monitoring. Higherrisk infants are more likely to benefit from diagnostic testing and admission; however, routine screening testing is unnecessary, and the history and physical should guide the clinician's approach. Prospective research is needed to understand the incidence of BRUEs, outcomes in lower and higher-risk infants, and the utility of diagnostic testing in higher-risk infants.",
+   "url": "",
+   "year": "2017",
+   "journal": "Reviews on recent clinical trials",
+   "pmid": "28814262",
+   "doi": "10.2174/1574887112666170816150104",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:15951251",
+   "engine": "pubmed",
+   "title": "Upper airways and neonatal respiration.",
+   "text": "The upper airways exert an important influence on breathing from the fetal period onward. This review focuses on recent results obtained in the newborn, particularly on laryngeal function in the lamb. Cumulated data can be summarized as follows. Firstly, upper airway closure, either at the pharyngeal or laryngeal level, is now known to occur during central apneas. By maintaining a high apneic lung volume throughout central apneas, active laryngeal closure decreases the magnitude of post-apneic desaturation. Secondly, reflexes originating from laryngeal mucosal receptors, such as laryngeal chemoreflexes and non-nutritive swallowing, are of crucial importance within the context of preterm birth, postnatal maturation, neonatal apneas and apparent life-threatening events/sudden infant death syndrome. While laryngeal chemoreflexes appear to be mature and confer an efficient protection against aspiration in the full-term healthy newborn, they can be responsible for prolonged apneas and bradycardias in the immature preterm newborn. In regard to non-nutritive swallowing, the absence of swallowing activity during apneas in periodic breathing during quiet sleep as well as the presence of bursts of swallows with apneas in active sleep remain to be explained. Forthcoming studies will have to further delineate the impact of common clinical conditions, such as cigarette smoke exposure and/or viral respiratory infection on laryngeal chemoreflexes and non-nutritive swallowing. Better knowledge on the importance of the upper airways in neonatal respiration will ultimately aid in designing clinical applications for the understanding and treatment of severe, pathological respiratory conditions of the newborn.",
+   "url": "",
+   "year": "2005",
+   "journal": "Respiratory physiology & neurobiology",
+   "pmid": "15951251",
+   "doi": "10.1016/j.resp.2005.04.020",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:29128160",
+   "engine": "pubmed",
+   "title": "Prone sleeping position in infancy: Implications for cardiovascular and cerebrovascular function.",
+   "text": "Advances in neonatal care have improved the survival rates of preterm infants, however, the likelihood of brain injury and neurodevelopmental disability remains a significant problem. Whilst the etiology of preterm brain injury is complex, impairments in the cardio- and cerebro-vascular function have been implicated. During infancy, sleep is vital for brain development. However, instabilities in cardio- and cerebro-vascular function are most marked during sleep. Sleeping position is an important part of a safe sleeping environment. Prone sleeping increases the risk of sudden infant death syndrome and is associated with reduced blood pressure, cerebral oxygenation and impaired autonomic cardiovascular control in infants born at term. Importantly, these effects are amplified by preterm birth. Hospitalized preterm infants are often slept in the prone position to improve respiratory function. However, there is little consensus regarding the sustained benefits of prone sleeping in this population. In light of the impaired cardio- and cerebro-vascular function during prone sleeping in term and preterm infants after hospital discharge, the likely adverse effects of prone sleeping in hospitalized preterm infants are concerning. This review examines the cardiovascular and cerebrovascular effects of prone sleeping in infants born at term, those born preterm after term equivalent age and whilst hospitalized.",
+   "url": "",
+   "year": "2018",
+   "journal": "Sleep medicine reviews",
+   "pmid": "29128160",
+   "doi": "10.1016/j.smrv.2017.10.001",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:26605448",
+   "engine": "pubmed",
+   "title": "Smoking Cessation Strategies in Pregnancy.",
+   "text": "Although pregnancy often motivates women to quit smoking, 20% to 25% will continue to smoke. Smoking is associated with adverse obstetric and neonatal outcomes such as placental abruption, stillbirth, preterm birth and sudden infant death syndrome, and it is therefore important to motivate women to quit during pregnancy. In this review, we explore the efficacy and evidence for safety of strategies for smoking cessation in pregnancy, including behavioural and pharmacologic therapies. The PubMed, Medline, EMBASE, and Cochrane databases (1990 to 2014) were accessed to identify relevant studies, using the search terms \"smoking cessation,\" \"pregnancy,\" \"medicine, behavioural,\" \"nicotine replacement products,\" \"bupropion,\" and \"varenicline.\" Studies were selected based on the levels of evidence presented by the Canadian Task Force on Preventative Health Care. Based on our review of the evidence, incentives combined with behavioural therapy appear to show the greatest promise for abstaining from smoking in the pregnant population. Nicotine replacement therapy administered in the form of gum may be better than using transdermal forms to avoid high levels of nicotine in the fetal circulation. One small trial demonstrated that bupropion is an effective aid for smoking cessation and that it does not appear to be associated with an increased risk of major congenital malformations. The currently available studies of varenicline in pregnancy are insufficient to provide evidence for the safety or efficacy of its use.",
+   "url": "",
+   "year": "2015",
+   "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+   "pmid": "26605448",
+   "doi": "10.1016/S1701-2163(15)30149-3",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:30957377",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome: current perspectives.",
+   "text": "Despite significant reductions in incidence since the introduction of safe infant sleeping recommendations, sudden infant death syndrome is still the major cause of neonatal death in western countries. In the United States, over 2500 infants die suddenly and unexpectedly each year with nearly 100 deaths annually in Australia. Health professionals play a critical role in advising parents how to sleep their infants safely to minimise the risk of sudden infant death syndrome and sleeping accidents. Infants should be placed supine to sleep in a cot with a firm well-fitting mattress in the parental bedroom with no soft or loose bedding which could obstruct the airway. Exposure to smoking both before and after birth should be minimised. Breastfeeding should be encouraged, as should immunisation. Dummies can be recommended after breastfeeding has been established. This review outlines the evidence behind these recommendations.",
+   "url": "",
+   "year": "2019",
+   "journal": "Internal medicine journal",
+   "pmid": "30957377",
+   "doi": "10.1111/imj.14248",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:15180192",
+   "engine": "pubmed",
+   "title": "Smoking cessation counseling for pregnant women who smoke: scientific basis for practice for AWHONN's SUCCESS project.",
+   "text": "To review the literature addressing smoking cessation in pregnant women. To develop the project protocol for the Association of Women's Health, Obstetric and Neonatal Nurse's (AWHONN) 6th research-based practice project titled \"Setting Universal Cessation Counseling, Education and Screening Standards (SUCCESS): Nursing Care of Pregnant Women Who Smoke.\" To evaluate the potential of systematic integration of this protocol in primary care settings in which women seek care at the preconception, pregnant, or postpartum stages. Computerized searches in MEDLINE and CINAHL, as well as references cited in articles reviewed. Key concepts in the searches included low-birth-weight infants and effects of prenatal smoking on the infant and the effects of preconception and prenatal smoking cessation intervention on premature labor and birth weight. Comprehensive articles, reports, and guidelines relevant to key concepts and published after 1964 with an emphasis on new findings from 1996 through 2002. Ninety-eight citations were identified as useful to this review. Tobacco use among pregnant women and children's exposure to tobacco use (secondhand smoke) are associated with pregnancy complications such as placental dysfunction (including previa or abruption), preterm labor, premature rupture of membranes, spontaneous abortions, and decreased birth weight and infant stature. Neonates and children who are exposed to secondhand smoke are at increased risk for developing otitis media, asthma, other respiratory disorders later in childhood; dying from sudden infant death syndrome; and learning disorders. The \"5 A's\" intervention and use of descriptive statements for smoking status assessment were synthesized into the SUCCESS project protocol for AWHONN's 6th research-based practice project. The literature review generated evidence that brief, office-based assessment, client-specific tobacco counseling, skill development, and support programs serve as an effective practice guideline for clinicians. Implementation and evaluation of the guideline is under way at a total of 13 sites in the United States and Canada.",
+   "url": "",
+   "year": "2004",
+   "journal": "Journal of obstetric, gynecologic, and neonatal nursing : JOGNN",
+   "pmid": "15180192",
+   "doi": "10.1177/0884217504265353",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  }
+ ],
+ "note": ""
+}

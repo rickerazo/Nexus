@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"air pollution\"[tiab] OR \"particulate matter\"[tiab] OR PM2.5[tiab]) AND (\"postneonatal mortality\"[tiab] OR \"infant mortality\"[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[tiab] OR cohort[tiab])",
+ "retrieved_at": "2026-12-01T01:59:50.201155Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

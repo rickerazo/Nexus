@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"Sudden Infant Death\"[Mesh] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR SUDI[tiab] OR \"cot death\"[tiab] OR \"crib death\"[tiab]) AND (\"Tobacco Smoking\"[Mesh] OR \"Smoking\"[Mesh] OR smoking[tiab] OR tobacco[tiab] OR cigarette*[tiab] OR nicotine[tiab])",
+ "retrieved_at": "2026-12-01T01:41:26.069756Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

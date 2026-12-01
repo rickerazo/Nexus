@@ -1,0 +1,39 @@
+{
+ "engine": "pubmed",
+ "query": "(\"preconception care\"[Mesh] OR \"preconception care\"[tiab] OR \"preconception health\"[tiab] OR \"pre-pregnancy health check\"[tiab] OR \"prepregnancy checkup\"[tiab] OR \"preconception visit\"[tiab]) AND (\"Sudden Infant Death\"[Mesh] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab])",
+ "retrieved_at": "2026-12-01T01:46:04.876267Z",
+ "total": 2,
+ "results": [
+  {
+   "id": "pmid:19962020",
+   "engine": "pubmed",
+   "title": "Indigenous newborn care.",
+   "text": "Infant mortality and morbidity disparities occur between non-Indigenous and Indigenous populations of Australia, Canada, New Zealand, and the United States. Neonatal mortality is due to high-risk births, which vary according to prevalence of the maternal risk factors of smoking, alcohol consumption, infection, and disorders of nutritional status, whereas postneonatal mortality is predominantly influenced by environmental factors. Aside from changing socioeconomic conditions, a continuum of maternal and child health care is likely to be the most effective measure in reducing these health disparities.",
+   "url": "",
+   "year": "2009",
+   "journal": "Pediatric clinics of North America",
+   "pmid": "19962020",
+   "doi": "10.1016/j.pcl.2009.09.009",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:11684586",
+   "engine": "pubmed",
+   "title": "Maternal smoking cessation intervention: targeting women and their partners before pregnancy.",
+   "text": "",
+   "url": "",
+   "year": "2001",
+   "journal": "American journal of public health",
+   "pmid": "11684586",
+   "doi": "10.2105/ajph.91.11.1733",
+   "pub_types": [
+    "Letter",
+    "Comment"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(trends OR \"Medicaid expansion\") AND (\"Medicaid coverage\" OR \"insurance coverage\" OR uninsured OR \"insurance churn\") AND (preconception OR prenatal OR postpartum OR perinatal) AND (2012[dp] : 2024[dp])",
+ "retrieved_at": "2026-12-01T02:12:31.170603Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

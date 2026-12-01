@@ -1,0 +1,27 @@
+{
+ "exposure_terms": [
+  "geographic variation",
+  "state",
+  "region",
+  "rural",
+  "urban",
+  "county"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "sudden infant death syndrome",
+  "SIDS",
+  "infant mortality"
+ ],
+ "pubmed": [
+  "(\"geographic variation\"[tiab] OR region[tiab] OR state[tiab] OR county[tiab] OR rural[tiab] OR urban[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death syndrome\"[tiab] OR SIDS[tiab])",
+  "(\"geographic variation\"[tiab] OR state[tiab] OR region[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (trends[tiab] OR rates[tiab] OR incidence[tiab]) AND (\"United States\"[tiab] OR \"linked birth/infant death\"[tiab])",
+  "(rural[tiab] OR urban[tiab] OR county[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death syndrome\"[tiab]) AND (socioeconomic[tiab] OR poverty[tiab] OR deprivation[tiab] OR environment*[tiab])",
+  "(\"geographic variation\"[tiab] OR region[tiab] OR state[tiab]) AND (\"sudden infant death syndrome\"[tiab] OR SIDS[tiab] OR \"infant mortality\"[tiab]) AND (review[pt] OR \"systematic review\"[tiab])"
+ ],
+ "web": [
+  "SUID sudden unexpected infant death rates by state geographic variation",
+  "rural vs urban SIDS sudden infant death rates by region"
+ ]
+}

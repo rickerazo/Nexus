@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(rural[tiab] OR urban[tiab] OR county[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death syndrome\"[tiab]) AND (socioeconomic[tiab] OR poverty[tiab] OR deprivation[tiab] OR environment*[tiab])",
+ "retrieved_at": "2026-12-01T01:52:31.624083Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

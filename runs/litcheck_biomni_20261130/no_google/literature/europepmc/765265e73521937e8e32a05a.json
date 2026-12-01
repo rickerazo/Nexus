@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"cigarette smoking\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (\"dose-response\"[tiab] OR \"cigarettes per day\"[tiab] OR trimester[tiab] OR cessation[tiab] OR \"population attributable\"[tiab])",
+ "retrieved_at": "2026-12-01T01:51:48.338751Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

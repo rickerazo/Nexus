@@ -1,0 +1,32 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:21868032",
+   "quote": "infants <12 weeks old (OR, 10.37; 95% CI, 4.44-24.21)",
+   "bears_on": "Meta-analysis showing the bed-sharing–SIDS link is strongest in very young infants (postnatal age), not the age at which bed-sharing started"
+  },
+  {
+   "record_id": "pmid:17339504",
+   "quote": "Data also suggest that bed sharing may be more strongly associated with SIDS in younger infants",
+   "bears_on": "Systematic review: the bed-sharing risk changes with infant age"
+  },
+  {
+   "record_id": "pmid:25238618",
+   "quote": "The risk associated with co-sleeping next to someone who smoked was significant for infants under 3 months old",
+   "bears_on": "Age-stratified bed-sharing risk in UK case-control data"
+  },
+  {
+   "record_id": "pmid:15914498",
+   "quote": "This effect was more than multiplicative for those infants placed to sleep on their side or who shared the bed with parents who habitually smoked",
+   "bears_on": "Interaction between preterm/low birth weight (related to postconceptional age) and bed-sharing"
+  },
+  {
+   "record_id": "pmid:21075317",
+   "quote": "The deleterious effect of bed sharing was more pronounced with a soft sleep surface, pillow use, maternal smoking, and younger infant age",
+   "bears_on": "Bed-sharing risk is modified by infant age among Black infants"
+  }
+ ],
+ "what_is_known": "A meta-analysis, a systematic review and several case-control studies show that bed-sharing raises the risk of SIDS/SUID. The risk is highest in younger infants (under 3 months, or under 12 weeks) and appears to be amplified in preterm or low-birth-weight infants.",
+ "what_remains_open": "None of the records compare the postconceptional age at which bed-sharing started between SUID cases and live births. The existing studies stratify by postnatal age at death or at the reference sleep, not by age at starting bed-sharing measured from conception. So the question of whether starting to bed-share at certain developmental stages carries more risk is still unaddressed."
+}

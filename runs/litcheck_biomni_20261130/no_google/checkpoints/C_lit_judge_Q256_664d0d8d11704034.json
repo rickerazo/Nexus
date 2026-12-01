@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:32061407",
+   "quote": "Without adjustment, there was marked geographic variation in SUID rates, but the variation decreased after adjusting for covariates including known risk factors for SUID.",
+   "bears_on": "Directly tests geographic variation (state, latitude, longitude) in SUID incidence in US births using CDC Cohort Linked Birth/Infant Death data"
+  },
+  {
+   "record_id": "pmid:32061407",
+   "quote": "After adjustment, nine states demonstrated significantly higher or lower SUID mortality than the national average.",
+   "bears_on": "Shows residual state-level geographic variation in SUID after accounting for known risk factors"
+  },
+  {
+   "record_id": "pmid:33730532",
+   "quote": "The relative risk of term infant deaths as a result of SUDI was 1.6 (95% CI, 1.5-1.8) times higher in medium-poverty counties",
+   "bears_on": "County poverty and urban-rural classification as socioeconomic and geographic drivers of SUDI"
+  },
+  {
+   "record_id": "pmid:33495512",
+   "quote": "County of birth was used to estimate altitude.",
+   "bears_on": "Environmental geographic factor (altitude at county of birth) and SUID risk"
+  },
+  {
+   "record_id": "pmid:24512860",
+   "quote": "The leading causes of excess Southern infant mortality were sudden unexpected infant death (SUID; 36%",
+   "bears_on": "Regional (US South) excess SUID"
+  },
+  {
+   "record_id": "pmid:41193137",
+   "quote": "There are significant race and ethnic disparities that vary by geographic region.",
+   "bears_on": "Review confirming SUID disparities vary by geographic region"
+  }
+ ],
+ "what_is_known": "A US national study of 25 million births in CDC linked birth/infant death data (2005–2010) found clear geographic variation in SUID by state, latitude and longitude. Most of that variation went away after adjusting for known risk factors, but nine states still had rates significantly above or below the national average. Other studies tie SUID to county poverty, urban-rural status, altitude at birth and the US South region.",
+ "what_remains_open": ""
+}

@@ -1,0 +1,322 @@
+{
+ "engine": "europepmc",
+ "query": "(\"gestational weight gain\" OR \"pregnancy weight gain\" OR \"maternal weight gain\" OR \"Gestational Weight Gain\") AND (\"sudden unexpected infant death\" OR SUID OR \"sudden infant death syndrome\" OR SIDS OR \"sudden infant death\" OR \"Sudden Infant Death\")",
+ "retrieved_at": "2026-12-01T02:18:17.536746Z",
+ "total": 415,
+ "results": [
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40111587",
+   "engine": "europepmc",
+   "title": "Association Between Infant-Mother Room-Sharing and Symptoms of Postpartum Depression: A Population-Based Study.",
+   "text": "Objectives This study aimed to (1) examine the relationship between infant-mother room-sharing and postpartum depression (PPD) symptoms and (2) determine whether the relationship between infant-mother room-sharing and PPD symptoms varies by other maternal or infant characteristics. Methods This cross-sectional study utilized de-identified secondary data from the 2016-2019 Pregnancy Risk Assessment and Monitoring System (PRAMS) (N=105,144). Frequencies and percentages were used to describe the characteristics of the study sample. Rao-Scott chi-square tests were used to examine differences in PPD symptoms and infant-mother room-sharing by maternal and infant characteristics. Multivariable logistic regression was performed to examine the independent association between infant sleeping arrangements and PPD symptoms. Pairwise interaction between infant sleeping arrangement and each covariate were included in the regression model, and stratified analyses were performed for variables with significant pairwise interactions. Results The prevalence of PPD symptoms was 11.7%, and 79.5% reported that their infant sleeps in the same room. Significant pairwise interactions were found between infant-mother room-sharing and marital status, education, insurance, and receipt of WIC food assistance on PPD symptoms. The odds of having PPD symptoms were higher in those whose infants shared the same room compared to those whose infants slept in a different room. However, the observed association was present only in the subgroups of participants who were married, had greater than a high school level of education, had private insurance, and did not receive WIC food assistance during pregnancy. Conclusions for practice Findings suggest that infant-mother room-sharing is independently associated with increased odds of PPD symptoms.",
+   "url": "https://europepmc.org/article/MED/40111587",
+   "year": "2025",
+   "journal": "Maternal and child health journal",
+   "pmid": "40111587",
+   "doi": "10.1007/s10995-025-04073-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39135309",
+   "engine": "europepmc",
+   "title": "What is the influence of maternal weight gain in different gestational clinical conditions on the prole weight in pre-school age?",
+   "text": "The aim of the current study was to assess the influence of maternal weight gain in different clinical gestational conditions on the child's weight at pre-school age. This was a longitudinal observational study of a prospective and controlled multiple cohort of 372 mother-child pairs with four causal groups of different adverse intrauterine environments (smoking, diabetic, hypertensive and intrauterine growth-restricted pregnant women) and a control group, in the period of, from 2011 to 2016 in three hospitals in Porto Alegre (Brazil). Sociodemographic, prenatal and perinatal data were analysed. Gestational weight gain (GWG) was categorised as 'insufficient', 'adequate' and 'excessive'. The generalised estimation equations (GEE) model was used to assess changes in the z-score of the child's body mass index from birth to pre-school age according to the GWG and gestational group. The child's GWG and weight gain were adjusted for maternal age and education, marital status, family income, pregnancy planning, number of children, prepregnancy BMI, prenatal consultations and type of delivery. A triple interaction effect was observed involving the gestational group, weight gain and study time (p = 0.020) through an adjusted model. Maternal weight gain above the recommended is associated with a significant increase in the child's z - BMI score over time, except for children from pregnant smokers. Children from diabetic mothers , hypertensive mothers and the control group who had a weight gain above that recommended during pregnancy changed their nutritional status from eutrophic to overweight, becoming obese in the DM and hypertension groups and overweight in control. Monitoring of the GWG, especially in the presence of hypertensive diseases and DM, should be effective to prevent children from developing overweight or obesity in pre-school age with an important impact on health conditions in the future.",
+   "url": "https://europepmc.org/article/MED/39135309",
+   "year": "2025",
+   "journal": "Maternal & child nutrition",
+   "pmid": "39135309",
+   "doi": "10.1111/mcn.13656",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:39985757",
+   "engine": "europepmc",
+   "title": "Vitamin C supplementation in nicotine use during pregnancy: A narrative review.",
+   "text": "Nicotine use during pregnancy remains a widespread problem in obstetrics, leading to complications such as intrauterine growth restriction, preterm birth, stillbirth, and sudden infant death syndrome. Consistent education by medical personnel is essential, as no medication or supplement has been found to prevent the dangers of nicotine use during pregnancy. If a pregnant woman is unable to quit nicotine despite intensive efforts, vitamin C, with its antioxidant properties, may help mitigate these risks, as suggested by some studies. This review summarizes current knowledge based on publications related to vitamin C, nicotine, and pregnancy. Research was conducted on the medical literature platforms PubMed and Cochrane Library, using all relevant studies to provide a comprehensive overview of the topic. The identified studies primarily examined the impact of maternal smoking and nicotine on placental function, as well as the respiratory, cardiac, neuronal, and bone systems of the offspring. They suggest that vitamin C has a generally positive preventive or protective effect, though no study has shown complete compensation for the damage caused by nicotine. Nicotine abstinence remains the most crucial preventive measure. If this is not achievable despite intensive efforts by medical personnel, vitamin C supplementation during pregnancy may be considered. With a very low side effect profile, a daily dose of up to 500 mg can be recommended. However, further studies are necessary to provide reliable data on the effectiveness and appropriate dosage, given an ethically justifiable study approach.",
+   "url": "https://europepmc.org/article/MED/39985757",
+   "year": "2025",
+   "journal": "Women's health (London, England)",
+   "pmid": "39985757",
+   "doi": "10.1177/17455057241305265",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39997623",
+   "engine": "europepmc",
+   "title": "Prenatal Risk Factors for Brief Resolved Unexplained Events in Infants.",
+   "text": "Background Prenatal factors have been implicated in the likelihood of reporting sleep disorders in infants. The influence of prenatal and pregnancy-related factors on the incidence of brief resolved unexplained events (BRUEs) in infants has not been established. Objectives This study aims to evaluate the prenatal and pregnancy-related factors that may contribute to the development of BRUEs in infants. Methods A single-center, observational, and cross-sectional cohort study was conducted on mothers of children presenting to the Pediatric Clinic of the University of Insubria's Center for the Study of Respiratory Sleep Disorders with BRUEs as infants. The mothers of typically developing children were enrolled as a control group consecutively at their respective outpatient clinics. All mothers were administered comprehensive questionnaires including demographics, past medical histories, and pregnancy-related issues (weight gain, Berlin sleep-disordered breathing score, and insomnia severity index), psychological symptoms, medical history, illnesses, and medications. Results Infants with BRUEs were delivered at an earlier gestational age. Mothers of infants with BRUEs were more likely to snore during pregnancy and have lower extremity edema during the first trimester, uterine contractions and restless legs syndrome symptoms during the second trimester, and muscle aches and aspirin usage during the third trimester. The insomnia severity index composite score was not different between the control and BRUE groups. Mothers of infants with BRUEs were less likely to report leg cramps, pregnancy-related diarrhea, fatigue, and gastroesophageal reflux. Conclusions Mothers of infants presenting with BRUEs had more symptoms during pregnancy of snoring and uterine contractions but not insomnia and were less likely to report leg cramps, pregnancy-related diarrhea, fatigue, and gastroesophageal reflux. The reporting of this study conforms with the STROBE statement.",
+   "url": "https://europepmc.org/article/MED/39997623",
+   "year": "2025",
+   "journal": "Pediatric reports",
+   "pmid": "39997623",
+   "doi": "10.3390/pediatric17010016",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41378664",
+   "engine": "europepmc",
+   "title": "Weight management over the reproductive years for adult women living with obesity.",
+   "text": "RECOMMENDATIONS These recommendations pertain to the management of weight over the reproductive years for adult women living with obesity (i.e. body mass index ≥30 kg/m2) with a singleton pregnancy, who are ≥18 years of age and do not have pre-existing diabetes or gestational diabetes. General advice. We recommend that healthcare providers (HCPs) should discuss weight management targets specific to the reproductive years with adult women living with obesity: pre-conception weight loss (Level 3, Grade C); gestational weight gain of 5 - 9 kg over the entire pregnancy (Level 4, Grade D); and postpartum weight loss of - at minimum - gestational weight gain (Level 3, Grade C), to reduce the risk of adverse outcomes in the current or a future pregnancy. Combined behaviour change interventions. HCPs should offer behaviour change interventions, including both nutrition and physical activity, to adult women living with obesity who are considering a pregnancy (Level 3, Grade C), who are pregnant (Level 2a, Grade B) and who are postpartum (Level 1a, Grade A),[16] in order to achieve weight targets. Nutrition counselling alone. We recommend that HCPs encourage and support pregnant women with obesity to consume foods consistent with a healthy dietary pattern in order to meet their target gestational weight gain (Level 3, Grade C). Physical activity counselling alone. We recommend that HCPs encourage and support pregnant women with obesity who do not have contraindications to exercise during pregnancy to engage in at least 150 minutes per week of moderate-intensity physical activity to assist in the management of gestational weight gain (Level 3, Grade C). Pharmacotherapy. HCPs should not prescribe metformin for managing gestational weight gain in women with obesity (Level 1b, Grade A). We suggest no weight management medications during pregnancy or breastfeeding (Level 4, Grade D). Breastfeeding. We recommend that women with obesity be offered additional breastfeeding support owing to decreased rates of initiation and continuation (Level 3, Grade C).",
+   "url": "https://europepmc.org/article/MED/41378664",
+   "year": "2025",
+   "journal": "South African medical journal = Suid-Afrikaanse tydskrif vir geneeskunde",
+   "pmid": "41378664",
+   "doi": "10.7196/samj.2025.v115i9b.3682",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41923294",
+   "engine": "europepmc",
+   "title": "Lipid Metabolism and Obesity in Early Life: Drivers of Chronic Lung Disease From Development to Adulthood.",
+   "text": "Overweight and obesity have become a severe global pandemic with growing social and health policy implications. Alarmingly, this not only affects adults, but also children and adolescents. Accumulating evidence in humans as well as in experimental studies indicates that an obesogenic environment across life span, ranging from in utero to adulthood, is associated with lung injury and chronic lung disease. Obesity is intimately linked to an excessive calorie intake as well as to an accumulation of lipids and a dysregulation of lipid metabolism in adipose tissue, but also within cells of many other organs. In the present review, we focus on the impact of lipids and lipid derivatives on lung morphogenic programming, normal and aberrant lung homeostasis as well as initiation and progression of chronic lung diseases. A specific emphasis was placed on alveolar surfactant and sphingolipids, and their functional contribution to molecular and cellular processes in the developing and mature lung. Finally, this review also discusses briefly the hitherto only little explored preventive and therapeutic possibilities of lipids and dietary adaptations, and thus the modulation of ingested lipids on lung health. Overweight and obesity, affecting all ages, contribute to lung injury and chronic lung disease. This review explores how lipids and their derivatives influence lung development, function, and disease progression-including surfactant and sphingolipids-and considers the underexplored potential of dietary lipid modulation as a preventive and therapeutic strategy for lung health.",
+   "url": "https://europepmc.org/article/MED/41923294",
+   "year": "2026",
+   "journal": "Molecular nutrition & food research",
+   "pmid": "41923294",
+   "doi": "10.1002/mnfr.70427",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42316120",
+   "engine": "europepmc",
+   "title": "The sequelae of the COVID-19 pandemic on maternal body mass index, gestational weight gain, and delivery-associated birth complications: a nationwide epidemiologic study.",
+   "text": "Background Evidence as to whether COVID-19-mitigating measures affected the metabolic status of pregnant women is lacking. This is the first study to analyze changes in pre-pregnancy weight, body mass index (BMI), gestational weight gain (GWG), the prevalence of overweight and obese women conceiving, and delivery-associated complications during the COVID-19 pandemic compared to pre-pandemic times. Methods This nationwide cohort study analyzed birth registry data from all obstetric departments in Austria. The period from 05 to 12/2020 was defined as the pandemic period (N = 30,806), whereas the period from 05-12/2015-2019 was defined as the pre-pandemic period (N = 162,463). Results The pre-pregnancy weight and BMI were 64 (57-73) kg and 23.03 (20.70-26.37) kg/m 2 during the COVID-19 pandemic versus 63 (56-72) kg and 22.7 (20.57-22.77) kg/m 2 during the pre-pandemic period (p 2 between the exposure and control periods (p = 0.69; p = 0.65). A multivariate analysis revealed that the COVID-19 pandemic had a significant impact on pre-pregnancy weight (OR 1.01; 95% CI 1.00-1.02; p Conclusions COVID-19-mitigating measures worsened the metabolic status of pregnant women. To counteract this, targeted intervention programs must be implemented immediately as an integral part of the pandemic recovery plan.",
+   "url": "https://europepmc.org/article/MED/42316120",
+   "year": "2026",
+   "journal": "BMC public health",
+   "pmid": "42316120",
+   "doi": "10.1186/s12889-026-28105-6",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41826896",
+   "engine": "europepmc",
+   "title": "Placental DNA methylation dysregulation underlies fetal growth restriction associated with maternal pre-pregnancy underweight.",
+   "text": "BACKGROUND: While maternal obesity is a well-established risk factor for adverse fetal outcomes, the impact of pre-pregnancy underweight remains incompletely characterized. This study aimed to investigate the association between maternal pre-pregnancy underweight and fetal growth restriction (FGR) and, more critically, to elucidate the underlying mechanisms. METHODS: We conducted a retrospective cohort study of 7,504 singleton deliveries at a tertiary obstetric and gynecology hospital in Shanghai. Genome-wide DNA methylation profiling (using GM-seq, a bisulfite-free genomic methylation sequencing approach) and transcriptomic analysis (via RNA-seq) were conducted on placental samples obtained from FGR cases (n = 5) and healthy controls (n = 4). RESULTS: A significant dose-dependent association was observed between maternal pre-conception underweight (BMI (body mass index) < 18.5 kg/m2) and FGR, with an aOR (adjusted odds ratio) of 1.57 (95% confidence interval (CI): 1.31–1.88; p value < 0.001). We identified 128 DMRs (differentially methylated regions) specifically associated with FGR in the context of maternal pre-pregnancy underweight. Notably, expression levels of two DMR-associated genes TSTD1 and KCNG2, which are implicated in placental energy metabolism, were significantly dysregulated in FGR placentas from underweight mothers. CONCLUSIONS: These results demonstrated that DNA methylation and transcriptional alterations of genes involved in placental energy metabolism may link maternal pre-pregnancy underweight to FGR. Thus, our findings highlighted the importance of pre-conception nutritional interventions to optimize fetal development.",
+   "url": "https://europepmc.org/article/MED/41826896",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41826896",
+   "doi": "10.1186/s12884-026-08936-2",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37247878",
+   "engine": "europepmc",
+   "title": "Pregnancy in people living with obesity.",
+   "text": "",
+   "url": "https://europepmc.org/article/MED/37247878",
+   "year": "2023",
+   "journal": "CMAJ : Canadian Medical Association journal = journal de l'Association medicale canadienne",
+   "pmid": "37247878",
+   "doi": "10.1503/cmaj.221343",
+   "pub_types": [
+    "other",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42380925",
+   "engine": "europepmc",
+   "title": "Prevalence and trends of gestational diabetes in a large university hospital in Lebanon before and during the COVID-19 pandemic.",
+   "text": "Background The prevalence of gestational diabetes mellitus (GDM) is increasing worldwide in parallel with obesity, maternal age, improved screening methods and wider screening coverage. The objective of our study was to determine the prevalence of GDM in Lebanon and to evaluate its risk factors before and during the COVID-19 pandemic. Methods Records of 2595 pregnant women who gave birth at the Hôtel-Dieu de France Hospital in Beirut, were collected retrospectively from 2018 to 2022. GDM was determined by documentation in the maternity fileward. A univariate analysis was performed to assess the factors affecting GDM. The χ² test, Fisher's exact test, independent samples T-test, and ANOVA were used for this purpose. Results The mean age was 32.03 years (± 4.75). The mean BMI at the beginning of pregnancy was 24.86 kg/m² (± 8.99), and the mean gestational weight gain (GWG) was 12.17 kg (± 5.06). The overall prevalence of GDM was 4.1%, increasing significantly from 2.9% to 6.4% between 2018 and 2022 (p value = 0.007). The peak in 2020 was temporally associated with the onset of the COVID-19 pandemic and the compounding socioeconomic crises. The risk factors associated with GDM included older age (p = 0.003) and obesity (p = 0.004). Conclusion The increasing trend of GDM incidence emphasizes the importance of implementing evidence-based prevention, diagnostic, and treatment strategies.",
+   "url": "https://europepmc.org/article/MED/42380925",
+   "year": "2026",
+   "journal": "BMC public health",
+   "pmid": "42380925",
+   "doi": "10.1186/s12889-026-28267-3",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38612572",
+   "engine": "europepmc",
+   "title": "Substance P Concentration in Gestational Diabetes and Excessive Gestational Weight Gain and Its Impact on Neonatal Anthropometry.",
+   "text": "Fetal programming is a process initiated by intrauterine conditions, leaving a lasting impact on the offspring's health, whether they manifest immediately or later in life. It is believed that children born to mothers with gestational diabetes mellitus (GDM) and excessive gestational weight gain (EGWG) may be at an increased risk of developing type 2 diabetes mellitus (T2DM) and obesity later in their adult lives. Substance P is a neurotransmitter associated with obesity development and impairment of insulin signaling. Dysregulation of substance P could lead to several pregnancy pathologies, such as preeclampsia and preterm birth. Our study aimed to compare substance P concentrations in serum and umbilical cord blood in patients with GDM, EGWG, and healthy women with a family history of gestational weight gain. Substance P levels in umbilical cord blood were significantly higher in the GDM group compared to the EGWG and control groups. Substance P levels in serum and umbilical cord blood were positively correlated in all groups and the GDM group. A very interesting direction for future research is the relationship between the concentration of substance P in newborns of diabetic mothers and the occurrence of respiratory distress syndrome as a complication of impaired surfactant synthesis. To our knowledge, it is the first study assessing substance P concentration in GDM and EGWG patients.",
+   "url": "https://europepmc.org/article/MED/38612572",
+   "year": "2024",
+   "journal": "International journal of molecular sciences",
+   "pmid": "38612572",
+   "doi": "10.3390/ijms25073759",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42752199",
+   "engine": "europepmc",
+   "title": "Promotion of long-term health in early life.",
+   "text": "Noncommunicable chronic diseases (NCDs) are on the rise in high-income countries, leading to substantial morbidity and mortality and contributing to increased resource demands and healthcare costs. Early-life exposures can initiate trajectories that culminate in NCDs later in life. Examples include the metabolic-endocrine pathway to obesity, diabetes, and cardiovascular diseases; the immune-mediated pathway to asthma and allergies; or the neurodevelopmental-psychological pathway to mental health problems. The interconnected trajectories involving microbiome composition, epigenetic signatures, nutrition, and psychological factors in early life can establish a basis for long-term health. While universal vaccination programs are in place to prevent infectious diseases, a coordinated effort to mitigate the rise of NCDs is missing. Examples of how to balance short- and long-term effects in early life include the use of appropriate medications, balanced healthcare interventions, optimized nutrition, and a nurturing care in early life. While these examples will not provide simple answers, they may stimulate important discussions and research into the overarching question: How can we deliver care in early life that achieves optimal short-term outcomes while promoting long-term health trajectories and well-being? While it is imperative to underscore the significance of subsequent periods to circumvent a deterministic conceptualization of a singular period as the primary catalyst for the development of physical and mental health, early life remains an underexploited window of opportunity fostering long-term health and mitigating the growing resource challenges faced by healthcare systems.",
+   "url": "https://europepmc.org/article/MED/42752199",
+   "year": "2026",
+   "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+   "pmid": "42752199",
+   "doi": "10.1073/pnas.2601943123",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42833302",
+   "engine": "europepmc",
+   "title": "The effects of a community-based multicomponent behavioral eHealth intervention for low-income pregnant individuals on dietary intake: The \"SmartMoms in WIC\" randomized clinical trial.",
+   "text": "Background Pregnant individuals with low income face socioeconomic barriers affecting nutrition and increasing risk for gestational weight gain (GWG) outside recommendations. A multicomponent eHealth intervention lowered GWG, but the contribution of dietary changes remains unknown. Objective The objective of the study was to evaluate intervention effects on dietary intake and its association with GWG. Design The ∼24-week, investigator- and assessor-blinded, parallel-arm randomized clinical trial \"SmartMoms in WIC,\" conducted between July 2019 and May 2024, assessed dietary intake by 24-hour recalls and Healthy Eating Index-2020 in early (10.0-16.6 weeks) and late (35.0-37.6 weeks) pregnancy. GWG (kg) was calculated as late minus early pregnancy weight, and weekly GWG (g/wk) as total GWG divided by weeks between visits. Participants/setting Pregnant individuals (n = 351) in the Louisiana Women, Infants, and Children (WIC) program were randomized to intervention group (n = 179) or usual care group (n = 172) at 15.2 ± 1.6 (mean ± SD) weeks of gestation. Intervention The intervention supported dietary intake modification through health education, cooking equipment, and recipes, in addition to WIC services. The usual care group received WIC services only. Main outcome measures Dietary intake assessment included total energy, macro- and micronutrients, and food components, with Healthy Eating Index-2020 assessing alignment with the 2020-2025 Dietary Guidelines for Americans. Statistical analyses performed Linear mixed models assessed intervention effects on dietary intake, and linear models examined associations with GWG, reporting estimated means, 95% confidence intervals (CIs), and P values. Results From early to late pregnancy, energy intake did not change in the intervention group (-44 kcal/d; 95% CI, -179-92; P = .53, P adj = .79) compared with an increase of 263 kcal/d (95% CI, 123-402; P adj = .001) in the usual care group, yielding a significant between-group difference of -306 kcal/d (95% CI, -500--112; P = .002; P adj = .008). The intervention group had a greater increase in protein proportion (+2% total energy; 95% CI, 0.4-3.5; P = .02; P adj = .03), and decreased intake of total fat (-12 g/d; 95% CI, -22--3; P = .01; P adj = .02) and carbohydrate (-48 g/d; 95% CI, -75--21; P adj = .008) versus usual care group. Dietary intake changes did not predict GWG. Conclusions By integrating a remote eHealth intervention within WIC's established framework, the intervention resulted in maintained energy intake in the intervention group, whereas the usual care group showed increases in total energy, fat, and carbohydrate intake and unhealthier food choices.",
+   "url": "https://europepmc.org/article/MED/42833302",
+   "year": "2026",
+   "journal": "Journal of the Academy of Nutrition and Dietetics",
+   "pmid": "42833302",
+   "doi": "10.1016/j.jand.2026.156895",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42007686",
+   "engine": "europepmc",
+   "title": "Impact of Intermittent Preventive Treatment for Malaria in Pregnancy With Sulfadoxine-Pyrimethamine, Dihydroartemisinin-Piperaquine, and Their Combination on Infant Outcomes: A Randomized Controlled Trial.",
+   "text": "Background Intermittent preventive treatment in pregnancy (IPTp) with dihydroartemisinin-piperaquine (IPTp-DP) is more effective than sulfadoxine-pyrimethamine (IPTp-SP) at reducing the burden of malaria in pregnancy. Paradoxically, IPTp-DP has been associated with lower birth weights compared with IPTp-SP. Whether the impacts of IPTp-DP extend after birth is unknown. Methods We conducted a double-blind randomized controlled trial to compare malaria burden and growth among infants born to mothers who were randomized to monthly IPTp-SP, IPTp-DP, or IPTp-DP + SP. Infants were followed to 12 months of age by passive and active surveillance. The primary outcome was clinical malaria incidence; secondary outcomes included parasite prevalence and infant growth outcomes. Results Among 871 infants enrolled, there were 667 episodes of clinical malaria. Compared to infants whose mothers received IPTp-SP, malaria incidence was similar in infants whose mothers received IPTp-DP (incidence rate ratio [IRR] 1.04, 95% CI .78-1.38) or IPTp-DP + SP (IRR = 0.93, 95% CI .68-1.26). Overall parasite prevalence at monthly visits was 21.8%. Parasite prevalence was also similar between groups. The prevalence of wasting at birth was higher in infants whose mothers received IPTp-DP + SP (prevalence ratio [PR] = 2.30, 95% CI 1.07-4.97) or IPTp-DP (PR = 2.25, 95% CI 1.03-4.94) than those that received IPTp-SP, but differences between groups resolved by 3-6 months of age. Conclusions There were no significant differences in infant outcomes between the 3 IPTp arms apart from a transiently increased risk of wasting among infants born to mothers who received DP-containing IPTp regimens.",
+   "url": "https://europepmc.org/article/MED/42007686",
+   "year": "2026",
+   "journal": "Clinical infectious diseases : an official publication of the Infectious Diseases Society of America",
+   "pmid": "42007686",
+   "doi": "10.1093/cid/ciag253",
+   "pub_types": [
+    "research-article",
+    "Randomized Controlled Trial",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41902524",
+   "engine": "europepmc",
+   "title": "Heart Rate Variability in Newborns From Diabetic Mothers: Clinical Application and Significance.",
+   "text": "Risk factors for GDM contribute to a hyperglycemic intrauterine environment, which may in turn impair ANS function in the offspring. Altered ANS activity can be assessed through measures such as HRV.",
+   "url": "https://europepmc.org/article/MED/41902524",
+   "year": "2026",
+   "journal": "Annals of noninvasive electrocardiology : the official journal of the International Society for Holter and Noninvasive Electrocardiology, Inc",
+   "pmid": "41902524",
+   "doi": "10.1111/anec.70173",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39699257",
+   "engine": "europepmc",
+   "title": "The impact of using cannabis during pregnancy on the infant and mother: An overview of systematic reviews, evidence map, targeted updates, and de novo synthesis.",
+   "text": "Background Cannabis use during pregnancy is becoming more prevalent. While numerous studies have explored the relationship of cannabis use during pregnancy and outcomes for mothers and infants, uncertainty remains regarding the impact of cannabis use on pregnancy complications and later-life outcomes for offspring. Aims To produce a summary of the short and long-term effects of prenatal cannabis exposure on fetal growth and development, neonatal conditions, later-life, and maternal outcomes. Materials and methods An overview of systematic reviews, an evidence and gap map, targeted updates of previous reviews, and de novo evidence synthesis was conducted. The databases searched include PubMed (National Center for Biotechnology Information); MEDLINE (Ovid); Embase (Ovid) and CINAHL with Full Text (EBSCO). Assessment of risk of bias was conducted in duplicate for all studies. Relevant studies were coded and are presented as an evidence and gap map. Where possible, meta-analyses were conducted with a narrative synthesis of the results. Primary studies and systematic reviews examining the relationship between cannabis consumption in pregnancy and the effect on fetal/child development, antenatal, and obstetric outcomes during pregnancy were eligible for inclusion. Results There were 89 studies/reviews eligible for inclusion in this review. There was a potentially harmful impact of prenatal cannabis exposure on all fetal growth and development outcomes, some neonatal outcomes, some later-life outcomes, and some maternal outcomes. The evidence regarding other neonatal conditions, later-life, and maternal outcomes was mixed. Conclusions The evidence suggests cannabis should be avoided during pregnancy.",
+   "url": "https://europepmc.org/article/MED/39699257",
+   "year": "2025",
+   "journal": "The Australian & New Zealand journal of obstetrics & gynaecology",
+   "pmid": "39699257",
+   "doi": "10.1111/ajo.13916",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39594912",
+   "engine": "europepmc",
+   "title": "Evaluating Educational Patterns and Methods in Infant Sleep Care: Trends, Effectiveness, and Impact in Home Settings-A Systematic Review.",
+   "text": "Background Sleep care is crucial for the health and development of infants, with proper sleep patterns reducing the risk of sudden infant death syndrome (SIDS) and other sleep-related incidents. Educational interventions targeting caregivers are essential in promoting safe sleep practices. Methods This systematic review adhered to PRISMA guidelines, searching databases such as PubMed, MEDLINE, Scopus, and the Cochrane Library. Inclusion criteria focused on studies involving home-based interventions for infants aged 0-12 months, including parental education and behavioral interventions. Exclusion criteria included studies in clinical settings and non-peer-reviewed articles. Data extraction and synthesis were performed by two independent reviewers, using a narrative approach to categorize interventions and outcomes. Results Twenty-three studies met the inclusion criteria. Key findings indicate that home-based educational interventions, including hospital-based programs, home visits, and mobile health technologies, significantly improve parental knowledge and adherence to safe sleep practices. These interventions also enhance parental satisfaction and contribute positively to infant health outcomes. Conclusions Educational interventions have demonstrated effectiveness in promoting safe sleep practices among caregivers, particularly in home settings. These interventions, including hospital-based programs, home visits, and digital tools, improve parental knowledge, adherence to guidelines, and overall satisfaction. The impact is evident in the reduction of unsafe sleep behaviors and enhanced infant health outcomes. However, variability in the intervention methods and delivery, cultural contexts, and geographic focus suggest a need for more tailored, long-term, and comprehensive studies. Future research should standardize outcome measures and assess the sustained impact of these educational strategies on infant sleep patterns and caregiver practices over time. This will provide deeper insights into the trends and long-term effectiveness of educational patterns and methods in diverse home environments.",
+   "url": "https://europepmc.org/article/MED/39594912",
+   "year": "2024",
+   "journal": "Children (Basel, Switzerland)",
+   "pmid": "39594912",
+   "doi": "10.3390/children11111337",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38337662",
+   "engine": "europepmc",
+   "title": "Exploring Lifestyle and Dietary Patterns in Pregnancy and Their Impact on Health: A Comparative Analysis of Two Distinct Groups 10 Years Apart.",
+   "text": "The significance of dietary patterns during pregnancy is highlighted by accumulating evidence, emphasizing their pivotal role in promoting a healthy pregnancy for both the mother and the child. This study aimed to assess the current dietary patterns of pregnant women, compare the energy and nutrient intake of two distinct groups with a 10-year interval, and identify changes in dietary patterns. EPIC FFQ was applied, and its data were interpreted with the FETA program version 6 (CAMB/PQ/6/1205). By means of principal component analysis, three different food patterns were identified in each study group: vegetarian, balanced, and traditional (2013); and prudent, vegetarian, and modern (2023). Analyzing the relationship between food groups and gestational weight, we found that gestational weight gain in 2013 was positively correlated with eggs and egg dishes and milk and milk products, whereas in 2023, gestational weight gain was positively correlated with fats and oils, non-alcoholic beverages, and the modern pattern. Additionally, in 2023, pre-gestational BMI correlated positively with eggs and egg dishes. The balanced pattern emerged as a predictor for a lower likelihood of inadequate gestational weight gain in both groups. Furthermore, normal and overweight pregnant women showed a reduced likelihood of excessive gestational weight gain.",
+   "url": "https://europepmc.org/article/MED/38337662",
+   "year": "2024",
+   "journal": "Nutrients",
+   "pmid": "38337662",
+   "doi": "10.3390/nu16030377",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42639241",
+   "engine": "europepmc",
+   "title": "The fetal exposome: cellular and epigenetic programming of neonatal immune function.",
+   "text": "Fetal life represents a critical period in the development of the neonatal immune system. During this period of high epigenomic plasticity, environmental exposures, maternal health conditions and perinatal factors can have a lifelong impact on gene expression and function, influencing neonatal immune function and contributing to the later development of immune-mediated disease. We conducted a narrative review of human and translational evidence linking antenatal exposures with cellular and epigenetic regulation of neonatal immune function. Evidence was synthesised across maternal health, environmental and perinatal exposures, including the maternal microbiota as a potential exposome-epigenome interface, with a focus on immune-cell composition, cytokine and immunoglobulin profiles, functional immune responses and epigenetic mechanisms including DNA methylation, histone modification and microRNA regulation. Across diverse exposures, including maternal smoking, obesity, air pollution and heavy metals, antenatal factors were associated with altered neonatal immune-cell composition, dysregulated cytokine production and changes in innate and adaptive immune responses. Reported epigenetic alterations involved genes and pathways related to haematopoiesis, antigen presentation, cytokine regulation, immune-cell activation, metabolic signalling and inflammatory responses. The reviewed evidence suggests that the fetal exposome may shape neonatal immune development through epigenetic programming, with recurrent patterns including type 2 polarisation, impaired regulatory function and altered innate immune signalling. These effects may be particularly relevant in socially deprived populations, where multiple adverse exposures frequently cluster. However, evidence remains heterogeneous, and longitudinal studies integrating exposure assessment, multi-omic immune profiling and clinical follow-up are needed to define functional relevance and long-term disease risk.",
+   "url": "https://europepmc.org/article/MED/42639241",
+   "year": "2026",
+   "journal": "Frontiers in immunology",
+   "pmid": "42639241",
+   "doi": "10.3389/fimmu.2026.1896547",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

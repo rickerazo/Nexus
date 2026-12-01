@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:42110082",
+   "quote": "Higher mortality rates were observed among infants born to younger mothers and mothers with lower educational attainment.",
+   "bears_on": "National US linked birth-infant death analysis (2007-2023, 61,594 SUIDs) directly showing SUID incidence varies by maternal education"
+  },
+  {
+   "record_id": "pmid:15082732",
+   "quote": "An increased risk of sudden unexpected death in infancy was reported in 51 studies and 32 of 33 studies reporting graded measures of socioeconomic status showed a dose-response relation",
+   "bears_on": "Systematic review of 52 studies establishing a dose-response association of socioeconomic status (including education measures) with sudden unexpected infant death"
+  },
+  {
+   "record_id": "pmid:34956982",
+   "quote": "Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age, low prenatal care, gestational age <39 weeks, birthweight <2500 g, low maternal education",
+   "bears_on": "Population-based study showing low maternal education is independently associated with SIDS"
+  },
+  {
+   "record_id": "pmid:2362874",
+   "quote": "Low maternal education and late or no prenatal care were strongly related to SUID in both races.",
+   "bears_on": "Association of maternal education with SUID specifically"
+  },
+  {
+   "record_id": "pmid:7636396",
+   "quote": "maternal years of education (0.80 for one year, p < 0.01)",
+   "bears_on": "Adjusted dose-response of maternal education with SIDS risk"
+  },
+  {
+   "record_id": "pmid:9560035",
+   "quote": "low maternal education (OR 4.5; 2.8-7.1)",
+   "bears_on": "Case-control evidence from Nordic countries; notes attenuation after adjustment for smoking"
+  }
+ ],
+ "what_is_known": "Low maternal education is consistently linked to higher SIDS/SUID incidence. The evidence includes a systematic review of 52 studies that found a socioeconomic dose-response, a 2026 US national linked birth-infant death analysis of SUID rates by maternal education, and many cohort and case-control studies. In some of these studies the association persists after adjustment, and in others it weakens once maternal smoking is accounted for.",
+ "what_remains_open": ""
+}

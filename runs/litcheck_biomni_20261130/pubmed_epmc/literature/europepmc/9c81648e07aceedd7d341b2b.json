@@ -1,0 +1,314 @@
+{
+ "engine": "europepmc",
+ "query": "(\"preterm birth\" OR prematurity OR \"gestational age\") AND (SUID OR SIDS OR \"sudden infant death\") AND (\"age at death\" OR \"postnatal age\" OR \"age distribution\" OR \"incidence rate\")",
+ "retrieved_at": "2026-12-01T02:05:29.432822Z",
+ "total": 2081,
+ "results": [
+  {
+   "id": "pmid:41992755",
+   "engine": "europepmc",
+   "title": "Infant Mortality in Norway: A Population-Based Study From 2009 Through 2020.",
+   "text": "Aim To explore trends and main causes of infant mortality in Norwegian live-born infants (LBIs) from 2009 through 2020 and assess how trends differ by gestational age (GA). Methods Population-based cohort study of infant deaths using data from the Medical Birth Registry of Norway and the Norwegian Cause of Death Registry. Results The study population consisted of 676 931 LBIs (48.6% female), of which 1583 (2.3 per 1000 LBIs) died in infancy (43% female). There was a linear decline in the infant mortality from 2.9 to 1.7 per 1000 LBIs (p Conclusion The infant mortality rate declined by more than 40% from 2009 to 2020. Around 70% of all infant deaths occurred in the neonatal period. Prematurity-related mortality was the most common cause of death but showed the greatest decline.",
+   "url": "https://europepmc.org/article/MED/41992755",
+   "year": "2026",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+   "pmid": "41992755",
+   "doi": "10.1111/apa.70548",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42620364",
+   "engine": "europepmc",
+   "title": "Unmasking immunodeficiency in sudden infant deaths: no evidence of hidden immune disorders.",
+   "text": "Introduction Sudden infant death syndrome (SIDS) remains a leading cause of post-neonatal mortality, yet its underlying mechanisms are largely unknown. Evidence suggests that immune dysfunction may play a role in a subset of cases. However, the role of inborn errors of immunity (IEI), particularly severe combined immunodeficiency (SCID), has not been systematically explored. We aimed to study their potential role in SIDS and infant deaths from infectious disease. Methods We obtained mortality data for 2012-2017 from The Norwegian Cause of Death Registry and identified eligible infants by reviewing ICD-10 codes for infection-related deaths or SIDS. The medical history and autopsy reports were reviewed and infants with predisposition to infection were excluded. Genetic testing was performed on biobanked newborn dried blood spot samples following the protocol for identifying SCID/IEI in live-born infants. Results The study population consisted of 79 infants, of which 66% ( n = 52) died of SIDS and 34% ( n = 27) due to infection. The majority of the infants in both groups had at least one genetic IEI-related variant, but no findings were clearly pathogenic. Variants of uncertain significance in autosomal dominant disease genes were identified in 18% ( n = 14). Heterozygous pathogenic variants in autosomal recessive genes were identified in 23% ( n = 18). Risk factor variants were identified in 42% ( n = 33), including two mannose-binding lectin 2 polymorphisms with alleles more frequently observed in the infection group compared to the general population. Discussion No missed cases of SCID/IEI were identified among infants who died from infections or SIDS. Yet a significant proportion of the cohort may carry genetic predispositions due to the presence of immune-related genetic variants. Even in the absence of overt immunodeficiency, these findings may reflect a latent vulnerability interacting with physiological and environmental factors.",
+   "url": "https://europepmc.org/article/MED/42620364",
+   "year": "2026",
+   "journal": "Frontiers in immunology",
+   "pmid": "42620364",
+   "doi": "10.3389/fimmu.2026.1860011",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42718795",
+   "engine": "europepmc",
+   "title": "Diagnostic challenges in infant death associated with maternal cocaine abuse during pregnancy and lactation: a forensic case report and review of the literature.",
+   "text": "Introduction Maternal cocaine abuse during pregnancy and lactation represents a critical public health crisis. Recent 2024-2025 data indicate approximately 4.3 million users in the United States and 2.7 million young adults in Europe. While epidemiological evidence suggests an independent association between prenatal cocaine exposure and Sudden Infant Death Syndrome (SIDS), forensic interpretation remains complex due to the lack of validated toxicological thresholds for the pediatric population. Method We report the case of a 36-day-old infant who died suddenly and unexpectedly. Post-mortem investigations were performed to differentiate between SIDS and toxicological intoxication. Forensic hair analysis confirmed chronic cocaine exposure, occurring both in utero and via lactation. A systematic review of the literature was conducted in accordance with the PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines. The search focused on fetal and infant fatalities associated with maternal cocaine consumption to identify recurrent toxicological patterns. Results The systematic review identified seven key studies describing neonatal deaths linked to maternal cocaine use. A significant discrepancy was observed between adult post-mortem concentrations, ranging from 900 ng/mL in cardiac-related deaths to over 19,000 ng/mL in acute intoxications, and neonatal levels, which showed mean concentrations of 39 ng/mL, though extreme cases have reached 4.8 mg/dL. This variability underscores the difficulty in establishing a lethal range for infants. Conclusion The findings highlight a critical gap in forensic pathology and toxicology. There is an urgent need for systematic data collection during autopsies to establish standardized reference intervals. Improving these datasets is essential for forensic pathologists to accurately distinguish between incidental exposure and cocaine-induced fatality in pediatric cases.",
+   "url": "https://europepmc.org/article/MED/42718795",
+   "year": "2026",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "42718795",
+   "doi": "10.3389/fped.2026.1854801",
+   "pub_types": [
+    "Systematic Review",
+    "systematic-review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42627390",
+   "engine": "europepmc",
+   "title": "Sudden unexpected deaths in children: distinct entities.",
+   "text": "Sudden unexpected deaths in early life have historically been grouped under broad, inconsistent terminology, limiting epidemiologic precision and mechanistic understanding. Standardized investigation and surveillance now permit clearer differentiation among distinct entities. The goal of this project is to synthesize epidemiologic, forensic, and molecular evidence supporting classification of sudden unexpected postnatal collapse (SUPC), sudden unexpected infant death (SUID), and sudden unexpected death in childhood (SUDC) as distinct entities, and to examine whether shared biologic vulnerability underlies cases across age groups. A narrative review used population-based epidemiologic studies, national and international surveillance data, forensic pathology reports, and molecular autopsy investigations, emphasizing standardized definitions, age-stratified analyses, and comprehensive death-scene investigation. SUPC is rare, occurs almost exclusively within the first postnatal week, and is linked to early caregiving context during physiologic transition. SUID is more common (approximately 101 per 100,000 US live births in 2022), peaks at 1 to 4 months, and shows robust associations with modifiable sleep-environment factors. SUDC is rare, occurs predominantly after age 1, and lacks consistent environmental risk factors; data suggest contributions from autonomic instability or seizure susceptibility. Molecular autopsy studies in SUID and SUDC have identified variants in genes governing cardiac conduction, autonomic regulation, and neuronal excitability, suggesting shared intrinsic vulnerability in a subset, though cohorts remain small. Conclusions: SUPC, SUID, and SUDC are distinct entities warranting separate classification and prevention strategies. Emerging but limited molecular data support further investigation of cross-age biologic vulnerability. Accurate classification, standardized investigation, and molecular integration are needed to advance the field.",
+   "url": "https://europepmc.org/article/MED/42627390",
+   "year": "2026",
+   "journal": "European journal of pediatrics",
+   "pmid": "42627390",
+   "doi": "10.1007/s00431-026-07328-0",
+   "pub_types": [
+    "research-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42771344",
+   "engine": "europepmc",
+   "title": "Decomposition of Black and White Infant Mortality Rates.",
+   "text": "Importance The infant mortality rate (IMR) of the non-Hispanic Black population in the US remains more than twice that of the non-Hispanic White population. Understanding this disparity in terms of differences in gestational age distribution, mortality risk within gestational age categories, and specific causes of death is essential for targeting interventions. Objective To decompose the Black and White infant mortality gap into gestational age composition and mortality risk components and to identify the causes of death that may be factors in recent changes. Design, setting, and participants This cross-sectional study analyzed Period Linked Birth/Infant Death Records from the US National Center for Health Statistics from January 1, 2003, through December 31, 2024. Participants included all live births to non-Hispanic Black mothers and non-Hispanic White mothers with known gestational age and plausible birth weight for gestational age. Exposures Maternal race and ethnicity of non-Hispanic Black or non-Hispanic White. Main outcomes and measures The primary measures were the composition effect (differences in gestational age distribution) and rate effect (differences in within-gestational age mortality) from a Kitagawa decomposition of the mortality difference between infants born to Black and to White mothers, overall and by specific cause of death. Results There were 57 870 726 live births and 336 384 infant deaths in the non-Hispanic Black (141 651 [38.7%] of all deaths) and non-Hispanic White (224 733 [61.2%] of all deaths) populations between 2003 and 2024. The Black IMR declined from 13.2 (95% CI, 12.9-13.5) to 10.7 (95% CI, 10.5-11.0) deaths per 1000 live births between 2003 and 2024, while the White IMR declined from 5.6 (95% CI, 5.5-5.7) to 4.3 (95% CI, 4.2-4.4) deaths per 1000 live births. The absolute gap decreased from 7.7 to 6.0 deaths per 1000 live births between 2003 and 2019, but then increased to 6.4 (95% CI, 6.1-6.8) deaths per 1000 live births. The gestational age composition effect accounted for a majority of the difference across study years, but the rate effect increased as a share of the gap from 21% (95% CI, 18%-24%) in 2003 to 32% (95% CI, 28%-35%) in 2024. Between 2020 and 2024, the share of sudden unexpected infant death (SUID) to the gap showed the largest increase of any single cause (0.18 deaths per 1000 live births; SUID gap in 2024, 1.56 [95% CI, 1.42-1.71] deaths per 1000 live births). Conclusions and relevance In this cross-sectional study of IMRs, gestational age composition differences accounted for the largest share of the Black and White infant mortality gap. However, the increased share of the mortality risk component over time underscores the need for targeted interventions beyond preterm birth prevention.",
+   "url": "https://europepmc.org/article/MED/42771344",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42771344",
+   "doi": "10.1001/jamanetworkopen.2026.35321",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39168593",
+   "engine": "europepmc",
+   "title": "Tobacco retailer density and its association with birth outcomes in the USA: 2000-2016.",
+   "text": "Introduction Significant progress has been made in reducing maternal exposure to tobacco smoke and subsequent adverse birth outcomes, however, reductions may require strategies that reduce the availability of tobacco retailers. In this study, we investigated the relationship between tobacco retailer density and birth outcomes across the USA and predicted the potential impact of a tobacco retailer density cap on these outcomes. Methods Annual US county (n=3105), rates of preterm birth, low birth weight, small-for-gestational age, all-cause infant mortality and sudden infant death syndrome (SIDS) were calculated using National Vital Statistics System data. Tobacco retailers were identified from the National Establishment Time-Series Database. We used Poisson regression to estimate the effect of capping retailer density at 1.4 retailers per 1000 population, controlling for county demographics and air pollution, using propensity score weighting. Results Tobacco retailer density was positively associated with most adverse birth outcomes. We estimate that a nationwide cap on tobacco retailer density, implemented in 2016, would have resulted in a reduction of 4275 (95% CI 2210 to 6392) preterm births, 6096 (95% CI 4421 to 7806) small-for-gestational-age births, 3483 (95% CI 2615 to 4378) low birthweight births, 538 (95% CI 345 to 733) all-cause infant deaths and 107 (95% CI 55 to 158) SIDS deaths in that year. Conclusion Higher rates of adverse birth outcomes were seen in counties with high tobacco retailer density compared with those with low density. These results provide further support for regulating tobacco retail density to reduce adverse health outcomes associated with tobacco use.",
+   "url": "https://europepmc.org/article/MED/39168593",
+   "year": "2025",
+   "journal": "Tobacco control",
+   "pmid": "39168593",
+   "doi": "10.1136/tc-2024-058779",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:42058942",
+   "engine": "europepmc",
+   "title": "First-Year Mortality in Infants Born Moderately Preterm and Late Preterm: A National Register Study.",
+   "text": "Objective To investigate first-year mortality and predictors and causes of death in infants born moderately preterm (MP; birth at 32 0/7 -33 6/7 weeks of gestation) and late preterm (LP; 34 0/7 -36 6/7 ) compared with infants born very preterm ( 0/7 ) and term (≥37 0/7 -41 6 /7 ) and to establish mortality rates by region, hospital level, and time. Study design Data on all infants (n = 1 546 787) born in Finland between 1991 and 2016 were collected from national registers. Of those born prematurely (5.9%), infants born MP and LP accounted for 85,9%. Results Early, late, and postneonatal mortality decreased with advancing gestational age. Despite overall declines, early neonatal mortality remained significantly greater in infants born MP and LP than in infants born at term. Over time, early neonatal mortality decreased only in MP and LP groups, whereas first-year mortality declined in infants born MP and LP. Predictors of death in all mortality categories in infants born MP and LP included small for gestational age, low Apgar score, and ventilator treatment. Some regional and hospital-level differences in early neonatal mortality were observed. Causes of death in infants born MP and LP resembled those of term more than infants born very preterm, with congenital anomalies being the most common, albeit not easily preventable causes of death. Conclusions Infants born MP and LP had an elevated risk of early neonatal mortality compared with infants born at term. Continued reductions may be achieved by targeting preventable causes such as asphyxia and respiratory distress, while counseling-based interventions may help prevent sudden infant death syndrome and reduce late neonatal and postneonatal mortality.",
+   "url": "https://europepmc.org/article/MED/42058942",
+   "year": "2026",
+   "journal": "Journal of pediatrics. Clinical practice",
+   "pmid": "42058942",
+   "doi": "10.1016/j.jpedcp.2026.200206",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40494910",
+   "engine": "europepmc",
+   "title": "Reducing the risk of sudden unexpected infant death: the caffeine hypothesis.",
+   "text": "This review proposes that intermittent hypoxia is the primary pathogenic mechanism driving Sudden Infant Death Syndrome (SIDS). Intermittent hypoxia is a powerful source of molecular and cellular injury and is frequently experienced by infants, especially under conditions associated with known SIDS risk factors such as prone sleeping, respiratory infections, and prenatal nicotine exposure. These factors often trigger hypoxic episodes that may impair autonomic regulation, hinder arousal from sleep, and damage critical neural circuits. By integrating current data, this review highlights the central role of intermittent hypoxia in SIDS pathophysiology. Additionally, it evaluates the potential of caffeine, a respiratory stimulant and adenosine receptor antagonist, as a protective intervention to reduce SIDS risk by enhancing respiratory stability and arousal capacity.",
+   "url": "https://europepmc.org/article/MED/40494910",
+   "year": "2025",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "40494910",
+   "doi": "10.1038/s41372-025-02333-x",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42118540",
+   "engine": "europepmc",
+   "title": "Sleep-Related Infant Deaths in Japan.",
+   "text": "",
+   "url": "https://europepmc.org/article/MED/42118540",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42118540",
+   "doi": "10.1001/jamanetworkopen.2026.12038",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40929069",
+   "engine": "europepmc",
+   "title": "Serotonergic receptor binding in the brainstem in the Sudden Infant Death Syndrome in a high-risk population.",
+   "text": "The Sudden Infant Death Syndrome (SIDS) is a major global health problem, with increased risk among socioeconomically disadvantaged populations. We propose SIDS, or a subset, is due to a defect in the brainstem serotonin system mediating cardiorespiratory integration and arousal. This defect impinges on homeostasis during a critical developmental period in infancy, especially in populations experiencing maternal and infantile stress, resulting in sleep-related sudden death. In the socially disadvantaged cohort of the prospective Safe Passage Study from Cape Town, South Africa, and the Northern Plains of the United States, we tested the hypothesis that: 1) serotonin (5-HT) receptor 1A binding is reduced within the brainstem of SIDS infants compared to controls; and 2) reduced 5-HT1A binding in SIDS is associated with maternal drinking and/or smoking during pregnancy. Using receptor ligand autoradiography for the 5-HT1A receptor, 3H-8-OH-DPAT binding was measured in brainstem nuclei in infants dying of SIDS (n = 14) and controls dying of known causes (n = 10). We found a brainstem serotonin defect in SIDS infants, that is strongly driven by preterm birth, and that likely underlies the pathogenesis of sleep-related sudden death in response to homeostatic stress. The findings replicate studies of US low-to-middle income SIDS cohorts, with key differences related to prematurity, including increased 5-HT1A binding in premature SIDS compared to premature controls. The relationship of the serotonin defect to prenatal smoking and drinking is unclear, owing to the high exposure rates in SIDS cases and controls. SIDS was significantly associated with lack of a phone (proxy for poverty) (p = 0.024) and overcrowded housing (p = 0.047). These data support the concept of a serotonin defect in brainstem nuclei mediating cardiorespiratory control and arousal in SIDS infants. Maternal and/or fetal stress, along with premature birth, may underlie a deflection of normal development of the serotonergic system.",
+   "url": "https://europepmc.org/article/MED/40929069",
+   "year": "2025",
+   "journal": "PloS one",
+   "pmid": "40929069",
+   "doi": "10.1371/journal.pone.0330940",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:41851818",
+   "engine": "europepmc",
+   "title": "Differences in heart DNA methylation between sudden infant death syndrome and other sudden deaths.",
+   "text": "Background Sudden Infant Death Syndrome (SIDS) remains a leading cause of infant mortality worldwide, yet its underlying mechanisms are largely unknown. SIDS etiology is complex and involves the interplay between a vulnerable infant, a critical developmental period, and external stressors. Cardiac function, including cardiorespiratory autonomic control, is considered a major contributor to SIDS. Emerging evidence suggests that epigenetic modifications of heart tissue, particularly DNA methylation (DNAm), may contribute to SIDS risk. We conducted an epigenome-wide association study (EWAS) to determine if DNA methylation patterns of post-mortem heart tissue differ between SIDS cases and non-SIDS controls, and to evaluate the role of DNAm in timing of SIDS events. Methods Using a case-control study design, we generated DNA methylation data using Illumina EPIC Methylation V2 arrays and performed single site EWAS, differentially methylated region (DMR), and epigenome network cluster analyses to assess differential DNA methylation between SIDS cases and non-SIDS controls. Post-mortem heart tissues from 324 infants (202 SIDS cases) were obtained from the Chicago Infant Mortality Study (CIMS) and the NIH NeuroBioBank (NBB). Inclusion criteria required SIDS cases to meet standardized SIDS definitions, as determined from a through case investigation (i.e., autopsy, death scene examination, and clinical history). Results Seven CpG sites were differentially methylated between SIDS cases and non-SIDS control (adjusted (adj.) p Conclusions This study identified differentially methylated CpG sites and regions from heart tissue in SIDS cases versus controls, notably in DTNB, NDUFS8, KRTCAP3, and RUNX3. Our findings highlight pathways enriched for mitochondrial function, immune cell regulation, and cardiac dysfunction, which indicate the heterogenous nature of SIDS and supports the need for larger multi-tissue collaborative studies to identify SIDS subtypes, underlying pathologies, and determine the causal nature of such findings.",
+   "url": "https://europepmc.org/article/MED/41851818",
+   "year": "2026",
+   "journal": "Clinical epigenetics",
+   "pmid": "41851818",
+   "doi": "10.1186/s13148-026-02103-2",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "doi:10.64898/2026.05.05.722841",
+   "engine": "europepmc",
+   "title": "A unified framework links infant vulnerability with aging-related mortality dynamics",
+   "text": "A central question in Geroscience is whether early-life mortality, which declines from birth to sexual maturity, and late-life mortality, which grows exponentially in time, can be understood within a shared conceptual framework. We show that stochastic threshold models can explain both phases by incorporating heterogeneity in neonatal vulnerability. Using U.S. National Center for Health Statistics data, we find that infant mortality risk is strongly associated with neonatal clinical markers such as Apgar scores, gestational age, and birth weight, suggesting that initial physiological differences persist across early life. We show that the ∼1/t mortality decline generically arises in stochastic threshold models via depletion of the most vulnerable, across a wide range of model specifications. Incorporating this mechanism into the Saturating-Removal model captures both the early decline and the later Gompertz acceleration, reproducing the full J-shaped mortality curve. Together, our findings link neonatal vulnerability to late-life mortality dynamics within a shared stochastic framework, supporting a life-course perspective on aging and longevity.",
+   "url": "https://europepmc.org/article/PPR/PPR1211130",
+   "year": "2026",
+   "journal": "bioRxiv",
+   "pmid": null,
+   "doi": "10.64898/2026.05.05.722841",
+   "pub_types": [
+    "Preprint"
+   ]
+  },
+  {
+   "id": "pmid:41216440",
+   "engine": "europepmc",
+   "title": "Global burden, inequalities, frontier dynamics, and risk factors of sudden infant death syndrome, 1990-2021: a systematic analysis from the global burden of disease study 2021.",
+   "text": "Background Sudden infant death syndrome (SIDS) remains a critical global public health threat. This study comprehensively assessed the global burden, inequalities, frontier progress, and risk factors of SIDS from 1990 to 2021. Methods Using data from the Global Burden of Disease (GBD) 2021 study, we performed a cross-sectional study to analyze the mortality and disability-adjusted life years (DALYs) of SIDS across 204 countries and regions, stratified by sex, age, and sociodemographic index (SDI). Advanced methodologies included inequality analysis, frontier analysis to identify unfulfilled improvement potential, and risk factor quantification via meta-regression. Results From 1990 to 2021, the global burden of SIDS demonstrated a substantial decline, with deaths decreasing from 75,719 to 30,608 and the mortality rate declining from 59.3 to 24.2 per 100,000 population. Males had higher mortality and DALYs rates compared to females, peaking at 51.9% in those aged 1 to 5 months. While absolute inequalities narrowed, relative disparities worsened. Frontier analysis revealed 15 high-priority countries (e.g., USA, Nigeria, India) with unfulfilled improvement potential despite socioeconomic advancement. Low birth weight and short gestation were identified as major risk factors, with the burden of SIDS attributable to these factors increasing after 2019. Conclusions Despite an overall reduction in the global burden of SIDS, it remains a significant public health challenge with pronounced gender, age, and socioeconomic inequalities. However, significant heterogeneity in diagnostic practices and a well-documented shift in death certification from SIDS to broader classifications mean our results may underestimate the true decline in sudden unexpected infant deaths. To further reduce the burden of SIDS, targeted interventions are needed, focusing on perinatal health, addressing gender and age disparities, tackling region-specific air pollution issues, and prioritizing efforts in high-burden countries.",
+   "url": "https://europepmc.org/article/MED/41216440",
+   "year": "2025",
+   "journal": "Translational pediatrics",
+   "pmid": "41216440",
+   "doi": "10.21037/tp-2025-475",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42721075",
+   "engine": "europepmc",
+   "title": "Characteristics of Sudden Unexpected Infant Deaths - United States, 2020-2024.",
+   "text": "Sudden unexpected infant death (SUID) accounts for approximately 3,400 deaths among infants aged <1 year in the United States annually. To reduce SUID risk, the American Academy of Pediatrics recommends that infants be placed to sleep supine on a flat, firm, nonshared surface, without soft bedding. SUID vital statistics data do not include details on sleep environment and other contextual factors that are critical for SUID surveillance and prevention. CDC's SUID and Sudden Death in the Young Case Registry (case registry) helps fill this gap. The case registry, a multijurisdictional, population-based active surveillance system, builds on child death review programs, compiling detailed information on deaths in persons aged 0-18 years from multiple data sources. CDC analyzed 2020-2024 case registry data to describe 1) SUID by sociodemographic and sleep environment characteristics, 2) the case registry classification algorithm SUID categories, and 3) death investigation components. Among the 4,861 SUIDs included in this analysis, most decedents were aged 0-3 months, male, Black or African American or White, born full-term, and insured by Medicaid. Unsafe sleep factors were present in at least three fourths of SUIDs. Almost all infants had an autopsy and death investigation, although completed components varied. This newly reported, detailed case registry information can be used by public health professionals and clinicians to improve death investigations, increase understanding of etiologies and risk factors, and enhance focused prevention efforts to reduce SUIDs.",
+   "url": "https://europepmc.org/article/MED/42721075",
+   "year": "2026",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "42721075",
+   "doi": "10.15585/mmwr.mm7535a1",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42784097",
+   "engine": "europepmc",
+   "title": "The Impact of Climate Change on Pregnant Women's Health: A Scoping Review of Reviews.",
+   "text": "Background/Objectives : Records through early 2026 mark 2025 as the warmest year in over 170 years. Pregnant women are among the populations most vulnerable to climate change. The objective of this study was to conduct a review that synthesizes existing knowledge on how the different dimensions of climate change are affecting the vulnerable population of pregnant women. Methods : A scoping review of reviews (PROSPERO: CRD420261400815) was conducted in the Health Sciences databases: PubMed, SCOPUS, PsycInfo, CINAHL and WOS, with no time or language restriction until February 2026. A qualitative synthesis was carried out on data extracted from the different reviews, and a frequency mapping of reported maternal and perinatal outcomes was performed. The methodological quality of the individual reviews included in this review was evaluated using the CASPe tool. Results : Air pollution primarily links to developmental issues and gestational hypertension (four reviews), while extreme heat was most frequently reported in relation to preterm birth (eight reviews). Natural disasters mostly compromise maternal mental health (five reviews), vector-borne diseases were most frequently associated with perinatal complications like low birth weight and preterm delivery (three reviews), and chemical exposure is chiefly associated with gestational diabetes (two reviews). Conclusions : Given all the maternal and perinatal outcomes reported in relation to climate change, healthcare professionals play a key role in advising pregnant women on their actual and perceived knowledge, risk perception, affective evaluation, self-efficacy, intention to adopt protective behaviors, and subsequent information-seeking behavior.",
+   "url": "https://europepmc.org/article/MED/42784097",
+   "year": "2026",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "pmid": "42784097",
+   "doi": "10.3390/nursrep16090332",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42706486",
+   "engine": "europepmc",
+   "title": "Short-Term Effect of Air Pollutants on Sudden Unexpected Death in Infancy: A Case-Crossover Study Based on the French National Registry.",
+   "text": "Background Sudden unexpected death in infancy (SUDI) remains poorly understood, and the potential contribution of air pollution exposure is largely unexplored. Given its known impact on infant health, air pollution may influence the risk of SUDI, particularly through short-term effects. Objectives We aimed to evaluate the short-term effect of exposure to ambient air pollutants on SUDI in France. Methods Using data from the French national SUDI registry (2015-2022) and modelled air pollution data, we assigned daily concentrations of particulate matter (PM 10 and PM 2.5 , μg/m 3 ), nitrogen dioxide (NO 2 , μg/m 3 ) and ozone (O 3 , μg/m 3 ) at each infant's residence. We conducted a time-stratified case-crossover analysis comparing single- and multi-pollutant exposure on the day of death with matched control days, considering lagged effects up to 6 days. Odds ratios (ORs) and 95% confidence intervals (CIs) were estimated using conditional logistic regression, adjusted for public holiday, influenza-like syndrome and daily mean temperature. We assessed the potential effect of several effect modifiers, such as biological sex, age at death, season, urban or rural residence, social deprivation and sleeping position at discovery. Results A total of 1078 SUDI cases were included. Exposure to PM was consistently associated with higher odds of SUDI, with a lag effect of 3 to 5 days before death and during the last week of life. NO 2 exposure presented a trend of association. Higher effects were observed for PM and NO 2 with cumulative exposure, especially for PM and consistent with the multi-pollutant model. We observed seasonal heterogeneity, with higher ORs in the spring for PM and O 3 . Conclusions Our findings support a plausible short-term trigger effect of air pollution on SUDI. These results highlight the need to integrate environmental determinants, particularly for NO 2 and PM, into SUDI prevention strategies.",
+   "url": "https://europepmc.org/article/MED/42706486",
+   "year": "2026",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "42706486",
+   "doi": "10.1111/ppe.70196",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41645022",
+   "engine": "europepmc",
+   "title": "Cardiorespiratory phase synchronization maturational trajectory: biomarker of autonomic nervous system development in preterm infants.",
+   "text": "Background Cardiorespiratory coupling (cardiovascular-respiratory interactions) is a marker of autonomic nervous system function and maturation. We hypothesize that differences in autonomic maturation are associated with disparate outcomes of premature infants. Methods We collected continuous bedside cardiorespiratory data from birth to 40 weeks post-menstrual age (PMA) for 191 preterm infants born between 23-0/7 weeks to 28-6/7 weeks of gestation. Using the respiratory and ECG wave forms, we calculated cardiorespiratory phase synchronization (CRPS) as a measure of cardiorespiratory coupling. Using linear mixed effects modeling, we studied the trajectory of CRPS as a function of PMA and chronological age (CA) and any difference between groups separated by discharge status, respiratory outcome and neurological outcomes at the 40th week PMA, and different gestational ages. Results CRPS showed a decline reaching a nadir at approximately 3 weeks of age followed by a gradual increase toward term. The infants born at later GA showed higher values and steeper increases than infants of lower GA. Contrary to our hypothesis, the trajectory of the increase was similar regardless of outcome assessed. Conclusion Autonomic maturation following preterm birth shows a fixed predictable pattern that appears to be independent of respiratory or neurologic outcomes or clinicians' assessment of readiness for discharge. Impact Cardiorespiratory phase synchronization (CRPS) trajectories, a marker of autonomic nervous system functio is provided for 175 extremely preterm infants across post-menstrual age (PMA) and chronological age (CA). CRPS initially declines but subsequently increases with advancing PMA and CA, irrespective of discharge status and respiratory and neurological outcomes at 40 weeks PMA. At all CAs after the initial decrease, CRPS was higher for infants born at 27-28 weeks compared to those born earlier.",
+   "url": "https://europepmc.org/article/MED/41645022",
+   "year": "2026",
+   "journal": "Pediatric research",
+   "pmid": "41645022",
+   "doi": "10.1038/s41390-026-04783-1",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41796078",
+   "engine": "europepmc",
+   "title": "Neuropathologic findings and age-related differences in Finnish pediatric medico-legal autopsies.",
+   "text": "Neuropathological examination plays a critical role in medico-legal cause-of-death investigation, especially in determining the cause and manner of death in pediatric autopsies. Although a comprehensive neuropathological examination is recommended, limited data exists of the diagnostic yield of neuropathology consultations in such cases. This retrospective register-based study reviewed Finnish pediatric medico-legal autopsies from 2016 to 2022 involving full neuropathological examination performed by a neuropathologist, with a focus on age-related differences in consultation rates, themes, and diagnostic findings. Data were retrieved from the medico-legal cause-of-death investigation documents, and included background characteristics, neuropathologic diagnoses, and causes and manners of death. A total of 118 pediatric medico-legal autopsies with a neuropathology consultation were performed during the study period. The consultation rate was highest among infants (aged <1 year; 45.6%), compared to early childhood (aged 1-10 years; 23.0%) and late childhood (aged 11-18 years; 6.2%). Traumatic brain injury was the most frequent consultation theme overall (33.9%), while the frequency of epilepsy-related consultations increased with age. Hypoxic-ischaemic neuronal injury constituted the commonest finding, with an overall prevalence of 43.2%. Findings associated with childhood epilepsy were more prevalent in early and late childhood, with epilepsy accounting for 15.2% of deaths in the latter group. Positive diagnostic findings were uncommon among infants, consistent with a high proportion of cases (42.1%) classified as sudden infant death syndrome. These findings provide forensic pathologists with age-specific diagnostic insights, supporting more targeted resource use and neuropathology consultation practices.",
+   "url": "https://europepmc.org/article/MED/41796078",
+   "year": "2026",
+   "journal": "Journal of forensic sciences",
+   "pmid": "41796078",
+   "doi": "10.1111/1556-4029.70307",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40129514",
+   "engine": "europepmc",
+   "title": "The Changing Epidemiology of Sudden Infant Death Syndrome: A 15-Year Overview Comparing Italian and European Data.",
+   "text": "Background and aims Sudden Infant Death Syndrome (SIDS) represents a prominent cause of infant death in many countries. Epidemiological data has been variable over time because the related International Classification of Diseases (ICD) code is not consistent throughout countries and has changed over the years. The prevalence of SIDS is unclear, with estimates that do not reflect the number of patients who actually died from SIDS. This paper aims to assess the trend of SIDS in Italy and Europe during 2011-2018, and factors contributing to epidemiological data. Data for Italy were also integrated with an individual-level analysis over the period 2003-2018. Methods A two-pronged analysis was performed starting from the Italian National Institute of Statistics and experimental data. The individual characteristics of SIDS infants were detailed in association with biomedical, socioeconomic, and cultural variables. Results Total infant mortality has been continuously declining in Italy, from 4.15‰ in 2003 to 3.05‰ in 2018 (-26.5%) with rates significantly lower than the European average in the same period (mean Italy 3.05‰ vs. mean Europe 4.11‰). Considering only SIDS, the 28 European countries show an average value of 0.15/1000 deaths/births (2011-2018), with a decreasing temporal trend. Italy displays an average rate 75% lower (0.04/1000 births). The seasonality of the syndrome highlights a prevalence during cold months (60.7%) and no evidence of a significant effect of mother's age at birth was found. The mean age at death is prevalent in the postneonatal period. No statistically significant effects on Italian SIDS mortality have been found regarding economical, educational, and cultural aspects related to the care of infants. Conclusion The data suggest a likely effect of different ways of classification of SIDS-related deaths, although a different approach to the prevention campaigns could be responsible for data variability among countries. Results also suggest an urgent need to get insight into previously unexplored aspects, such as neuroanatomical, genetic, metabolic, and proteomic aspects, focusing especially on high-risk groups to further clarify the etiopathogenesis of this syndrome.",
+   "url": "https://europepmc.org/article/MED/40129514",
+   "year": "2025",
+   "journal": "Health science reports",
+   "pmid": "40129514",
+   "doi": "10.1002/hsr2.70599",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38991211",
+   "engine": "europepmc",
+   "title": "The global burden of disease attributable to preterm birth and low birth weight in 204 countries and territories from 1990 to 2019: An analysis of the Global Burden of Disease Study.",
+   "text": "Background Preterm birth and low birth weight (PBLBW), recognised globally as primary contributors to infant mortality in children under five, have not been sufficiently investigated in terms of their worldwide impact. In this study we aimed to thoroughly evaluate the contemporary trends in disease burden attributable to PBLBW. Methods We analysed data from 204 countries and territories between 1990-2019, as sourced from the 2019 Global Burden of Disease Study. We analysed the global incidence of mortality and disability-adjusted life years (DALYs) associated with PBLBW, stratified by age, gender, year, and geographic location, alongside the socio-demographic index (SDI). We calculated the annual percentage changes to evaluate the dynamic trends over time. We employed a generalised linear model and scrutinised the relationship between the SDI and the disease burden attributed to PBLBW. Results In 2019, the global age-standardised rate of deaths and DALYs related to PBLBW showed significant declines. Over the period 1990-2019, both death and DALY rates displayed substantial downward trends, with similar change trends observed for both females and males. Age-specific ratios revealed a decrease in PBLBW-related deaths and DALYs with increasing age, primarily during the neonatal stages (zero to 27 days). The leading three causes of PBLBW-related DALYs in 2019 were neonatal disorders, lower respiratory infections, and sudden infant death syndrome. Furthermore, the association between SDI and PBLBW-related DALYs indicated that the age-standardised DALY rates in 204 countries and territories worldwide were negatively correlated with SDI in 2019. From 1990 to 2019, the age-standardised DALY rates decreased linearly in most regions, except sub-Saharan Africa. Conclusions The persistent global burden of disease associated with PBLBW is particularly pronounced in neonates aged less than 28 days and in regions with low SDI. In this study, we highlighted the critical need for tailored interventions aimed at mitigating the detrimental effects of PBLBW to attain specific sustainable development goals, particularly those centred on enhancing child survival and overall well-being.",
+   "url": "https://europepmc.org/article/MED/38991211",
+   "year": "2024",
+   "journal": "Journal of global health",
+   "pmid": "38991211",
+   "doi": "10.7189/jogh.14.04109",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

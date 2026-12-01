@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:15082732",
+   "quote": "32 of 33 studies reporting graded measures of socioeconomic status showed a dose-response relation of sudden death with socioeconomic status",
+   "bears_on": "Systematic review of 52 studies linking lower socioeconomic status (including education) to sudden unexpected infant death"
+  },
+  {
+   "record_id": "pmid:42110082",
+   "quote": "Higher mortality rates were observed among infants born to younger mothers and mothers with lower educational attainment.",
+   "bears_on": "US national linked birth-infant death data (2007-2023) showing SUID rates by maternal education"
+  },
+  {
+   "record_id": "pmid:34956982",
+   "quote": "Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age, low prenatal care, gestational age <39 weeks, birthweight <2500 g, low maternal education",
+   "bears_on": "Independent association of low maternal education with SIDS in North Carolina population data"
+  },
+  {
+   "record_id": "pmid:9560035",
+   "quote": "low maternal education (OR 4.5; 2.8-7.1)",
+   "bears_on": "Nordic case-control study: maternal education linked to SIDS (no longer significant after adjustment for smoking)"
+  },
+  {
+   "record_id": "pmid:2362874",
+   "quote": "Low maternal education and late or no prenatal care were strongly related to SUID in both races.",
+   "bears_on": "Maternal education and SUID among American Indian and White infants"
+  },
+  {
+   "record_id": "pmid:16283946",
+   "quote": "maternal education < or =12 years (4.48; 1.34 to 14.94)",
+   "bears_on": "Lithuanian case-control study: low maternal education associated with SIDS in multivariate analysis"
+  }
+ ],
+ "what_is_known": "A systematic review of 52 studies finds a consistent, graded link between lower socioeconomic status and sudden unexpected infant death. Several studies (US national linked data through 2023, North Carolina, the Dakotas, Lithuania, the Nordic countries) report higher SUID/SIDS risk with lower maternal education specifically.",
+ "what_remains_open": ""
+}

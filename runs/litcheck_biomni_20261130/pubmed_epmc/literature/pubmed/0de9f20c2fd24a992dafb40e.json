@@ -1,0 +1,296 @@
+{
+ "engine": "pubmed",
+ "query": "(\"Pregnancy Risk Assessment Monitoring System\"[tiab] OR \"PRAMS\"[tiab]) AND (\"cigarette smoking\"[tiab] OR \"maternal smoking\"[tiab] OR \"tobacco use\"[tiab]) AND (\"e-cigarette\"[tiab] OR \"2016\"[tiab] OR \"revised\"[tiab] OR \"measurement\"[tiab])",
+ "retrieved_at": "2026-12-01T01:51:01.674029Z",
+ "total": 30,
+ "results": [
+  {
+   "id": "pmid:34334685",
+   "engine": "pubmed",
+   "title": "Preconception Substance Use and Risk of Unintended Pregnancy: Pregnancy Risk Assessment Monitoring System 2016-17.",
+   "text": "This study examined the association between preconception substance use and unintended pregnancy in a large, nationally representative sample of women. In this cross-sectional study, we used data from the Pregnancy Risk Assessment Monitoring System (PRAMS) comprising, 74,543women who had birth during 2016-17. Logistic regression was used to assess the independent association of unintended pregnancy overall and by subtypes to preconception substance use (smoking and other nicotine/tobacco use, alcohol consumption, and use of cannabis, illicit/recreational drugs) and specific medication including prescription opioids, antidepressants and over the counter pain relief. Overall, 41% of pregnancies were unintended. Nearly 57% of participants reported alcohol consumption during the preconception period, with 32% indicating binge drinking, 17% reported preconception smoking, and 10% cannabis use. Unintended pregnancy was significantly associated with substance use, including smoking (adjusted odds ratio [AOR]:1.5, 95% confidence interval [CI]: 1.4-1.6); as well as the use of other nicotine/tobacco (AOR:1.4, 95% CI: 1.3-1.5); cannabis (AOR: 1.9, 95% CI: 1.5-2.3); illicit/recreational drugs (AOR:1.7, 95% CI: 1.2-2.4), prescription opioids (AOR:1.4, 95% CI: 1.02-1.9), and prescription antidepressants (AOR 1.8, 95% CI: 1.1-3.0). The likelihood of unintended pregnancy was significantly elevated with heavy smoking, heavy alcohol consumption, and binge drinking. Analyses by unintended pregnancy subtype yielded similar results. Preconception substance use was significantly and positively associated with unintended pregnancy. Evidence-based interventions are needed addressing substance use behavior and effective contraceptive use to prevent unintended pregnancy and related adverse effects on maternal and child health.",
+   "url": "",
+   "year": "2022 May-Jun 01",
+   "journal": "Journal of addiction medicine",
+   "pmid": "34334685",
+   "doi": "10.1097/ADM.0000000000000886",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37698863",
+   "engine": "pubmed",
+   "title": "Cigarette Smoking Abstinence Among Pregnant Individuals Using E-Cigarettes or Nicotine Replacement Therapy.",
+   "text": "Smoking cigarettes during pregnancy can impair maternal and child health, and pregnant individuals have increasingly used electronic cigarettes (e-cigarettes) for various reasons, including quitting smoking. To assess smoking abstinence rates among pregnant individuals who used e-cigarettes compared with those who used nicotine replacement therapy (NRT). This cohort study is a secondary data analysis of phase 8 of the US Pregnancy Risk Assessment Monitoring System, conducted between 2016 and 2020. Eligible participants included pregnant individuals who smoked combustible cigarettes within the 3 months before pregnancy and either used e-cigarettes or NRT during pregnancy. Data analysis was conducted from March 2022 to April 2023. Combustible cigarette use within 3 months before pregnancy and use of either e-cigarettes or NRT during pregnancy. The primary outcome was the individual's self-reported smoking abstinence status during the last 3 months of pregnancy. Weighted percentages were reported and weighted multivariable logistic regression models were used to examine the association of e-cigarette use vs NRT with smoking abstinence. A propensity score was used to control for confounding by sociodemographics, pregnancy characteristics, prepregnancy smoking intensity, depression, behavioral support, and hookah use. The cohort included 1329 pregnant individuals (759 ≥25 years [60.2%]; 766 non-Hispanic White individuals [79.8%]) of whom 781 had an education level of high school or lower (61.4%), and 952 had an annual household income of $48 000 or less (81.5%). Of the 1329 individuals, 890 (unweighted percentage, 67.0%) were existing e-cigarette users, 67 (unweighted percentage, 5.0%) were new e-cigarette users, and 372 (unweighted percentage, 28.0%) were NRT users. Compared with individuals who used NRT during pregnancy, individuals who used e-cigarettes had a higher rate of smoking abstinence in late pregnancy (456 individuals [50.8%] vs 67 individuals [19.4%]; propensity score adjusted odds ratio [OR], 2.47; 95% CI, 1.17-5.20; P = .02). In the secondary analysis stratified by the timing of e-cigarette use initiation, existing users of e-cigarettes who initiated before pregnancy had a higher smoking abstinence rate than NRT users (446 users [53.1%] vs 67 users [19.4%]; adjusted OR, 2.61; 95% CI, 1.23-5.51; P = .01). However, new e-cigarette users who initiated use during pregnancy had a similar smoking abstinence rate in late pregnancy when compared with NRT users (10 users [20.6%] vs 67 users [19.4%]; adjusted OR, 1.13; 95% CI, 0.22-5.87; P = .88). These findings suggest that individuals who used e-cigarettes during pregnancy had a higher smoking abstinence rate in late pregnancy than individuals who used NRT, especially for those who initiated e-cigarette use before pregnancy, indicating that replacement of cigarettes with e-cigarettes during pregnancy may be a viable strategy for harm reduction.",
+   "url": "",
+   "year": "2023",
+   "journal": "JAMA network open",
+   "pmid": "37698863",
+   "doi": "10.1002/(SICI)1097-0258(19981015)17:19<2265::AID-SIM918>3.0.CO;2-B",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:35081186",
+   "engine": "pubmed",
+   "title": "Antenatal Depression and Cesarean Delivery Among Recently-Delivered Nulliparous Women in Rhode Island.",
+   "text": "Antenatal depression (AD) is frequently cited as a risk factor for cesarean delivery (CD) with limited supporting data. We utilized 2016-2018 data from the Pregnancy Risk Assessment Monitoring System (PRAMS) survey for the state of Rhode Island. Nulliparous women who reported AD (n=242) were compared to women who did not (n=1,081). Maternal demographics, pregnancy and delivery characteristics were compared by AD status using population-weighted bivariable analyses and multivariable logistic regression. 17.7% reported AD, and 34% underwent CD. There was no difference in CD based on reported AD status (aOR 1.04; 95% CI 0.69, 1.56). However, there were significant differences between those reporting AD compared to those who did not: less education, more public insurance, use of Women, Infants and Children (WIC) benefits, tobacco use, and pre-gestational hypertension/diabetes. In this large, population-based, state representative sample, we found no difference in CD among recently delivered nulliparous women with and without AD.",
+   "url": "",
+   "year": "2022",
+   "journal": "Rhode Island medical journal (2013)",
+   "pmid": "35081186",
+   "doi": "10.1007/s10900-018-0577-y",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35475630",
+   "engine": "pubmed",
+   "title": "Breastfeeding Initiation and Continuation Among Women with Substance and Tobacco Use During Pregnancy: Findings from the Pregnancy Risk Assessment Monitoring System 2016-2018.",
+   "text": "Background and Aims: Substance and tobacco use is associated with poor maternal and child health outcomes. Although these have each been linked to lower breastfeeding rates when examined separately, studies have yet to examine how the combination of tobacco and other substance use influences breastfeeding initiation and continuation. The aim of this study was to examine how the combination of smoking tobacco and use of illicit substances influences the odds of breastfeeding initiation and continuation. Materials and Methods: This retrospective cohort study (n = 15,634) used survey data from the 2016-2018 Centers for Disease Control and Prevention (CDC) Pregnancy Risk Assessment Monitoring System from eight US states to examine the association of tobacco and illicit substance use with breastfeeding initiation and continuation (≥6 weeks). The odds of breastfeeding initiation and continuation for individuals with and without prenatal tobacco and illicit substance use, adjusting for maternal and infant characteristics, were estimated using weighted, multivariable logistic regression models. Results: The combination of prenatal tobacco and illicit substance use was associated with a 42% reduction in the odds of initiating breastfeeding (adjusted odds ratio [aOR] 0.58 [95% confidence interval, CI 0.39-0.87]) and a 39% reduction in the odds of breastfeeding for at least 6 weeks (aOR 0.61 [95% CI 0.41-0.92]) when compared with those without tobacco and substance use. Conclusion: The odds of breastfeeding initiation and continuation are significantly lower among individuals with both prenatal tobacco and illicit substance use. Future studies are needed to identify barriers to breastfeeding within this population, to inform patient-centered interventions aimed at overcoming these barriers.",
+   "url": "",
+   "year": "2022",
+   "journal": "Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine",
+   "pmid": "35475630",
+   "doi": "10.1089/bfm.2021.0337",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:39812889",
+   "engine": "pubmed",
+   "title": "Homelessness and Birth Outcomes in the Pregnancy Risk Assessment Monitoring System, 2016-2020.",
+   "text": "This study aimed to estimate the prevalence of homelessness shortly before or during pregnancy and describe differences in maternal characteristics and adverse birth outcomes between people reporting homelessness and not reporting homelessness. We used 2016-2020 Pregnancy Risk Assessment Monitoring System (PRAMS) data from 31 sites to estimate the prevalence of self-reported homelessness during the 12 months before giving birth. We used logistic regression models to evaluate the association between homelessness and adverse birth outcomes, specifically small for gestational age (SGA), low birth weight (LBW), and preterm birth (PTB). Of 138,603 respondents, 4,045 reported homelessness, representing 2.4% of weighted respondents. Respondents reporting homelessness differed from respondents who did not report homelessness in maternal demographic characteristics, health conditions, behavioral and environmental risk factors, and adequacy of prenatal care. In unadjusted models, homelessness was associated with higher prevalences of SGA, LBW, and PTB (PR 1.38, 95% CI 1.21-1.57; PR 1.73, 95% CI 1.56-1.91; PR 1.42, 95% CI 1.25-1.61; respectively). After adjusting for maternal age, race and ethnicity, education, BMI, and cigarette smoking, prevalence ratios were attenuated and no longer significant. Although homelessness was not independently associated with adverse birth outcomes in adjusted models, people reporting homelessness before or during pregnancy represent a group at increased risk of inadequate health care utilization and adverse birth outcomes due to other underlying demographic and social factors. Health care providers can play a critical role in identifying if patients may be experiencing homelessness and facilitating connections to social support.",
+   "url": "",
+   "year": "2025",
+   "journal": "Maternal and child health journal",
+   "pmid": "39812889",
+   "doi": "10.1177/2150131914556122",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35022922",
+   "engine": "pubmed",
+   "title": "Patterns and Trends in Use of Electronic Nicotine Delivery Systems Before and During Pregnancy: Pregnancy Risk Assessment Monitoring System, United States, 2016-2019.",
+   "text": "This study used 2016-2019 Pregnancy Risk Assessment Monitoring System data to estimate prevalence of electronic nicotine delivery system (ENDS) use around pregnancy, changes in ENDS use and cigarette smoking from before to during pregnancy, and trends in these behaviors over time. ENDS and cigarette use during the 3 months before and the last three months of pregnancy were measured. Weighted prevalence estimates and 95% confidence intervals were estimated for outcomes overall and ENDS use by maternal characteristic for 2016-2019; logistic regression tested for differences in ENDS use by maternal characteristic and for linear trends in ENDS and cigarette use before and during pregnancy. Analyses were completed in 2021. In 2019, 4.3% (N = 98,050) of women used ENDS before and 1.3% (N = 28,811) used ENDS during pregnancy. Most exclusive ENDS users (82.2%) and exclusive cigarette smokers (55.0%) stopped use during pregnancy. Among dual users, 46.3% stopped use during pregnancy while 20.2% continued dual use and 24.9% smoked cigarettes exclusively. Few dual users (8.6%) and exclusive cigarette smokers (0.5%) reported using ENDS exclusively during pregnancy. From 2016-2019, exclusive ENDS use increased and exclusive cigarette smoking decreased both before and during pregnancy. ENDS use during pregnancy is low but increased since 2016. Less than one-half of dual ENDS and cigarettes users quit during pregnancy; few dual users or exclusive cigarette smokers switched to exclusive ENDS use during pregnancy. Continued surveillance of ENDS and other tobacco use during pregnancy is critical to inform public health activities that protect maternal and child health.",
+   "url": "",
+   "year": "2022",
+   "journal": "Journal of community health",
+   "pmid": "35022922",
+   "doi": "10.1007/s10900-021-01055-3",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38780023",
+   "engine": "pubmed",
+   "title": "Prevalence of Cigarette Smoking, E-cigarette Use, and Dual Use Among Urban and Rural Women During the Peripartum Period, PRAMS 2015-2020.",
+   "text": "Evidence has emerged on the health dangers of electronic cigarette (e-cigarette) use among pregnant women and neonates. We examined whether rural residence is a risk factor for smoking and e-cigarette use among women during the peripartum period in the United States. This study was based on pooled cross-sectional 2015-2020 data from the Pregnancy Risk Assessment Monitoring System. The outcome was exclusive smoking, exclusive e-cigarette use, and use of both products (ie, dual use) versus use of neither tobacco product by women with live infants aged 2 to 6 months. We examined rural-urban differences in outcome by using univariate and multivariable multinomial logistic regressions with post hoc contrasts and marginal analyses, adjusting for complex survey design and nonresponse. During the peripartum period, 5.0% of women were smoking combustible cigarettes, 5.0% were using e-cigarettes, and 1.9% were using both tobacco products. The crude prevalence of e-cigarette use was 1.1 percentage point higher, and the adjusted prevalence was 0.8 percentage points lower for rural versus urban women (P < .001 for both). Among rural women, 6.7% (95% CI, 6.3%-7.1%) smoked combustible cigarettes exclusively and 2.6% (95% CI, 2.3%-2.8%) used both products, as compared with 4.5% (95% CI, 4.4%-4.8%) and 1.7% (95% CI, 1.6%-1.8%) of urban women, respectively, adjusting for sociodemographic and health-related characteristics. Maternal sociodemographic and health-related characteristics differed by combustible smoking versus e-cigarette use during the peripartum period. The effect of residence on e-cigarette use was significantly confounded by sociodemographic and health-related characteristics, resulting in clinically comparable prevalence of e-cigarette use in rural and urban mothers with live infants aged 2 to 6 months.",
+   "url": "",
+   "year": "2024",
+   "journal": "Public health reports (Washington, D.C. : 1974)",
+   "pmid": "38780023",
+   "doi": "10.47496/nl.CDM.2020.01.01",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34188127",
+   "engine": "pubmed",
+   "title": "Patterns of combustible and electronic cigarette use during pregnancy and associated pregnancy outcomes.",
+   "text": "Although pregnant smokers may perceive electronic cigarettes (e-cigarettes) as safe alternatives to smoking combustible cigarettes, few studies have evaluated perinatal e-cigarette use and its associated health effects. We analyzed data from the Pregnancy Risk Assessment Monitoring System (PRAMS, 2016-2018) for 16,022 women who recently gave birth and reported smoking combustible cigarettes prior to pregnancy. Using average marginal predictive values from multivariable logistic regression to produce adjusted prevalence ratios (aPRs), we estimated the prevalence of combustible cigarette smoking during pregnancy and adverse birth outcomes associated with e-cigarette use. In total, 14.8% of smoking women reported using e-cigarettes prior to pregnancy. There was no association between e-cigarette use prior to pregnancy and combustible cigarette smoking during pregnancy (aPR 0.95; 95% CI 0.88, 1.02); however, e-cigarette use during pregnancy was associated with higher prevalence of combustible cigarette smoking during pregnancy (aPR 1.65; 95% CI 1.52, 1.80). In this sample, we did not observe evidence to support reduced risk of preterm birth, small-for-gestational age and low birthweight compared to combustible cigarette smoking during pregnancy. The prevalence of LBW was higher for those who used e-cigarettes, even exclusively, compared to women who quit smoking cigarettes entirely. These results suggest that e-cigarettes should not be considered a safe alternative to combustible cigarette smoking during pregnancy.",
+   "url": "",
+   "year": "2021",
+   "journal": "Scientific reports",
+   "pmid": "34188127",
+   "doi": "10.1111/j.1479-828X.2011.01387.x",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:32032979",
+   "engine": "pubmed",
+   "title": "Cannabis use and stressful life events during the perinatal period: cross-sectional results from Pregnancy Risk Assessment Monitoring System (PRAMS) data, 2016.",
+   "text": "We aimed to determine the association between stressful life events (SLEs) in the year prior to childbirth with (1) pre-pregnancy cannabis use, (2) cessation of cannabis use during pregnancy and (3) postpartum relapse to cannabis use. We used data from the Pregnancy Risk Assessment Monitoring System (PRAMS) 2016, a cross-sectional, population-based surveillance system. Mailed and telephone surveys conducted in five states-Alaska, Colorado, Maine, Michigan and Washington-in the United States. Women (n = 6061) who delivered a live infant within the last 6 months and had data on cannabis use. Self-reported data included SLEs (yes/no response for 14 individual events in the 12 months prior to childbirth) and cannabis use [yes/no prior to pregnancy, during pregnancy, and at the time of the survey (approximately 2-6 months postpartum)]. The associations between SLEs and cannabis use (primary outcomes) were examined in logistic regression models adjusted for maternal demographics (e.g. age, race, education), geography (i.e. state of residence) and cigarette smoking. Pre-pregnancy, 16.4% (997/6061) of respondents endorsed using cannabis, with 36.4% (363/997) continuing cannabis use during pregnancy. Among the 63.6% (634/997) who did not report use during pregnancy, 23.2% (147/634) relapsed to cannabis use during the postpartum. Nine of the 14 possible SLEs were associated with increased odds of pre-pregnancy cannabis use [e.g. husband/partner or mother went to jail, adjusted odds ratio (aOR) = 2.16, 95% confidence interval (CI) = 1.30-3.62] and four were associated with increased odds of continued cannabis use during pregnancy (e.g. husband/partner lost job, aOR = 2.19, 95% CI = 1.21-3.96). The odds of postpartum relapse to cannabis were significantly associated with two SLEs (husband/partner said they did not want pregnancy, aOR = 2.86, CI = 1.10-7.72; husband/partner or mother went to jail, aOR = 0.37, 95% CI = 0.13-1.00). Stressful life events during the year prior to childbirth appear to be linked to greater odds of women's cannabis use during the perinatal period, especially during pre-pregnancy.",
+   "url": "",
+   "year": "2020",
+   "journal": "Addiction (Abingdon, England)",
+   "pmid": "32032979",
+   "doi": "10.1037/a0021741",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41372833",
+   "engine": "pubmed",
+   "title": "Mental health and tobacco use as predictors of breastfeeding duration among Virginia mothers.",
+   "text": "Breastfeeding offers substantial positive health outcomes for both the mother and infant and has been identified as one of the most effective strategies for promoting infant health; however, the United States falls short in sustained breastfeeding rates. Additionally, with mental health conditions and substance use during pregnancy and the postpartum period affect nearly 1 in every 5 women in the U.S., more research is needed to better understand how these behavioral health factors, along with the co-occurrence of these factors, impact breastfeeding trends. Cross-sectional data from the Virginia Pregnancy Risk Assessment Monitoring System (PRAMS) from 2016 to 2022 were analyzed to assess how maternal mental health and tobacco use before, during, and after pregnancy was associated with breastfeeding duration in Virginia mothers (n = 5,704). The simultaneous presence of depression and anxiety symptoms was negatively associated with breastfeeding duration; those who reported both depression and anxiety breastfed their infants nearly three weeks less (M = 10.45, SD = 7.82) than those who reported neither (M = 13.34, SD = 7.76, p < .001). The more timepoints a mother reported depressive symptoms (before, during, and after pregnancy) was associated with statistically significant decreases in average breastfeeding duration (p < .001). Mothers who reported smoking at any timepoint breastfed their babies nearly six weeks less (M = 7.63, SD = 7.49) than mothers who did not smoke (M = 13.4, SD = 7.71, p < .001). However, among smokers, statistically significant improvements in breastfeeding duration were found in those who took initiatives to quit smoking during pregnancy (p < .001). Receiving breastfeeding support from a lactation specialist was protective, especially in smokers, as those who met with a lactation consultant had 3.53 times the odds (95% CI: 2.30, 5.43) of breastfeeding at least 12 weeks. Marital status was also protective, as married women breastfed their infants more than a month longer (M = 14.22, SD = 7.11) than non-married women (M = 9.82, SD = 8.49). Additionally, smoking was associated with shorter breastfeeding duration for those with high anxiety (p = .03), particularly among non-Hispanic Whites, Medicaid enrollees, and mothers with a high school diploma or less. Enhanced smoking cessation, lactation support, and behavioral health services may be important for promoting breastfeeding among new mothers.",
+   "url": "",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41372833",
+   "doi": "10.1111/j.1651-2227.2004.tb02639.x",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34259468",
+   "engine": "pubmed",
+   "title": "Adverse Birth Outcomes Associated With Prepregnancy and Prenatal Electronic Cigarette Use.",
+   "text": "To evaluate the risk of adverse birth outcomes among adults who use electronic cigarettes (e-cigarettes) before and during pregnancy. Data from the 2016-2018 PRAMS (Pregnancy Risk Assessment Monitoring System) were used to assess the association between e-cigarette use during the 3 months before and last 3 months of pregnancy among 79,176 individuals with a recent live birth and the following birth outcomes: preterm birth, small for gestational age, and low birth weight (LBW). Adjusted prevalence ratios were generated using average marginal predictions from multivariable logistic regression models. Models were stratified by prenatal combustible cigarette smoking and frequency of e-cigarette use (daily or less than daily use). In the 3 months before pregnancy, 2.7% (95% CI 2.6-2.9%) of respondents used e-cigarettes; 1.1% (95% CI 1.0-1.2%) used e-cigarettes during the last 3 months of pregnancy. Electronic cigarette use before pregnancy was not associated with adverse birth outcomes. Electronic cigarette use during pregnancy was associated with increased prevalence of LBW compared with nonuse (8.1% vs 6.1%; adjusted prevalence ratio 1.33; 95% CI 1.06-1.66). Among respondents who did not also smoke combustible cigarettes during pregnancy (n=72,256), e-cigarette use was associated with higher prevalence of LBW (10.6%; adjusted prevalence ratio 1.88; 95% CI 1.38-2.57) and preterm birth (12.4%; adjusted prevalence ratio 1.69; 95% CI 1.20-2.39). When further stratified by frequency of e-cigarette use, associations were seen only for daily users. E-cigarette use during pregnancy, particularly when used daily by individuals who do not also smoke combustible cigarettes, is associated with adverse birth outcomes.",
+   "url": "",
+   "year": "2021",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "34259468",
+   "doi": "10.1002/bdr2.1561",
+   "pub_types": [
+    "Journal Article",
+    "Multicenter Study"
+   ]
+  },
+  {
+   "id": "pmid:42231560",
+   "engine": "pubmed",
+   "title": "Pre-pregnancy depression, prenatal care, and e-cigarette/cigarette use during late pregnancy among adolescents.",
+   "text": "Although robust evidence shows a link between depression and tobacco use among adolescents, little information exists concerning pregnant adolescents. As such, we examined: 1) the association between pre-pregnancy depression and e-cigarette/cigarette use during late pregnancy, and 2) whether prenatal care visit frequency moderates this association. We analyzed data from 10 363 adolescents (ages 19 or younger) in the U.S. Pregnancy Risk Assessment Monitoring System (2016-2021), a national cross-sectional survey supplemented with birth certificates. Participants reported pre-pregnancy depression and e-cigarette and cigarette use in the last 3 months of pregnancy. Multivariable logistic regression models estimated 1) associations of depression with e-cigarette/cigarette use and 2) the interaction between depression and prenatal care visit frequency, adjusting for sociodemographic and pregnancy-related confounders. Adolescents with pre-pregnancy depression were as likely to use e-cigarettes exclusively during late pregnancy as those without pre-pregnancy depression (3.21% vs. 1.66%; confounder-adjusted odds ratio [aOR], 1.33 [95% CI, 0.78-2.27]). However, those with pre-pregnancy depression were more likely to use cigarettes exclusively (12.72% vs. 4.81%; 1.94 [1.44-2.61]) or use both e-cigarettes and cigarettes (3.50% vs. 0.59%; 4.62 [2.18-9.81]) during late pregnancy. The association between pre-pregnancy depression and exclusive cigarette use was weaker (interaction p < 0.05) among adolescents with 9-11 prenatal care visits (1.38 [0.82-2.32]) and ≥ 12 prenatal care visits (1.77 [1.10-2.84]) compared to those with ≤8 prenatal care visits (3.86 [2.23-6.67]). Pre-pregnancy depression was associated with cigarette smoking and dual use of e-cigarettes and cigarettes, but not exclusive e-cigarette use, in pregnant adolescents. Frequent prenatal care seemed to partially buffer the elevated risk of cigarette use associated with pre-pregnancy depression in this observational research.",
+   "url": "",
+   "year": "2026",
+   "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+   "pmid": "42231560",
+   "doi": "10.1093/ntr/ntag104",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39636764",
+   "engine": "pubmed",
+   "title": "Intimate Partner Violence and Pregnancy and Infant Health Outcomes - Pregnancy Risk Assessment Monitoring System, Nine U.S. Jurisdictions, 2016-2022.",
+   "text": "Intimate partner violence (IPV) can include emotional, physical, or sexual violence. IPV during pregnancy is a preventable cause of injury and death with negative short- and long-term impacts for pregnant women, infants, and families. Using data from the 2016-2022 Pregnancy Risk Assessment Monitoring System in nine U.S. jurisdictions, CDC examined associations between IPV during pregnancy among women with a recent live birth and the following outcomes: prenatal care initiation, health conditions during pregnancy (gestational diabetes, pregnancy-related hypertension, and depression), substance use during pregnancy, and infant birth outcomes. Overall, 5.4% of women reported IPV during pregnancy. Emotional IPV was most prevalent (5.2%), followed by physical (1.5%) and sexual (1.0%) IPV. All types were associated with delayed or no prenatal care; depression during pregnancy; cigarette smoking, alcohol use, marijuana or illicit substance use during pregnancy; and having an infant with low birth weight. Physical, sexual, and any IPV were associated with having a preterm birth. Physical IPV was associated with pregnancy-related hypertension. Evidence-based prevention and intervention strategies that address multiple types of IPV are important for supporting healthy parents and families because they might reduce pregnancy complications, depression and substance use during pregnancy, and adverse infant outcomes.",
+   "url": "",
+   "year": "2024",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "39636764",
+   "doi": "10.1001/jama.2018.14741",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37637017",
+   "engine": "pubmed",
+   "title": "Exposure-response analysis of the association of maternal smoking and use of electronic cigarettes (vaping) in relation to preterm birth and small-for-gestational-age in a national US sample, 2016-2018.",
+   "text": "The US experienced a surge in use of e-cigarettes. Smoking women may consider e-cigarettes during pregnancy as an alternative to smoking. E-cigarettes typically contain nicotine, an established cause of reduction in fetal growth in animal studies. This cohort study included 99,201 mothers who delivered live singletons in 2016-2018 from the Pregnancy Risk Assessment Monitoring System. We created exposure categories based on self-reported number of cigarettes smoked per day and vaping frequency and evaluated their associations with preterm birth and small-for-gestational-age (SGA) birth (two established cigarette smoking-related risks). Dual users in late pregnancy were a heterogeneous group: 29% lightly smoked and occasionally vaped; 19% lightly smoked and frequently vaped; 36% heavily smoked and occasionally vaped; and 15% heavily smoked and frequently vaped. While dual users who heavily smoked and occasionally vaped had the highest adjusted OR for SGA (3.4, 95% CI 2.0, 5.7), all the dual users had, on average, about twice the odds of having SGA than non-users. While the risks of preterm birth were higher among sole light smokers (adjusted OR 1.3, 95% CI 1.1, 1.5) and sole heavy smokers (adjusted OR 1.5. 95% CI 1.2, 1.8) than non-users, the adjusted odds of preterm birth for dual users were not noticeably higher than those of non-users. Relative to non-users, both smoking and vaping during pregnancy appear to increase risk of SGA, but excess risk of preterm birth appears to be primarily attributable to smoking alone. Higher levels of exposure tended to confer more risk.",
+   "url": "",
+   "year": "2022",
+   "journal": "Global epidemiology",
+   "pmid": "37637017",
+   "doi": "10.1016/j.ajog.2014.05.041",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40171658",
+   "engine": "pubmed",
+   "title": "Disparities in Postpartum Care After a Hypertensive Disorder of Pregnancy in the United States.",
+   "text": "The postpartum period is a critical time for blood pressure monitoring and cardiovascular risk factor modification in individuals with hypertensive disorders of pregnancy (HDP), who are at increased risk for cardiovascular disease. We analyzed data from the Pregnancy Risk Assessment Monitoring System, a nationally representative US population-based survey of postpartum women with live births from 2016 to 2022. Among individuals with HDP, we evaluated the association between race, ethnicity, and other socioeconomic factors and (1) postpartum visit attendance and (2) postpartum counseling/screening. Among 42 858 participants with HDP (weighted n=2 011 284), 90% reported attending a postpartum visit. Adjusting for other factors, Hispanic individuals (odds ratio, 0.75 [95% CI, 0.60-0.94]), non-Hispanic Black individuals (odds ratio, 0.75 [95% CI, 0.62-0.91]), and individuals of other or multiple races (odds ratio, 0.57 [95% CI, 0.44-0.74]) were less likely to attend a postpartum visit, compared with non-Hispanic White individuals. Individuals with lower income, lower educational attainment, and those with Medicaid or no insurance were significantly less likely to report attending a postpartum visit. Among those who reported attending a postpartum visit, only 56.3% reported receiving postpartum counseling on healthy lifestyle, 60.9% reported receiving screening for cigarette smoking, and 23.7% reported receiving testing for diabetes. Most individuals with HDP reported attending a postpartum visit, but there were significant disparities in postpartum visit attendance by race/ethnicity, health insurance, and socioeconomic status. In addition, many participants reported not receiving postpartum counseling or screening for cardiovascular risk factors. This represents a missed opportunity to equitably improve the long-term cardiovascular health of individuals with HDP.",
+   "url": "",
+   "year": "2025",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "pmid": "40171658",
+   "doi": "10.1161/HYPERTENSIONAHA.124.24569",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29627409",
+   "engine": "pubmed",
+   "title": "Marijuana use during and after pregnancy and association of prenatal use on birth outcomes: A population-based study.",
+   "text": "We sought to describe the correlates of marijuana use during and after pregnancy, and to examine the independent relationship between prenatal marijuana use and infant outcomes. We used state-specific data from the Pregnancy Risk Assessment Monitoring System (N = 9013) to describe correlates of self-reported prenatal and postpartum marijuana use. We estimated differences in mean infant birth weight and gestational age among prenatal marijuana users and nonusers, controlling for relevant covariates (i.e., cigarette smoking). Respectively, 4.2% (95% CI: 3.8-4.7) and 6.8% (95% CI: 6.0-7.7) of women reported using marijuana during and after pregnancy. Compared to nonusers, prenatal marijuana users were more likely to be ≤24 years; non-Hispanic white, not married, have <12 years of education, have Medicaid/IHS/Other insurance, be on WIC during pregnancy, have annual household income <$20,000, cigarette smokers, and alcohol drinkers during pregnancy (p-values < 0.05). After adjustment, no differences in gestational age or birthweight were observed. Postpartum users were more likely to smoke cigarettes (48.7% vs. 20.3%), experience postpartum depressive symptoms (14.0% vs. 9.0%), and breastfeed for <8 weeks (34.9% vs. 18.1%). Co-use of substances was common among prenatal and postpartum marijuana users. Prenatal marijuana use was not independently associated with lower average birthweight or gestational age. Postpartum marijuana use was associated with depressive symptoms and shorter breastfeeding duration. Surveillance of marijuana use among pregnant and postpartum women is critical to better understanding the relationship of marijuana use with birth outcomes, and postpartum experiences such as depression and breastfeeding.",
+   "url": "",
+   "year": "2018",
+   "journal": "Drug and alcohol dependence",
+   "pmid": "29627409",
+   "doi": "10.1016/j.drugalcdep.2018.02.017",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:40566322",
+   "engine": "pubmed",
+   "title": "Rural-Urban Disparities in Perinatal Smoking in the United States: Trends and Determinants.",
+   "text": "To examine trends in perinatal smoking across rural and urban areas and investigate whether structural and intermediary health factors explain rural-urban disparities. This cross-sectional study used data from the Pregnancy Risk Assessment Monitoring System (PRAMS) collected between 2009 and 2021 in the United States. Perinatal smoking patterns were based on self-reported smoking before, during, and after pregnancy. Weighted prevalence estimates with 95% confidence intervals (CIs) were calculated for persistent smoking and cessation, stratified by rural-urban residence. Temporal trends were analyzed using logistic regression. Multivariable weighted logistic regression was performed on Phase 8 data (2016-2021) to examine associations between rural-urban status and perinatal smoking patterns, adjusting for maternal age, year of delivery, region, and structural (e.g., education, Tobacco 21 policy) and intermediary (e.g., perinatal stressors) health determinants. All analyses accounted for the complex survey design. Although perinatal smoking declined over time, prevalence remained consistently higher among rural mothers. From 2009 to 2021, persistent smoking decreased significantly in both rural and urban areas (p < 0.001). Smoking cessation rates remained stable (p = 0.087), with no significant difference by rural-urban status (p = 0.475). After adjustment, rural women were 45% more likely to smoke persistently than urban women (OR = 1.45, 95% CI: 1.35-1.56) and 26% less likely to quit smoking. While perinatal smoking declined overall, rural mothers remained more likely to smoke throughout pregnancy. Structural and intermediary determinants partially explained this persistent rural-urban disparity.",
+   "url": "",
+   "year": "2025",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "40566322",
+   "doi": "10.1016/S2214-109X(18)30246-8",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33693836",
+   "engine": "pubmed",
+   "title": "Prevalence and Distribution of Electronic Cigarette Use Before and During Pregnancy Among Women in 38 States of the United States.",
+   "text": "To examine the prevalence and the changing pattern of e-cigarette use from preconception to pregnancy. This is a cross-sectional study using data from the multi-site Pregnancy Risk Assessment Monitoring System in the United States, 2016-2017. All participating mothers with information on e-cigarette use before and during pregnancy were included. Self-reported information about e-cigarette use were assessed using questionnaires. Weighted prevalences of e-cigarette use before and during pregnancy were calculated. Multivariable logistic regressions were used to examine the association between various demographic characteristics and e-cigarette use before or during pregnancy. This study included 69 508 pregnant women from 38 states in the United States. The weighted prevalence of e-cigarette use before pregnancy and during the last 3 months of pregnancy was 3.6% (95% confidence interval [CI] 3.4%-3.9%) and 1.1% (0.9%-1.2%), respectively. The prevalence varied across states, ranging from 1.3% to 8.3% for e-cigarette use before pregnancy and from 0.1% to 3.4% for e-cigarette use during the last 3 months of pregnancy. Among women who used e-cigarettes before pregnancy, 24.4% (21.7%-27.1%) continued to use e-cigarettes during pregnancy. Among women who used e-cigarettes during pregnancy, 62.3% (56.5%-68.0%) were dual users. In multivariable analyses, cigarette smoking was most strongly associated with e-cigarette use. The adjusted odds ratio comparing smokers with nonsmokers before pregnancy was 11.10 (95% CI 9.34-13.20) for e-cigarette use before pregnancy and 6.72 (95% CI 4.38-10.31) for e-cigarette use during pregnancy. Using data from 38 states in the United States, we showed geographical variations in the prevalence of e-cigarette use before and during pregnancy. Among women who used e-cigarettes before pregnancy, a quarter of them continued to use e-cigarettes during pregnancy. Conventional cigarette use is a strong risk factor for e-cigarette use before and during pregnancy. The prevalence of e-cigarette use needs to be monitored continuously. This study provides important information to understand the status and changing patterns of e-cigarette use in pregnant women in the United States. Among pregnant women in 38 states in the United States, 3.6% of them used e-cigarettes during the 3 months before pregnancy and 1.1% used them during the last 3 months of pregnancy. The prevalence varied across states. A quarter of women who used e-cigarettes before pregnancy continued to use e-cigarettes during pregnancy. Cigarette smoking is the strongest predictor of e-cigarette use. Future research about health effects of e-cigarette use during pregnancy is in urgent need.",
+   "url": "",
+   "year": "2021",
+   "journal": "Nicotine & tobacco research : official journal of the Society for Research on Nicotine and Tobacco",
+   "pmid": "33693836",
+   "doi": "10.1093/ntr/ntab041",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:42605120",
+   "engine": "pubmed",
+   "title": "Intimate Partner Violence Experienced Before Pregnancy and Preconception Health.",
+   "text": "Experiencing intimate partner violence (IPV) before or during pregnancy is associated with poor pregnancy and birth outcomes. Less is known about the effects of IPV before pregnancy on preconception health and health care. We analyzed 2016-2022 data from the Pregnancy Risk Assessment Monitoring System, a population-based surveillance system that collects information about experiences around the time of pregnancy among women with a recent live birth. We estimated, separately, the prevalence of physical and emotional IPV in the 12 months before pregnancy and examined associations with preconception experiences using multivariable logistic regression. Compared with not experiencing the specific type of IPV, experiencing physical or emotional IPV in the 12 months before pregnancy was associated with higher odds of having a prepregnancy health care visit for depression or anxiety (adjusted odds ratio [aOR], 95% confidence interval [CI] physical: 2.73, 2.45-3.06; emotional: 3.17, 2.29-4.41) or for an illness or chronic condition (aOR, 95% CI physical: 1.54, 1.37-1.74; emotional: 2.04, 1.48-2.81). Both IPV types were associated with more than three times the odds of depression, anxiety, and cigarette smoking in the 3 months before pregnancy. Over half of women who experienced physical or emotional IPV in the 12 months before pregnancy subsequently experienced physical or emotional IPV during their pregnancy. Preventing IPV before pregnancy, through primary prevention and screening with referrals as part of preconception or routine health care, is an important strategy to reduce violence against women and improve maternal and infant health.",
+   "url": "",
+   "year": "2026",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "42605120",
+   "doi": "10.1001/jama.2018.14741",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41484565",
+   "engine": "pubmed",
+   "title": "Trends and Correlates of Cigarette, Electronic Cigarette, and Hookah Use Among Women of Childbearing Age in the U.S. Health and Human Services Regions: Insights from PRAMS Phase 8 (2016‒2022) Data.",
+   "text": "The study aimed to analyze the prevalence, trends, and sociodemographic factors associated with the use of conventional cigarettes (CCs), electronic cigarettes (ECs), hookahs, or polytobacco products (PTPs) among women of childbearing age. The U.S. Pregnancy Risk Assessment Monitoring System Phase 8 (2016‒2022) surveys women who have recently given birth on various tobacco products during the preceding two years. The study included 228,353 women (weighted count: 11,656,616), comparing exclusive CC, EC, and hookah users to non-users. Multiple logistic regression was used to estimate adjusted odds ratios (AORs) with 95% confidence intervals (95%CIs). Tobacco use preferences in the Health and Human Services regions were mapped. Approximately 21.5% of respondents reported tobacco product use, with CC (11.7%) widely prevalent. Trends showed a decline in CC and PTP use alongside increased EC use. CC users were defined by low-income (AOR:2.2; 95%CI:2.0‒2.4) and low-education (AOR:1.6; 95%CI:1.5‒1.7). Significant correlates for EC use were the survey year 2022 (AOR:5.8; 95%CI:4.5-7.6) and age under 20 (AOR:3.5; 95%CI:2.8-4.4). Hookah use was higher among Blacks (AOR:8.3; 95%CI:7.2-9.5) and Hispanics (AOR:4.6; 95%CI:4.0-5.3). PTP use correlated with low income (AOR:1.9; 95%CI:1.7-2.1) and young age (AOR:1.3; 95%CI:1.2-1.4). Variations within the U.S. were noted, with a high prevalence of hookahs in New York and Philadelphia and CC and PTP in Atlanta, Dallas, Chicago, and the Kansas City regions. The findings underscore the need for targeted pre-pregnancy counseling based on sociodemographic and regional correlates. Public health strategies should incorporate ECs and hookahs into pre-pregnancy and prenatal care counseling.",
+   "url": "",
+   "year": "2026",
+   "journal": "Maternal and child health journal",
+   "pmid": "41484565",
+   "doi": "10.1007/s10995-025-04209-0",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"prenatal alcohol\"[tiab] OR \"maternal alcohol\"[tiab] OR \"binge drinking\"[tiab] OR \"periconceptional alcohol\"[tiab] OR \"fetal alcohol\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (pregnancy[tiab] OR trimester[tiab] OR cohort[tiab] OR \"case-control\"[tiab])",
+ "retrieved_at": "2026-12-01T01:42:21.861501Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

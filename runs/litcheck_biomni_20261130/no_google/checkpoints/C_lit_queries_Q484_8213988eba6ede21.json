@@ -1,0 +1,23 @@
+{
+ "exposure_terms": [
+  "PRAMS",
+  "Pregnancy Risk Assessment Monitoring System",
+  "self-reported",
+  "birth certificate"
+ ],
+ "outcome_terms": [
+  "gestational weight gain",
+  "pregnancy weight gain",
+  "weight gain"
+ ],
+ "pubmed": [
+  "(\"PRAMS\"[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab] OR \"Gestational Weight Gain\"[MeSH])",
+  "(\"PRAMS\"[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"weight gain\"[tiab]) AND (validity[tiab] OR agreement[tiab] OR \"data quality\"[tiab] OR missing[tiab] OR comparison[tiab])",
+  "(\"self-reported\"[tiab] OR \"birth certificate\"[tiab]) AND (\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab]) AND (validity[tiab] OR accuracy[tiab] OR agreement[tiab])",
+  "(\"PRAMS\"[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"gestational weight gain\"[tiab] OR \"weight gain\"[tiab]) AND (\"sudden infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab])"
+ ],
+ "web": [
+  "PRAMS Phase 8 pregnancy weight gain question analytic research file vs standard questionnaire",
+  "how accurate is self-reported pregnancy weight gain in PRAMS compared to birth certificate"
+ ]
+}

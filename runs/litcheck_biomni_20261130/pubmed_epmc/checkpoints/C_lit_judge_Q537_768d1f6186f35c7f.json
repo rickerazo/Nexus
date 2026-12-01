@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:39073792",
+   "quote": "To determine whether maternal obesity is a risk factor for SUID and the proportion of SUID cases attributable to maternal obesity.",
+   "bears_on": "Pre-pregnancy BMI/obesity and SUID in US national linked birth-infant death data"
+  },
+  {
+   "record_id": "pmid:41911268",
+   "quote": "Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories",
+   "bears_on": "Pre-pregnancy smoking and SUID rates per 100,000 births, US 2017-2021"
+  },
+  {
+   "record_id": "pmid:30858347",
+   "quote": "we aim to investigate the effects of maternal prepregnancy smoking, reduction during pregnancy, and smoking during pregnancy on SUID rates",
+   "bears_on": "Pre-pregnancy smoking and SUID in US birth cohort data"
+  },
+  {
+   "record_id": "pmid:36271297",
+   "quote": "Maternal smoking history: never, pre-pregnancy only, and pre-pregnancy plus first, first, second, or all trimesters.",
+   "bears_on": "SUID rates by pre-pregnancy smoking, stratified by race"
+  },
+  {
+   "record_id": "pmid:27734747",
+   "quote": "maternal chronic hypertension, 1.73 [1.21-2.48]",
+   "bears_on": "Pre-existing maternal condition (chronic hypertension) and SIDS"
+  },
+  {
+   "record_id": "pmid:38684567",
+   "quote": "prenatal maternal smoking [2.25 (95% CI = 1.95-2.60), CE = hi",
+   "bears_on": "Umbrella review confirming maternal smoking as an established SIDS risk factor"
+  }
+ ],
+ "what_is_known": "Large US birth cohort studies built on linked birth-infant death files already report SUID rates and odds ratios by maternal pre-pregnancy smoking (including dose and cessation), by pre-pregnancy BMI/obesity with attributable fractions, and by chronic hypertension. Meta-analyses and an umbrella review establish maternal smoking as a robust risk factor.",
+ "what_remains_open": "Several other pre-pregnancy conditions and behaviors are not covered by the retrieved records: pre-pregnancy depression, pregestational diabetes, pre-pregnancy alcohol use and multivitamin use. The proposed design, which pairs a child death review case series with PRAMS exposure prevalence and natality denominators, has also not been reported. These records do not show it adding estimates for the exposures already covered (smoking, obesity)."
+}

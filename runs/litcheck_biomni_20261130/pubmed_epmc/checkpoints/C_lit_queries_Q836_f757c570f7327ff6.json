@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "gestational weight gain",
+  "pregnancy weight gain",
+  "maternal weight gain",
+  "PRAMS",
+  "child death review"
+ ],
+ "outcome_terms": [
+  "sudden unexpected infant death",
+  "SUID",
+  "sudden infant death syndrome",
+  "SIDS",
+  "sudden infant death"
+ ],
+ "pubmed": [
+  "(\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab] OR \"maternal weight gain\"[tiab] OR \"Gestational Weight Gain\"[Mesh]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death syndrome\"[tiab] OR SIDS[tiab] OR \"sudden infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+  "(\"child death review\"[tiab] OR \"SUID Case Registry\"[tiab] OR \"National Fatality Review\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (missing[tiab] OR completeness[tiab] OR \"data quality\"[tiab] OR maternal[tiab] OR prenatal[tiab])",
+  "(PRAMS[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab])",
+  "(\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab]) AND (PRAMS[tiab] OR \"birth certificate\"[tiab]) AND (missing[tiab] OR completeness[tiab] OR validity[tiab] OR agreement[tiab] OR \"sudden infant death\"[tiab])"
+ ],
+ "web": [
+  "does pregnancy weight gain affect risk of sudden infant death SIDS SUID",
+  "child death review SUID data missing pregnancy weight gain compared to PRAMS"
+ ]
+}

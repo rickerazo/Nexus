@@ -1,0 +1,319 @@
+{
+ "engine": "pubmed",
+ "query": "(\"air pollution\"[tiab] OR \"particulate matter\"[tiab] OR PM2.5[tiab]) AND (\"postneonatal mortality\"[tiab] OR \"infant mortality\"[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[tiab] OR cohort[tiab])",
+ "retrieved_at": "2026-12-01T01:59:49.433970Z",
+ "total": 47,
+ "results": [
+  {
+   "id": "pmid:34582444",
+   "engine": "pubmed",
+   "title": "Ambient and household PM2.5 pollution and adverse perinatal outcomes: A meta-regression and analysis of attributable global burden for 204 countries and territories.",
+   "text": "Particulate matter <2.5 micrometer (PM2.5) is associated with adverse perinatal outcomes, but the impact on disease burden mediated by this pathway has not previously been included in the Global Burden of Disease (GBD), Mortality, Injuries, and Risk Factors studies. We estimated the global burden of low birth weight (LBW) and preterm birth (PTB) and impacts on reduced birth weight and gestational age (GA), attributable to ambient and household PM2.5 pollution in 2019. We searched PubMed, Embase, and Web of Science for peer-reviewed articles in English. Study quality was assessed using 2 tools: (1) Agency for Healthcare Research and Quality checklist; and (2) National Institute of Environmental Health Sciences (NIEHS) risk of bias questions. We conducted a meta-regression (MR) to quantify the risk of PM2.5 on birth weight and GA. The MR, based on a systematic review (SR) of articles published through April 4, 2021, and resulting uncertainty intervals (UIs) accounted for unexplained between-study heterogeneity. Separate nonlinear relationships relating exposure to risk were generated for each outcome and applied in the burden estimation. The MR included 44, 40, and 40 birth weight, LBW, and PTB studies, respectively. Majority of the studies were of retrospective cohort design and primarily from North America, Europe, and Australia. A few recent studies were from China, India, sub-Saharan Africa, and South America. Pooled estimates indicated 22 grams (95% UI: 12, 32) lower birth weight, 11% greater risk of LBW (1.11, 95% UI: 1.07, 1.16), and 12% greater risk of PTB (1.12, 95% UI: 1.06, 1.19), per 10 μg/m3 increment in ambient PM2.5. We estimated a global population-weighted mean lowering of 89 grams (95% UI: 88, 89) of birth weight and 3.4 weeks (95% UI: 3.4, 3.4) of GA in 2019, attributable to total PM2.5. Globally, an estimated 15.6% (95% UI: 15.6, 15.7) of all LBW and 35.7% (95% UI: 35.6, 35.9) of all PTB infants were attributable to total PM2.5, equivalent to 2,761,720 (95% UI: 2,746,713 to 2,776,722) and 5,870,103 (95% UI: 5,848,046 to 5,892,166) infants in 2019, respectively. About one-third of the total PM2.5 burden for LBW and PTB could be attributable to ambient exposure, with household air pollution (HAP) dominating in low-income countries. The findings should be viewed in light of some limitations such as heterogeneity between studies including size, exposure levels, exposure assessment method, and adjustment for confounding. Furthermore, studies did not separate the direct effect of PM2.5 on birth weight from that mediated through GA. As a consequence, the pooled risk estimates in the MR and likewise the global burden may have been underestimated. Ambient and household PM2.5 were associated with reduced birth weight and GA, which are, in turn, associated with neonatal and infant mortality, particularly in low- and middle-income countries.",
+   "url": "",
+   "year": "2021",
+   "journal": "PLoS medicine",
+   "pmid": "34582444",
+   "doi": "10.1111/j.1365-3016.1996.tb00048.x",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:37459995",
+   "engine": "pubmed",
+   "title": "Short-term exposure to air pollution and infant mortality: A systematic review and meta-analysis.",
+   "text": "Infant mortality is a widely reported indicator of population health and a leading public health concern. In this systematic review and meta-analysis, we review the available literature for epidemiologic evidence of the association between short-term air pollution exposure and infant mortality. Relevant publications were identified through PubMed and Web of Science databases using comprehensive search terms and screened using predefined inclusion/exclusion criteria. We extracted data from included studies and applied a systematic rubric for evaluating study quality across domains including participant selection, outcome, exposure, confounding, analysis, selective reporting, sensitivity, and overall quality. We performed meta-analyses, using both fixed and random-effect methods, and estimated pooled odds ratios (ORs) and 95 % confidence intervals (95%CI) for pollutants (nitrogen dioxide (NO2), sulfur dioxide (SO2), coarse particulate matter (PM10), fine particulate matter (PM2.5), ozone (O3), carbon monoxide (CO)) and infant mortality, neonatal mortality, or postneonatal mortality. Our search returned 549 studies. We excluded 490 studies in the abstract screening phase and an additional 37 studies in the full text screening phase, leaving 22 studies for inclusion. Among these 22 studies, 14 included effect estimates for PM10, 13 for O3, 11 for both NO2 and CO, 8 for SO2, and 3 for PM2.5. We did not calculate a pooled OR for PM2.5 due to the limited number of studies available and demonstrated heterogeneity in the effect estimates. The pooled ORs (95%CI) with the greatest magnitudes were for a 10-ppb increase in SO2 or NO2 concentration in the days before death (1.07 [95%CI: 1.02, 1.12], 1.04 [95%CI: 1.01, 1.08], respectively). The pooled OR for PM10 was 1.02 (95%CI: 1.00, 1.03), and the pooled ORs for CO and O3 were 1.01 (95%CI: 1.00, 1.02) and 0.99 (95%CI: 0.97, 1.01). Increased exposure to SO2, NO2, PM10, or CO is associated with infant mortality across studies.",
+   "url": "",
+   "year": "2023",
+   "journal": "The Science of the total environment",
+   "pmid": "37459995",
+   "doi": "10.1016/j.scitotenv.2016.01.211",
+   "pub_types": [
+    "Meta-Analysis",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27665510",
+   "engine": "pubmed",
+   "title": "Air pollution during pregnancy and lung development in the child.",
+   "text": "Air pollution exposure has increased extensively in recent years and there is considerable evidence that exposure to particulate matter can lead to adverse respiratory outcomes. The health impacts of exposure to air pollution during the prenatal period is especially concerning as it can impair organogenesis and organ development, which can lead to long-term complications. Exposure to air pollution during pregnancy affects respiratory health in different ways. Lung development might be impaired by air pollution indirectly by causing lower birth weight, premature birth or disturbed development of the immune system. Exposure to air pollution during pregnancy has also been linked to decreased lung function in infancy and childhood, increased respiratory symptoms, and the development of childhood asthma. In addition, impaired lung development contributes to infant mortality. The mechanisms of how prenatal air pollution affects the lungs are not fully understood, but likely involve interplay of environmental and epigenetic effects. The current epidemiological evidence on the effect of air pollution during pregnancy on lung function and children's respiratory health is summarized in this review. While evidence for the adverse effects of prenatal air pollution on lung development and health continue to mount, rigorous actions must be taken to reduce air pollution exposure and thus long-term respiratory morbidity and mortality.",
+   "url": "",
+   "year": "2017",
+   "journal": "Paediatric respiratory reviews",
+   "pmid": "27665510",
+   "doi": "10.1016/j.prrv.2016.08.008",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:37484151",
+   "engine": "pubmed",
+   "title": "The Relationship between Air Pollution and Infant Mortality Rate.",
+   "text": "We aimed to investigate the relationship between air pollution and the Infant mortality rate (IMR) during nearly ten years in Tehran, Iran. This study is a retrospective cohort case using time series analysis. Air pollution monitoring data during the study period (2009-2018) were collected from the information of 23 Air Quality Control Centers in different areas of Tehran. For this purpose, the daily measures of PM10, PM2.5, O3, CO, SO2, NO2 were obtained. Data on infant mortality was obtained from the National Statistics Office of Iran and mortality registered in Tehran's main cemetery during the study period. Distributed lag linear and non-linear models were used. A total of 23,206 infant deaths were reported during the study period. Following an increase of 10 ug/m3 in PM10 in an early day of exposure, the risk of mortality increased significantly (RR=1.003, 95%CI:1.001-1.005). There is a pick on lag 5-10 that shows a very strong and immediate effect of cold temperature which means that cold temperatures increase the risk of mortality at an early time. At cold temperate, (var=0 and lag 0) risk of infant mortality was significantly higher than reference temperature (19°C) (RR=1.1295, %CI: 1.01-1.25). The results show the adverse effects of PM10 exposure on infant mortality in Tehran, Iran. Accordingly, a steady decline in PM10 levels in Tehran may have greater benefits in reducing the Infant mortality rate.",
+   "url": "",
+   "year": "2023",
+   "journal": "Iranian journal of public health",
+   "pmid": "37484151",
+   "doi": "10.18502/ijph.v52i6.12994",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32290393",
+   "engine": "pubmed",
+   "title": "Infant Mortality Related to NO2 and PM Exposure: Systematic Review and Meta-Analysis.",
+   "text": "Background: We conducted this systematic review and meta-analysis to address the crucial public health issue of the suspected association between air pollution exposure during pregnancy and the risk of infant mortality. Methods: We searched on MEDLINE ® databases among articles published until February, 2019 for case-control, cohort, and ecological studies assessing the association between maternal exposure to Nitrogen Dioxide (NO2) or Particular matter (PM) and the risk of infant mortality including infant, neonatal, and post-neonatal mortality for all-and specific-causes as well. Study-specific risk estimates were pooled according to random-effect and fixed-effect models. Results: Twenty-four articles were included in the systematic review and 14 of the studies were taken into account in the meta-analysis. We conducted the meta-analysis for six combinations of air pollutants and infant death when at least four studies were available for the same combination. Our systematic review has revealed that the majority of studies concluded that death risk increased with increased exposure to air pollution including PM10, PM2.5, and NO2. Our meta-analysis confirms that the risk of post-neonatal mortality all-causes for short-term exposure to PM10 increased significantly (pooled-OR = 1.013, 95% CI (1.002, 1.025). When focusing on respiratory-causes, the risk of post-neonatal death related to long-term exposure to PM10 reached a pooled-OR = 1.134, 95% CI (1.011, 1.271). Regarding Sudden Infant Death Syndrome (SIDS), the risk also increased significantly: pooled-OR = 1.045, 95% CI (1.01, 1.08) per 10 µg/m3), but no specific gestational windows of exposure were identified. Conclusion: In spite of a few number of epidemiological studies selected in the present literature review, our finding is in favor of a significant increase of infant death with the increase of air pollution exposure during either the pregnancy period or the first year of a newborn's life. Our findings have to be interpreted with caution due to weaknesses that could affect the strength of the associations and then the formulation of accurate conclusions. Future studies are called to overcome these limitations; in particular, (i) the definition of infant adverse outcome, (ii) exposure assessment, and (iii) critical windows of exposure, which could affect the strength of association.",
+   "url": "",
+   "year": "2020",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "32290393",
+   "doi": "10.1007/s40572-018-0175-2",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:22856675",
+   "engine": "pubmed",
+   "title": "Air pollution during pregnancy and neonatal outcome: a review.",
+   "text": "There is increasing evidence of the adverse impact of prenatal exposure to air pollution. This is of particular interest, as exposure during pregnancy--a crucial time span of important biological development--may have long-term implications. The aims of this review are to show current epidemiological evidence of known effects of prenatal exposure to air pollution and present possible mechanisms behind this process. Harmful effects of exposure to air pollution during pregnancy have been shown for different birth outcomes: higher infant mortality, lower birth weight, impaired lung development, increased later respiratory morbidity, and early alterations in immune development. Although results on lower birth weight are somewhat controversial, evidence for higher infant mortality is consistent in studies published worldwide. Possible mechanisms include direct toxicity of particles due to particle translocation across tissue barriers or particle penetration across cellular membranes. The induction of specific processes or interaction with immune cells in either the pregnant mother or the fetus may be possible consequences. Indirect effects could be oxidative stress and inflammation with consequent hemodynamic alterations resulting in decreased placental blood flow and reduced transfer of nutrients to the fetus. The early developmental phase of pregnancy is thought to be very important in determining long-term growth and overall health. So-called \"tracking\" of somatic growth and lung function is believed to have a huge impact on long-term morbidity, especially from a public health perspective. This is particularly important in areas with high levels of outdoor pollution, where it is practically impossible for an individual to avoid exposure. Especially in these areas, good evidence for the association between prenatal exposure to air pollution and infant mortality exists, clearly indicating the need for more stringent measures to reduce exposure to air pollution.",
+   "url": "",
+   "year": "2013",
+   "journal": "Journal of aerosol medicine and pulmonary drug delivery",
+   "pmid": "22856675",
+   "doi": "10.1089/jamp.2011.0932",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:30832205",
+   "engine": "pubmed",
+   "title": "Environmental Contaminants Exposure and Preterm Birth: A Systematic Review.",
+   "text": "Preterm birth is an obstetric condition associated with a high risk of infant mortality and morbidities in both the neonatal period and later in life, which has also a significant public health impact because it carries an important societal economic burden. As in many cases the etiology is unknown, it is important to identify environmental factors that may be involved in the occurrence of this condition. In this review, we report all the studies published in PubMed and Scopus databases from January 1992 to January 2019, accessible as full-text articles, written in English, including clinical studies, original studies, and reviews. We excluded articles not written in English, duplicates, considering inappropriate populations and/or exposures or irrelevant outcomes and patients with known risk factors for preterm birth (PTB). The aim of this article is to identify and summarize the studies that examine environmental toxicants exposure associated with preterm birth. This knowledge will strengthen the possibility to develop strategies to reduce the exposure to these toxicants and apply clinical measures for preterm birth prevention.",
+   "url": "",
+   "year": "2019",
+   "journal": "Toxics",
+   "pmid": "30832205",
+   "doi": "10.1016/j.scitotenv.2017.01.158",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:28160532",
+   "engine": "pubmed",
+   "title": "Air Pollution and Potential Health Risk in Ostrava Region - a Review.",
+   "text": "The aim of this review was to collect all available data about air pollution in Ostrava, which is one of the most polluted area in central Europe and to make a concise assessment of health risks resulting from historical exposures of air pollutants since the beginning of the monitoring, i.e. since 1970 to the present time. All available information sources (the Czech Hydrometeorological Institute, the Institute of Public Health in Ostrava or publications) were used. To evaluate the exposures both short-term (hourly and daily) data and long term (yearly) data during 45 years were analysed. For health risk assessment the relationship between exposure and biological effects of pollutants published by the WHO and the US EPA were employed. During the studied period annual average concentrations of PM10 ranged from 25 to 96 µg/m3; PM2.5 from 24 to 45 µg/m3; SO2 from 3.4 to 101.5 µg/m3; NO2 from 17.76 to 51.17 µg/m3; benzene from 0.24 to 9.2 µg/m3; benzo[a]pyrene from 2.1 to 14 ng/m3; arsenic from 1.2 to 9.5 ng/m3. Since the turn of the 80s and 90s of the 20th century trend of air pollutant concentrations has been decreasing until the turn of millennium, when it stopped, and it has been constant until present time. However, presented results demonstrate that the citizens of Ostrava have been exposed to relatively high concentrations of pollutants in comparison to other similar cities. The most significant pollutants contributing to health risks are airborne dust (PM10, PM2.5), benzene and benzo[a]pyrene. The long-term average health risk of PM10 has increased in case of postneonatal infant mortality up to 30%; prevalence of bronchitis in children up to 61%; and incidence of chronic bronchitis in adults up to 89%. The long-term average health risk of PM2.5 increased for all-cause mortality in persons aged 30+ years up to 22%; cardiopulmonary related mortality up to 25%; and lung cancer related mortality up to 39%. The highest carcinogenic risk is observed in benzo[a]pyrene, when the range of individual lifetime carcinogenic risk is up to 1.25*10-3. This assessment is valid according to the strict carcinogenic risk by the WHO, while the maximum carcinogenic risk according the US EPA is 7.2*10-5. A significant reduction of the pollutants' concentrations in Ostrava in the nineties of the last century does not mean a required improvement of outdoor air quality to the desired level. Persisting episodes with a very strong short-term increase of the concentration of PM10 and PM2.5, as well as long-term load of these substances on the population is very high. Health risks from such burdens are likely to lead to a higher mortality and morbidity especially from specific diseases.",
+   "url": "",
+   "year": "2016",
+   "journal": "Central European journal of public health",
+   "pmid": "28160532",
+   "doi": "10.21101/cejph.a4533",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:15367319",
+   "engine": "pubmed",
+   "title": "Air pollution and sudden infant death syndrome: a literature review.",
+   "text": "Although the rate of sudden infant death syndrome (SIDS) has been reduced with the 'Back to Sleep' campaign, SIDS is still a common cause of death in infancy. A range of environmental factors may interact to contribute to the adverse health conditions conducive to SIDS. Nine studies have evaluated the association between exposure to air pollution and the incidence of SIDS. The available evidence is inadequate to come to any conclusion about a relationship between air pollution and SIDS, although the body of evidence appears to suggest that air pollution (especially particles and some gaseous pollutants) may play a certain role in the occurrence of SIDS. We suggest that future studies should focus on the research design, role of indoor air quality and the effect of smaller particles, particularly those in the ultrafine range.",
+   "url": "",
+   "year": "2004",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "15367319",
+   "doi": "10.1111/j.1365-3016.2004.00565.x",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:39857382",
+   "engine": "pubmed",
+   "title": "Ambient Air Pollution and Congenital Heart Disease: Updated Evidence and Future Challenges.",
+   "text": "Congenital heart disease (CHD) represents the major cause of infant mortality related to congenital anomalies globally. The etiology of CHD is mostly multifactorial, with environmental determinants, including maternal exposure to ambient air pollutants, assumed to contribute to CHD development. While particulate matter (PM) is responsible for millions of premature deaths every year, overall ambient air pollutants (PM, nitrogen and sulfur dioxide, ozone, and carbon monoxide) are known to increase the risk of adverse pregnancy outcomes. In this literature review, we provide an overview regarding the updated evidence related to the association between maternal exposure to outdoor air pollutants and CHD occurrence, also exploring the underlying biological mechanisms from human and experimental studies. With the exception of PM, for which there is currently moderate evidence of its positive association with overall CHD risk following exposure during the periconception and throughout pregnancy, and for ozone which shows a signal of association with increased risk of pooled CHD and certain CHD subtypes in the periconceptional period, for the other pollutants, the data are inconsistent, and no conclusion can be drawn about their role in CHD onset. Future epidemiological cohort studies in countries with different degree of air pollution and experimental research on animal models are warranted to gain a comprehensive picture of the possible involvement of ambient air pollutants in CHD etiopathogenesis. While on the one hand this information could also be useful for timely intervention to reduce the risk of CHD, on the other hand, it is mandatory to scale up the use of technologies for pollutant monitoring, as well as the use of Artificial Intelligence for data analysis to identify the non-linear relationships that will eventually exist between environmental and clinical variables.",
+   "url": "",
+   "year": "2025",
+   "journal": "Antioxidants (Basel, Switzerland)",
+   "pmid": "39857382",
+   "doi": "10.1016/j.envres.2021.112576",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:15471726",
+   "engine": "pubmed",
+   "title": "Does particulate air pollution contribute to infant death? A systematic review.",
+   "text": "There is now substantial evidence that both short- and long-term increases in ambient air pollution are associated with increased mortality and morbidity in adults and children. Children's health is particularly vulnerable to environmental pollution, and infant mortality is still a major contributor to childhood mortality. In this systematic review we summarize and evaluate the current level of epidemiologic evidence of an association between particulate air pollution and infant mortality. We identified relevant publications using database searches with a comprehensive list of search terms and other established search methods. We included articles in the review according to specified inclusion criteria. Fifteen studies met our inclusion criteria. Evidence of an association between particulate air pollution and infant mortality in general was inconsistent, being reported from locations with largely comparable pollution levels. There was some evidence that the strength of association with particulate matter differed by subgroups of infant mortality. It was more consistent for postneonatal mortality due to respiratory causes and sudden infant death syndrome. Differential findings for various mortality subgroups within studies suggest a stronger association of particulate air pollution with some causes of infant death. Research is needed to confirm and clarify these links, using the most appropriate methodologies for exposure assessment and control of confounders.",
+   "url": "",
+   "year": "2004",
+   "journal": "Environmental health perspectives",
+   "pmid": "15471726",
+   "doi": "10.1289/ehp.6857",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:40300246",
+   "engine": "pubmed",
+   "title": "Long-term exposure to criteria air pollutants and infant mortality: a systematic review and meta-analysis.",
+   "text": "We conducted a systematic review/meta-analysis for epidemiologic evidence of the association between long-term criteria air pollution (nitrogen dioxide (NO2), sulfur dioxide (SO2), coarse particulate matter (PM10), fine particulate matter (PM2.5), ozone (O3), carbon monoxide (CO)) exposure and all-cause, respiratory, and sudden infant death syndrome (SIDS) infant mortality. Studies were identified through PubMed/Web of Science databases using comprehensive search terms, then screened using predefined criteria. For studies eligible for inclusion in meta-analyses, we applied a systematic rubric for evaluating study quality across domains: participant selection, outcome, exposure, confounding, analysis, selective reporting, sensitivity, overall quality. When ≥3 eligible studies provided effect estimates, we performed meta-analyses to estimate pooled odds ratios (ORs) and 95% confidence intervals (95% CI) for air pollutants and infant mortality. Of the 701 initial studies, we excluded 678 studies in the abstract screening and full text screening phases, leaving 23 studies for inclusion. Four studies included extractable effect estimates for PM10 and seven for PM2.5. We could not conduct meta-analyses for CO, O3, NO2, or SO2 because each had <3 eligible studies. The pooled OR (95% CI) for a 10-μg/m3 increase in PM10 concentration was 1.04 (1.02, 1.06) for all-cause, 1.11 (1.02, 1.21) for respiratory, and 1.05 (0.98, 1.13) for SIDS infant mortality. The pooled OR for a 5-μg/m3 increase in PM2.5 concentration was 1.02 (0.98, 1.05) for all-cause, 0.83 (0.30, 2.27) for respiratory, and 0.97 (0.88, 1.08) for SIDS infant mortality. Long-term exposure to PM10 is associated with all-cause and respiratory infant mortality across studies.",
+   "url": "",
+   "year": "2025",
+   "journal": "International journal of hygiene and environmental health",
+   "pmid": "40300246",
+   "doi": "10.1289/ehp.8484",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:16496293",
+   "engine": "pubmed",
+   "title": "Environmental tobacco smoke and sudden infant death syndrome: a review.",
+   "text": "Environmental tobacco smoke (ETS), containing the developmental neurotoxicant, nicotine, is a prevalent component of indoor air pollution. Despite a strong association with active maternal smoking and sudden infant death syndrome (SIDS), information on the risk of SIDS due to prenatal and postnatal ETS exposure is relatively inconsistent. This literature review begins with a discussion and critique of existing epidemiologic data pertaining to ETS and SIDS. It then explores the biologic plausibility of this association, with comparison of the known association between active maternal smoking and SIDS, by examining metabolic and placental transfer issues associated with nicotine, and the biologic responses and mechanisms that may follow exposure to nicotine. Evidence indicates that prenatal and postnatal exposures to nicotine do occur from ETS exposure, but that the level of exposure is often substantially less than levels induced by active maternal smoking. Nicotine also has the capacity to concentrate in the fetus, regardless of exposure source. Experimental animal studies show that various doses of nicotine are capable of affecting a neonate's response to hypoxic conditions, a process thought to be related to SIDS outcomes. Mechanisms contributing to deficient hypoxia response include the ability of nicotine to act as a cholinergic stimulant through nicotinic acetylcholine receptor (nAChR) binding. The need for future research to investigate nicotine exposure and effects from non-maternal tobacco smoke sources in mid to late gestation is emphasized, along with a need to discourage smoking around both pregnant women and infants.",
+   "url": "",
+   "year": "2006",
+   "journal": "Birth defects research. Part B, Developmental and reproductive toxicology",
+   "pmid": "16496293",
+   "doi": "10.1002/bdrb.20068",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:2117134",
+   "engine": "pubmed",
+   "title": "Airways and air pollution in childhood: state of the art.",
+   "text": "Correlations between ambient pollutants and health effects, such as observed in SIDS, may in reality be to a larger extent the result of indoor sources. These distinctions between indoor and outdoor sources, while important, do not detract from the overall conclusion that pollution affects the airway in children directly and indirectly. Much still needs to be learned about the permanence of these effects, the mechanism by which the effect is mediated, and the conditions under which some of these effects are maximal. Two approaches seem particularly suited to shed further light on these issues. First, identification of biological markers for exposure to pollutants will yield both more accurate measures of exposure to pollutants and information about health consequences. Second, newer modeling techniques promise to predict health outcomes under a variety of environmental conditions. Shumway et al., for instance, describe a promising model predicting an increase in mortality due to ambient pollutants in the Los Angeles Basin with higher levels under extremes of temperature, especially during cold spells. Time series and factor analyses may further our knowledge as well. In the near future, large cohort studies should begin to reveal the cumulative effects of air pollution on the respiratory system, especially in relation to active smoking. Finally, studies in Black children are virtually unavailable. Given their high risk for respiratory illnesses, such studies are sorely needed.",
+   "url": "",
+   "year": "1990",
+   "journal": "Lung",
+   "pmid": "2117134",
+   "doi": "10.1007/BF02718150",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:34030071",
+   "engine": "pubmed",
+   "title": "Wildfire exposure during pregnancy and the risk of adverse birth outcomes: A systematic review.",
+   "text": "Maternal wildfire exposure (e.g., smoke, stress) has been associated with poor birth outcomes with effects potentially mediated through air pollution and psychosocial stress. Despite the recent hike in the intensity and frequency of wildfires in some regions of the world, a critical appraisal of the evidence on the association between maternal wildfire exposure and adverse birth outcomes has not yet been undertaken. We conducted a systematic review that evaluated the scientific evidence on the association between wildfire exposure during pregnancy and the risk of adverse birth outcomes. Comprehensive searches in nine bibliographic databases were conducted from database inception up to June 2020. Observational epidemiological studies that evaluated associations between exposure to wildfire during pregnancy and adverse birth outcomes were eligible for inclusion. Studies were assessed using the National Toxicology Program's Office of Health Assessment and Translation (NTP OHAT) risk of bias tool and certainty of evidence was assessed using the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) framework. Screening of retrieved articles, data extraction, and risk of bias assessment were performed by two independent reviewers. Study results were synthesized descriptively. Eight epidemiological studies conducted in four countries and involving 1,702,252 births were included in the review. The exposure to wildfire during pregnancy was assessed in individual studies by measurement of PM2.5 (n = 2), PM10 (n = 1), Total Ozone Mapping Spectrometer (TOMS)aerosol index (n = 1), heat spots (n = 1), and by proximity of maternal residence to wildfire-affected areas (n = 3). There is some evidence indicating that maternal wildfire exposure associates with birth weight reduction (n = 7) and preterm birth (n = 4), particularly when exposure to wildfire smoke occurred in late pregnancy. The association between wildfire exposure and small for gestational age (n = 2) and infant mortality (n = 1) was inconclusive. Current evidence suggests that maternal exposure to wildfire during late pregnancy is linked to reduced birth weight and preterm birth. Well-designed comprehensive studies are needed to better understand the perinatal effects of wildfires.",
+   "url": "",
+   "year": "2021",
+   "journal": "Environment international",
+   "pmid": "34030071",
+   "doi": "10.1016/j.envint.2021.106644",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:32517422",
+   "engine": "pubmed",
+   "title": "Review of epidemiological studies on air pollution and health effects in children.",
+   "text": "There is a growing body of literature on the adverse health effects of ambient air pollution. Children are more adversely affected by air pollution due to their biological susceptibility and exposure patterns. This review summarized the accumulated epidemiologic evidence with emphasis on studies conducted in Korea and heterogeneity in the literature. Based on systematic reviews and meta-analyses, there is consistent evidence on the association between exposure to ambient air pollution and children's health, especially respiratory health and adverse birth outcomes, and growing evidence on neurodevelopmental outcomes. Despite these existing studies, the mechanism of the adverse health effects of air pollution and the critical window of susceptibility remain unclear. There is also a need to identify causes of heterogeneity between studies in terms of measurement of exposure/outcome, study design, and the differential characteristics of air pollutants and population.",
+   "url": "",
+   "year": "2021",
+   "journal": "Clinical and experimental pediatrics",
+   "pmid": "32517422",
+   "doi": "10.3345/cep.2019.00843",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29925674",
+   "engine": "pubmed",
+   "title": "Impact of improved cookstoves on women's and child health in low and middle income countries: a systematic review and meta-analysis.",
+   "text": "Improved biomass cookstoves may help reduce the substantial global burden of morbidity and mortality due to household air pollution (HAP) that disproportionately affects women and children in low and middle income countries (LMICs). Systematic review and meta-analysis of (quasi-)experimental studies identified from 13 electronic databases (last update: 6 April 2018), reference and citation searches and via expert consultation. LMICs PARTICIPANTS: Women and children INTERVENTIONS: Improved biomass cookstoves MAIN OUTCOME MEASURES: Low birth weight (LBW), preterm birth, perinatal mortality, paediatric acute respiratory infections (ARIs) and COPD among women. We identified 53 eligible studies, including 24 that met prespecified design criteria. Improved cookstoves had no demonstrable impact on paediatric lower ARIs (three studies; 11 560 children; incidence rate ratio (IRR)=1.02 (95% CI 0.84 to 1.24)), severe pneumonia (two studies; 11 061 children; IRR=0.88 (95% CI 0.39 to 2.01)), LBW (one study; 174 babies; OR=0.74 (95% CI 0.33 to 1.66)) or miscarriages, stillbirths and infant mortality (one study; 1176 babies; risk ratio (RR) change=15% (95% CI -13 to 43)). No (quasi-)experimental studies assessed preterm birth or COPD. In observational studies, improved cookstoves were associated with a significant reduction in COPD among women: two studies, 9757 participants; RR=0.74 (95% CI 0.61 to 0.90). Reductions in cough (four studies, 1779 participants; RR=0.72 (95% CI 0.60 to 0.87)), phlegm (four studies, 1779 participants; RR=0.65 (95% CI 0.52 to 0.80)), wheezing/breathing difficulty (four studies; 1779 participants; RR=0.41 (95% CI 0.29 to 0.59)) and conjunctivitis (three studies, 892 participants; RR=0.58 (95% CI 0.43 to 0.78)) were observed among women. Improved cookstoves provide respiratory and ocular symptom reduction and may reduce COPD risk among women, but had no demonstrable child health impact. PROSPERO: CRD42016033075.",
+   "url": "",
+   "year": "2018",
+   "journal": "Thorax",
+   "pmid": "29925674",
+   "doi": "10.1136/thoraxjnl-2017-210952",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:17901755",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome: another year of new hope but no cure.",
+   "text": "Sudden infant death syndrome has inspired increasingly sophisticated studies at a time when rates are declining because of the Back-to-Sleep campaign, but ethnic disparities are widening. This review evaluates and discusses original, recent research in this area. The epidemiology of sudden infant death syndrome was evaluated, corroborating known risk factors and identifying new risk factors such as socioeconomic depression and air pollution. Deficits in our understanding of risk factors for this syndrome persist, suggesting a need for ethnicity-specific education, especially among the underserved. Both autopsy and genetic testing were found to improve diagnostic accuracy or identify other causes of death (e.g. long Q-T syndrome). Debate persists over counseling regarding pacifiers and co-sleeping within the context of breastfeeding. Support was found for a relationship between sudden infant death syndrome and autonomic dysregulation via the serotonergic pathway, but more research is needed. The cause of sudden infant death syndrome remains elusive. Recent studies, however, suggest that improved culturally sensitive educational programs, increased diagnostic specificity, and further clarification of the link between genetics and developmental stage might further decrease the number of infants lost to this devastating disease and elucidate the mechanism(s) responsible for this syndrome.",
+   "url": "",
+   "year": "2007",
+   "journal": "Current opinion in pulmonary medicine",
+   "pmid": "17901755",
+   "doi": "10.1097/MCP.0b013e3282efb98b",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:39464197",
+   "engine": "pubmed",
+   "title": "Association between fine particulate matter (PM2.5) and infant mortality in a North Carolina birth cohort (2003-2015).",
+   "text": "While the association between fine particulate matter (PM2.5) and adult mortality is well established, few studies have examined the association between long-term PM2.5 exposure and infant mortality. We conducted an unmatched case-control study of 5992 infant mortality cases and 60,000 randomly selected controls from a North Carolina birth cohort (2003-2015). PM2.5 during critical exposure periods (trimesters, pregnancy, first month alive) was estimated using residential address and a national spatiotemporal model at census block centroid. We fit adjusted logistic regression models and calculated odds ratios (ORs) and 95% confidence intervals (CIs). Due to differences in PM2 .5 over time, we stratified analyses into two periods: 2003-2009 (mean = 12.1 µg/m3, interquartile range [IQR]: 10.8-13.5) and 2011-2015 (mean = 8.4 µg/m3, IQR: 7.7-9.0). We assessed effect measure modification by birthing parent race/ethnicity, full-term birth, and PM2.5 concentrations. For births 2003-2015, the odds of infant mortality increased by 12% (95% CI: 1.06, 1.17) per 4.0 µg/m3 increase in PM2.5 exposure averaged over the pregnancy. After stratifying, we observed an increase of 4% (95% CI: 0.95, 1.14) for births in 2003-2009 and a decrease of 15% (95% CI: 0.72, 1.01) for births in 2011-2015. Among infants with higher PM2.5 exposure (≥12 µg/m3) during pregnancy, the odds of infant mortality increased (OR: 2.69; 95% CI: 2.17, 3.34) whereas the lower exposure (<8 µg/m3) group reported decreased odds (OR: 0.50; 95% CI: 0.28, 0.89). We observed differing associations of PM2.5 exposure with infant mortality across higher versus lower PM2.5 concentrations. Research findings suggest the importance of accounting for long-term trends of decreasing PM2.5 concentrations in future research.",
+   "url": "",
+   "year": "2024",
+   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
+   "pmid": "39464197",
+   "doi": "10.1097/EE9.0000000000000350",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:15128459",
+   "engine": "pubmed",
+   "title": "Air pollution attributable postneonatal infant mortality in U.S. metropolitan areas: a risk assessment study.",
+   "text": "The impact of outdoor air pollution on infant mortality has not been quantified. Based on exposure-response functions from a U.S. cohort study, we assessed the attributable risk of postneonatal infant mortality in 23 U.S. metropolitan areas related to particulate matter <10 microm in diameter (PM10) as a surrogate of total air pollution. The estimated proportion of all cause mortality, sudden infant death syndrome (normal birth weight infants only) and respiratory disease mortality (normal birth weight) attributable to PM10 above a chosen reference value of 12.0 microg/m3 PM10 was 6% (95% confidence interval 3-11%), 16% (95% confidence interval 9-23%) and 24% (95% confidence interval 7-44%), respectively. The expected number of infant deaths per year in the selected areas was 106 (95% confidence interval 53-185), 79 (95% confidence interval 46-111) and 15 (95% confidence interval 5-27), respectively. Approximately 75% of cases were from areas where the current levels are at or below the new U.S. PM2.5 standard of 15 microg/m3 (equivalent to 25 microg/m3 PM10). In a country where infant mortality rates and air pollution levels are relatively low, ambient air pollution as measured by particulate matter contributes to a substantial fraction of infant death, especially for those due to sudden infant death syndrome and respiratory disease. Even if all counties would comply to the new PM2.5 standard, the majority of the estimated burden would remain. Given the inherent limitations of risk assessments, further studies are needed to support and quantify the relationship between infant mortality and air pollution.",
+   "url": "",
+   "year": "2004",
+   "journal": "Environmental health : a global access science source",
+   "pmid": "15128459",
+   "doi": "10.1136/jech.57.3.200",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

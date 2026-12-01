@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"gestational age\"[tiab] OR \"preterm birth\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR \"SUID\"[tiab]) AND (cohort OR \"linked birth\" OR population-based)",
+ "retrieved_at": "2026-12-01T01:47:13.847021Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

@@ -1,0 +1,251 @@
+{
+ "engine": "pubmed",
+ "query": "(\"preterm infant\"[tiab] OR \"premature\"[tiab]) AND (\"SIDS\"[tiab] OR \"SUID\"[tiab]) AND (\"safe sleep\" OR \"sleep position\" OR NICU)",
+ "retrieved_at": "2026-12-01T01:47:28.430026Z",
+ "total": 16,
+ "results": [
+  {
+   "id": "pmid:29433698",
+   "engine": "pubmed",
+   "title": "Barriers to and Interventions that Increase Nurses' and Parents' Compliance With Safe Sleep Recommendations for Preterm Infants.",
+   "text": "The purpose of this integrative review was to identify interventions that increase compliance of nurses and of parents with safe sleep recommendations for premature infants. Ten studies were included in the final sample, including three studies with a prospective descriptive design, five quality improvement initiatives with an interventional research design, one secondary analysis, and one retrospective medical chart review. Study samples included neonatal nurses and parents of premature infants in NICUs and transitional care nurseries in Massachusetts, Missouri, New York, North Carolina, Ohio, Pennsylvania, and Texas. Sample sizes ranged from 5 to 259 NICU parents and 86 to 658 neonatal nurses. The categories of interventions we identified include identifying barriers to compliance, changing hospital policy, and providing safe sleep education for nurses and parents. We conclude that hospitals should have current, evidence-based safe sleep policies with clear transition guidelines for premature infants and that consistent and comprehensive nursing and parental education related to safe sleep should include current American Academy of Pediatrics recommendations and should address potential barriers to compliance.",
+   "url": "",
+   "year": "2018",
+   "journal": "Nursing for women's health",
+   "pmid": "29433698",
+   "doi": "10.1016/j.nwh.2017.12.009",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:33034660",
+   "engine": "pubmed",
+   "title": "Safe Sleep, Plagiocephaly, and Brachycephaly: Assessment, Risks, Treatment, and When to Refer.",
+   "text": "The Safe to Sleep campaign started in 1994, reducing the risk of sudden infant death syndrome (SIDS) by 40% to 60%. However, an undesirable consequence has been a 400% to 600% increase in positional head deformities. We review the risks for positional plagiocephaly or brachycephaly, treatment modalities, and when to refer. Differential diagnoses for non-positional deformities are discussed. Risks for positional head deformities include prenatal, perinatal and postnatal factors. These include torticollis, inadequate tummy time, abnormal intrauterine positioning, premature or postmature birth, prolonged labor, complex medical conditions, prolonged hospitalizations, developmental delay, and use of supportive or convenience devices. Recommended treatment involves repositioning techniques or physical therapy with or without helmet use. Early referral to physical therapy or a head shape program insures better outcomes for full correction of the deformity. The severity of residual deformities is directly related to the age at which the child is referred. [Pediatr Ann. 2020;49(10):e440-e447.].",
+   "url": "",
+   "year": "2020",
+   "journal": "Pediatric annals",
+   "pmid": "33034660",
+   "doi": "10.3928/19382359-20200922-02",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:23060326",
+   "engine": "pubmed",
+   "title": "Transitioning premature infants supine: state of the science.",
+   "text": "Safe infant sleep has been the focus of two decades of research. Improving supine sleep position in infants has coincided with a reduction in sudden infant death syndrome (SIDS). Premature infants spend time prone while hospitalized to promote appropriate growth and development; however, after hospitalization, infants should be positioned supine to reduce the risk of SIDS. Research has not been conducted on the optimal timing of transitioning the premature infant supine prior to hospital discharge. Infants transitioned too early are at risk for developmental delays, and infants not transitioned prior to discharge are at risk for being positioned in a nonsupine position, thereby increasing the risk of SIDS. Parents can observe appropriate role modeling of their infant while hospitalized and potentially improve the rate of supine sleep after discharge to reduce the risk of SIDS. This review explores the current literature on transitioning the premature infant to the supine position prior to hospital discharge to improve evidence-based practice and potentially further reducing the SIDS rate.",
+   "url": "",
+   "year": "2013",
+   "journal": "MCN. The American journal of maternal child nursing",
+   "pmid": "23060326",
+   "doi": "10.1097/NMC.0b013e318263781e",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:17103188",
+   "engine": "pubmed",
+   "title": "Survey of sleeping position recommendations for prematurely born infants on neonatal intensive care unit discharge.",
+   "text": "Prematurely born infants are at an increased risk of sudden infant death syndrome (SIDS), particularly when sleeping prone. Parents are strongly influenced in their choice of sleeping position for their infant by practitioners. The aim of this study was to determine the neonatal units' recommendations regarding the sleeping position for premature infants prior to and after discharge and ascertain whether there had been changes from those recorded in a survey performed in 2001-2002. A questionnaire survey was sent to all 229 neonatal units in the United Kingdom; 80% responded. The majority (83%) of units utilized the supine sleep position for infants at least 1-2 weeks prior to discharge, but after discharge, only 38% of the units actively discouraged prone sleeping and 17% additionally recommended side sleeping. Compared to the previous survey, significantly more units started infants with supine sleeping 1-2 weeks prior to discharge (p < 0.0001) and fewer recommended side sleeping after discharge (p = 0.0015). However, disappointingly, less actively discouraged prone sleeping after discharge (p = 0.0001). Recommendations regarding sleeping position for prematurely born infants after neonatal discharge by some practitioners remain inappropriate. Evidence-based guidelines are required as these would hopefully inform all neonatal units' recommendations.",
+   "url": "",
+   "year": "2007",
+   "journal": "European journal of pediatrics",
+   "pmid": "17103188",
+   "doi": "10.1007/s00431-006-0325-7",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:26012526",
+   "engine": "pubmed",
+   "title": "Quantification of periodic breathing in premature infants.",
+   "text": "Periodic breathing (PB), regular cycles of short apneic pauses and breaths, is common in newborn infants. To characterize normal and potentially pathologic PB, we used our automated apnea detection system and developed a novel method for quantifying PB. We identified a preterm infant who died of sudden infant death syndrome (SIDS) and who, on review of her breathing pattern while in the neonatal intensive care unit (NICU), had exaggerated PB.We analyzed the chest impedance signal for short apneic pauses and developed a wavelet transform method to identify repetitive 10-40 second cycles of apnea/breathing. Clinical validation was performed to distinguish PB from apnea clusters and determine the wavelet coefficient cutoff having optimum diagnostic utility. We applied this method to analyze the chest impedance signals throughout the entire NICU stays of all 70 infants born at 32 weeks' gestation admitted over a two-and-a-half year period. This group includes an infant who died of SIDS and her twin.For infants of 32 weeks' gestation, the fraction of time spent in PB peaks 7-14 d after birth at 6.5%. During that time the infant that died of SIDS spent 40% of each day in PB and her twin spent 15% of each day in PB.This wavelet transform method allows quantification of normal and potentially pathologic PB in NICU patients.",
+   "url": "",
+   "year": "2015",
+   "journal": "Physiological measurement",
+   "pmid": "26012526",
+   "doi": "10.1088/0967-3334/36/7/1415",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Validation Study"
+   ]
+  },
+  {
+   "id": "pmid:17446144",
+   "engine": "pubmed",
+   "title": "Peripheral arterial chemoreceptors and sudden infant death syndrome.",
+   "text": "Sudden infant death syndrome (SIDS) is the major cause of death in infants between 1 month and 1 year of age. Two particular concerns are that (1) premature or low birth weight (<2500-g) infants have a 2- to 40-fold greater risk of dying of SIDS (depending on the sleep position) than infants born at term and of normal birth weight, and that (2) the proportion of premature infants dying of SIDS has increased from 12 to 34% between 1988 and 2003. Hypo- and hypersensitivity of peripheral arterial chemoreceptors (PACs) may be one biological mechanism that could help to explain the epidemiological association between the increased incidence of SIDS in formerly premature infants. Because premature infants are often exposed to the extremes of oxygen stress during early postnatal development, they are more likely to have a maladaptive response of PACs later in their lives. As the first line of defense that mediates an increase in ventilation to a hypoxic challenge during wakefulness and sleep, PACs also mediate arousal responses during sleep in response to an asphyxial event that is often associated with upper airway obstruction. In most mammalian species, PACs are not fully developed at birth and thus are vulnerable to plasticity-induced changes mediated by environmental exposures such as the extremes of oxygen tension. Hypoxic or hyperoxic exposure during early postnatal development can lead to hyposensitive or hypersensitive PAC responses later in life. Although baseline chemoreceptor activity may not be the cause of an initial hypoxic or asphyxial event, the level of peripheral chemoreceptor drive does modulate the (1) time to arousal, (2) resumption of airflow during airway obstruction, (3) escape behaviors during rebreathing, and (4) cardiorespiratory responses that result from activation of the laryngeal chemoreflex. The laryngeal chemoreflex can be stimulated by reflux of gastric contents above the upper esophageal sphincter, or an increase in nasopharyngeal secretions from upper respiratory tract infections--events that contribute to some cases of SIDS. In this review, evidence is presented that both hypo- and hypersensitivity of PACs may be disadvantageous to the premature infant who is placed in an at risk environment for the occurrence of hypoxemia/asphyxia event thereby predisposing the infant to SIDS.",
+   "url": "",
+   "year": "2007",
+   "journal": "Respiratory physiology & neurobiology",
+   "pmid": "17446144",
+   "doi": "10.1016/j.resp.2007.02.016",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:27909996",
+   "engine": "pubmed",
+   "title": "Modelling the cost-effectiveness of human milk and breastfeeding in preterm infants in the United Kingdom.",
+   "text": "To estimate the cost savings and health benefits in the UK NHS that could be achieved if human milk usage in the NICU was increased. A systematic review established the disease areas with the strong sources of evidence of the short, medium and long-term benefits of human milk for preterm infants as opposed to the use of formula milk. The analysis assessed the economic impact of reducing rates of necrotising enterocolitis, sepsis, sudden infant death syndrome, leukaemia, otitis media, obesity and neurodevelopmental impairment. Based on the number of preterm babies born in 2013, if 100% of premature infants being fed mother's milk could be achieved in the NICU, the total lifetime cost savings to the NHS due to improved health outcomes is estimated to be £46.7 million (£30.1 million in the first year) with a total lifetime QALY gain of 10,594, There would be 238 fewer deaths due to neonatal infections and SIDS, resulting in a reduction of approximately £153.4 million in lifetime productivity. Sensitivity analyses indicated that results were robust to a wide range of inputs. This analysis established that increasing the use of human milk in NICUs in the UK would lead to cost savings to the NHS. More research is needed on the medium and long term health and economic outcomes associated with breastfeeding preterm infants, and the differences between mother's own and donor breast milk.",
+   "url": "",
+   "year": "2016",
+   "journal": "Health economics review",
+   "pmid": "27909996",
+   "doi": "10.3310/hta11290",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38538469",
+   "engine": "pubmed",
+   "title": "Risk factors for unexpected infant death among very premature infants in France.",
+   "text": "Prematurity is one of the risk factors for sudden unexpected infant death (SUID), a phenomenon that remains poorly explained. The analysis of specific factors associated with SUID among very premature infants (VPI) was performed through a retrospective review of data collected in the French SUID registry from May 2015 to December 2018. The factors associated with SUID among VPI were compared with those observed among full-term infants (FTI). Results are expressed as means (standard deviation [SD]) or medians (interquartile range [IQR)]. During the study period, 719 cases of SUID were included in the registry, 36 (incidence: 0.60 ‰) of which involved VPI (gestational age: 29.2 [2] weeks, 1157 [364]) g] and 313 (0.18 ‰) involved FTI (gestational age: 40 [0.8] weeks, 3298 [452] g). The infants' postnatal age at the time of death was similar in the two groups: 15.5 (12.2-21.8) vs. 14.5 (7.1-23.4) weeks. We observed low breastfeeding rates and a high proportion of fathers with no occupation or unemployment status among the VPI compared to the FTI group (31% vs. 55 %, p = 0.01 and 32% vs. 13 %, p = 0.05, respectively). Among the VPI, only 52 % were in supine position, and 29 % were lying prone at the time of the SUID (compared to 63 % and 17 %, respectively, in the FTI group). This study confirms prematurity as a risk factor for SUID with no difference in the SUID-specific risk factors studied except for breastfeeding and socioeconomic status of the fathers. VPI and FTI died at similar chronological ages with a high proportion of infants dying in prone position. These results argue for reinforcement of prevention strategies in cases of prematurity.",
+   "url": "",
+   "year": "2024",
+   "journal": "Archives de pediatrie : organe officiel de la Societe francaise de pediatrie",
+   "pmid": "38538469",
+   "doi": "10.1016/j.arcped.2023.12.003",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:25626979",
+   "engine": "pubmed",
+   "title": "Do nurses provide a safe sleep environment for infants in the hospital setting? An integrative review.",
+   "text": "Sudden infant death syndrome (SIDS) may be the most preventable cause of death for infants 0 to 6 months of age. The American Academy of Pediatrics (AAP) first published safe sleep recommendations for parents and healthcare professionals in 1992. In 1994, new guidelines were published and they became known as the \"Back to Sleep\" campaign. After this, a noticeable decline occurred in infant deaths from SIDS. However, this number seems to have plateaued with no continuing significant improvements in infant deaths. The objective of this review was to determine whether nurses provide a safe sleep environment for infants in the hospital setting. Research studies that dealt with nursing behaviors and nursing knowledge in the hospital setting were included in the review. A search was conducted of Google Scholar, CINAHL, PubMed, and Cochrane, using the key words \"NICU,\" \"newborn,\" \"SIDS,\" \"safe sleep environment,\" \"nurse,\" \"education,\" \"supine sleep,\" \"prone sleep,\" \"safe sleep,\" \"special care nursery,\" \"hospital policy for safe sleep,\" \"research,\" \"premature,\" \"knowledge,\" \"practice,\" \"health care professionals,\" and \"parents.\" The review included research reports on nursing knowledge and behaviors as well as parental knowledge obtained through education and role modeling of nursing staff. Only research studies were included to ensure that our analysis was based on rigorous research-based findings. Several international studies were included because they mirrored findings noted in the United States. All studies were published between 1999 and 2012. Healthcare professionals and parents were included in the studies. They were primarily self-report surveys, designed to determine what nurses, other healthcare professionals, and parents knew or had been taught about SIDS. Integrative review. Thirteen of the 16 studies included in the review found that some nurses and some mothers continued to use nonsupine positioning. Four of the 16 studies discussed nursing knowledge and noncompliance with AAP safe sleep recommendations. Eleven of the 16 studies found that some nurses were recommending incorrect sleep positions to mothers. Five of the 16 studies noted that some nurses and mothers gave fear of aspiration as the reason they chose to use a nonsupine sleep position. In the majority of the studies, the information was self-reported, which could impact the validity of the findings. Also, the studies used convenience sampling, which makes study findings difficult to generalize. The research indicates that there has been a plateau in safe sleeping practices in the hospital setting. Some infants continue to be placed in positions that increase the risk for SIDS. The research also shows that some nurses are not following the 2011 AAP recommendations for a safe sleep environment. Clearly, nurses need additional education on SIDS prevention and the safe sleep environment, and additional measures need to be adopted to ensure that all nurses and all families understand the research supporting the AAP recommendation that supine sleep is best. Further work is needed to promote evidence-based practice among healthcare professionals and families.",
+   "url": "",
+   "year": "2015",
+   "journal": "Advances in neonatal care : official journal of the National Association of Neonatal Nurses",
+   "pmid": "25626979",
+   "doi": "10.1097/ANC.0000000000000145",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:29804322",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome: Knowledge and practise in parents of preterm infants.",
+   "text": "Preterm infants are at higher risk of sudden infant death syndrome (SIDS) compared with term born infants and the risk is inversely proportional to the gestational age and birthweight. Parents of these infants should have adequate knowledge and practise the recommended SIDS risk reduction measures. A survey was conducted between December 2016 and August 2017 at Universiti Kebangsaan Malaysia Medical Centre, Kuala Lumpur. Parents of preterm infants ≤36 weeks' gestation were invited to answer a self-administered questionnaire to assess their knowledge and practise regarding SIDS risk reduction. Forty-nine (61.33%) of the 80 parents had heard of SIDS prior to the interview, with social media being the commonest source of information (67.3%). Only 35 (43.7%) correctly answered at least five of nine questions on knowledge of SIDS risk reduction (\"good knowledge\"). When compared with the group of parents who answered less than five questions correctly (\"poor knowledge\"), there was no significant difference in the demographic and infant characteristics between the groups. The majority (68.8%) of parents practised bed sharing with their infants, and this was significantly more common in the group of parents with poor knowledge (P = 0.01). Household smoking was also significantly more common in the group of parents with poor knowledge (P = 0.048). Knowledge on SIDS risk reduction measures was generally poor among parents of preterm infants in this study. Cigarette smoking, bed sharing and non-supine sleep positions, which are associated with increased risk of SIDS, were common practise among the present subjects.",
+   "url": "",
+   "year": "2018",
+   "journal": "Pediatrics international : official journal of the Japan Pediatric Society",
+   "pmid": "29804322",
+   "doi": "10.1111/ped.13605",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33489545",
+   "engine": "pubmed",
+   "title": "Are Safe Sleep Practice Recommendations For Infants Being Applied Among Caregivers?",
+   "text": "Background Sudden infant death syndrome (SIDS) is defined as the sudden unexpected death of an infant, even after investigations and autopsy. SIDS is related to many factors, such as the baby's position and objects in the crib. Adherence to safe sleep recommendations in Saudi Arabia is unclear. This study aims to assess caregivers' implementation of safe sleep practices and if they received any safe sleep education through health care workers. Methods This was a cross-sectional, descriptive study. Inclusion criteria included all infants below the age of one year. Exclusion criteria included infants who were born premature, used ventilation, had a tracheostomy, any anomaly in the upper airway, or underwent spine surgery. A semi-structured questionnaire was used. Data were collected from mothers who had infants visiting the outpatient department of King Abdulaziz University Hospital in Jeddah, Saudi Arabia. An electronic survey was also created and published on a social platform.  Statistical analysis was conducted with the aid of the Statistical Package for Social Sciences (SPSS) software, version 26 (IBM SPSS Statistics, Armonk, NY). Results Among 506 participants, only 22.5% were found to receive education about safe practices from health care providers. Fortunately, most of the infants (63.2%) were found to sleep in a supine position most of the nights. Adherent caregivers to placing the child in a designated baby bed and in a supine position most nights represented 44.86% of the sample. However, when asked about placing any of the following objects in the bed (pillows, blankets, soft toys, hard toys, and electric wires), the percentage of adherence dropped down to only 1.58%. Conclusion There was an obvious non-adherence among caregivers and a possible lack of knowledge of safe sleep recommendations for infants. This highlights the need for optimal education by health care workers and the rule of media and campaigns is obvious and essential to improving their practices and, hopefully, decreasing the risk of SIDS.",
+   "url": "",
+   "year": "2020",
+   "journal": "Cureus",
+   "pmid": "33489545",
+   "doi": "10.7759/cureus.12133",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27480495",
+   "engine": "pubmed",
+   "title": "Novel heart rate parameters for the assessment of autonomic nervous system function in premature infants.",
+   "text": "Autonomic nervous system (ANS) balance is a key factor in homeostatic control of cardiac activity, breathing and certain reflex reactions such as coughing, sneezing and swallowing and thus plays a crucial role for survival. ANS impairment has been related to many neonatal pathologies, including sudden infant death syndrome (SIDS). Moreover, some conditions have been identified as risk factors for SIDS, such as prone sleep position. There is an urgent need for timely and non-invasive assessment of ANS function in at-risk infants. Systematic measurement of heart rate variability (HRV) offers an optimal approach to access indirectly both sympathetic and parasympathetic influences on ANS functioning. In this paper, data from premature infants collected in a sleep physiology laboratory in the NICU are presented: traditional and novel approaches to HRV analyses are applied and compared in order to evaluate their relative merits in the assessment of ANS activity and the influence of sleep position. Indices from time domain and nonlinear approaches contributed as markers of physiological development in premature infants. Moreover, significant differences were observed as a function of sleep position.",
+   "url": "",
+   "year": "2016",
+   "journal": "Physiological measurement",
+   "pmid": "27480495",
+   "doi": "10.1088/0967-3334/37/9/1436",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:23733794",
+   "engine": "pubmed",
+   "title": "Discharge timing, outpatient follow-up, and home care of late-preterm and early-term infants.",
+   "text": "To compare the timing of hospital discharge, time to outpatient follow-up, and home care practices (breastfeeding initiation and continuation, tobacco smoke exposure, supine sleep position) for late-preterm (LPT; 34 0/7-36 6/7 weeks) and early-term (ET; 37 0/7-38/6/7 weeks) infants with term infants. We analyzed 2000-2008 data from the Centers for Disease Control and Prevention's Pregnancy Risk Assessment Monitoring System. χ(2) Analyses were used to measure differences in maternal and infant characteristics, hospital discharge, outpatient care, and home care among LPT, ET, and term infants. We calculated adjusted risk ratios for the risk of adverse care outcomes among LPT and ET infants compared with term infants. In the adjusted analysis, LPT infants were less likely to be discharged early compared with term infants, whereas there was no difference for ET infants (risk ratio [RR; 95% confidence interval (CI)]: 0.65 [0.54-0.79]; 0.95 [0.88-1.02]). [corrected]. LPT and ET infants were more likely to have timely outpatient follow-up (1.07 [1.06-1.08]; 1.02 [1.02-1.03]), more likely to experience maternal tobacco smoke exposure (1.09 [1.05-1.14]; 1.08 [1.06-1.11]), less likely to be initially breastfed (0.95 [0.94-0.97]; 0.98 [0.97-0.98]), less likely to be breastfed for ≥10 weeks (0.88 [0.86-0.90]; 0.94 [0.93-0.96]), and less likely to be placed in a supine sleep position (0.95 [0.93-0.97]; 0.97 [0.96-0.98]). Given that LPT and ET infants bear an increased risk of morbidity and mortality, greater efforts are needed to ensure safe and healthy posthospitalization and home care practices for these vulnerable infants.",
+   "url": "",
+   "year": "2013",
+   "journal": "Pediatrics",
+   "pmid": "23733794",
+   "doi": "10.1542/peds.2012-3892",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:9323620",
+   "engine": "pubmed",
+   "title": "Factors related to infant apnoea and cyanosis: a population-based study.",
+   "text": "To examine the relationship between infant and parental characteristics and parental report of infant cyanosis and also hospital admission for apnoea/cyanosis. A prospective cohort study was conducted. It involved the one-fifth of Tasmanian live births who were assessed, using a perinatal score, as being at higher risk of sudden infant death syndrome (SIDS). From 1 May 1988 to 30 April 1993, 6213 infants (89% of eligible infants) participated in the hospital (4 days postnatal age) and home interview (5 weeks postnatal age). Data on usual sleep position and infant history of cyanosis were collected at home interview. Hospital admission records for apnoea/cyanosis in the first year of life were linked to data on cohort infants in Southern Tasmania. Several factors were related to parental reports of cyanosis, with strong associations observed for very premature infants < 28 weeks (adjusted odds ratio [AOR] 6.06, 95% confidence interval [2.47, 14.85]), history of fits (AOR 5.59 [2.35, 13.13]); and the administration of antihistamine medication during the first month of life (AOR 3.03 [1.12, 8.18]). The median age at hospital admission was 7 weeks postnatal age. A family history of asthma, a history of fits, a history of turning blue while feeding or trouble breathing while feeding were associated with parental reports of cyanosis, breathing difficulties and also with hospital admission for apnoea/cyanosis. Other factors such as prematurity, maternal smoking, bottle feeding and a history of fever were significantly related to the infant history of cyanosis but not to hospital admission. This may partly reflect the low incidence rate (1.37%) for hospitalization for apnoea/cyanosis in the first year of life among these cohort infants. Several infant and parental characteristics are associated with increased risk of infant apnoea/cyanosis in this study but further population-based work with a larger group of infants hospitalised for apnoea/cyanosis should be conducted. The finding of an association between the administration of antihistamine medication and infant cyanosis highlights the possibility of adverse side-effects if antihistamine medication is administered to young infants.",
+   "url": "",
+   "year": "1997",
+   "journal": "Journal of paediatrics and child health",
+   "pmid": "9323620",
+   "doi": "10.1111/j.1440-1754.1997.tb01608.x",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:12612246",
+   "engine": "pubmed",
+   "title": "Effect of position on sleep, heart rate variability, and QT interval in preterm infants at 1 and 3 months' corrected age.",
+   "text": "Prone sleeping position has a strong link to sudden infant death syndrome (SIDS), and the \"Back to Sleep\" campaign has played an important role in reducing SIDS. We tested the hypothesis that the mechanism of the sleep position effect is based on changes in sleep, arousal, heart rate variability (HRV), and the QT interval of the electrocardiogram. We studied 16 premature infants longitudinally, at 1 and 3 months' corrected age. Videosomnography recordings were made during the infants' normal daytime naps. Each infant was recorded in both supine and prone positions. The recordings were analyzed in 30-second epochs, which were classified as awake, active sleep (AS), quiet sleep (QS), or indeterminate sleep. Electrocardiogram data were sampled with an accuracy of 1 millisecond. Time domain analysis of HRV was measured by standard deviation of all R-R intervals and by the square root of the mean of the sum of the squares of the differences between adjacent R-R intervals. Frequency domain analysis was done for low frequency (0.04-0.14 Hz) and high frequency (0.15-0.5 Hz) HRV. We measured QT, JT, and R-R intervals during AS and QS for each position. We found no significant differences between supine and prone position, either in total sleep time or in percentage of QS. Percentage of AS was significantly lower in the supine position, but only at 1 month corrected age. The incidence of short, spontaneous, sleep transitions was significantly higher in supine, also only at 1 month corrected age. Time domain analysis of HRV showed a significantly lower variability in prone, but only during QS. Frequency domain analysis of HRV showed no differences between the 2 sleeping positions. Both QT and JT intervals were significantly longer in prone during QS, but only at 1 month corrected age. Despite the commonly held belief, prone position did not substantially increase total sleep at these ages. On the other hand, prone sleeping decreased the number of sleep transitions at 1 month corrected age, increased QT and JT intervals, and reduced HRV, thereby potentially increasing the vulnerability for SIDS. This study supports \"Back to Sleep\" as the position of choice not only for term but also for preterm infants after discharge home.",
+   "url": "",
+   "year": "2003",
+   "journal": "Pediatrics",
+   "pmid": "12612246",
+   "doi": "10.1542/peds.111.3.622",
+   "pub_types": [
+    "Clinical Trial",
+    "Comparative Study",
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:21102179",
+   "engine": "pubmed",
+   "title": "Implementation of the American Academy of Pediatrics recommendations to reduce sudden infant death syndrome risk in neonatal intensive care units: An evaluation of nursing knowledge and practice.",
+   "text": "There is a direct relationship between nonsupine sleeping and sudden infant death syndrome (SIDS). Premature infants are at greater risk for SIDS and are often cared for in nonsupine positions during the course of hospitalization. Healthy premature infants should be placed supine for sleep before discharge from the neonatal intensive care unit (NICU), and parents receive specific instruction about infant sleep position and other risk factors for SIDS. Most published literature addressing nursing practices for SIDS reduction reflects practices with the healthy newborn population. To examine and describe NICU nurses' knowledge of SIDS risk-reduction measures, modeling of safe infant sleep interventions prior to discharge, and inclusion of SIDS risk reduction in parent education. Convenience sample of nurses practicing in level II and III NICUs located in 2 Middle Atlantic States. A prospective survey design was used for the study. The 14-item questionnaire was developed by a team of neonatal clinical experts and distributed via site coordinators to nurses in 19 NICUs. A total of 1080 surveys were distributed and 430 (40%) NICU nurses completed the survey. The majority of nurses (85%) identified the American Academy of Pediatrics SIDS risk-reduction strategies for safe sleep. The investigators found that age, years of nursing and neonatal nursing experience, and educational preparation did not significantly contribute to the practice of \"supine-only\" position for sleep for infants in NICUs. The study revealed that nurses frequently position healthy preterm infants supine for sleep when weaned to an open crib (50%). Others wait one to a few days before discharge (15%) and some never position supine for sleep (6%). Stuffed toys are removed from cribs 90.5% of the time. For term infants without major medical complications, 45.5% of surveyed nurses continued to use positioning aids/rolls in infants' cribs. The most common reasons nurses cited to position preterm infants side-lying or prone in a crib were fear of aspiration (29%), infant comfort (28%), and infant safety (20%). NICU nurses educated parents about SIDS and reduction strategies, using various media. At discharge, 73% of the nurses verbally communicated with parents, 53% provided printed literature, and 14% used audiovisual aids with parents. NICU nurses are in influential positions to educate parents and model SIDS risk-reduction strategies. This study supports other published research that points to inconsistencies in nursing practice regarding implementation of methods to reduce the risk of SIDS.",
+   "url": "",
+   "year": "2010",
+   "journal": "Advances in neonatal care : official journal of the National Association of Neonatal Nurses",
+   "pmid": "21102179",
+   "doi": "10.1097/ANC.0b013e3181f36ea0",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

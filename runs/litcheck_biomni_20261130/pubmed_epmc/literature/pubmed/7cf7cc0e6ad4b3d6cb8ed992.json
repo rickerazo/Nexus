@@ -1,0 +1,169 @@
+{
+ "engine": "pubmed",
+ "query": "(\"gestational age\"[tiab] OR \"preterm birth\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR \"SUID\"[tiab]) AND (cohort OR \"linked birth\" OR population-based)",
+ "retrieved_at": "2026-12-01T01:47:03.923351Z",
+ "total": 11,
+ "results": [
+  {
+   "id": "pmid:33587345",
+   "engine": "pubmed",
+   "title": "Sudden Unexpected Postnatal Collapse Resulting in Newborn Death in the United States.",
+   "text": "The sudden collapse of an apparently healthy newborn, or sudden unexpected postnatal collapse (SUPC) is fatal in about half of cases. Epidemiological characteristics of sudden unexpected infant death (SUID) in the first week of life differ from those in the postperinatal age group (7-365 days). To describe the characteristics of SUPC resulting in neonatal death. We analyzed the Centers for Disease Control and Prevention Birth Cohort Linked Birth/Infant Death Data Set (2003-2013: 41,125,233 births and 37,624 SUIDs). SUPC was defined as infants born ≥35 weeks gestational age, with a 5-minute Apgar score of ≥7, who died suddenly and unexpectedly in the first week of life. Of the 37,624 deaths categorized as SUID during the study period, 616 met the SUPC criteria (1.5/100,000 live births). Eleven percent occurred on the first day of life and nearly three quarters occurred during postnatal days 3-6. SUPC deaths differed statistically from SUID deaths occurring 7-364 days of age, in particular for sex, marital status, and live birth order. These data support the need for adequate nurse staffing during the immediate recovery period and for the entire postpartum stay as well as nurse rounding for new mothers in the hospital setting.",
+   "url": "",
+   "year": "2021 May-Jun 01",
+   "journal": "MCN. The American journal of maternal child nursing",
+   "pmid": "33587345",
+   "doi": "10.1542/peds.2010-2189",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32304589",
+   "engine": "pubmed",
+   "title": "Factors associated with age of death in sudden unexpected infant death.",
+   "text": "This study aimed to systematically analyse the pregnancy, birth and demographic-related factors associated with age of death in sudden unexpected infant death (SUID). Data were analysed from the Centers for Disease Control and Prevention's Cohort Linked Birth/Infant Death data set (2011-2013; 11 737 930 live births). SUID was defined as deaths from sudden infant death syndrome, ill-defined causes, or accidental suffocation and strangulation in bed. There were 9668 SUID cases (7-364 days; gestation >28 weeks; 0.82/1000 live births). The odds of death at different ages were compared to determine which variables significantly affect the SUID age of death. Forty-three features indicated a significant change in age of death with two main patterns: (a) younger chronologic age at death was associated with maternal smoking and factors associated with lower socio-economic status, and (b) older age was associated with low birthweight, prematurity and admission to the neonatal intensive care unit. However, when age was corrected for gestation, these factors were associated with younger age. Factors that varied with age of death are well-documented risk factors for SUID. The majority of these risk factors were associated with younger age at death after allowing for gestational age at birth.",
+   "url": "",
+   "year": "2021",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+   "pmid": "32304589",
+   "doi": "10.1111/apa.15308",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:24512860",
+   "engine": "pubmed",
+   "title": "Contributors to excess infant mortality in the U.S. South.",
+   "text": "Infant mortality rates (IMRs) are disproportionally high in the U.S. South; however, the proximate contributors that could inform regional action remain unclear. To quantify the components of excess infant mortality in the U.S. South by maternal race/ethnicity, underlying cause of death, and gestational age. U.S. Period Linked Birth/Infant Death Data Files 2007-2009 (analyzed in 2013) were used to compare IMRs between the South (U.S. Public Health Regions IV and VI) and all other regions combined. Compared to other regions, there were 1.18 excess infant deaths per 1000 live births in the South, representing about 1600 excess infant deaths annually. New Mexico and Texas did not have elevated IMRs relative to other regions; excess death rates among other states ranged from 0.62 per 1000 in Kentucky to 3.82 per 1000 in Mississippi. Racial/ethnic compositional differences, generally the greater proportion of non-Hispanic black births in the South, explained 59% of the overall regional difference; the remainder was mostly explained by higher IMRs among non-Hispanic whites. The leading causes of excess Southern infant mortality were sudden unexpected infant death (SUID; 36%, range=12% in Florida to 90% in Kentucky) and preterm-related death (22%, range= -71% in Kentucky to 51% in North Carolina). Higher rates of preterm birth, predominantly <34 weeks, accounted for most of the preterm contribution. To reduce excess Southern infant mortality, comprehensive strategies addressing SUID and preterm birth prevention for both non-Hispanic black and white births are needed, with state-level findings used to tailor state-specific efforts.",
+   "url": "",
+   "year": "2014",
+   "journal": "American journal of preventive medicine",
+   "pmid": "24512860",
+   "doi": "10.1016/j.amepre.2013.12.006",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41911268",
+   "engine": "pubmed",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1097/JAN.0000000000000347",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:41493782",
+   "engine": "pubmed",
+   "title": "Maternal Nativity, Race, and Ethnicity and Infant Mortality in the US.",
+   "text": "Racial disparities in infant mortality in the US are well-established, but the associations among maternal nativity status, race, ethnicity, and infant mortality remain understudied. To examine the associations among maternal nativity status and infant mortality by maternal race and ethnicity in the US, and to assess whether these associations differ by gestational age. This retrospective, population-based cohort study used linked birth and infant death records for all recorded US live births from 2016 to 2022. Births to foreign residents and those with missing data on maternal nativity, race, ethnicity, or gestational age were excluded. Maternal nativity status (US born vs non-US born). The primary outcome was infant mortality, defined as death within 364 days of life. Logistic regression was used to quantify the association between maternal nativity status and infant mortality, adjusting for maternal and infant characteristics. Leading causes of death among preterm (<37 weeks) and full-term (≥37 weeks) births were examined by nativity. Full-term births were further analyzed by race and ethnicity. Among 25 981 364 births, 20 141 084 (77.5%) were to US-born individuals, and 5 840 280 (22.5%) were to non-US-born individuals (mean [SD] age, 29.1 [5.8] years). US-born individuals had a higher infant mortality rate than non-US-born individuals (5.4 vs 4.0 deaths per 1000 births; adjusted odds ratio [aOR], 1.34; 95% CI, 1.32-1.36). This disparity was primarily seen for full-term births (aOR, 1.58; 95% CI, 1.54-1.63) and was less apparent among preterm births. Among full-term births, higher rates of infant mortality in US-born individuals were found among those identifying as Black (aOR, 1.55; 95% CI, 1.45-1.66), Hispanic (aOR, 1.39; 95% CI, 1.32-1.45), White (aOR, 1.45; 95% CI, 1.35-1.55), and more than 1 race (aOR, 1.33; 95% CI, 1.04-1.69). Leading causes of death differed by nativity and race and ethnicity, with US-born individuals having higher odds of sudden unexpected infant death compared with their non-US-born counterparts among full-term births (aOR, 2.90; 95% CI, 2.74-3.07). This population-based cohort study found that US-born individuals had significantly higher odds of infant mortality compared with non-US-born individuals, particularly among full-term births and among those self-identifying as Black, Hispanic, White, or more than 1 race. Sudden unexpected infant death was a major contributor to these disparities. Investigation into the underlying factors contributing to these disparities is needed.",
+   "url": "",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "41493782",
+   "doi": "10.1023/A:1015464207740",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:42896912",
+   "engine": "pubmed",
+   "title": "COVID-19 pandemic-era changes in non-SUID infant mortality in the United States.",
+   "text": "The COVID-19 pandemic has been associated with increases in sudden unexpected infant death (SUID), but less is known about other causes of infant mortality (referred to here as non-SUID). We examined pandemic-era changes in non-SUID mortality by gestational age, age at death and cause of death. We conducted a nationwide cohort study using Centers for Disease Control and Prevention National Center for Health Statistics data for US births from 2016 to 2021, including deaths in 2022. We focused on non-SUID mortality by excluding International Classification of Diseases, 10th Revision codes for SUID. Pandemic-era births were those between April 2020 and December 2021. Interrupted time series analyses were used to determine prepandemic mortality trends and assess whether there were level or trend changes associated with the COVID-19 pandemic. Overall non-SUID infant mortality rates consistently trended downwards with no pandemic-associated change. However, stratified analyses showed that trends differed by subgroup. While mortality rates among preterm infants continued their prepandemic declines, rates among full-term infants reversed their prepandemic declines. Postneonatal deaths similarly reversed their prepandemic decline, with statistically significant increases during the pandemic. Estimated monthly mortality rates for infants born at the end of the study period were 8.7% and 16.5% higher than expected for term births and postneonatal deaths, respectively. In contrast, the decline in early neonatal mortality rates became more pronounced during the pandemic, with a 7.2% reduction in observed versus expected monthly mortality rates. Infection-related mortality initially declined but later returned to prepandemic levels. Rates of mortality due to external causes increased during the pandemic. Mortality rates for perinatal conditions and congenital malformations continued their prepandemic declines. Declining overall non-SUID infant mortality masked pandemic-era increases among full-term infants, postneonatal infants and deaths from external causes. These findings support prioritising preventive paediatric care and injury-prevention strategies during future public health emergencies.",
+   "url": "",
+   "year": "2026",
+   "journal": "BMJ paediatrics open",
+   "pmid": "42896912",
+   "doi": "10.15620/cdc/174592",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42110082",
+   "engine": "pubmed",
+   "title": "Racial and Socioeconomic Disparities in Sudden Unexpected Infant Death in the United States: A Population-Based Analysis Using Linked Birth-Infant Death Data.",
+   "text": "Sudden unexpected infant death (SUID) remains an important contributor to infant mortality in the United States. Previous national surveillance reports have documented differences in mortality across racial, socioeconomic, and birth-related characteristics. Continued examination of these patterns using national vital statistics data is important for understanding population-level disparities and informing prevention strategies. To quantify disparities in SUID in the United States through 2023 by examining social determinants, including race, ethnicity, and maternal education, alongside clinical characteristics such as birth weight and gestational age. A descriptive cross-sectional study was conducted using the Linked Birth Infant Death dataset accessed through the CDC Wide-Ranging Online Data for Epidemiologic Research system. The study included aggregated national data from 2007 to 2023, representing 66,381,536 live births and 61,594 SUIDs. Maternal age, maternal education, maternal race and ethnicity, birth weight, and gestational age were examined. Mortality rates were calculated as deaths per 1,000 live births within each category.  Results: Higher mortality rates were observed among infants born to younger mothers and mothers with lower educational attainment. Mortality also varied across racial and ethnic groups, with higher rates among infants born to non-Hispanic Black mothers. Birth-related characteristics showed similar patterns, with higher rates among infants with low birth weight and earlier gestational age. This study highlights persistent disparities in SUID across maternal demographic and birth-related characteristics in the United States. Continued public health efforts focused on safe sleep education, maternal health, and targeted prevention strategies may help address these disparities.",
+   "url": "",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42110082",
+   "doi": "10.7759/cureus.106686",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36879656",
+   "engine": "pubmed",
+   "title": "Dose-response association between maternal smoking during pregnancy and the risk of infant death: a nationwide, population-based, retrospective cohort study.",
+   "text": "Association of timing and intensity of maternal smoking during pregnancy with all-cause and cause-specific infant death remains inconclusive. We aimed to examine the dose-response association of maternal smoking during each of the three trimesters of pregnancy with all-cause and cause-specific infant death. In this nationwide, population-based, retrospective cohort study, data were extracted from the U.S. National Vital Statistics System, 2015-2019. We included mother-infant pairs after excluding twin or multiple births, newborns with gestation age <37 weeks and those with low birthweight, mothers aged <18 years or ≥50 years, mothers with pre-existing hypertension or diabetes, and those with missing values for variables of interest. Poisson regression models were used to examine the association of different intensities and doses of maternal smoking during each of the three trimesters of pregnancy with all-cause and cause-specific infant death attributed to congenital anomalies, preterm birth, other perinatal conditions, sudden unexpected infant death, and infection. A total of 13,524,204 mother-infant pairs were included in our analyses. Maternal smoking during the entire pregnancy was associated with infant all-cause death (relative risk [RR] 1.88, 95% confidence interval [95% CI] 1.79-1.97), cause-specific death due to preterm birth (1.57, 1.25-1.98), perinatal conditions excluding preterm birth (1.35, 1.10-1.65), sudden unexpected infant death (2.56, 2.40-2.73), and infection (1.51, 1.20-1.88). The risk of infant all-cause death (RR values from 1.80 to 2.15) and cause-specific infant death by preterm birth (RR values from 1.42 to 1.74), perinatal conditions excluding preterm birth (RR values from 1.46 to 1.53), sudden unexpected infant death (RR values from 2.37 to 3.04), and infection (RR values from 1.48 to 2.69) increased with the intensity of maternal cigarette use during the entire pregnancy from 1-5 to ≥11 cigarettes. Compared with mothers who smoked during their entire pregnancy, those who smoked in the first trimester and then quit smoking in the second or third trimesters of pregnancy had a reduced risk of infant all-cause death (0.71, 0.65-0.78) and sudden unexpected infant death (0.64, 0.57-0.72). There was a dose-response association of maternal cigarette use during each of the three trimesters of pregnancy with all-cause and cause-specific infant death. In addition, mothers who are smokers in the first trimester and then quit smoking in the subsequent two trimesters are at decreased risk of infant all-cause mortality and sudden unexpected infant death compared with those who smoked during the entire pregnancy. These findings suggest that there is no safe level of maternal smoking in any trimester of pregnancy and maternal smokers should stop smoking during pregnancy to improve the survival of infants. Youth Team of Humanistic and Social Science and the Innovation Team of the \"Climbing\" Program of Shandong University (20820IFYT1902).",
+   "url": "",
+   "year": "2023",
+   "journal": "EClinicalMedicine",
+   "pmid": "36879656",
+   "doi": "10.1016/j.eclinm.2023.101858",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40252961",
+   "engine": "pubmed",
+   "title": "Racial and Ethnic Disparities in Infant Mortality Rates Among Infants Born Preterm in the US Beyond 44 Weeks of Postmenstrual Age.",
+   "text": "To investigate racial and ethnic disparities in the incidence of infant mortality, timing, and cause of death among infants born preterm in the US who survive to 44 weeks of postmenstrual age (PMA). Retrospective cohort analysis using linked national birth and death certificate data from 2005 to 2014. Univariable and multivariable analyses were used to assess the associations between race and ethnicity and mortality rate, and timing of death. Descriptive analysis was used to examine differences in cause of death. Among 3 979 512 infants born preterm, the mortality rate and adjusted odds of death were greatest for American Indian/Alaskan Native (AI/AN) and Non-Hispanic Black (NHB) infants (aOR 1.62; 95% CI 1.43-1.83 and aOR 1.45; 95% CI 1.40-1.51, respectively) compared with Non-Hispanic White (NHW) infants. In addition, AI/AN and NHB infants experienced divergence in survival rates from 44 to 60 weeks of PMA. Sudden unexpected infant death was the leading cause of death for AI/AN, NHB, and NHW infants born preterm. Significant disparities in preterm infant mortality rate at postterm corrected gestational age persist. Further research is needed to examine contributory factors for these racial and ethnic differences in timing and cause of death.",
+   "url": "",
+   "year": "2025",
+   "journal": "The Journal of pediatrics",
+   "pmid": "40252961",
+   "doi": "10.1016/j.jpeds.2025.114603",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:40522659",
+   "engine": "pubmed",
+   "title": "Sudden Unexpected Infant Death Rates and Social Determinants of Health Among Hispanic Infants.",
+   "text": "Sudden unexpected infant death (SUID) is the leading cause of postneonatal mortality, with disparities attributed to social determinants of health (SDOH). SUID in the Hispanic population has received limited attention, despite the fact that one-fourth of US children are Hispanic. To compare SUID rates and risk factors among Hispanic and non-Hispanic infants, and associated interactions among SUID, SDOH, and acculturation. This US nationwide retrospective cohort study used US National Center for Health Statistics (NCHS) linked birth and infant death data, and Pregnancy Risk Assessment Monitoring System (PRAMS) data from 1996 to 2017. All live births (NCHS) or participants (PRAMS) with documented maternal ethnicity were included. Data were analyzed from February to October 2024. Maternal Hispanic ethnicity. The primary outcome was postneonatal SUID occurring at age 28 to 364 days, as designated by International Classification of Diseases, Ninth Revision codes 798, 799, and 913 (1996-1999), and International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes R95, R99, and W75 (2000-2017). Odds ratios (ORs) were calculated by exposure, and adjusted ORs controlled for risk factors in a multivariable model. Maternal nativity variables associated with race, poverty, local SUID rates, and region of origin were investigated. Subgroup analysis explored the relative association of Hispanic ethnicity with SUID risk factors. Maternally reported risk factors were compared according to Hispanic ethnicity. Among 88 067 608 live births (median [IQR] maternal age, 27 [22-32] years; median [IQR] gestational age, 39 [38-40] weeks) and 54 828 SUID deaths, there were 7173 SUID deaths among 19 887 156 Hispanic infants. The SUID rate was lower for Hispanic infants (0.36 deaths per 1000 live births) than for non-Hispanic infants (0.70 deaths per 1000 live births), across essentially all factors analyzed. Overall, Hispanic infants had 33% lower odds of SUID than non-Hispanic infants (adjusted OR, 0.67; 95% CI, 0.65-0.69). Infants of non-US-born Hispanic mothers had lower SUID rates, regardless of race, county-level poverty, local SUID rates, or Hispanic region of origin, except Puerto Rican infants. Altered associations with detrimental and protective factors were found, despite a mixed picture of risk. In this cohort study of SUID in infants born from 1996 to 2017, Hispanic infants had lower SUID rates than non-Hispanic infants, despite adverse SDOH. Risk factors operated differently in Hispanic infants, challenging current conceptualizations of risk. Understanding how risk operates in Hispanic populations can help to better address the mortality burden of SUID.",
+   "url": "",
+   "year": "2025",
+   "journal": "JAMA network open",
+   "pmid": "40522659",
+   "doi": "10.1177/0033354917745503",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:42771344",
+   "engine": "pubmed",
+   "title": "Decomposition of Black and White Infant Mortality Rates.",
+   "text": "The infant mortality rate (IMR) of the non-Hispanic Black population in the US remains more than twice that of the non-Hispanic White population. Understanding this disparity in terms of differences in gestational age distribution, mortality risk within gestational age categories, and specific causes of death is essential for targeting interventions. To decompose the Black and White infant mortality gap into gestational age composition and mortality risk components and to identify the causes of death that may be factors in recent changes. This cross-sectional study analyzed Period Linked Birth/Infant Death Records from the US National Center for Health Statistics from January 1, 2003, through December 31, 2024. Participants included all live births to non-Hispanic Black mothers and non-Hispanic White mothers with known gestational age and plausible birth weight for gestational age. Maternal race and ethnicity of non-Hispanic Black or non-Hispanic White. The primary measures were the composition effect (differences in gestational age distribution) and rate effect (differences in within-gestational age mortality) from a Kitagawa decomposition of the mortality difference between infants born to Black and to White mothers, overall and by specific cause of death. There were 57 870 726 live births and 336 384 infant deaths in the non-Hispanic Black (141 651 [38.7%] of all deaths) and non-Hispanic White (224 733 [61.2%] of all deaths) populations between 2003 and 2024. The Black IMR declined from 13.2 (95% CI, 12.9-13.5) to 10.7 (95% CI, 10.5-11.0) deaths per 1000 live births between 2003 and 2024, while the White IMR declined from 5.6 (95% CI, 5.5-5.7) to 4.3 (95% CI, 4.2-4.4) deaths per 1000 live births. The absolute gap decreased from 7.7 to 6.0 deaths per 1000 live births between 2003 and 2019, but then increased to 6.4 (95% CI, 6.1-6.8) deaths per 1000 live births. The gestational age composition effect accounted for a majority of the difference across study years, but the rate effect increased as a share of the gap from 21% (95% CI, 18%-24%) in 2003 to 32% (95% CI, 28%-35%) in 2024. Between 2020 and 2024, the share of sudden unexpected infant death (SUID) to the gap showed the largest increase of any single cause (0.18 deaths per 1000 live births; SUID gap in 2024, 1.56 [95% CI, 1.42-1.71] deaths per 1000 live births). In this cross-sectional study of IMRs, gestational age composition differences accounted for the largest share of the Black and White infant mortality gap. However, the increased share of the mortality risk component over time underscores the need for targeted interventions beyond preterm birth prevention.",
+   "url": "",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42771344",
+   "doi": "10.1542/peds.2024-069558",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

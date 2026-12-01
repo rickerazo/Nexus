@@ -1,0 +1,317 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal smoking\" OR \"smoking during pregnancy\" OR \"cigarette smoking\") AND (SUID OR \"sudden unexpected infant death\" OR SIDS) AND (\"dose-response\" OR \"cigarettes per day\" OR trimester OR cessation OR \"population attributable\")",
+ "retrieved_at": "2026-12-01T02:14:09.232844Z",
+ "total": 1928,
+ "results": [
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42693684",
+   "engine": "europepmc",
+   "title": "Nicotine Exposure During Gestation: From Placental Dysfunction to Long-Term Neurobehavioral Outcomes.",
+   "text": "Background Prenatal nicotine exposure (PNE) remains a significant public health concern due to persistent tobacco use, electronic nicotine delivery systems, and second-hand exposure during pregnancy. Epidemiological and experimental evidence has demonstrated that nicotine can readily cross the placenta, disrupt placental development, and interfere with tightly regulated processes of fetal organogenesis. These early perturbations are increasingly recognized as initiating a cascade of structural, functional, and molecular alterations that extend beyond gestation and influence health trajectories across the lifespan. However, existing studies are often compartmentalized by developmental stage, limiting mechanistic integration across prenatal, natal, postnatal, and later-life outcomes. Methods This review aims to (i) synthesize evidence from placental biology, developmental toxicology, neurobiology, and epigenetics to propose an integrated, life-course cascade model of PNE; (ii) delineate how nicotine-induced placental dysfunction and fetal hypoxia during prenatal development transition into structural, physiological, perinatal autonomic, and cardiorespiratory vulnerability, contributing to adverse birth outcomes and increased risk of sudden infant death syndrome; and (iii) examine how early disruption of nicotinic acetylcholine receptor mediated signaling alters neuronal differentiation, synaptic maturation, neuroimmune interactions, and stress-response pathways, leading to persistent cognitive, behavioral, and psychiatric susceptibility in postnatal life and adulthood. Emerging evidence for epigenetic reprogramming, sex-specific vulnerability, and intergenerational transmission, including paternal contributions, is also evaluated. Results Evidence synthesized across placental biology, developmental toxicology, neurobiology, and epigenetics supports a cascade in which nicotine-induced placental dysfunction and fetal hypoxia contribute to structural, physiological, perinatal autonomic, and cardiorespiratory vulnerability, adverse birth outcomes, and increased risk of sudden infant death syndrome. Early disruption of nicotinic acetylcholine receptor-mediated signaling is associated with alterations in neuronal differentiation, synaptic maturation, neuroimmune interactions, and stress-response pathways, contributing to persistent cognitive, behavioral, and psychiatric susceptibility in postnatal life and adulthood. Emerging evidence also supports roles for epigenetic reprogramming, sex-specific vulnerability, and intergenerational transmission, including paternal contributions. Conclusion By integrating temporally distinct findings into a unified mechanistic framework, this review identifies critical developmental windows and molecular targets for intervention. Such an approach is essential for advancing preventive strategies, informing public health policy, and mitigating the long-term and transgenerational consequences of nicotine exposure.",
+   "url": "https://europepmc.org/article/MED/42693684",
+   "year": "2026",
+   "journal": "Birth defects research",
+   "pmid": "42693684",
+   "doi": "10.1002/bdr2.70115",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41999779",
+   "engine": "europepmc",
+   "title": "A recommendation to include support for perinatal smoking-cessation treatment in the SAMHSA advisory on contingency management.",
+   "text": "This Commentary offers a brief, evidence-based recommendation that perinatal smoking cessation be included among the list of substance use disorders that the U.S. Substance Abuse and Mental Health Services Administration (SAMHSA) has approved for use of federal funds to support Contingency Management (CM) treatment. Perinatal smoking is a serious U.S. public health problem that adversely impacts the health of mothers and exposed infants, and for which more effective and accessible treatments are sorely needed. CM treatment wherein patients receive material incentives contingent on abstaining from drug use or meeting other treatment goals is a highly effective treatment for a broad range of substance use disorders including smoking cessation. Evidence from randomized clinical trials and meta-analyses investigating CM's efficacy for perinatal smoking cessation are briefly summarized. The evidence provides robust empirical support for CM's efficacy for improving perinatal smoking-cessation rates. With SAMHSA's support and broad implementation, CM has the potential to meet the need for more effective and accessible perinatal smoking-cessation treatment in the U.S.",
+   "url": "https://europepmc.org/article/MED/41999779",
+   "year": "2026",
+   "journal": "Preventive medicine",
+   "pmid": "41999779",
+   "doi": "10.1016/j.ypmed.2026.108580",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42606723",
+   "engine": "europepmc",
+   "title": "A narrative review of sudden infant death syndrome: pathophysiology, risk factors, and prevention.",
+   "text": "Despite increasing public awareness and clinical advances, sudden infant death syndrome (SIDS) continues to account for a substantial proportion of these deaths, largely due to limited mechanistic understanding. This knowledge gap underscores the need for in-depth investigation and population-specific prevention strategies. In this review, we synthesize current knowledge and recent advances in SIDS epidemiology, key demographic and clinical characteristics, and underlying pathophysiology. We discuss intrinsic and extrinsic risk factors within the triple-risk model, including brainstem and autonomic dysfunction, disordered arousal and cardiorespiratory control, susceptibility to lethal arrhythmias, and the contribution of infectious and inflammatory pathways. Finally, we provide an overview of evidence-based preventive measures and highlight future research directions for SIDS. Conclusion Although substantial investigation is still required to elucidate the mechanisms underlying SIDS, the incidence may be reduced through the mitigation of both extrinsic and intrinsic risk factors. What is known • SIDS accounts for a substantial proportion of postneonatal mortality. • A triple-risk model of SIDS. What is new • New evidence of extrinsic and intrinsic risk factors associated with SIDS. • We propose preventive strategies for SIDS.",
+   "url": "https://europepmc.org/article/MED/42606723",
+   "year": "2026",
+   "journal": "European journal of pediatrics",
+   "pmid": "42606723",
+   "doi": "10.1007/s00431-026-07301-x",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36879656",
+   "engine": "europepmc",
+   "title": "Dose-response association between maternal smoking during pregnancy and the risk of infant death: a nationwide, population-based, retrospective cohort study.",
+   "text": "Background Association of timing and intensity of maternal smoking during pregnancy with all-cause and cause-specific infant death remains inconclusive. We aimed to examine the dose-response association of maternal smoking during each of the three trimesters of pregnancy with all-cause and cause-specific infant death. Methods In this nationwide, population-based, retrospective cohort study, data were extracted from the U.S. National Vital Statistics System, 2015-2019. We included mother-infant pairs after excluding twin or multiple births, newborns with gestation age Findings A total of 13,524,204 mother-infant pairs were included in our analyses. Maternal smoking during the entire pregnancy was associated with infant all-cause death (relative risk [RR] 1.88, 95% confidence interval [95% CI] 1.79-1.97), cause-specific death due to preterm birth (1.57, 1.25-1.98), perinatal conditions excluding preterm birth (1.35, 1.10-1.65), sudden unexpected infant death (2.56, 2.40-2.73), and infection (1.51, 1.20-1.88). The risk of infant all-cause death (RR values from 1.80 to 2.15) and cause-specific infant death by preterm birth (RR values from 1.42 to 1.74), perinatal conditions excluding preterm birth (RR values from 1.46 to 1.53), sudden unexpected infant death (RR values from 2.37 to 3.04), and infection (RR values from 1.48 to 2.69) increased with the intensity of maternal cigarette use during the entire pregnancy from 1-5 to ≥11 cigarettes. Compared with mothers who smoked during their entire pregnancy, those who smoked in the first trimester and then quit smoking in the second or third trimesters of pregnancy had a reduced risk of infant all-cause death (0.71, 0.65-0.78) and sudden unexpected infant death (0.64, 0.57-0.72). Interpretation There was a dose-response association of maternal cigarette use during each of the three trimesters of pregnancy with all-cause and cause-specific infant death. In addition, mothers who are smokers in the first trimester and then quit smoking in the subsequent two trimesters are at decreased risk of infant all-cause mortality and sudden unexpected infant death compared with those who smoked during the entire pregnancy. These findings suggest that there is no safe level of maternal smoking in any trimester of pregnancy and maternal smokers should stop smoking during pregnancy to improve the survival of infants. Funding Youth Team of Humanistic and Social Science and the Innovation Team of the \"Climbing\" Program of Shandong University (20820IFYT1902).",
+   "url": "https://europepmc.org/article/MED/36879656",
+   "year": "2023",
+   "journal": "EClinicalMedicine",
+   "pmid": "36879656",
+   "doi": "10.1016/j.eclinm.2023.101858",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41429292",
+   "engine": "europepmc",
+   "title": "Cigarette use and smoking cessation goals among pregnant women with opioid use disorder.",
+   "text": "Introduction Cigarette smoking rates among pregnant women with opioid use disorder (OUD), are significantly higher than those found in the general population. Methods We conducted a secondary analysis of baseline data from a multisite, randomized clinical trial comparing two different buprenorphine formulations on outcomes during pregnancy. Cigarette use and smoking cessation goals were evaluated with the Fagerström Test for Nicotine Dependence and the Thoughts About Abstinence (TAA) questionnaire respectively. Factors associated with differences in cigarette use and smoking cessation goals were compared. Results Among 156 participants, 85 (54.5 %) reported that they currently smoked cigarettes. Most participants had a desire to quit smoking (TAA score = 6), but they had low expectations of success (TAA score = 4) and a relatively high perceived difficulty (TAA score = 6.5) of quitting during pregnancy. Among participants who smoked, less than half (45.5 %) had a smoking cessation goal. Participants who had a smoking cessation goal were significantly more likely to have a stronger desire to quit and higher expectations of success in quitting than participants who did not have a goal. Conclusions Many pregnant women with OUD would like to quit or reduce smoking during pregnancy. A combination of pharmacologic and non-pharmacologic interventions to reduce or eliminate cigarette use should be incorporated into obstetric and substance use treatment clinical settings. Smoking cessation interventions should be aligned with patients' goals and preferences. Trial registration Clinical Trials.govhttp://www. Clinicaltrials gov; Identifier: NCT03918850.",
+   "url": "https://europepmc.org/article/MED/41429292",
+   "year": "2025",
+   "journal": "Journal of substance use and addiction treatment",
+   "pmid": "41429292",
+   "doi": "10.1016/j.josat.2025.209865",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42939470",
+   "engine": "europepmc",
+   "title": "Maternal Pharmaceutical Intake, Tobacco Smoking, and Environmental Pesticide Exposures: High-Resolution Serum Pesticide Screening, Longitudinal Fetal Ultrasound Biometry, and Postnatal Anogenital Distance in a Brazilian Cohort.",
+   "text": "Maternal lifestyle exposures and pharmaceutical consumption during gestation represent key modulators of intrauterine growth and reproductive tract programming. This prospective cohort study evaluated the associations of maternal clinical history, medication use, and tobacco smoking with serial fetal ultrasound biometry, AGD, and postnatal infant anthropometry. A cohort of 51 pregnant women was prospectively enrolled during the first trimester (≤14 weeks) in Guarapuava, PR, Brazil, of whom 42 completed standardized longitudinal assessments across early gestation (11-14 weeks), mid-gestation (20-26 weeks), and late gestation (32-36 weeks), followed by pediatric evaluation at 8-10 months of life ( n = 17). Clinical, sociodemographic, and pharmacological profiles were acquired through interviewer-administered structured questionnaires. Serial obstetric sonography was used to quantify the crown-rump length (CRL), estimated fetal weight (EFW), amniotic fluid index (AFI), and fetal AGD using electronic calipers. Postnatal infant AGD (anus to scrotum [AGD-AS] and anus to penis [AGD-AP] in males; anus to fourchette [AGD-AF] and anus to clitoral hood [AGD-AC] in females) was measured using digital calipers. Concurrently, high-resolution suspect pesticide screening (RP-UPLC-QTOF-MS) was performed on maternal serum collected early (≤14 weeks) and at mid-gestation (16-26 weeks) to identify circulating pesticide residues. Paracetamol was the most frequently reported drug (85.71%), followed by antibiotics (21.43%) and dipyrone (16.67%). Tobacco smoking during pregnancy was reported by 23.81% of mothers (mean: 10.10 ± 7.18 cigarettes/day). Fetal AGD expanded significantly from mid- to late gestation in both male fetuses (from 15.92 ± 3.50 mm to 31.22 ± 4.08 mm, p p p = 0.011) and an attenuation in AGD-AP (56.80 ± 0.99 mm vs. 71.31 ± 9.29 mm, p = 0.057). Exploratory analyses of therapeutic exposure to paracetamol, dipyrone, or antibiotics revealed no nominal differences in fetal biometric parameters or birth weight, although analyses were underpowered to rule out subtle effects. In female infants, birth weight correlated positively with AGD-AC (r = 0.956, p = 0.0435). Notably, pesticide residues were detected in 100% of the evaluated pregnant women ( n = 42), revealing 55 distinct active xenobiotic ingredients across insecticides, herbicides, fungicides, and acaricides. The most prevalent compounds in early and mid-gestation included tebutam, pirimiphos-methyl, fenazaquin, butocarboxim, pendimethalin, silthiofam, and esprocarb. In conclusion, maternal tobacco smoking was associated with shorter male postnatal AGD in a very small subgroup ( n = 2 exposed vs. n = 11 unexposed), which warrants cautious interpretation and validation in larger cohorts. High-resolution metabolomic screening provided qualitative evidence of multiclass pesticide residues in maternal circulation. Overall, this multimodal protocol illustrates a feasible surveillance framework, but the findings remain hypothesis-generating and require independent quantitative validation.",
+   "url": "https://europepmc.org/article/MED/42939470",
+   "year": "2026",
+   "journal": "Biology",
+   "pmid": "42939470",
+   "doi": "10.3390/biology15201869",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39595681",
+   "engine": "europepmc",
+   "title": "A Case for a Maternal Culturally Tailored Smoking Cessation Research Agenda.",
+   "text": "Background/objectives Despite national efforts, smoking rates during pregnancy remain high among certain demographics, particularly American Indian/Alaska Native and younger women. This study examines the causal link between maternal smoking, maternal and fetal mortality, and social determinants of health, highlighting disparities faced by Black, Indigenous, and People of Color (BIPOC) and American Indian/Alaskan Native (AIAN) pregnant persons. Methods Data from various sources, including national reports and committee findings, were analyzed to assess trends in maternal smoking, mortality rates, and associated factors. While smoking rates among all groups have declined, disparities persist. Young women, BIPOC, and American Indian/Alaska Native women, and those with lower educational attainment, have higher smoking rates. Black women exhibit significantly higher maternal mortality rates, often linked to cardiac/coronary conditions. Stress, exacerbated by social determinants of health like poverty and housing insecurity, emerges as a key factor driving smoking behavior, particularly among African Americans. The leading causes of pregnancy-related deaths vary by race and ethnicity, with preventability noted in 80% of cases. Perinatal exposure to cigarette smoking is also identified as a leading cause of poor infant health outcomes, emphasizing the importance of addressing smoking behavior during and after pregnancy. Results This report advocates for a comprehensive approach to reducing maternal and fetal mortality rates, with a focus on adapting existing smoking cessation programs to adopt culturally tailored agendas in order to address social and political determinants of health as well as behavioral drivers of tobacco use among pregnant persons.",
+   "url": "https://europepmc.org/article/MED/39595681",
+   "year": "2024",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "39595681",
+   "doi": "10.3390/ijerph21111414",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39073792",
+   "engine": "europepmc",
+   "title": "Maternal Obesity and Risk of Sudden Unexpected Infant Death.",
+   "text": "Importance Rates of maternal obesity are increasing in the US. Although obesity is a well-documented risk factor for numerous poor pregnancy outcomes, it is not currently a recognized risk factor for sudden unexpected infant death (SUID). Objective To determine whether maternal obesity is a risk factor for SUID and the proportion of SUID cases attributable to maternal obesity. Design, setting, and participants This was a US nationwide cohort study using Centers for Disease Control and Prevention National Center for Health Statistics linked birth-infant death records for birth cohorts in 2015 through 2019. All US live births for the study years occurring at 28 weeks' gestation or later from complete reporting areas were eligible; SUID cases were deaths occurring at 7 to 364 days after birth with International Statistical Classification of Diseases, Tenth Revision cause of death code R95 (sudden infant death syndrome), R99 (ill-defined and unknown causes), or W75 (accidental suffocation and strangulation in bed). Data were analyzed from October 1 through November 15, 2023. Exposure Maternal prepregnancy body mass index (BMI; calculated as weight in kilograms divided by height in meters squared). Main outcome and measure SUID. Results Of 18 857 694 live births eligible for analysis (median [IQR] age: maternal, 29 [9] years; paternal, 31 [9] years; gestational, 39 [2] weeks), 16 545 died of SUID (SUID rate, 0.88/1000 live births). After confounder adjustment, compared with mothers with normal BMI (BMI 18.5-24.9), infants born to mothers with obesity had a higher SUID risk that increased with increasing obesity severity. Infants of mothers with class I obesity (BMI 30.0-34.9) were at increased SUID risk (adjusted odds ratio [aOR], 1.10; 95% CI, 1.05-1.16); with class II obesity (BMI 35.0-39.9), a higher risk (aOR, 1.20; 95% CI, 1.13-1.27); and class III obesity (BMI ≥40.0), an even higher risk (aOR, 1.39; 95% CI, 1.31-1.47). A generalized additive model showed that increased BMI was monotonically associated with increased SUID risk, with an acceleration of risk for BMIs greater than approximately 25 to 30. Approximately 5.4% of SUID cases were attributable to maternal obesity. Conclusions and relevance The findings suggest that infants born to mothers with obesity are at increased risk of SUID, with a dose-dependent association between increasing maternal BMI and SUID risk. Maternal obesity should be added to the list of known risk factors for SUID. With maternal obesity rates increasing, research should identify potential causal mechanisms for this association.",
+   "url": "https://europepmc.org/article/MED/39073792",
+   "year": "2024",
+   "journal": "JAMA pediatrics",
+   "pmid": "39073792",
+   "doi": "10.1001/jamapediatrics.2024.2455",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42549357",
+   "engine": "europepmc",
+   "title": "Reconsidering the Complex Role of Inflammation in Sudden Infant Death Syndrome.",
+   "text": "Within sudden infant death syndrome (SIDS) reside several primary phenomena. These include a state of immune immaturity, susceptibility to infection, and an inflammatory state. Most SIDS risk factors increase the risk of infection (prematurity, lack of breastfeeding, low or absent transplacental antibody, ethnicity, genetics, specific gene polymorphisms associated with susceptibility to infection, poverty, etc.). Most SIDS cases display evidence of an inflammatory state (raised inflammatory markers and inflammatory cytokines). The pattern of inflammation is very similar to that observed following vaccination. The complex relationship between reactogenicity and immunogenicity is examined. Under certain circumstances, reactogenicity can cause immune paralysis and may leave a vulnerable infant open to infection and systemic inflammatory response syndrome, leading to shock. This mechanism is explored in this rapid review in the context of the aetiopathogenesis of SIDS.",
+   "url": "https://europepmc.org/article/MED/42549357",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42549357",
+   "doi": "10.7759/cureus.112019",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41410070",
+   "engine": "europepmc",
+   "title": "Review of How the Advice to Reduce Sudden Infant Death Syndrome Was Developed, Including Its Dramatic Impact on Sweden.",
+   "text": "Aim This paper describes sudden infant death syndrome (SIDS) from a medical historical perspective and explores how risk-reducing advice was developed. A particular focus is the dramatic reduction in the incidence of SIDS in Sweden. Methods A mini review of the literature was carried out. Results Sudden unexpected deaths in infants have been recognised since biblical times and were attributed to overlaying. These are assumed to equate to modern-day SIDS cases. SIDS became an established entity in the late 1960s, and the incidence increased in Sweden in the 1970s and the 1980s, when prone sleeping was the norm. However, case-control studies from New Zealand and England showed that prone sleeping, maternal smoking, not breastfeeding and over-heating, were over-represented in SIDS. Advice in the early 1990s focused on supine sleeping and tackled these other key issues. This led to a drastic reduction in SIDS in Sweden, where the incidence fell sharply from 1.1 to 1.2 per 1000 live births. Since 2017 the incidence has been stable at around 0.1 per 1000. Abandoning prone sleeping for infants was the most important change. Conclusion The development of effective advice to reduce the risk of SIDS has been a major pediatric accomplishment.",
+   "url": "https://europepmc.org/article/MED/41410070",
+   "year": "2026",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+   "pmid": "41410070",
+   "doi": "10.1111/apa.70397",
+   "pub_types": [
+    "Historical Article",
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41694518",
+   "engine": "europepmc",
+   "title": "How AI can be used to promote public and population health.",
+   "text": "Here, we summarize the work that Microsoft's philanthropic Artificial Intelligence (AI) for Good Lab has completed in the realm of promoting public and population health. In particular, after providing examples of how the AI for Good Lab has articulated the value of using AI to improve public and population health, we provide examples and references of the work demonstrating how the Lab has: applied Artificial Intelligence (AI) to improve maternal, fetal, and infant health; leveraged large language models to improve population health; and applied AI to improve rural health and healthcare. We also summarize what we have learned through our work, finding that: getting the question right and ensuring the limitations of any analysis are understood is important; collaboration across public, private, and educational institutions with subject matter experts will be the most effective and efficient way to harness this new technology; and that focusing on metrics that reflect health, and not just the accuracy of the model, is the most impactful way to improve the health of populations, worldwide.",
+   "url": "https://europepmc.org/article/MED/41694518",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "41694518",
+   "doi": "10.3389/fpubh.2026.1773572",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39787446",
+   "engine": "europepmc",
+   "title": "Use of Practices to Reduce of Sudden Unexpected Infant Death Among Caregivers of Opioid Exposed Newborns.",
+   "text": "Objectives Sudden unexpected infant death (SUID) occurs disproportionately among opioid exposed newborns (OENs) compared to those unexposed. The extent that primary caregivers of OENs adhere to SUID-reducing infant care practices is unknown. We examined rates of SUID-reducing practices (smoking cessation, breastfeeding, and safe sleep [supine sleep, room-sharing not bed-sharing, nonuse of soft bedding or objects]) in a pilot sample of caregivers of OENs. Methods We surveyed 50 English-speaking mothers and other primary caregivers of OENs 1-6 months old between 02/2022 and 10/2023. We examined prenatal and postnatal cigarette smoking exposure, breastfeeding initiation and duration, and sleep position (side, back, or stomach), sleep location (bed-sharing, room-sharing not bed-sharing, or separate room), and soft bedding or objects in the infant sleep space. Results Thirty-six (72%) of 50 respondents were birth mothers and 14/50 (28%) were other caregivers. Sixty-one percent of infants were exposed to cigarette smoking prenatally (mothers only) and 34% postnatally (41% mothers vs 14% other caregivers). Sixty percent of infants received breast milk ≤4 weeks. Among respondents, 32% placed infants in nonsupine sleep position (36% mothers vs 21% other caregivers), 38% shared a bed with their infant for sleep (47% mothers vs 14% other caregivers), and 30% used soft bedding in the infant sleep space (33% among mothers vs 21% among other caregivers). Conclusions Infant care practices associated with SUID were highly prevalent in our pilot sample of OENs and differed among mothers versus other caregivers. Further investigation and tailored approaches to this population are needed.",
+   "url": "https://europepmc.org/article/MED/39787446",
+   "year": "2025",
+   "journal": "Journal of addiction medicine",
+   "pmid": "39787446",
+   "doi": "10.1097/adm.0000000000001442",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40653176",
+   "engine": "europepmc",
+   "title": "Examining rural disparities in cigarette smoking among U.S. women by chronological age: 2002-2022.",
+   "text": "Objective This study investigated rural disparities in cigarette smoking among U.S. women by age (18-65+ years) across survey years (2002-2022). Methods, data source Data came from the National Survey on Drug Use and Health. Women were categorized by rural-urban residence and age. We examined associations between residence, age, and time on current-smoking prevalence and quit ratios in two-year bins using weighted logistic-regression adjusting for race/ethnicity, education, annual income. Results Effects of residence on current-smoking prevalence interacted with time (t[df = 430,180] = 4.51, P Conclusions There is a growing disparity in smoking prevalence that disproportionately impacts rural women ages 18-49 years raising concerns about multigenerational adverse effects as this demographic is most likely to be pregnant or parenting young children. There is also a rural disparity in quitting smoking across age groups underscoring a need for greater access to smoking-cessation services among rural women.",
+   "url": "https://europepmc.org/article/MED/40653176",
+   "year": "2025",
+   "journal": "Preventive medicine",
+   "pmid": "40653176",
+   "doi": "10.1016/j.ypmed.2025.108359",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35620144",
+   "engine": "europepmc",
+   "title": "Maternal Smoking, Alcohol and Recreational Drug Use and the Risk of SIDS Among a US Urban Black Population.",
+   "text": "Background Rates of sudden infant death syndrome (SIDS) are twice as high among Black infants compared to white infants in the US. While the contribution of sleep environment factors to this disparity is known, little is known about the risk of SIDS among Black infants in relation to maternal prenatal smoking, alcohol and drug use as well as infant smoke exposure. Objective To assess the contribution of maternal substance use during pregnancy and the potential interactions with infant bedsharing in a high-risk, urban Black population. Methods The Chicago Infant Mortality Study (CIMS) collected data on 195 Black infants who died of SIDS and 195 controls matched on race, age and birthweight. Risk of SIDS was calculated for maternal smoking, alcohol and drug use, adjusting for potential confounding variables and other risk factors for SIDS. Interactions between these substance use variables and bedsharing were also calculated. Results Infants were more likely to die from SIDS if the mother smoked during pregnancy (aOR 3.90, 95% CI 1.37-3.30) and post-pregnancy (aOR 2.49, 95% CI 1.49-4.19). There was a dose response seen between amount smoked during pregnancy and risk of SIDS. Use of alcohol (aOR 2.89, 95% CI 1.29-6.99), cocaine (aOR 4.78, 95% CI 2.45-9.82) and marijuana (aOR 2.76, 95% CI 1.28-5.93) were associated with increased risk of SIDS. In the final, multivariable model controlling for sociodemographic factors and covariates, maternal smoking (aOR 3.03, 95% CI 1.03-8.88) and cocaine use (aOR 4.65, 95% CI 1.02-21.3) during pregnancy remained significant. There were significant, positive interactions between bedsharing and maternal smoking during pregnancy and post-pregnancy, alcohol use and cocaine use. Conclusion Maternal use of tobacco, alcohol and cocaine during pregnancy is associated with significantly increased risk of SIDS in a Black, urban population. Reducing substance use and eliminating disparities in SIDS, sudden unexpected infant death (SUID) (also known as sudden unexpected death in infancy or SUDI) and infant mortality need to involve more than individual level education, but instead will require a comprehensive examination of the role of social determinants of health as well as a multi-pronged approach to address both maternal and infant health and wellbeing.",
+   "url": "https://europepmc.org/article/MED/35620144",
+   "year": "2022",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "35620144",
+   "doi": "10.3389/fped.2022.809966",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42458502",
+   "engine": "europepmc",
+   "title": "The impact of postpartum smoking on breastfeeding initiation and duration: racial and ethnic analysis using PRAMS data in a nationally representative sample.",
+   "text": "Objectives To examine the associations between postpartum smoking and breastfeeding initiation and duration by race/ethnicity among U.S. women. Methods Cross-sectional survey weighted data from the 2016-2022 Pregnancy Risk Assessment Monitoring System (PRAMS) were analyzed. Breastfeeding initiation and duration were defined by self-report of ever breastfeeding and breastfeeding duration (weeks), postpartum smoking was any cigarette use in the prior three months. Multivariable logistic regression estimated the adjusted odds of breastfeeding initiation by smoking status. Cox proportional hazards regression quantified the median time to and adjusted hazard of breastfeeding cessation by smoking status. Significant interaction between smoking and race/ethnicity led to stratified analyses. Results Among 203,802 women, 87.9% initiated breastfeeding; 11.0% reported postpartum smoking with highest among American Indian/Alaska Native (AI/AN) women (28.8%) and lowest among Asian women (1.3%). Smoking was associated lower odds of initiation across all groups except Native Hawaiian/Pacific Islanders (NH/PI), with the strongest association among Hispanic women (aOR 0.39; 95% CI, 0.33-0.45) and Asian women (aOR 0.40; 0.25-0.63). In Cox models, smoking was associated with higher hazards of breastfeeding cessation for all groups except NH/PI; the greatest hazards were seen in non-Hispanic White women (aHR 1.90; 95% CI, 1.81-2.00), and AI/AN women (HR 1.82; 1.55-2.13). Median time to cessation was shorter for smokers. Conclusions for practice Postpartum smoking was associated with lower breastfeeding initiation and duration, with persistent racial/ethnic disparities. Culturally tailored interventions integrating smoking cessation support and breastfeeding promotion-including harm reduction strategies for continuing smokers-are essential to advance maternal and infant health equity.",
+   "url": "https://europepmc.org/article/MED/42458502",
+   "year": "2026",
+   "journal": "International breastfeeding journal",
+   "pmid": "42458502",
+   "doi": "10.1186/s13006-026-00871-4",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42794859",
+   "engine": "europepmc",
+   "title": "Stressed, Stained, and Stored: The Impact of Maternal Distress and Smoking on Amniotic Biomarkers-A Scoping Review.",
+   "text": "This scoping review represents a comprehensive effort to conceptualize the mother, fetus, and amniotic fluid as a dynamic triad. The primary objective is to map the available literature and synthesize findings regarding how maternal mental health, psychiatric treatments, and environmental lifestyle exposures (specifically smoking) affect the biochemical composition of amniotic fluid in the context of metabolic programming. A systematic search was conducted using PubMed, Web of Science, and Embase in accordance with PRISMA Extension for Scoping Reviews guidelines. The quality (using the Quality Assessment Tool for Observational Cohort and Cross-Sectional Studies designed by the NIH) of all 30 original articles was assessed, and data regarding pregnancy and amniotic fluid findings were extracted for narrative synthesis. Chronic stress and maternal anxiety positively correlate with cortisol and corticotropin-releasing hormone levels in amniotic fluid. Psychiatric treatment with selective serotonin reuptake inhibitors was linked to elevated neuronal injury markers, such as S100B and activin A. Furthermore, smoking during pregnancy interferes with amniotic metabolic pathways, including those related to oxidative stress. The available evidence, despite limitations in examining amniotic fluid and the challenges of scientifically measuring maternal stress, supports the role of a dynamic triad between the mother, amniotic fluid, and the fetus and its interface in shaping fetal development and long-term health outcomes. Changes at the biochemical, hormonal, and genetic levels in amniotic fluid composition support the concept of metabolic programming. Understanding these pathways is crucial for recognizing early influences on fetal development and optimizing long-term health outcomes.",
+   "url": "https://europepmc.org/article/MED/42794859",
+   "year": "2026",
+   "journal": "International journal of molecular sciences",
+   "pmid": "42794859",
+   "doi": "10.3390/ijms27188434",
+   "pub_types": [
+    "Scoping Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39000030",
+   "engine": "europepmc",
+   "title": "New Step in Understanding the Pathogenetic Mechanism of Sudden Infant Death Syndrome: Involvement of the Pontine Reticular Gigantocellular Nucleus.",
+   "text": "This study aimed to investigate, for the first time, the potential role of the gigantocellular nucleus, a component of the reticular formation, in the pathogenetic mechanism of Sudden Infant Death Syndrome (SIDS), an event frequently ascribed to failure to arouse from sleep. This research was motivated by previous experimental studies demonstrating the gigantocellular nucleus involvement in regulating the sleep-wake cycle. We analyzed the brains of 48 infants who died suddenly within the first 7 months of life, including 28 SIDS cases and 20 controls. All brains underwent a thorough histological and immunohistochemical examination, focusing specifically on the gigantocellular nucleus. This examination aimed to characterize its developmental cytoarchitecture and tyrosine hydroxylase expression, with particular attention to potential associations with SIDS risk factors. In 68% of SIDS cases, but never in controls, we observed hypoplasia of the pontine portion of the gigantocellular nucleus. Alterations in the catecholaminergic system were present in 61% of SIDS cases but only in 10% of controls. A strong correlation was observed between these findings and maternal smoking in SIDS cases when compared with controls. In conclusion we believe that this study sheds new light on the pathogenetic processes underlying SIDS, particularly in cases associated with maternal smoking during pregnancy.",
+   "url": "https://europepmc.org/article/MED/39000030",
+   "year": "2024",
+   "journal": "International journal of molecular sciences",
+   "pmid": "39000030",
+   "doi": "10.3390/ijms25136920",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41372833",
+   "engine": "europepmc",
+   "title": "Mental health and tobacco use as predictors of breastfeeding duration among Virginia mothers.",
+   "text": "Background Breastfeeding offers substantial positive health outcomes for both the mother and infant and has been identified as one of the most effective strategies for promoting infant health; however, the United States falls short in sustained breastfeeding rates. Additionally, with mental health conditions and substance use during pregnancy and the postpartum period affect nearly 1 in every 5 women in the U.S., more research is needed to better understand how these behavioral health factors, along with the co-occurrence of these factors, impact breastfeeding trends. Methods Cross-sectional data from the Virginia Pregnancy Risk Assessment Monitoring System (PRAMS) from 2016 to 2022 were analyzed to assess how maternal mental health and tobacco use before, during, and after pregnancy was associated with breastfeeding duration in Virginia mothers (n = 5,704). Results The simultaneous presence of depression and anxiety symptoms was negatively associated with breastfeeding duration; those who reported both depression and anxiety breastfed their infants nearly three weeks less (M = 10.45, SD = 7.82) than those who reported neither (M = 13.34, SD = 7.76, p Conclusion Enhanced smoking cessation, lactation support, and behavioral health services may be important for promoting breastfeeding among new mothers.",
+   "url": "https://europepmc.org/article/MED/41372833",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41372833",
+   "doi": "10.1186/s12884-025-08464-5",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38374785",
+   "engine": "europepmc",
+   "title": "Characteristics of Sudden Unexpected Infant Deaths on Shared and Nonshared Sleep Surfaces.",
+   "text": "Objectives Describe characteristics of sudden unexpected infant deaths (SUID) occurring on shared or nonshared sleep surfaces. Methods We examined SUID among residents of 23 US jurisdictions who died during 2011 to 2020. We calculated frequencies and percentages of demographic, sleep environment, and other characteristics by sleep surface sharing status and reported differences of at least 5% between surface sharing and nonsharing infants. Results Of 7595 SUID cases, 59.5% were sleep surface sharing when they died. Compared with nonsharing infants, sharing infants were more often aged 0 to 3 months, non-Hispanic Black, publicly insured, found supine, found in an adult bed or chair/couch, had a higher number of unsafe sleep factors present, were exposed to maternal cigarette smoking prenatally, were supervised by a parent at the time of death, or had a supervisor who was impaired by drugs or alcohol at the time of death. At least 76% of all SUID had multiple unsafe sleep factors present. Among surface-sharing SUID, most were sharing with adults only (68.2%), in an adult bed (75.9%), and with 1 other person (51.6%). Surface sharing was more common among multiples than singletons. Conclusions Among SUID, surface sharing and nonsharing infants varied by age at death, race and ethnicity, insurance type, presence of unsafe sleep factors, prenatal smoke exposure, and supervisor impairment. Most SUID, regardless of sleep location, had multiple unsafe sleep factors present, demonstrating the need for comprehensive safe sleep counseling for every family at every encounter.",
+   "url": "https://europepmc.org/article/MED/38374785",
+   "year": "2024",
+   "journal": "Pediatrics",
+   "pmid": "38374785",
+   "doi": "10.1542/peds.2023-061984",
+   "pub_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

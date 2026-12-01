@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"self-reported\"[tiab] OR \"birth certificate\"[tiab]) AND (\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab]) AND (validity[tiab] OR accuracy[tiab] OR agreement[tiab])",
+ "retrieved_at": "2026-12-01T01:56:39.732259Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

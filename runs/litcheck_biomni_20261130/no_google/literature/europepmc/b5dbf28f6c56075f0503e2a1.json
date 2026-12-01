@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"socioeconomic status\"[tiab] OR \"Socioeconomic Factors\"[Mesh] OR poverty[tiab] OR income[tiab] OR deprivation[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR \"sudden infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+ "retrieved_at": "2026-12-01T01:49:06.721457Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

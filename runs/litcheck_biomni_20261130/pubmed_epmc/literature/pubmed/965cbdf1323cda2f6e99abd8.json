@@ -1,0 +1,253 @@
+{
+ "engine": "pubmed",
+ "query": "(\"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\") AND (\"prenatal counseling\" OR \"provider counseling\" OR \"preventive practices\") AND (smoking[tiab] OR alcohol[tiab] OR \"folic acid\"[tiab] OR breastfeeding[tiab] OR \"intimate partner violence\"[tiab] OR \"safe sleep\"[tiab] OR depression[tiab])",
+ "retrieved_at": "2026-12-01T01:57:40.060321Z",
+ "total": 17,
+ "results": [
+  {
+   "id": "pmid:37481336",
+   "engine": "pubmed",
+   "title": "Prenatal Alcohol Counseling Among American Indian and Alaska Native Women and Non-Hispanic White Women in the Pregnancy Risk Assessment Monitoring System.",
+   "text": "Universal screening and counseling are recommended for alcohol use during pregnancy, but no prior study has examined differences in prenatal counseling by race or ethnicity. We used Pregnancy Risk Assessment Monitoring System (PRAMS) data to assess differences in provision of counseling on prenatal alcohol use between American Indian/Alaska Native (AI/AN) and non-Hispanic White (NHW) women during prenatal care. We analyzed data from 2014-2015 from the four PRAMS states with the highest number of births to AI/AN women: Alaska, New Mexico, Oklahoma, and Washington. We estimated the prevalence of prenatal alcohol use, associated risk factors, and prenatal alcohol prevention counseling for AI/AN (n = 1,805) and NHW (n = 5,641) women. We then conducted multivariable logistic regression modeling stratified by race to estimate factors associated with receipt of prenatal alcohol prevention counseling. All analyses were weighted and accounted for the complex sampling design of PRAMS. Results showed that AI/AN women were counseled on prenatal alcohol use more often than NHW women (77% vs. 67%, p < .05), although the likelihood of any prenatal alcohol use was the same in both groups. The likelihood of prenatal drinking increased with age, education, and income in both groups. Higher education levels were significantly associated with lower risk of prenatal alcohol counseling receipt among AI/AN women. Compared with those with less than a high school diploma, AI/AN women with a college degree or more had 39% reduced risk of receiving counseling (adjusted risk ratio [aRR] = 0.61; 95% confidence interval [CI]: 0.45-0.83). Among NHW women, living at 100% to 199% of the Federal Poverty Level was associated with lower risk (aRR = 0.88; 95% CI: 0.79-0.98) of counseling receipt compared with women living below the federal poverty line. Higher parity was significantly associated with lower risk of counseling for both groups of women. Although race was not associated with prenatal alcohol use, AI/AN women were more likely than NHW women to be counseled about prenatal alcohol exposure. Factors associated with counseling receipt differed between the two groups. These findings suggest that receipt of counseling is associated with sociodemographic characteristics, and that counseling is not universally provided. More efforts to provide universal counseling are warranted.",
+   "url": "",
+   "year": "2023",
+   "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+   "pmid": "37481336",
+   "doi": "10.1001/jamapediatrics.2021.0291",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:23159699",
+   "engine": "pubmed",
+   "title": "Psychosocial risk, prenatal counseling and maternal behavior: findings from PRAMS, 2004-2008.",
+   "text": "To determine the impact of prenatal counseling regarding psychosocial risk factors on maternal behavior. We analyzed data from 198,323 women participating in the Pregnancy Risk Assessment Monitoring System (PRAMS). The χ(2) and logistic regression analyses assessed the relationship between psychosocial risk, prenatal counseling and maternal behavior. The odds of receiving risk-appropriate prenatal counseling were significantly greater for participants who used alcohol (odds ratio, 1.13; 95% confidence interval, 1.08-1.17) and tobacco (odds ratio, 2.02; 95% confidence interval, 1.91-2.13). After receiving counseling, women quit using alcohol (72.9% vs 27.1%; P < .01) and tobacco (79.9% vs 20.1%; P < .01) at a significantly greater rate and women with unintended pregnancies were more likely to use postpartum contraception (83.6% vs 16.4%; P < .01) than women who were not counseled. However, no significant differences were found in the rates of intimate partner violence during pregnancy (56.1% vs 43.9%; P = .09) between women who did and did not receive counseling. Counseling regarding psychosocial risk factors during pregnancy may positively impact maternal behavior.",
+   "url": "",
+   "year": "2013",
+   "journal": "American journal of obstetrics and gynecology",
+   "pmid": "23159699",
+   "doi": "10.1016/j.ajog.2012.11.017",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38204436",
+   "engine": "pubmed",
+   "title": "Factors Associated with Provider Counseling Against Breastfeeding in the Setting of Marijuana Use: A Population-Based Survey.",
+   "text": "The purpose of this study was to explore patient demographic factors associated with counseling against breastfeeding and concurrent marijuana use. A cross-sectional study derived using data from the Centers for Disease Control and Prevention administered Pregnancy Risk Assessment Monitoring System (PRAMS) in collaboration with state and local health departments. This study sample included survey participants whose responses indicate they received counseling discouraging breastfeeding with concurrent marijuana use. Bivariate and multivariate regression analyses assessed the relationship between factors associated with counseling against breastfeeding and concurrent marijuana use. Of the 10,911 participants in this sample, 9,695 participants who answered the question about receiving counseling discouraging breastfeeding while using marijuana were included in the analysis (89% response rate for the total sample). Twenty nine percent of participants were advised by a provider not to breastfeed while using marijuana. Participants who received this counseling were more likely to be people of color, age less than or equal to 29, with a high school education or less, unmarried, report governmental or no insurance prepregnancy, and report marijuana use postpartum. In the multivariate analysis, age less than or equal to 20 (P = .001), being unmarried (P = .023), and marijuana use postpartum (P = .034) remained associated with counseling against breastfeeding. Our results suggest that individuals are being counseled differently. Unmarried and young people (age <20 years) were more likely to report receiving counseling against breastfeeding with concurrent marijuana use. Given the growing national acceptability of marijuana use, the known benefits of breastfeeding, and the unclear risks of marijuana in human milk, there is a need to standardize counseling to avoid a missed opportunity to educate breastfeeding populations who use marijuana and to reduce the risk of counseling based on providers' personal attitudes and biases not aligned with evidence-based guidelines.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of midwifery & women's health",
+   "pmid": "38204436",
+   "doi": "10.1111/jmwh.13583",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38696343",
+   "engine": "pubmed",
+   "title": "Cigarette Smoking Among Pregnant Women During the Perinatal Period: Prevalence and Health Care Provider Inquiries - Pregnancy Risk Assessment Monitoring System, United States, 2021.",
+   "text": "Cigarette smoking during pregnancy increases the risk for pregnancy complications and adverse infant outcomes such as preterm delivery, restricted fetal growth, and infant death. Health care provider counseling can support smoking cessation. Data from the 2021 Pregnancy Risk Assessment Monitoring System were analyzed to estimate the prevalence of smoking before, during, and after pregnancy; quitting smoking during pregnancy; and whether health care providers asked about cigarette smoking before, during, and after pregnancy among women with a recent live birth. In 2021, the prevalence of cigarette smoking was 12.1% before pregnancy, 5.4% during pregnancy, and 7.2% during the postpartum period; 56.1% of women who smoked before pregnancy quit smoking while pregnant. Jurisdiction-specific prevalences of smoking ranged from 3.5% to 20.2% before pregnancy, 0.4% to 11.0% during pregnancy, and 1.0% to 15.1% during the postpartum period. Among women with a health care visit during the associated period, the percentage of women who reported that a health care provider asked about smoking was 73.7% at any health care visit before pregnancy, 93.7% at any prenatal care visit, and 57.3% at a postpartum checkup. Routine assessment of smoking behaviors among pregnant and postpartum women can guide the development and implementation of evidence-based tobacco control measures at the jurisdiction and health care-system level to reduce smoking among pregnant and postpartum women.",
+   "url": "",
+   "year": "2024",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "38696343",
+   "doi": "10.15585/mmwr.mm6808a1",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31460827",
+   "engine": "pubmed",
+   "title": "Intimate Partner Violence Before and During Pregnancy, and Prenatal Counseling Among Women with a Recent Live Birth, United States, 2009-2015.",
+   "text": "Background: Intimate partner violence (IPV) is a leading cause of injury for reproductive-aged women. Clinical guidelines exist to assist providers in counseling women for IPV, but information on provider counseling among pregnant women from population-based sources is limited. Materials and Methods: Data for 2009-2015 from 37 states and New York City participating in the Pregnancy Risk Assessment Monitoring System (PRAMS) were analyzed (n = 258,263). We compared prevalence estimates overall and by site, of physical IPV occurring before and/or during pregnancy, and prenatal counseling on physical IPV. Multivariable logistic regression was used to identify factors associated with receiving prenatal counseling on physical IPV. Results: Overall, 3.8% of women reported experiencing any physical IPV in the 12 months before and/or during pregnancy (range: 1.5% [Connecticut] to 7.2% [Mississippi]). Prevalence of prenatal IPV counseling was 51.0% (range: 30.2% [Utah] to 63.1% [New Mexico]). Receipt of prenatal counseling on depression predicted a fourfold increase in prevalence of receiving counseling on physical IPV (adjusted prevalence ratio [aPR] = 4.20, 95% confidence interval [CI]: 4.06-4.34). In addition, non-Hispanic black race versus non-Hispanic white race, and having less than a high school education were associated with higher prevalence of receipt of IPV counseling ([aPR = 1.16, 95% CI: 1.14-1.18] and [aPR = 1.11, 95% CI: 1.08-1.13], respectively). Conclusion: Almost 4% of women with a recent live birth reported physical IPV before and/or during pregnancy. Only half of women received counseling on IPV during prenatal care, with counseling rates varying widely among states. Increased adherence to guidelines for universal screening and counseling of women could ensure all women are offered appropriate support and referral.",
+   "url": "",
+   "year": "2019",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "31460827",
+   "doi": "10.1089/jwh.2018.7545",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:8257615",
+   "engine": "pubmed",
+   "title": "Alcohol use before and during pregnancy. PRAMS Working Group.",
+   "text": "A woman's excessive drinking during pregnancy can cause structural and behavioral abnormalities in her offspring. However, population-based data concerning maternal drinking behaviors are sparse. To describe drinking prevalences and patterns, we analyzed self-reported data from the Pregnancy Risk Assessment Monitoring Systems of Maine, Michigan, Oklahoma, and West Virginia. During 1988 and 1989, 6,319 mothers were surveyed two to six months after delivery; state-specific response rates ranged from 65.6% to 83.5%. We applied statistical weights to the sample from each state; thus, the results estimate state-specific prevalences. State-specific prevalences of drinking during the last three months of pregnancy were low: 6.8% to 15.1% of mothers reported light drinking (one to six drinks per week), 0.06% to 0.30% reported moderate drinking (seven to 13 drinks per week), and 0.03% to 0.13% reported heavy drinking (14 or more drinks per week). In contrast, prevalences of drinking during the three months before pregnancy were much higher: the range was 31.9% to 53.8% for light drinking, 1.6% to 3.0% for moderate drinking, and 0.6% to 1.3% for heavy drinking. State-specific prevalences of mothers who reported receiving prenatal counseling about alcohol's effects ranged from 66.3% to 75.0%. More heavy drinkers than light drinkers received counseling. These findings indicate that moderate and heavy drinking during late pregnancy is relatively rare. However, all levels of drinking near the time of conception are much higher, and these results suggest the need for research into methods of reducing drinking before pregnancy.",
+   "url": "",
+   "year": "1993",
+   "journal": "American journal of preventive medicine",
+   "pmid": "8257615",
+   "doi": null,
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39702995",
+   "engine": "pubmed",
+   "title": "Association Between Emotional Intimate Partner Violence Around the Time of Pregnancy and Postpartum Contraceptive Use: Results from the Pregnancy Risk Assessment Monitoring System 2016-2021.",
+   "text": "This study assessed the relationships between emotional intimate partner violence (IPV) before, during, and after pregnancy and postpartum contraceptive use. We used 2016-2021 Pregnancy Risk Assessment Monitoring System data from seven sites (n = 30,125). We used multivariable logistic regression to assess indicators of emotional IPV and provider counseling associated with postpartum contraceptive use. Emotional IPV 12 months before, during, and after pregnancy were all significantly associated with reduced odds of postpartum contraceptive use. Strengthening postpartum contraceptive services by integrating IPV prevention into care is an opportunity to improve the health of postpartum people.",
+   "url": "",
+   "year": "2026",
+   "journal": "Violence against women",
+   "pmid": "39702995",
+   "doi": "10.1016/j.ijgo.2004.08.002",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Intramural",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:33563096",
+   "engine": "pubmed",
+   "title": "Discordance Between Perinatal Alcohol Use Among Women and Provider Counseling for Alcohol Use: An Assessment of the Pregnancy Risk Assessment Monitoring System.",
+   "text": "In the United States, guidelines indicate all pregnant women should be screened for and counseled on alcohol use to prevent adverse perinatal outcomes due to alcohol consumption. The objective of this study was to describe sociodemographic factors associated with receipt of prenatal alcohol counseling and perinatal alcohol use among US women. State health departments collected data for the Pregnancy Risk Assessment Monitoring System Phase 7 during 2012-2015, and we restricted the sample to a complete case analysis (N = 135 111). The 3 dichotomous outcomes were preconception alcohol use (3 months before pregnancy), prenatal alcohol use (during last 3 months of pregnancy), and prenatal alcohol counseling. Predictor variables were age, race, Hispanic ethnicity, education, marital status, health insurance status, and previous live births. We estimated survey-weighted logistic regression models for each outcome. Half (56.0%) of pregnant women reported preconception alcohol use, 70.5% received prenatal alcohol counseling, and 7.7% reported prenatal alcohol use during the last 3 months of pregnancy. Black women were significantly less likely than White women (odds ratio [OR] = 0.49; 95% CI, 0.46-0.52) and Hispanic women were significantly less likely than non-Hispanic women (OR = 0.62; 95% CI, 0.58-0.66) to report preconception alcohol use. We found similar patterns for prenatal alcohol use among Black women. Black women were significantly more likely than White women (OR = 1.66; 95% CI, 1.55-1.77) and Hispanic women were significantly more likely than non-Hispanic women (OR = 1.51; 95% CI, 1.40-1.61) to receive prenatal alcohol counseling. We found similar patterns for age, education, and health insurance status. Disparities in alcohol counseling occurred despite the national recommendation for universal screening and counseling prenatally. Continued integration of universal screening for alcohol use during pregnancy is needed.",
+   "url": "",
+   "year": "2021",
+   "journal": "Public health reports (Washington, D.C. : 1974)",
+   "pmid": "33563096",
+   "doi": "10.1111/acer.13635",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33069872",
+   "engine": "pubmed",
+   "title": "Racial/Ethnic Differences in Prenatal and Postnatal Counseling About Maternal and Infant Health-Promoting Practices Among Teen Mothers.",
+   "text": "Disparities in perinatal counseling among all pregnant women exist, yet teen data are lacking. We evaluated racial/ethnic differences in (1) prenatal and (2) postnatal counseling of teen mothers. This retrospective cross-sectional study included Pregnancy Risk Assessment Monitoring System data from 2012-2016 and included mothers 19 years of age and younger. Counseling measures included tobacco, alcohol and illicit drugs, weight gain, HIV testing, influenza vaccination, breastfeeding, infant safe sleep, postpartum depression, and contraception. Bivariate associations of maternal/infant characteristics and counseling were estimated using χ2 tests. Multivariable logistic regression was used to assess the independent relationship between race/ethnicity and counseling. A weighted sample of 544,930 teen mothers was analyzed. Compared with non-Hispanic white (NHW) teens, non-Hispanic black teens were more likely to receive counseling on tobacco (adjusted odds ratio [aOR], 1.4; 95% confidence interval [CI], 1.10-1.77), alcohol (aOR, 1.77; 95% CI, 1.28-2.46), illicit drugs (aOR, 1.79; 95% CI, 1.33-2.41), and HIV testing (aOR, 1.62; 95% CI, 1.26-2.09). Compared with NHW teens, Hispanic teens were less likely to receive tobacco counseling (aOR, 0.78; 95% CI, 0.64-0.97) and more likely to receive influenza vaccine counseling (aOR, 1.44; 95% CI, 1.18-1.76). No difference was found in receipt of postnatal counseling. Racial/ethnic differences in receipt of perinatal counseling exist, with non-Hispanic black teens being more likely to receive counseling on substance use and HIV testing and Hispanic teens being more likely to receive influenza vaccine recommendations compared with NHW teens. Ongoing investigation is needed to understand drivers of these differences.",
+   "url": "",
+   "year": "2021",
+   "journal": "Journal of pediatric and adolescent gynecology",
+   "pmid": "33069872",
+   "doi": "10.1016/j.jpag.2020.10.002",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:16228791",
+   "engine": "pubmed",
+   "title": "Disparities in reported prenatal care advice from health care providers among women of Mexican origin in California.",
+   "text": "Poorer birth outcomes have been documented among U.S.-born women of Mexican descent when compared with Mexican immigrant women. Behavioral changes that are associated with acculturation may contribute to these deteriorating outcomes. Prenatal health promotion advice can alter prenatal risk behaviors. The growing diversity of the U.S. population during the 1990s heightens the importance of examining the cultural relevance of current health promotion practices. This study examines disparities in the reported receipt of health behavior advice during pregnancy among U.S.-born women of Mexican origin and Mexican immigrant women in California. Data for the analysis are from the 1994-95 California Pregnancy Risk Assessment Monitoring System. The study sample includes 1,423 women of Mexican descent. All participants had a live birth in California between January 1994 and December 1995. Women were interviewed about the prenatal counseling they received related to diet, smoking, and alcohol use. Logistic regression was used to analyze the likelihood of reporting advice after controlling for sociodemographic and health system characteristics. Immigrant women were more likely than the U.S.-born to report receipt of prenatal advice on smoking, alcohol, and diet (OR = 1.83, p < .05) despite evidence of the lower prevalence of related health risks among Mexican-born women. Culturally appropriate prenatal counseling would emphasize the maintenance of traditional protective behaviors among less acculturated foreign-born women, and the prevention or cessation of those risk behaviors among the more acculturated women.",
+   "url": "",
+   "year": "2001",
+   "journal": "Journal of immigrant health",
+   "pmid": "16228791",
+   "doi": "10.1023/A:1009561832643",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24843836",
+   "engine": "pubmed",
+   "title": "Disparities in intimate partner violence prenatal counseling: setting a baseline for the implementation of the Guidelines for Women's Preventive Services.",
+   "text": "Prenatal health care counseling is associated with positive health outcomes for mothers and infants. Moreover, pregnant women are considered a vulnerable population at risk of being victims of intimate partner violence. Pregnancy provides a unique opportunity to identify and refer women experiencing intimate partner violence to community resources; however, in prior research, most women reported that their prenatal care providers did not talk to them about intimate partner violence. Given the importance for providers to offer prenatal health care counseling on intimate partner violence, it is concerning that there is scant knowledge on Asian, Native Hawaiian, and other Pacific Islander mothers' experiences in this area. The study's objectives were (a) to determine the proportion of mothers who received prenatal health care counseling on intimate partner violence; and, (b) to examine racial differences of those who received prenatal health care counseling on intimate partner violence. Hawai'i's Pregnancy Risk Assessment Monitoring System (PRAMS) data from 2004-08 were analyzed for 8,120 mothers with information on receipt of intimate partner violence prenatal health care counseling. Overall, 47.7% of mothers were counseled on intimate partner violence. Compared to Whites, Native Hawaiians, Japanese, Chinese, and Koreans were significantly less likely to report receiving prenatal health care counseling in intimate partner violence, but the opposite association was observed for Samoans. Intimate partner violence continues to be a significant problem for women, thus, this study's findings may be used as important baseline data to measure the progress made given the implementation of the new Guidelines for Women's Preventive Services in intimate partner violence screening and counseling.",
+   "url": "",
+   "year": "2014",
+   "journal": "Hawai'i journal of medicine & public health : a journal of Asia Pacific Medicine & Public Health",
+   "pmid": "24843836",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31173804",
+   "engine": "pubmed",
+   "title": "Prevalence and maternal characteristics associated with receipt of prenatal care provider counseling about medications safe to take during pregnancy.",
+   "text": "Use of some medications during pregnancy can be harmful to the developing fetus, and discussion of the risks and benefits with prenatal care providers can provide guidance to pregnant women. We used Pregnancy Risk Assessment Monitoring System data collected for 2015 births aggregated from 34 US states (n = 40,480 women) to estimate the prevalence of self-reported receipt of prenatal care provider counseling about medications safe to take during pregnancy. We examined associations between counseling and maternal characteristics using adjusted prevalence ratios (aPR). The prevalence of counseling on medications safe to take during pregnancy was 89.2% (95% confidence interval [CI]: 88.7-89.7). Women who were nulliparous versus multiparous (aPR 1.03; 95% CI: 1.02-1.04), who used prescription medications before pregnancy versus those who did not, (aPR 1.03; 95% CI: 1.02-1.05), and who reported having asthma before pregnancy versus those who did not, (aPR 1.05; 95% CI: 1.01-1.08) were more likely to report receipt of counseling. There was no difference in counseling for women with pre-pregnancy diabetes, hypertension, and/or depression compared to those without. Women who entered prenatal care after the first trimester were less likely to report receipt of counseling (aPR 0.93; 95% CI: 0.91-0.96). Overall, self-reported receipt of counseling was high, with some differences by maternal characteristics. Although effect estimates were small, it is important to ensure that information is available to prenatal care providers about medication safety during pregnancy, and that messages are communicated to women who are or might become pregnant.",
+   "url": "",
+   "year": "2019",
+   "journal": "Preventive medicine",
+   "pmid": "31173804",
+   "doi": "10.2105/AJPH.2018.304563",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27473090",
+   "engine": "pubmed",
+   "title": "Health Behaviors Among Women Using Fertility Treatment.",
+   "text": "Objective To describe associated perinatal behaviors among women using fertility treatment. Methods Data were obtained for 12,197 Maryland women who delivered live neonates from 2004 to 2011 and completed the Pregnancy Risk Assessment Monitoring System survey postpartum. We conducted weighted descriptive and multivariable analyses. Results Among 1368 women using fertility treatments, 28.4 % did not take folic acid daily 1 month before pregnancy, 58.1 % consumed alcohol, 16.0 % were binge drinking, and 7.5 % smoked 3 months before pregnancy, and 12.9 % consumed alcohol and 3.7 % smoked during pregnancy. Additionally, among those who consumed alcohol and smoked before pregnancy, 36.0 % and 25.7 %, respectively, reported not receiving prenatal counseling about alcohol use and smoking. Lack of counseling for these women was higher than for women with unintended pregnancies who consumed alcohol (36.0 % vs. 26.3 %, P < .001) or smoked (25.7 % vs. 15.0 %, P < .001). Women using fertility treatments were less likely to have inadequate folic acid intake [adjusted odds ratio (aOR) 0.14, 95 % confidence interval (CI) 0.10-0.18), consume alcohol (aOR 0.52, 95 % CI 0.40-0.69), and smoke (aOR 0.35, 95 % CI 0.21-0.59) before pregnancy, and no statistically significant differences were found during pregnancy for alcohol consumption (aOR 0.89, 95 % CI 0.59-1.33) or smoking (aOR 0.64, 95 % CI 0.28-1.45) compared to women with unintended pregnancies. Conclusion A significant proportion of women using fertility treatments were not practicing recommended perinatal behaviors or receiving prenatal counseling on preventable risk factors. Ongoing counseling before and during pregnancy may be especially effective for optimizing healthy behaviors among these motivated women undergoing often stressful treatments for fertility.",
+   "url": "",
+   "year": "2016",
+   "journal": "Maternal and child health journal",
+   "pmid": "27473090",
+   "doi": "10.1007/s10995-016-2056-3",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42547493",
+   "engine": "pubmed",
+   "title": "Advice About Cannabis Use While Breastfeeding, Maternal Risk Perceptions, and Perinatal Cannabis Use: A Cross-Sectional Study of 2017-2021 PRAMS Data.",
+   "text": "Clinical guidelines discourage cannabis use during pregnancy and lactation. The extent to which prenatal advice about cannabis use while breastfeeding is associated with maternal risk perceptions and perinatal cannabis use, however, remains unclear. We analyzed 2017-2021 data from the Pregnancy Risk Assessment Monitoring System (PRAMS) from 10 U.S. sites that included questions on cannabis counseling, examining the association between prenatal advice received during prenatal care about cannabis use during pregnancy and lactation and perceived safety of cannabis use while breastfeeding and perinatal cannabis use patterns. We conducted descriptive analyses using weighted descriptive statistics and chi-square tests. Among the weighted sample (N = 794,866), 25.46% (95% CI: 24.32, 26.62) reported receiving advice. There were significant sociodemographic differences in women who reported they were advised against breastfeeding while using cannabis compared to those that were not advised. Women who were asked about breastfeeding intentions more frequently reported receiving advice (27.77% vs. 6.1%, p < 0.001). Women who received advice were also more likely to report that cannabis use while breastfeeding was not safe (p < 0.001). Prenatal counseling about cannabis use while breastfeeding remains limited but is associated with maternal risk perceptions. Strengthening patient-provider communication during prenatal care may improve maternal understanding of cannabis-related risks.",
+   "url": "",
+   "year": "2026",
+   "journal": "Substance use & misuse",
+   "pmid": "42547493",
+   "doi": "10.1080/10826084.2026.2710799",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42753239",
+   "engine": "pubmed",
+   "title": "Cannabis Use and Breastfeeding Initiation: Associations with Patterns, Perceived Risk, and Clinical Advice in a Multistate Pregnancy Risk Assessment Monitoring System Study (2017-2021).",
+   "text": "Despite increasing prevalence of perinatal cannabis use, little is known about how advice about cannabis use while breastfeeding at prenatal care visits is associated with breastfeeding initiation. We examined whether breastfeeding initiation varied by (1) maternal safety perceptions of cannabis use while breastfeeding, (2) perinatal cannabis use patterns, and (3) receipt of prenatal counseling regarding cannabis use. In this repeated cross-sectional study, we used 2017-2021 Pregnancy Risk Assessment Monitoring System data for 10 states that used the Marijuana Supplement. We further restricted the analytic sample to those respondents who reported any perinatal cannabis use. We calculated weighted prevalence estimates and used survey-weighted chi-square tests to assess differences in breastfeeding initiation by cannabis use pattern (prenatal only, postpartum only, or both), perceived safety of cannabis use while breastfeeding, and receipt of prenatal advice not to breastfeed if using cannabis. In the analytic sample (N = 52,577 live births), breastfeeding initiation was highest among those who reported postpartum-only cannabis use (89.52%; 95% CI: 82.01, 94.12) and lowest among those reporting both prenatal and postpartum cannabis use (71.88%, 95% CI: 63.25, 79.16). Breastfeeding initiation differed significantly by receipt of advice among women reporting postpartum-only cannabis use, with lower initiation among women who were advised against cannabis use while breastfeeding in comparison with those who were not advised (81.95% versus 94.07%; p = 0.004). Our findings underscore the importance of clinician counseling about cannabis use while breastfeeding. Future studies should examine communication strategies to discourage cannabis use while breastfeeding while simultaneously promoting breastfeeding as the best infant feeding choice.",
+   "url": "",
+   "year": "2026",
+   "journal": "Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine",
+   "pmid": "42753239",
+   "doi": "10.1177/15568253261490303",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:10728240",
+   "engine": "pubmed",
+   "title": "Correlates of drinking during the third trimester of pregnancy in Alaska.",
+   "text": "To examine characteristics related to drinking during pregnancy among a population-based sample of women. We analyzed data related to third-trimester drinking collected from the Alaska Pregnancy Risk Assessment Monitoring System (PRAMS). PRAMS used a population-based, stratified sampling design to survey 9733 of the approximately 44,000 live births to Alaska-resident women during 1991-1994. We defined regular drinking as one or more drinks per week on average during the third trimester. Analyses included bivariate and multivariate associations with any and regular drinking. Of women mailed a survey, 6973 responded and answered the questions related to alcohol consumption. Nine percent reported any drinking during the third trimester and 2.5% were regular third-trimester drinkers. The strongest risk factors for both any and regular third-trimester drinking were older age and marijuana or cocaine use. Other risk factors for any third-trimester drinking included prenatal cigarette smoking, greater education, non-Alaska Native race, the experience of significant life stressors, and residence in a community that did not restrict the sale of alcohol. Other risk factors for regular third-trimester drinking included prenatal cigarette smoking and the experience of domestic violence. Prenatal counseling regarding the effects of alcohol consumption during pregnancy and adequacy of prenatal care were not significantly associated with either outcome variable. Efforts to decrease prenatal alcohol consumption should be directed at older women and should address social determinants of health, such as education, domestic violence, drug use, and the availability of alcohol. In the absence of these efforts, prenatal alcohol education by health care providers may have little impact on pregnancy-related drinking.",
+   "url": "",
+   "year": "1997",
+   "journal": "Maternal and child health journal",
+   "pmid": "10728240",
+   "doi": "10.1023/a:1026221412765",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:30122667",
+   "engine": "pubmed",
+   "title": "Receipt of Prenatal Counseling among Health Center Patients.",
+   "text": "Health centers (HCs) funded by the Health Resources and Services Administration provide access to primary and preventive care to almost 26 million vulnerable or medically underserved people. Over half a million women receive prenatal care from those HCs annually, however little is known about their care. We used the 2014 Health Center Patient Survey and the 2013 Pregnancy Risk Assessment Monitoring System to report on rates of 10 prenatal counseling measures among low-income HC patients, compared with their counterparts from the general U.S. A majority of HC patients reported receiving counseling, ranging from 70% to 88% depending on the measure. Health center patients are receiving similar or better care than their national counterparts for several measures of prenatal care counseling, including seatbelt use, physical abuse, smoking, and HIV testing. Rates of counseling are comparable across groups for screening tests, signs of preterm labor, and depression. However, there may be room for improvement in counseling HC patients regarding breastfeeding, alcohol, and safe medications.",
+   "url": "",
+   "year": "2018",
+   "journal": "Journal of health care for the poor and underserved",
+   "pmid": "30122667",
+   "doi": "10.1353/hpu.2018.0063",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

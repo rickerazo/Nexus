@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "prenatal care",
+  "healthcare access",
+  "barriers to care",
+  "inadequate prenatal care",
+  "health insurance"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "sudden infant death",
+  "SIDS",
+  "infant mortality"
+ ],
+ "pubmed": [
+  "(\"prenatal care\"[tiab] OR \"inadequate prenatal care\"[tiab] OR \"Prenatal Care\"[Mesh]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+  "(\"healthcare access\"[tiab] OR \"barriers to care\"[tiab] OR \"Health Services Accessibility\"[Mesh] OR \"health insurance\"[tiab] OR Medicaid[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+  "(\"barriers to care\"[tiab] OR \"healthcare access\"[tiab] OR \"inadequate prenatal care\"[tiab] OR \"late prenatal care\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR \"infant mortality\"[tiab]) AND (\"PRAMS\"[tiab] OR \"case-control\"[tiab] OR cohort[tiab] OR \"risk factors\"[tiab])",
+  "(\"prenatal care\"[tiab] OR \"healthcare access\"[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (review[pt] OR \"systematic review\"[tiab] OR meta-analysis[tiab])"
+ ],
+ "web": [
+  "does lack of prenatal care increase risk of SIDS or sudden infant death",
+  "barriers to healthcare access during pregnancy and SUID risk"
+ ]
+}

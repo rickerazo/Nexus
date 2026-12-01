@@ -1,0 +1,276 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal alcohol\"[tiab] OR \"prenatal alcohol\"[tiab] OR alcohol[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR \"infant mortality\"[tiab]) AND (\"Safe Passage\"[tiab] OR \"Northern Plains\"[tiab] OR \"American Indian\"[tiab] OR \"population-based\"[tiab])",
+ "retrieved_at": "2026-12-01T01:42:34.105808Z",
+ "total": 46,
+ "results": [
+  {
+   "id": "pmid:40982398",
+   "engine": "pubmed",
+   "title": "Association of Umbilical Cord Blood Serotonin Levels with Neurodevelopmental Outcomes.",
+   "text": "Serotonin (5-hydroxytryptamine [5-HT]) plays an important role in early development, and fetal 5-HT has been reported to arise from placental and maternal sources. Previous human studies have established an association between maternal 5-HT levels and neurodevelopmental outcomes in populations with autism. In this study, we analyze umbilical cord blood and placental 5-HT levels at birth to further investigate the relationship of gestational 5-HT levels with birth outcomes and offspring cognitive development. Participants were enrolled in the Safe Passage Study conducted by the Prenatal Alcohol and SIDS and Stillbirth (PASS) Network. Infant cord blood and placental samples were collected postdelivery, and 5-HT levels were measured using high-performance liquid chromatography-fluorometric analysis. The Mullen Scales of Early Learning (MSEL) assessed child development at 12 months. Associations between 5-HT levels and birth outcomes or developmental outcomes were assessed using linear regression models. No significant association was found between cord blood (n = 418) and placental (n = 89) 5-HT levels. Preterm birth was associated with lower cord blood 5-HT levels, and increasing gestational age among full-term infants was associated with higher cord blood 5-HT levels. Cord blood 5-HT was significantly associated with the Mullen Scales of Early Learning Composite Score, and follow-up analyses revealed a significant association between cord blood 5-HT and fine motor skills. No association was found between placental 5-HT and the Mullen composite score. To our knowledge, this study is the first to evaluate the relationship between placental 5-HT levels and cord blood 5-HT levels at birth. The lack of association suggests that cord blood 5-HT levels are likely to be a better index of fetal 5-HT exposure. Associations between cord blood 5-HT and child cognitive development are consistent with previous studies showing an association between maternal 5-HT levels and neurodevelopmental trajectories. Further research is needed to better characterize these relationships and to elucidate the distinct contributions of maternal, placental, and fetal 5-HT sources across developmental time points.",
+   "url": "",
+   "year": "2026",
+   "journal": "Developmental neuroscience",
+   "pmid": "40982398",
+   "doi": "10.1159/000547803",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:30409237",
+   "engine": "pubmed",
+   "title": "Pre-loss personal factors and prolonged grief disorder in bereaved mothers.",
+   "text": "Identifying characteristics of individuals at greatest risk for prolonged grief disorder (PGD) can improve its detection and elucidate the etiology of the disorder. The Safe Passage Study, a study of women at high risk for sudden infant death syndrome (SIDS), prospectively examined the psychosocial functioning of women while monitoring their healthy pregnancies. Mothers whose infants died of SIDS were followed in bereavement. Pre-loss data were collected from 12 000 pregnant mothers and analyzed for their associations with grief symptoms and PGD in 50 mothers whose infants died from SIDS, from 2 to 48 months after their infant's death, focusing on pre-loss risk factors of anxiety, depression, alcohol use, maternal age, the presence of other living children in the home, and previous child loss. The presence of any four risk factors significantly predicted PGD for 24 months post-loss (p < 0.003); 2-3 risk factors predicted PGD for 12 months (p = 0.02). PGD rates increased in the second post-loss year, converging in all groups to approximately 40% by 3 years. Pre-loss depressive symptoms were significantly associated with PGD. Higher alcohol intake and older maternal age were consistently positively associated with PGD. Predicted risk scores showed good discrimination between PGD and no PGD 6-24 months after loss (C-statistic = 0.83). A combination of personal risk factors predicted PGD in 2 years of bereavement. There is a convergence of risk groups to high rates at 2-3 years, marked by increased PGD rates in mothers at low risk. The risk factors showed different effects on PGD.",
+   "url": "",
+   "year": "2019",
+   "journal": "Psychological medicine",
+   "pmid": "30409237",
+   "doi": "10.1017/S0033291718003264",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:36172920",
+   "engine": "pubmed",
+   "title": "Parental alcohol and drug abuse and offspring mortality by age 10: a population-based register study.",
+   "text": "Parental substance abuse (SA) of alcohol and drugs is associated with offspring mortality, including sudden infant death syndrome (SIDS), in infancy, but research on cause-specific mortality and mortality in later childhood is scarce. Using population-based register data on all births in Sweden in 1973-2013 (N = 4.2 million) and Cox regressions, we examined the associations of mother's and father's SA registered between 2 years before and 12 years after the child birth with offspring all-cause and cause-specific mortality in infancy and childhood. Parental SA was associated with increased offspring all-cause and natural-cause mortality in infancy, but not in the neonatal period, and with external-cause mortality in ages 1-9. Risk of SIDS was 130-280% higher in infants with parental SA compared to infants with no parental SA. Adjusting for parental socioeconomic and immigrant status and severe psychiatric disorders, paternal SA was associated with 66% higher mortality due to communicable diseases and infections in infancy, and both maternal and paternal SA were associated with 40-174% higher mortality due to accidents in infancy and in ages 1-9. The associations between parental SA and offspring mortality were similar for male and female offspring. Child mortality is rare in contemporary Sweden, and parental SA has variable associations with elevated offspring mortality throughout the first 10 years of life, excluding the neonatal period, which is indicative of insufficient recognition of children at risk. Preventive measures should be long-term and targeted to both parental and offspring behaviour.",
+   "url": "",
+   "year": "2022",
+   "journal": "European journal of public health",
+   "pmid": "36172920",
+   "doi": "10.1093/eurpub/ckac142",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:35231069",
+   "engine": "pubmed",
+   "title": "Trophoblast inclusions and adverse birth outcomes.",
+   "text": "Trophoblast inclusions-cross sections of abnormal trophoblast bilayer infoldings-have previously been associated with aneuploidy, placenta accreta, and prematurity. This study was conducted to establish the relationship between trophoblast inclusions and a range of placental, pregnancy, and birth outcomes in a patient population with high smoking and alcohol exposure. Specifically, we sought to evaluate the association between the presence of trophoblast inclusions and 1) three primary birth outcomes: full-term birth, preterm birth, and stillbirth; 2) gestational age at delivery; and 3) specific placental pathologies. Two slides containing chorionic villi were evaluated from 589 placentas that were collected from Stellenbosch University in Cape Town, South Africa as part of the prospective, multicenter cohort Safe Passage Study of the Prenatal Alcohol and SIDS and Stillbirth Network. The subsample included 307 full-term live births, 212 preterm live births, and 70 stillbirths. We found that the odds of identifying at least one trophoblast inclusion across two slides of chorionic villi was significantly higher for placentas from preterm compared to term liveborn deliveries (OR = 1.74; 95% CI: 1.22, 2.49, p = 0.002), with an even greater odds ratio for placentas from stillborn compared to term liveborn deliveries (OR = 4.95; 95% CI: 2.78, 8.80, p < 0.001). Gestational age at delivery was inversely associated with trophoblast inclusion frequency. Trophoblast inclusions were significantly associated with small for gestational age birthweight, induction of labor, villous edema, placental infarction, and inflammation of the chorionic plate. The novel associations that we report warrant further investigation in order to understand the complex network of biological mechanisms through which the factors that lead to trophoblast inclusions may influence or reflect the trajectory and health of a pregnancy. Ultimately, this line of research may provide critical insights that could inform both clinical and research applications.",
+   "url": "",
+   "year": "2022",
+   "journal": "PloS one",
+   "pmid": "35231069",
+   "doi": "10.1136/jcp.34.8.819",
+   "pub_types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:30245531",
+   "engine": "pubmed",
+   "title": "Bereaved mothers' attitudes regarding autopsy of their stillborn baby.",
+   "text": "Here we present additional information from the Safe Passage Study, where the effect of alcohol exposure during pregnancy on sudden infant death syndrome and stillbirth was investigated. To explore bereaved mothers' attitudes toward obtaining an autopsy on their stillborn baby, and the future implications of consenting or non-consenting to autopsy in retrospect. Demographic data was obtained by a questionnaire. A largely qualitative mixed-methods approach was used to meet the aims of the study, using an exploratory and descriptive research design to provide a detailed description of maternal attitudes. A semi-structured questionnaire based on information from literature and reflections on practice was administered during individual interviews. We interviewed 25 women who had had a recent stillbirth. The time interval between the time of consenting to autopsy and completing this study ranged from 6 to 18 months. Most participants reported that autopsy results provided peace of mind and helped alleviate their feelings of blame. Participants who were unable to comprehend the results reported negative reactions to receiving autopsy results. The majority of participants were of the opinion that they benefited from consenting to autopsy. Autopsy and the disclosure of its results generally contribute positively to coping following stillbirth.",
+   "url": "",
+   "year": "2017",
+   "journal": "South African journal of obstetrics and gynaecology (1999)",
+   "pmid": "30245531",
+   "doi": "10.1097/AOG.0b013e318200cb17",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34051121",
+   "engine": "pubmed",
+   "title": "Birth prevalence of congenital heart defects in Western Australia, 1990-2016.",
+   "text": "To describe the birth prevalence and characteristics of congenital heart defects in a geographically defined Australian population. This descriptive, population-based study examined congenital heart defects in live births, stillbirths and pregnancy terminations ascertained by the Western Australian Register of Developmental Anomalies, 1990-2016. Birth prevalence (per 1000 births) was stratified by severity, known cause, maternal and birth characteristics, and primary diagnosis; and prevalence ratios were calculated for Aboriginal versus non-Aboriginal births. Temporal trends in prevalence, diagnosis age and infant mortality were examined. For births 1990-2010 (allowing 6 years for complete case ascertainment by 2016), 6419 cases were identified; prevalence was 11.5 per 1000 births (95% confidence interval (CI), 11.2-11.8). Severe defects were ascertained in 2.5 per 1000 births (95% CI 2.4-2.7). Most cases were liveborn (5842, 91.0%), and 28.9% had other birth defects. Prevalence was slightly higher in Aboriginal births (prevalence ratio 1.1; 95% CI 1.0-1.2); and the infant mortality rate more than doubled (13.4% vs. 5.8%, P < 0.001). Prenatal diagnosis increased over time but, in remote areas, was significantly lower for Aboriginal versus non-Aboriginal cases (3.1% vs. 9.3%; P = 0.008). A cause was identified in 920 cases (14.3%), more often for severe defects (347, 24.4%); 63% of known causes were rare diseases. Congenital heart defects associated with fetal alcohol spectrum disorder were much more common in Aboriginal births (prevalence ratio 82; 95% CI 28-239). Earlier detection of congenital heart defects and improved survival has occurred over time, although discrepancies between ethnic groups and regions warrant further investigation and strategic action.",
+   "url": "",
+   "year": "2021",
+   "journal": "Journal of paediatrics and child health",
+   "pmid": "34051121",
+   "doi": "10.1111/jpc.15592",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31429860",
+   "engine": "pubmed",
+   "title": "Birth defects in Brazil: Outcomes of a population-based study.",
+   "text": "Birth defects (BDs) are functional and structural alterations in embryonic or fetal development. With an incidence of approximately 3-5%, BDs are a leading cause of infant mortality and lifelong disability. A population-based prospective case-control study was conducted for one year with 5204 infants, between March 1st, 2011 and February 29th, 2012 in the city of São José do Rio Preto, State of São Paulo, Brazil. The incidence of BDs was 3.2% [95% confidence interval (95%CI): 2.8-3.8%]. The most common congenital anomalies were heart diseases in isolation (11.2%; 95%CI: 7.3-16.9%) followed by Down syndrome (9.5%; 95%CI: 5.9-14.8%), neural tube defects (8.9%; 95%CI: 5.4-14.1), urinary tract anomalies (7.7%; 95%CI: 4.4-12.7%), and polydactyly (7.0%; 95%CI: 4.0-12.0%). The majority of mothers with Down syndrome babies had advanced age. Family members with the same BD, maternal alcohol consumption, gestational diabetes, and previous miscarriages were the most frequent risk factors. The results were similar to published data from other countries except for the incidence of Down syndrome, which was twice as high as reported by other authors and is probably due to the high sociocultural level of the region where the current study was performed, leading to pregnancies at older maternal age.",
+   "url": "",
+   "year": "2020",
+   "journal": "Genetics and molecular biology",
+   "pmid": "31429860",
+   "doi": "10.1590/1678-4685-GMB-2018-0186",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31022368",
+   "engine": "pubmed",
+   "title": "Diet Quality of Pregnant American Indian Women in the Northern Plains.",
+   "text": "We examined diet quality and intake of pregnancy-specific micronutrients among pregnant American Indian women in the Northern Plains. We conducted an analysis of nutrition data from the Prenatal Alcohol and SIDS and Stillbirth (PASS) Network Safe Passage Study and the PASS Diet Screener study (N = 170). Diet intake, including dietary supplementation, was assessed by using three 24-hour recalls conducted on randomly selected, nonconsecutive days. Diet intake data were averaged across the participant's recalls and scored for 2 dietary indices: the Healthy Eating Index 2010 (HEI-2010) and the Alternate Healthy Eating Index for Pregnancy (AHEI-P). We also assessed nutrient adequacy with Dietary Reference Intakes for pregnancy. On average, participants were aged 26.9 (standard deviation [SD], 5.5) years with a pre-pregnancy body mass index of 29.8 (SD, 7.5) kg/m2. Mean AHEI-P and HEI-2010 scores (52.0 [SD, 9.0] and 49.2 [SD, 11.1], respectively) indicated inadequate adherence to dietary recommendations. Micronutrient intake for vitamins D and K, choline, calcium, and potassium were lower than recommended, and sodium intake was higher than recommended. Our findings that pregnant American Indian women are not adhering to dietary recommendations is consistent with studies in other US populations. Identifying opportunities to partner with American Indian communities is necessary to ensure effective and sustainable interventions to promote access to and consumption of foods and beverages that support the adherence to recommended dietary guidelines during pregnancy.",
+   "url": "",
+   "year": "2019",
+   "journal": "Preventing chronic disease",
+   "pmid": "31022368",
+   "doi": "10.3945/jn.115.219634",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:40098994",
+   "engine": "pubmed",
+   "title": "Risk factors for small for gestational age as defined by a birthweight z-score below minus one: A prospective observational study.",
+   "text": "To determine the maternal risk factors for small-for-gestational-age newborns as defined by a birthweight z-score (BWZS) < -1.0. A prospective cohort study with recruitment from August 2007 to January 2015. Recruitment at a community health centre with assessments at Tygerberg Academic Hospital, Cape Town, South Africa. A largely homogeneous population in a low socioeconomic residential area in Cape Town. This study is a further analysis of the data of the Safe Passage Study which investigated whether exposure to alcohol and tobacco was associated with increased risk of stillbirth and sudden infant death syndrome (SIDS). Birthweight z-score < -1.0. Individual odds ratios (ORs), in descending order, were associated with smoking, drinking, and preeclampsia (2.45), previous stillbirth (1.85), smoking (including smokers only and drinkers who also smoked) (1.55), preeclampsia (1.52), smoking and drinking (does not include smokers only or drinkers only)(1.43), hypertension (1.28), drug use (1.24), drinking during pregnancy (including drinkers only and drinkers who also smoked) (1.18), thoughts of self-harm (1.13), and crowding (1.10). After multiple logistic regression, highly significant ORs were found for previous stillbirth (1.89), cigarette smoking (1.84), hypertension (1.40), education (0.94) and body mass index (BMI) (0.95). Thoughts of self-harm then had an OR of 1.08 (95% confidence interval (CI) 1.00-1.18). Previous stillbirth, cigarette smoking, hypertension, lesser education, and a lower BMI were associated with the highest risks for low BWZS.",
+   "url": "",
+   "year": "2024",
+   "journal": "Medical research archives",
+   "pmid": "40098994",
+   "doi": "10.1093/ije/30.1.81",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23439895",
+   "engine": "pubmed",
+   "title": "Maternal alcohol use and sudden infant death syndrome and infant mortality excluding SIDS.",
+   "text": "Improvements in the rate of infant mortality (death in first year of life) have not occurred in recent years. This study investigates the association between maternal alcohol-use disorder and sudden infant death syndrome (SIDS) and infant mortality not classified as SIDS using linked, population-based health and mortality data. Exposed mothers were identified through the presence of an International Classification of Diseases 9/10 alcohol diagnosis, a proxy for alcohol-use disorder, recorded on health, mental health, and/or drug and alcohol datasets (1983-2005). Comparison mothers without an alcohol diagnosis were frequency matched to exposed mothers on maternal age within maternal race and year of birth of their children. All offspring with their birth recorded on the Midwives Notification System compose the exposed (n = 21 841) and comparison (n = 56 054) cohorts. Cases of SIDS (n = 303) and infant mortality excluding SIDS (n = 598) were identified through linkage with the Western Australian Mortality Register. Analyses were conducted by using Cox regression and results presented as adjusted hazard ratios (aHRs) and 95% confidence intervals (CIs). The highest risk of SIDS occurred when a maternal alcohol diagnosis was recorded during pregnancy (aHR 6.92, 95% CI 4.02-11.90) or within 1 year postpregnancy (aHR 8.61, 95% CI 5.04-14.69). An alcohol diagnosis recorded during pregnancy more than doubled the risk of infant deaths (excluding SIDS) (aHR 2.35, 95% CI 1.45-3.83). Maternal alcohol-use disorder is attributable for at least 16.41% (95% CI 9.73%-23.69%) of SIDS and 3.40% (95% CI 2.28%-4.67%) of infant deaths not classified as SIDS. Maternal alcohol-use disorder is a significant risk factor for SIDS and infant mortality excluding SIDS.",
+   "url": "",
+   "year": "2013",
+   "journal": "Pediatrics",
+   "pmid": "23439895",
+   "doi": "10.1542/peds.2012-1907",
+   "pub_types": [
+    "Journal Article",
+    "Randomized Controlled Trial",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:22708221",
+   "engine": "pubmed",
+   "title": "Maternal smoking and alcohol consumption during pregnancy as risk factors for sudden infant death.",
+   "text": "A population based case control study was conducted to examine alcohol consumption and maternal smoking during pregnancy and the risk of SIDS in an Irish population. Each SIDS case (n = 287) was compared with control infants (n = 832) matched for date and place of birth for infants born from 1994 to 2001. Conditional logistic regression was used to investigate differences between Cases and Controls establishing Odds Ratio's (OR) and 95% Confidence Intervals (CI). Mothers who smoked were 3 times more likely to have a SIDS Case, and a dose response effect was apparent, with mothers smoking 1-10 cigarettes/day OR 2.93 (CI 1.50-5.71), and those smoking > 10 cigarettes/day OR 4.36 (CI 2.50-7.61). More Case mothers consumed alcohol during pregnancy than Control mothers and, within drinkers, the amount of alcohol consumed was also greater (p < 0.05). A dose response with frequency of drinking was apparent. The adjusted odds ratio for those consuming alcohol in all three trimesters was 3.59 (CI:1.40-9.20). Both of these risk factors are modifiable and need to be incorporated into antenatal education from a SIDS point of view.",
+   "url": "",
+   "year": "2012",
+   "journal": "Irish medical journal",
+   "pmid": "22708221",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36214396",
+   "engine": "pubmed",
+   "title": "The tragedy of smoking, alcohol, and multiple substance use during pregnancy.",
+   "text": "Antenatal substance use is a significant public health concern in South Africa (SA). Information on smoking, drinking and drug use during pregnancy was collected prospectively for the Safe Passage Study of the PASS (Prenatal Alcohol in Sudden infant death syndrome and Stillbirth) Network. Data from 4 926 pregnant women in a community near Tygerberg Academic Hospital, Cape Town, were examined to determine whether associations between different substance use groups and postnatal infant outcomes at birth and 1 year were significant. Gestational age (GA) was determined by earliest ultrasound. Maternal data were collected at enrolment or first antenatal visit. Substance use data were obtained at up to four occasions. Birthweight data were derived from medical records, and birthweight z-scores (BWZs) were specifically calculated using INTERGROWTH-21st study data. Statistical analyses were done with Statistica version 13.  Results. Women who used more substances enrolled later, were younger, and had smaller mid-upper arm circumferences (MUACs), less education and lower monthly income than women who used no substances (control group). Infants born to women who used more substances had lower GA at delivery, birthweight and BWZ than infants from the control group. At 1 year, infants born to women who used more substances had a lower weight, shorter length and smaller head circumference. Education was positively associated with all infant outcomes at birth and 1 year. MUAC was positively associated with infant BWZ, and weight and length at 1 year. Income was negatively associated with BWZ, but positively associated with all 1-year outcomes. Substance use during pregnancy affects infant outcomes at birth and 1 year of age. The addictive properties of substance use make cessation difficult, so prevention strategies should be implemented long before pregnancy. Higher maternal education, associated with better infant outcomes at birth and 1 year and acting as a countermeasure to substance use, is of paramount importance.",
+   "url": "",
+   "year": "2022",
+   "journal": "South African medical journal = Suid-Afrikaanse tydskrif vir geneeskunde",
+   "pmid": "36214396",
+   "doi": "10.7196/SAMJ.2020.v110i11.14667",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:30833637",
+   "engine": "pubmed",
+   "title": "Fetal heart rate, heart rate variability, and heart rate/movement coupling in the Safe Passage Study.",
+   "text": "To determine normative values for heart rate patterns in healthy fetuses. This research is from the Safe Passage Study conducted by the Prenatal Alcohol and SIDS and Stillbirth (PASS) Network. A standardized protocol assessed fetal heart rate (FHR), heart rate variability (HRV), and movement from 1655 fetuses at three-time points during gestation (20-24 weeks, 28-32 weeks, 34-38 weeks gestation). FHR decreased while HRV increased over gestation. At the latter two ages, males had significantly lower FHR than females while there were no sex differences in FHR at 20-24 weeks. When accounting for the fetal state during late gestation (34-28 weeks), we found that males had significantly lower FHR than females in the active fetal state only. Results demonstrate significant state, gestational age, and sex-related changes in cardiac activity, somatic activity, and autonomic function as the fetus approaches birth.",
+   "url": "",
+   "year": "2019",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "30833637",
+   "doi": "10.1038/s41372-019-0342-9",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:25131605",
+   "engine": "pubmed",
+   "title": "The safe passage study: design, methods, recruitment, and follow-up approach.",
+   "text": "The Safe Passage Study is a large, prospective, multidisciplinary study designed to (1) investigate the association between prenatal alcohol exposure, sudden infant death syndrome (SIDS), and stillbirth, and (2) determine the biological basis of the spectrum of phenotypic outcomes from exposure, as modified by environmental and genetic factors that increase the risk of stillbirth, SIDS, and in surviving children, fetal alcohol spectrum disorders. The results provided are based on an interim assessment of 6004 women enrolled, out of the 12,000 projected, from the Northern Plains, US, and Cape Town, South Africa, areas known to be of high risk for maternal drinking during pregnancy. Research objectives, study design, and descriptive statistics, including consent, recruitment, and retention information, are provided. Overall visit compliance is 87%, and includes prenatal, delivery/newborn, and postnatal contacts through 1 year post-delivery. Pregnancy outcome ascertainment is 98% prior to medical chart review; less than 2% of women withdraw. Consent for the use of DNA and placental tissue exceed 94%, and consent to participate in the autopsy portion of the study is 71%. The Safe Passage Study is the first multi-site study of SIDS and stillbirth to integrate prospectively collected exposure information with multidisciplinary biological information in the same maternal and fetal/infant dyad using a common protocol. Essential components of the study design and its success are close ties to the community and rigorous systems and processes to ensure compliance with the study protocol and procedures.",
+   "url": "",
+   "year": "2014",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "25131605",
+   "doi": "10.1111/ppe.12136",
+   "pub_types": [
+    "Journal Article",
+    "Multicenter Study",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:32140668",
+   "engine": "pubmed",
+   "title": "Concurrent prenatal drinking and smoking increases risk for SIDS: Safe Passage Study report.",
+   "text": "Sudden infant death syndrome (SIDS) is the leading cause of postneonatal mortality. Although the rate has plateaued, any unexpected death of an infant is a family tragedy thus finding causes and contributors to risk remains a major public health concern. The primary objective of this investigation was to determine patterns of drinking and smoking during pregnancy that increase risk of SIDS. The Safe Passage Study was a prospective, multi-center, observational study with 10,088 women, 11,892 pregnancies, and 12,029 fetuses, followed to 1-year post delivery. Subjects were from two sites in Cape Town, South Africa and five United States sites, including two American Indian Reservations. Group-based trajectory modeling was utilized to categorize patterns of drinking and smoking exposure during pregnancy. One-year outcome was ascertained in 94·2% infants, with 28 SIDS (2·43/1000) and 38 known causes of death (3·30/1000). The increase in relative risk for SIDS, adjusted for key demographic and clinical characteristics, was 11·79 (98·3% CI: 2·59-53·7, p < 0·001) in infants whose mothers reported both prenatal drinking and smoking beyond the first trimester, 3.95 (98·3% CI: 0·44-35·83, p = 0·14), for drinking only beyond the first trimester and 4·86 (95% CI: 0·97-24·27, p = 0·02) for smoking only beyond the first trimester as compared to those unexposed or reported quitting early in pregnancy. Infants prenatally exposed to both alcohol and cigarettes continuing beyond the first trimester have a substantially higher risk for SIDS compared to those unexposed, exposed to alcohol or cigarettes alone, or when mother reported quitting early in pregnancy. Given that prenatal drinking and smoking are modifiable risk factors, these results address a major global public health problem. National Institute on Alcohol Abuse and Alcoholism, Eunice Kennedy Shriver National Institute of Child Health and Human Development, and the National Institute on Deafness and Other Communication Disorders.",
+   "url": "",
+   "year": "2020",
+   "journal": "EClinicalMedicine",
+   "pmid": "32140668",
+   "doi": "10.1016/j.eclinm.2019.100247",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:28326963",
+   "engine": "pubmed",
+   "title": "The Stillbirth Classification System for the Safe Passage Study.",
+   "text": "Objective Describe the classification system for assigning the cause of stillbirth in the Safe Passage Study, an international, multi-institutional, prospective analysis conducted by the NIAAA/NICHD-funded Prenatal Alcohol in SIDS and Stillbirth (PASS) Research Network. The study mission is to determine the role of prenatal alcohol and/or cigarette smoke exposure in adverse pregnancy outcomes, including stillbirth, in a high-risk cohort of 12,000 maternal/fetal dyads. Methods The PASS Network classification system is based upon 5 \"sites of origin\" for cause of stillbirth, further subdivided into mechanism subcategories; both are employed to assign an ultimate cause of death. Each PASS stillbirth was assigned a cause of death and status of sporadic versus recurrent. Adjudication involved review of maternal and obstetrical records; fetal autopsy and placental findings; and required complete consensus in each case. Two published classification systems, ie, INCODE and ReCoDe, were used for comparison. Results Causes of stillbirth classified were fetal (26%), placental (53%), external (5%), and undetermined (16%). Nine cases (47%) had placental causes of death due to maternal disorders that carry recurrence risks. There was full agreement for cause of death across the 3 classification systems in 26% of cases and partial agreement among them in 42% of cases. Conclusions The proposed PASS schema employs a user-friendly classification that provides comparable information to previously published systems. Advantages include its simplicity, mechanistic formulations, tight clinicopathologic integration, provision for an undetermined category, and its wide applicability to perinatal mortality review boards with access to information routinely collected during clinicopathologic evaluations.",
+   "url": "",
+   "year": "2017",
+   "journal": "Pediatric and developmental pathology : the official journal of the Society for Pediatric Pathology and the Paediatric Pathology Society",
+   "pmid": "28326963",
+   "doi": "10.1177/1093526616686251",
+   "pub_types": [
+    "Clinical Trial",
+    "Journal Article",
+    "Multicenter Study"
+   ]
+  },
+  {
+   "id": "pmid:33776893",
+   "engine": "pubmed",
+   "title": "Nicotinic Receptors in the Brainstem Ascending Arousal System in SIDS With Analysis of Pre-natal Exposures to Maternal Smoking and Alcohol in High-Risk Populations of the Safe Passage Study.",
+   "text": "Pre-natal exposures to nicotine and alcohol are known risk factors for sudden infant death syndrome (SIDS), the leading cause of post-neonatal infant mortality. Here, we present data on nicotinic receptor binding, as determined by 125I-epibatidine receptor autoradiography, in the brainstems of infants dying of SIDS and of other known causes of death collected from the Safe Passage Study, a prospective, multicenter study with clinical sites in Cape Town, South Africa and 5 United States sites, including 2 American Indian Reservations. We examined 15 pons and medulla regions related to cardiovascular control and arousal in infants dying of SIDS (n = 12) and infants dying from known causes (n = 20, 10 pre-discharge from time of birth, 10 post-discharge). Overall, there was a developmental decrease in 125I-epibatidine binding with increasing postconceptional age in 5 medullary sites [raphe obscurus, gigantocellularis, paragigantocellularis, centralis, and dorsal accessory olive (p = 0.0002-0.03)], three of which are nuclei containing serotonin cells. Comparing SIDS with post-discharge known cause of death (post-KCOD) controls, we found significant decreased binding in SIDS in the nucleus pontis oralis (p = 0.02), a critical component of the cholinergic ascending arousal system of the rostral pons (post-KCOD, 12.1 ± 0.9 fmol/mg and SIDS, 9.1 ± 0.78 fmol/mg). In addition, we found an effect of maternal smoking in SIDS (n = 11) combined with post-KCOD controls (n = 8) on the raphe obscurus (p = 0.01), gigantocellularis (p = 0.02), and the paragigantocellularis (p = 0.002), three medullary sites found in this study to have decreased binding with age and found in previous studies to have abnormal indices of serotonin neurotransmission in SIDS infants. At these sites, 125I-epibatidine binding increased with increasing cigarettes per week. We found no effect of maternal drinking on 125I-epibatidine binding at any site measured. Taken together, these data support changes in nicotinic receptor binding related to development, cause of death, and exposure to maternal cigarette smoking. These data present new evidence in a prospective study supporting the roles of developmental factors, as well as adverse exposure on nicotinic receptors, in serotonergic nuclei of the rostral medulla-a finding that highlights the interwoven and complex relationship between acetylcholine (via nicotinic receptors) and serotonergic neurotransmission in the medulla.",
+   "url": "",
+   "year": "2021",
+   "journal": "Frontiers in neurology",
+   "pmid": "33776893",
+   "doi": "10.1021/jm040219e",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:12460095",
+   "engine": "pubmed",
+   "title": "Risk factors for sudden infant death syndrome among northern plains Indians.",
+   "text": "Sudden infant death syndrome (SIDS) is a leading cause of postneonatal mortality among American Indians, a group whose infant death rate is consistently above the US national average. To determine prenatal and postnatal risk factors for SIDS among American Indians. Population-based case-control study of 33 SIDS infants and 66 matched living controls among American Indians in South Dakota, North Dakota, Nebraska, and Iowa enrolled from December 1992 to November 1996 and investigated using standardized parental interview, medical record abstraction, autopsy protocol, and infant death review. Association of SIDS with maternal socioeconomic and behavioral factors, health care utilization, and infant care practices. The proportions of case and control infants who were usually placed prone to sleep (15.2% and 13.6%, respectively), who shared a bed with parents (59.4% and 55.4%), or whose mothers smoked during pregnancy (69.7% and 54.6%) were similar. However, mothers of 72.7% of case infants and 45.5% of control infants engaged in binge drinking during pregnancy. Conditional logistic regression revealed significant associations between SIDS and 2 or more layers of clothing on the infant (adjusted odds ratio [aOR], 6.2; 95% confidence interval [CI], 1.4-26.5), any visits by a public health nurse (aOR, 0.2; 95% CI, 0.1-0.8), periconceptional maternal alcohol use (aOR, 6.2; 95% CI, 1.6-23.3), and maternal first-trimester binge drinking (aOR, 8.2; 95% CI, 1.9-35.3). Public health nurse visits, maternal alcohol use during the periconceptional period and first trimester, and layers of clothing are important risk factors for SIDS among Northern Plains Indians. Strengthening public health nurse visiting programs and programs to reduce alcohol consumption among women of childbearing age could potentially reduce the high rate of SIDS.",
+   "url": "",
+   "year": "2002",
+   "journal": "JAMA",
+   "pmid": "12460095",
+   "doi": "10.1001/jama.288.21.2717",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  }
+ ],
+ "note": ""
+}

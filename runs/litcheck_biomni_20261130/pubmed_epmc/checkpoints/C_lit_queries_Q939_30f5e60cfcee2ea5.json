@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "socioeconomic status",
+  "poverty",
+  "income",
+  "deprivation",
+  "maternal education",
+  "Medicaid"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "SIDS",
+  "sudden infant death"
+ ],
+ "pubmed": [
+  "(\"socioeconomic status\"[tiab] OR \"Socioeconomic Factors\"[Mesh] OR poverty[tiab] OR income[tiab] OR deprivation[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR \"sudden infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+  "(\"socioeconomic status\"[tiab] OR poverty[tiab] OR deprivation[tiab] OR income[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (review[pt] OR \"systematic review\"[tiab] OR meta-analysis[tiab])",
+  "(\"maternal education\"[tiab] OR Medicaid[tiab] OR \"socioeconomic status\"[tiab] OR poverty[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (\"neighborhood\"[tiab] OR \"area-level\"[tiab] OR disparities[tiab] OR race[tiab] OR ethnicity[tiab])",
+  "(deprivation[tiab] OR income[tiab] OR \"socioeconomic status\"[tiab]) AND (\"sudden infant death\"[tiab] OR SUID[tiab]) AND (incidence[tiab] OR trends[tiab] OR cohort[tiab] OR \"population-based\"[tiab])"
+ ],
+ "web": [
+  "does poverty or income increase risk of SIDS sudden infant death",
+  "socioeconomic status and sudden unexpected infant death SUID rates"
+ ]
+}

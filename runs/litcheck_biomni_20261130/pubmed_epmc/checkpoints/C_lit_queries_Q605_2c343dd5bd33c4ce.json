@@ -1,0 +1,25 @@
+{
+ "exposure_terms": [
+  "breastfeeding",
+  "breast feeding",
+  "formula feeding",
+  "infant feeding",
+  "bottle feeding"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden infant death",
+  "SIDS",
+  "sudden unexpected infant death"
+ ],
+ "pubmed": [
+  "(breastfeeding OR \"breast feeding\"[tiab] OR \"Breast Feeding\"[Mesh]) AND (SIDS OR \"sudden infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+  "(breastfeeding OR \"breast feeding\"[tiab] OR \"formula feeding\"[tiab] OR \"bottle feeding\"[tiab]) AND (SIDS OR \"sudden infant death\"[tiab]) AND (meta-analysis[pt] OR systematic review[tiab])",
+  "(\"infant feeding\"[tiab] OR breastfeeding OR \"formula feeding\"[tiab]) AND (SUID OR \"sudden unexpected infant death\"[tiab]) AND (duration OR exclusive OR dose-response)",
+  "(breastfeeding OR \"breast feeding\"[tiab]) AND (SUID OR SIDS) AND (\"bed sharing\"[tiab] OR \"safe sleep\"[tiab] OR recommendations[tiab])"
+ ],
+ "web": [
+  "does breastfeeding reduce risk of SIDS",
+  "formula feeding vs breastfeeding sudden infant death SUID risk"
+ ]
+}

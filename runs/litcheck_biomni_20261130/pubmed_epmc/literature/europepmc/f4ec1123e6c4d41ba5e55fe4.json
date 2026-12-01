@@ -1,0 +1,329 @@
+{
+ "engine": "europepmc",
+ "query": "(\"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\") AND (\"gestational weight gain\" OR \"weight gain\") AND (\"sudden infant death\" OR SUID OR SIDS)",
+ "retrieved_at": "2026-12-01T02:16:42.939007Z",
+ "total": 24,
+ "results": [
+  {
+   "id": "pmid:40111587",
+   "engine": "europepmc",
+   "title": "Association Between Infant-Mother Room-Sharing and Symptoms of Postpartum Depression: A Population-Based Study.",
+   "text": "Objectives This study aimed to (1) examine the relationship between infant-mother room-sharing and postpartum depression (PPD) symptoms and (2) determine whether the relationship between infant-mother room-sharing and PPD symptoms varies by other maternal or infant characteristics. Methods This cross-sectional study utilized de-identified secondary data from the 2016-2019 Pregnancy Risk Assessment and Monitoring System (PRAMS) (N=105,144). Frequencies and percentages were used to describe the characteristics of the study sample. Rao-Scott chi-square tests were used to examine differences in PPD symptoms and infant-mother room-sharing by maternal and infant characteristics. Multivariable logistic regression was performed to examine the independent association between infant sleeping arrangements and PPD symptoms. Pairwise interaction between infant sleeping arrangement and each covariate were included in the regression model, and stratified analyses were performed for variables with significant pairwise interactions. Results The prevalence of PPD symptoms was 11.7%, and 79.5% reported that their infant sleeps in the same room. Significant pairwise interactions were found between infant-mother room-sharing and marital status, education, insurance, and receipt of WIC food assistance on PPD symptoms. The odds of having PPD symptoms were higher in those whose infants shared the same room compared to those whose infants slept in a different room. However, the observed association was present only in the subgroups of participants who were married, had greater than a high school level of education, had private insurance, and did not receive WIC food assistance during pregnancy. Conclusions for practice Findings suggest that infant-mother room-sharing is independently associated with increased odds of PPD symptoms.",
+   "url": "https://europepmc.org/article/MED/40111587",
+   "year": "2025",
+   "journal": "Maternal and child health journal",
+   "pmid": "40111587",
+   "doi": "10.1007/s10995-025-04073-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41633278",
+   "engine": "europepmc",
+   "title": "COVID-19 vaccination during or just prior to pregnancy and hypertensive disorders of pregnancy.",
+   "text": "Hypertensive disorders of pregnancy (HDP) are leading causes of maternal and fetal morbidity/mortality. To identify potential safety concerns, we evaluated whether COVID-19 vaccination during pregnancy or within 30 days of last menstrual period was associated with self-reported HDP. We also evaluated HDP risk associated with COVID-19 illness during pregnancy. We conducted a matched cohort study using data from the Centers for Disease Control and Prevention's COVID-19 Vaccine Pregnancy Registry (C19VPR; vaccinated) and Pregnancy Risk Assessment Monitoring System (PRAMS; unvaccinated). Participants included nulliparous women with singleton pregnancies ending in livebirth (C19VPR, December 2020-March 2022; PRAMS, 2019-2021). Participants were matched by age group, race/ethnicity, and gestational age at delivery. We estimated relative risk (RR) for self-reported HDP by vaccination status using Poisson regression, adjusting for confounders. We tested for effect modification by vaccine manufacturer and vaccination timing (<20 or ≥ 20 weeks' gestation). Among matched pairs with data on self-reported COVID-19 illness in pregnancy, we estimated risk of HDP by illness status. Of 8030 eligible C19VPR participants, 8024 (99.9%) were matched to a PRAMS participant. Most C19VPR participants delivered in 2021 (98.9%); PRAMS participants delivered predominantly in 2020 (54.5%) and 2019 (17.4%). Adjusted RR for HDP was 1.24 (95% confidence interval [CI]: 1.08, 1.43) among C19VPR versus PRAMS participants. We observed no effect modification. Results of an analysis restricted to matched pairs who delivered in 2021 (n = 2231) were similar. Among matched pairs (n = 4039) with data on COVID-19 illness in pregnancy, adjusted RR for HDP was 1.28 (95%CI: 1.02, 1.60) for those reporting illness compared with no illness. Risk of HDP was higher among COVID-19 vaccinated compared to unvaccinated women; however, the two groups were sampled from different cohorts. Risk was similar to those who reported COVID-19 illness. Given cohort differences, the associations observed cannot be considered causal; updated assessments of HDP risks after illness and vaccination would be useful.",
+   "url": "https://europepmc.org/article/MED/41633278",
+   "year": "2026",
+   "journal": "Vaccine",
+   "pmid": "41633278",
+   "doi": "10.1016/j.vaccine.2026.128268",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39594912",
+   "engine": "europepmc",
+   "title": "Evaluating Educational Patterns and Methods in Infant Sleep Care: Trends, Effectiveness, and Impact in Home Settings-A Systematic Review.",
+   "text": "Background Sleep care is crucial for the health and development of infants, with proper sleep patterns reducing the risk of sudden infant death syndrome (SIDS) and other sleep-related incidents. Educational interventions targeting caregivers are essential in promoting safe sleep practices. Methods This systematic review adhered to PRISMA guidelines, searching databases such as PubMed, MEDLINE, Scopus, and the Cochrane Library. Inclusion criteria focused on studies involving home-based interventions for infants aged 0-12 months, including parental education and behavioral interventions. Exclusion criteria included studies in clinical settings and non-peer-reviewed articles. Data extraction and synthesis were performed by two independent reviewers, using a narrative approach to categorize interventions and outcomes. Results Twenty-three studies met the inclusion criteria. Key findings indicate that home-based educational interventions, including hospital-based programs, home visits, and mobile health technologies, significantly improve parental knowledge and adherence to safe sleep practices. These interventions also enhance parental satisfaction and contribute positively to infant health outcomes. Conclusions Educational interventions have demonstrated effectiveness in promoting safe sleep practices among caregivers, particularly in home settings. These interventions, including hospital-based programs, home visits, and digital tools, improve parental knowledge, adherence to guidelines, and overall satisfaction. The impact is evident in the reduction of unsafe sleep behaviors and enhanced infant health outcomes. However, variability in the intervention methods and delivery, cultural contexts, and geographic focus suggest a need for more tailored, long-term, and comprehensive studies. Future research should standardize outcome measures and assess the sustained impact of these educational strategies on infant sleep patterns and caregiver practices over time. This will provide deeper insights into the trends and long-term effectiveness of educational patterns and methods in diverse home environments.",
+   "url": "https://europepmc.org/article/MED/39594912",
+   "year": "2024",
+   "journal": "Children (Basel, Switzerland)",
+   "pmid": "39594912",
+   "doi": "10.3390/children11111337",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35368552",
+   "engine": "europepmc",
+   "title": "Electronic Nicotine Delivery Systems (ENDS) Use and Pregnancy II: Perinatal Outcomes Following ENDS Use During Pregnancy.",
+   "text": "Purpose of review This review examines the risk of adverse perinatal outcomes following electronic nicotine delivery system (ENDS) use during pregnancy, and considers whether there are sufficient data to support ENDS as a harm reduction approach during pregnancy. Recent findings Seven papers assessed perinatal outcomes following ENDS use during pregnancy. There was evidence that ENDS use was associated with increased risk for some adverse perinatal outcomes (e.g., small for gestational age). However, the repeated use of data sets, insufficient data (e.g., timing of ENDS use, type of ENDS products used), and limited samples size, contributed to mixed findings on the degree to which ENDS use (alone or in combination with combustible cigarettes (CC)) impacts the risk of adverse perinatal outcomes relative to CC smoking alone. Summary The current data are still insufficient to support ENDS as a harm reduction approach, though findings do warrant concern and more detailed investigation of ENDS use during pregnancy. Future research directions, as well as implications for clinical recommendations and tobacco regulatory science are discussed.",
+   "url": "https://europepmc.org/article/MED/35368552",
+   "year": "2021",
+   "journal": "Current addiction reports",
+   "pmid": "35368552",
+   "doi": "10.1007/s40429-021-00381-9",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:28841089",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence, Small for Gestational Age Birth and Cigarette Smoking in the Pregnancy Risk Assessment Monitoring System.",
+   "text": "Background Exposure to intimate partner violence (IPV) in the perinatal period is associated with obstetric complications, poor maternal mental health, neonatal complications, and increased risk of infant mortality and morbidity. Less is known about how IPV may influence small for gestational age (SGA) birth. Materials and methods Data were obtained for 231,081 United States mothers who delivered neonates from 2004 to 2011 and completed the Pregnancy Risk Assessment Monitoring System survey 2-9 months after delivery. Weighted descriptive statistics and multivariate logistic regression models were used. Results IPV in the year before or during pregnancy was related to SGA bivariately (odds ratio 1.39, 95% confidence interval [CI] 1.28, 1.51), and after adjustment for demographic and obstetric factors, this association attenuated after further adjustment for perinatal smoking patterns, (adjusted odds ratio [aOR] 1.06, 95% CI 0.97, 1.15). Compared with nonabused women, women experiencing perinatal IPV were more than twice as likely to smoke before pregnancy (aOR 2.34, 95% CI 2.19, 2.49), and nearly 1.5 times as likely to report sustained smoking into the last 3 months of pregnancy (aOR 1.45, 95% CI 1.32, 1.59). In turn, among prepregnancy smokers, sustained smoking was associated with delivery of a SGA neonate (aOR 1.87, 95% CI 1.72, 2.03), fully attenuating the association of perinatal IPV with SGA. Conclusion Women who experienced perinatal IPV were significantly more likely to smoke prepregnancy and sustain smoking into the last 3 months of pregnancy. Through behavioral and physiological pathways, smoking cessation may be uniquely challenging for women experiencing IPV, yet critical to address clinically to mitigate risk for SGA.",
+   "url": "https://europepmc.org/article/MED/28841089",
+   "year": "2018",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "28841089",
+   "doi": "10.1089/jwh.2017.6322",
+   "pub_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:37099508",
+   "engine": "europepmc",
+   "title": "Where are the data linking infant outcomes, breastfeeding and medicine exposure? A systematic scoping review.",
+   "text": "Introduction Information on the impact of medicines on breastfeeding and the breastfed infant remains scarce. The aims of this review were to identify databases and cohorts holding this information, and pinpoint current information and research deficits. Method We searched 12 electronic databases, including PubMed/ Medline and Scopus, using a combination of controlled vocabulary (MeSH terms) and free text terms. We included studies reporting data from databases with information on breastfeeding, medicines exposure, and infant outcomes. We excluded studies not reporting all three parameters. Two reviewers independently selected papers and extracted data using a standardised spreadsheet. Risk of bias was assessed. Recruited cohorts with relevant information were tabulated separately. Discrepancies were resolved by discussion. Results From 752 unique records, 69 studies were identified for full review. Eleven papers reported analyses from ten established databases with information on maternal prescription or non-prescription drugs, breastfeeding and infant outcomes. Twenty-four cohort studies were also identified. No studies reported educational or long-term developmental outcomes. The data are too sparse to warrant any firm conclusions, beyond the need for more data. The overall picture hints at 1) unquantifiable, but probably rare, serious harms to infants exposed to medicines via breastmilk, 2) unknown long-term harms, and 3) a more insidious but more pervasive harm in terms of reduced breastfeeding rates following medicines exposure in late pregnancy and peri-partum. Implications Analyses of databases reporting on the full population are needed to quantify any adverse effects of medicines and identify dyads at risk of harm from prescribed medicines while breastfeeding. This information is essential to ensure 1) infants are monitored appropriately for any adverse drug reactions 2) inform breastfeeding patients using long-term medicines as to whether the benefits of breastfeeding outweigh exposure to medicines via breastmilk and 3) target additional support to breastfeeding patients whose medicines may affect breastfeeding. The protocol is registered with the Registry of Systematic Reviews, no.994.",
+   "url": "https://europepmc.org/article/MED/37099508",
+   "year": "2023",
+   "journal": "PloS one",
+   "pmid": "37099508",
+   "doi": "10.1371/journal.pone.0284128",
+   "pub_types": [
+    "Scoping Review",
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33676506",
+   "engine": "europepmc",
+   "title": "Impact of breastfeeding interventions among United States minority women on breastfeeding outcomes: a systematic review.",
+   "text": "Background In the U.S., strong ethnic/racial, socioeconomic, demographic, and geographic breastfeeding (BF) inequities persist, and African American and Hispanic women are less likely to meet their breastfeeding goals compared to White women. This systematic review (SR) was designed to answer the question: What is the impact of breastfeeding interventions targeting ethnic/racial minority women in the U.S. on improving BF initiation, duration and exclusivity rates? Methods The SR was conducted following the Institute of Medicine Guidelines and the Preferred Reporting Items for Systematic Reviews and Meta-Analyses checklist. The study protocol was developed and registered a priori in PROSPERO (ID#CRD42020177764). The electronical databases searched was MEDLINE All (Ovid). Search strategies were led by the team's expert public health librarian using both controlled vocabulary and free text queries and were tested against a validated set of relevant papers included in existing reviews. The GRADE methodology was used to assess the quality of the studies. Results We included 60 studies that had randomized (n = 25), observational (n = 24), quasi-experimental (n = 9), or cross-sectional (n = 2) designs. The studies focused on populations that were multi-ethnic/racial (n = 22), only Hispanic (n = 24), only Black (n = 13), and only American Indian (n = 1). The study interventions were classified following the socioecological model: macrosystem/policy level (n = 6); community level (n=51), which included healthcare organizations (n = 34), The Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) (n = 9), and community organizations/public health institutions (n = 8); and interpersonal level (n = 3). Conclusions Policy and community level interventions delivered through WIC, healthcare facilities, and community agencies) are likely to improve BF outcomes among women of color. The combination of interventions at different levels of the socioecological model has not been studied among minority women in the U.S. Implementation science research is needed to learn how best to scale up and sustain effective BF interventions, taking into account the needs and wants of minority women. Thus, it is strongly recommended to conduct large scale implementation research studies addressesing how to strengthen the different health and social environments surrounding women of color in the U.S. to improving their BF outcomes.",
+   "url": "https://europepmc.org/article/MED/33676506",
+   "year": "2021",
+   "journal": "International journal for equity in health",
+   "pmid": "33676506",
+   "doi": "10.1186/s12939-021-01388-4",
+   "pub_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, Non-U.S. Gov't",
+    "Systematic Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:25485153",
+   "engine": "europepmc",
+   "title": "11-year trends in pregnancy-related health indicators in Maine, 2000-2010.",
+   "text": "The objective of this study is to understand health and demographic trends among mothers and infants in Maine relative to the goals of Healthy People 2020. Pregnancy risk assessment monitoring system (PRAMS) data from Maine for 2000-2010 were used to determine yearly values of pregnancy-related variables. Means (for continuous variables) and percentages (for categorical variables) were calculated using the survey procedures in SAS. Linear trend analysis was applied with study year as the independent variable. The slope and significance of the trend were then calculated. Over the study period, new mothers in Maine became better educated but the fraction of households with incomes <$20,000/year remained stagnant. Maternal prepregnancy BMI increased. Average pregnancy weight gain decreased but the number of women whose pregnancy weight gain was within the recommended range was unchanged. The rates of smoking and alcohol consumption (before and during pregnancy) increased. The Caesarean section rate rose and the fraction of infants born premature (<37 wks gestation) or underweight (<2500 gms) remained unchanged. The fraction of infants who were breast-fed increased. These results suggest that, despite some positive trends, Maine faces significant challenges in meeting Healthy People 2020 goals.",
+   "url": "https://europepmc.org/article/MED/25485153",
+   "year": "2014",
+   "journal": "Journal of pregnancy",
+   "pmid": "25485153",
+   "doi": "10.1155/2014/780626",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38425439",
+   "engine": "europepmc",
+   "title": "Es Niño o Niña?: Gender Differences in Feeding Practices and Obesity Risk among Latino Infants.",
+   "text": "Background Obesity prevalence is significantly higher among Latino boys than girls. Weight status at 12 mo, a significant predictor of childhood obesity, is associated with feeding practices during infancy. Objectives The objectives were to examine breastfeeding and formula-feeding practices overall and by infant gender and to examine relations among infant gender, milk-feeding practices, and obesity risk among Latino infants over the first year of life. Methods Latino mother-infant dyads ( n = 90) were recruited from a pediatric clinic. Mothers were interviewed at regular intervals (infants aged 2, 4, 6, and 9 mo), and 24-h feeding recalls were conducted when infants were aged 6 and 9 mo. Infants' lengths and weights were retrieved from clinic records to calculate weight-for-length percentiles. A bivariate analysis was conducted to compare feeding practices by gender and mediation analysis to test whether feeding practices mediated the relation between gender and obesity risk. Results The majority (80%) of mothers were born outside the United States. In early infancy, mixed feeding of formula and breastfeeding was common. At 6 and 9 mo of age, milk-feeding practices differed, with formula feeding more common for boys than girls. At 12 mo, 38% of infants experienced obesity risk (≥85th weight-for-length percentile). Infants' obesity risk increased by 18% per 1 oz increase in powdered formula intake. Formula intake among boys was on average 1.42 oz (in dry weight) higher than that among girls, which, in turn, mediated their increased obesity risk (IE RR = 1.27, 95% confidence interval: 1.02, 1.90). Conclusions The increased obesity risk among Latino boys compared with girls at 12 mo was explained by higher rates of formula feeding at 6 and 9 mo of age. Future investigations of cultural values and beliefs in gender-related feeding practices are warranted to understand the differences in obesity risk between Latino boys and girls.",
+   "url": "https://europepmc.org/article/MED/38425439",
+   "year": "2024",
+   "journal": "Current developments in nutrition",
+   "pmid": "38425439",
+   "doi": "10.1016/j.cdnut.2024.102100",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38655274",
+   "engine": "europepmc",
+   "title": "Impact of sex, race, and social determinants of health on neonatal outcomes.",
+   "text": "Despite the global improvements in neonatal outcomes, mortality and morbidity rates among preterm infants are still unacceptably high. Therefore, it is crucial to thoroughly analyze the factors that affect these outcomes, including sex, race, and social determinants of health. By comprehending the influence of these factors, we can work towards reducing their impact and enhancing the quality of neonatal care. This review will summarize the available evidence on sex differences, racial differences, and social determinants of health related to neonates. This review will discuss sex differences in neonatal outcomes in part I and racial differences with social determinants of health in part II. Research has shown that sex differences begin to manifest in the early part of the pregnancy. Hence, we will explore this topic under two main categories: (1) Antenatal and (2) Postnatal sex differences. We will also discuss long-term outcome differences wherever the evidence is available. Multiple factors determine health outcomes during pregnancy and the newborn period. Apart from the genetic, biological, and sex-based differences that influence fetal and neonatal outcomes, racial and social factors influence the health and well-being of developing humans. Race categorizes humans based on shared physical or social qualities into groups generally considered distinct within a given society. Social determinants of health (SDOH) are the non-medical factors that influence health outcomes. These factors can include a person's living conditions, access to healthy food, education, employment status, income level, and social support. Understanding these factors is essential in developing strategies to improve overall health outcomes in communities.",
+   "url": "https://europepmc.org/article/MED/38655274",
+   "year": "2024",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "38655274",
+   "doi": "10.3389/fped.2024.1377195",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:22934934",
+   "engine": "europepmc",
+   "title": "\"Smoking cessation for pregnancy and beyond: a virtual clinic,\" an innovative web-based training for healthcare professionals.",
+   "text": "This article provides an overview of an interactive online training designed for healthcare professionals to hone their skills in assisting pregnant women to quit smoking and to remain quit postpartum. The curriculum teaches a best practice approach for smoking cessation, the 5A's, and is based on current clinical recommendations. The program offers five interactive case simulations and comprehensive discussions of patient visits, short lectures on relevant topics from leading experts, interviews with real patients who have quit, and a dedicated website of pertinent links and office resources. The training is accredited for up to 4.5 hours of continuing education credits. To access the training, please visit www.smokingcessationandpregnancy.org.",
+   "url": "https://europepmc.org/article/MED/22934934",
+   "year": "2012",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "22934934",
+   "doi": "10.1089/jwh.2012.3871",
+   "pub_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34025470",
+   "engine": "europepmc",
+   "title": "Evidence for the Effectiveness and Acceptability of e-SBI or e-SBIRT in the Management of Alcohol and Illicit Substance Use in Pregnant and Post-partum Women.",
+   "text": "Alcohol and illicit psychoactive drug use during pregnancy have increased worldwide, putting women and their children's health and development at risk. Multiple drug use, comorbid psychiatric disorders, sexual and physical abuse are common in women who use alcohol and drugs during pregnancy. The effects on the mother include poor reproductive and life-long health, legal, family, and social problems. Additionally, the exposed child is at increased risk of long-term physical health, mental health, and developmental problems. The stigma associated with substance use during pregnancy and some clinicians' reticence to inquire about substance use means many women are not receiving adequate prenatal, substance abuse, and mental health care. Evidence for mHealth apps to provide health care for pregnant and post-partum women reveal the usability and effectiveness of these apps to reduce gestational weight gain, improve nutrition, promote smoking cessation and manage gestational diabetes mellitus, and treat depression and anxiety. Emerging evidence suggests mHealth technology using a public health approach of electronic screening, brief intervention, or referral to treatment (e-SBIRT) for substance use or abuse can overcome the typical barriers preventing women from receiving treatment for alcohol and drug use during pregnancy. This brief intervention delivered through a mobile device may be equally effective as SBIRT delivered by a health care professional in preventing maternal drug use, minimizing the effects to the exposed child, and providing a pathway to therapeutic options for a substance use disorder. However, larger studies in more diverse settings with women who have co-morbid mental illness and a constellation of social risk factors that are frequently associated with substance use disorders are needed.",
+   "url": "https://europepmc.org/article/MED/34025470",
+   "year": "2021",
+   "journal": "Frontiers in psychiatry",
+   "pmid": "34025470",
+   "doi": "10.3389/fpsyt.2021.634805",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32766841",
+   "engine": "europepmc",
+   "title": "Early Life Exposure to Nicotine: Postnatal Metabolic, Neurobehavioral and Respiratory Outcomes and the Development of Childhood Cancers.",
+   "text": "Cigarette smoking during pregnancy is associated with numerous obstetrical, fetal, and developmental complications, as well as an increased risk of adverse health consequences in the adult offspring. Nicotine replacement therapy and electronic nicotine delivery systems (e-cigarettes) have been developed as a pharmacotherapy for smoking cessation and are considered safer alternatives for women to smoke during pregnancy. The safety of nicotine replacement therapy use during pregnancy has been evaluated in a limited number of short-term human trials, but there is currently no information on the long-term effects of developmental nicotine exposure in humans. However, animal studies suggest that nicotine alone may be a key chemical responsible for many of the long-term effects associated with maternal cigarette smoking on the offspring and increases the risk of adverse neurobehavioral outcomes, dysmetabolism, respiratory illness, and cancer. This review will examine the long-term effects of fetal and neonatal nicotine exposure on postnatal health.",
+   "url": "https://europepmc.org/article/MED/32766841",
+   "year": "2020",
+   "journal": "Toxicological sciences : an official journal of the Society of Toxicology",
+   "pmid": "32766841",
+   "doi": "10.1093/toxsci/kfaa127",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27904164",
+   "engine": "europepmc",
+   "title": "Consequences and Possible Predictors of Health-damaging Behaviors and Mental Health Problems in Pregnancy - A Review.",
+   "text": "In recent decades, the understanding of the short and longer term effects of health-damaging behaviors and mental health problems in pregnant women and the underlying mechanisms of these behaviors and illnesses has significantly increased. In contrast, little is known about the factors affecting individual pregnant women which contribute to health-damaging behaviors and mental illness. The aim of this paper was therefore to summarize the current state of research into the consequences of nicotine and alcohol consumption, malnutrition, excessive weight gain or obesity, and impaired mental health (depression and anxiety) during pregnancy. In addition, the characteristics of pregnant women which increase their risk of developing such behaviors or mental disorders are described. A better knowledge of these risks should make it easier for clinicians to identify cases at risk early on and put measures of support in place. A review of the literature has shown that certain characteristics of pregnant women (e.g. her relationship with her partner, a previous history of mental illness prior to pregnancy) are associated with various health-damaging behaviors as well as with impaired mental health. Affected women often show an accumulated psychosocial stress which was already present prior to the pregnancy and which may persist even after the birth of the child.",
+   "url": "https://europepmc.org/article/MED/27904164",
+   "year": "2016",
+   "journal": "Geburtshilfe und Frauenheilkunde",
+   "pmid": "27904164",
+   "doi": "10.1055/s-0042-118180",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:20616994",
+   "engine": "europepmc",
+   "title": "The influence of secondhand smoke exposure on birth outcomes in Jordan.",
+   "text": "This study investigates how secondhand smoke (SHS) exposure influences neonatal birth weight in Jordan, a country with high smoking prevalence. The findings revealed that as the average number of SHS exposure hours per week increased in the second trimester, the neonatal birth weight decreased while holding all covariates constant. Women who reported a higher average number of SHS exposure hours per week from work in the second trimester, home in the third trimester, and outside in the third trimester were at greater risk for having a low birth weight neonate than women who reported a lower average number of SHS exposure hours.",
+   "url": "https://europepmc.org/article/MED/20616994",
+   "year": "2010",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "20616994",
+   "doi": "10.3390/ijerph7020616",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:20367429",
+   "engine": "europepmc",
+   "title": "Patterns of tobacco exposure before and during pregnancy.",
+   "text": "Objectives To describe maternal exposure to tobacco in the three months before conception and throughout pregnancy, examine risk factors associated with tobacco exposure in pregnancy and smoking cessation, assess use of pharmacotherapy for smoking cessation and evaluate birth outcomes by smoking status. Design A cohort of women from a multi-site United States study were asked retrospectively about their exposure to tobacco. Population The study population was comprised of 4,667 mothers of non-malformed control infants who participated in the National Birth Defects Prevention Study from 1997 to 2003. Methods Using computer-assisted telephone interview responses from this population-based sample, we assessed patterns of maternal smoking and exposure to environmental tobacco smoke (ETS) as well as use of pharmacotherapy for quitting smoking during pregnancy. Results Overall, 961 (20.6%) mothers reported any smoking and 1,401 (30.0%) reported any exposure to ETS at home or work during the three months before conception through pregnancy. Of the 961 smokers, 512 (53.3%) reportedly quit smoking before or during pregnancy, including 379 (74% of quitters) in the first trimester, and 420 (43.7%) continued to smoke throughout the pregnancy. Only 2.1% of smokers reportedly used pharmacotherapy to quit smoking anytime from three months before conception through pregnancy. Low birthweight and preterm delivery rates were lowest among offspring of non-smokers and highest in offspring of those who continued to smoke throughout pregnancy. Conclusions About one-half of mothers who reported preconceptional smoking quit before or during pregnancy. Use of pharmacotherapy to quit smoking during pregnancy was not common.",
+   "url": "https://europepmc.org/article/MED/20367429",
+   "year": "2010",
+   "journal": "Acta obstetricia et gynecologica Scandinavica",
+   "pmid": "20367429",
+   "doi": "10.3109/00016341003692261",
+   "pub_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "research-article",
+    "Multicenter Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:21072311",
+   "engine": "europepmc",
+   "title": "Partner violence during pregnancy: prevalence, effects, screening, and management.",
+   "text": "The purpose of this review is to provide an overview of the current state of knowledge regarding the experience of intimate partner violence (IPV) during pregnancy. Pregnancy IPV is a significant problem worldwide, with rates varying significantly by country and maternal risk factors. Pregnancy IPV is associated with adverse newborn outcomes, including low birth weight and preterm birth. Many mechanisms for how IPV may impact birth outcomes have been proposed and include direct health, mental health, and behavioral effects, which all may interact. Screening for IPV during pregnancy is essential, yet due to time constraints and few clear recommendations for assessment, many prenatal providers do not routinely inquire about IPV, or even believe they should. More training is needed to assist health care providers in identifying and managing pregnancy IPV, with additional research needed to inform effective interventions to reduce the rates of pregnancy IPV and resultant outcomes.",
+   "url": "https://europepmc.org/article/MED/21072311",
+   "year": "2010",
+   "journal": "International journal of women's health",
+   "pmid": "21072311",
+   "doi": "10.2147/ijwh.s8632",
+   "pub_types": [
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32937651",
+   "engine": "europepmc",
+   "title": "Duration of breastmilk feeding of NICU graduates who live with individuals who smoke.",
+   "text": "Background Breast milk has many benefits for infants, but initiating breastfeeding/pumping can be difficult for mothers of preterm infants, especially those who smoke (or live with individuals who smoke). The primary aim of this study was to identify risks for breastfeeding/pumping cessation with neonatal intensive care unit (NICU) infants' mothers who smoke or live with individuals who smoke, using a novel survival-analytic approach. Methods/design Mothers (N = 360) were recruited for a secondhand smoke prevention intervention during infants' NICU hospitalizations and followed for ~6 months after infant discharge. Data were obtained from medical records and participant self-report/interviews. Results The sample was predominantly ethnic/racial minorities; mean age was 26.8 (SD = 5.9) years. One-fifth never initiated breastfeeding/pumping (n = 67; 18.9%) and mean time-to-breastfeeding cessation was 48.1 days (SD = 57.2; median = 30.4 [interquartile range: 6.0-60.9]). Education, length of stay, employment, race/ethnicity, number of household members who smoke, and readiness-to-protect infants from tobacco smoke were significantly associated with breastfeeding cessation. Further, infants fed breast milk for ≥4 months had 42.7% more well-child visits (p Conclusions One-quarter of infants admitted to NICUs will be discharged to households where individuals who smoke live; we demonstrated that smoking-related factors were associated with mothers' breastfeeding practices. Infants who received breast milk longer had fewer respiratory-related visits. Impact One-quarter of NICU infants will be discharged to households where smokers live. Initiating/sustaining breastfeeding can be difficult for mothers of preterm NICU infants, especially mothers who smoke or live with others who smoke. Education, employment, race/ethnicity, length of stay, household member smoking, and readiness-to-protect infants from tobacco smoke were significantly associated with time-to-breastfeeding cessation. Infants fed breast milk for ≥4 months had 42.7% more well-child visits and 50.0% fewer respiratory-related clinic visits, compared to infants fed breast milk <4 months. Data support intervention refinements for mothers from smoking households and making NICU-based healthcare workers aware of risk factors for early breastfeeding cessation.",
+   "url": "https://europepmc.org/article/MED/32937651",
+   "year": "2021",
+   "journal": "Pediatric research",
+   "pmid": "32937651",
+   "doi": "10.1038/s41390-020-01150-6",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "doi:10.1089/jwh.2013.ab02",
+   "engine": "europepmc",
+   "title": "Abstracts from the NIH Office of Research on Women's HealthTenth Annual Interdisciplinary Women's Health Research SymposiumOctober 24, 2013 : Tenth Anniversary NIH Interdisciplinary Women's Health Research Symposium October 24, 2013",
+   "text": "",
+   "url": "https://europepmc.org/article/PMC/PMC3791437",
+   "year": "2013",
+   "journal": "Journal of women's health (2002)",
+   "pmid": null,
+   "doi": "10.1089/jwh.2013.ab02",
+   "pub_types": [
+    "Abstract"
+   ]
+  },
+  {
+   "id": "pmid:21656058",
+   "engine": "europepmc",
+   "title": "Smoking cessation and relapse among pregnant African-American smokers in Washington, DC.",
+   "text": "Smoking is the single most preventable cause of perinatal morbidity. This study examines smoking behaviors during pregnancy in a high risk population of African Americans. The study also examines risk factors associated with smoking behaviors and cessation in response to a cognitive behavioral therapy (CBT) intervention. This study is a secondary analysis of data from a randomized controlled trial addressing multiple risks during pregnancy. Five hundred African-American Washington, DC residents who reported smoking in the 6 months preceding pregnancy were randomized to a CBT intervention. Psycho-social and behavioral data were collected. Self-reported smoking and salivary cotinine levels were measured prenatally and postpartum to assess changes in smoking behavior. Comparisons were made between active smokers and those abstaining at baseline and follow-up in pregnancy and postpartum. Sixty percent of participants reported quitting spontaneously during pregnancy. In regression models, smoking at baseline was associated with older age, <a high school education and illicit drug use. At follow-up closest to delivery, smoking was associated with lower education, smoking and cotinine level at baseline and depression. At postpartum, there was a relapse of 34%. Smokers postpartum were significantly more likely to smoke at baseline and use illicit drugs in pregnancy. Mothers in the CBT intervention were less likely to relapse. African-American women had a high spontaneous quit rate and no response to a CBT intervention during pregnancy. Postpartum mothers' resolve to maintain a quit status seems to wane despite their prolonged period of cessation. CBT reduced postpartum relapse rates.",
+   "url": "https://europepmc.org/article/MED/21656058",
+   "year": "2011",
+   "journal": "Maternal and child health journal",
+   "pmid": "21656058",
+   "doi": "10.1007/s10995-011-0825-6",
+   "pub_types": [
+    "research-article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  }
+ ],
+ "note": ""
+}

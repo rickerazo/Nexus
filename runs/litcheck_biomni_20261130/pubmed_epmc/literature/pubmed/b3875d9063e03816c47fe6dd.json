@@ -1,0 +1,300 @@
+{
+ "engine": "pubmed",
+ "query": "(PRAMS[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (trends[tiab] OR \"Medicaid expansion\"[tiab] OR \"Affordable Care Act\"[tiab]) AND (\"Medicaid coverage\"[tiab] OR \"insurance coverage\"[tiab] OR uninsured[tiab])",
+ "retrieved_at": "2026-12-01T01:50:10.705505Z",
+ "total": 24,
+ "results": [
+  {
+   "id": "pmid:38244182",
+   "engine": "pubmed",
+   "title": "Medicaid Expansion and Perinatal Health Outcomes: A Quasi-Experimental Study.",
+   "text": "There has been little evidence of the impact of preventive services during pregnancy covered under the Affordable Care Act (ACA) on birthing parent and infant outcomes. To address this gap, this study examines the association between Medicaid expansion under the ACA and birthing parent and infant outcomes of low-income pregnant people. This study used individual-level data from the 2004-2017 annual waves of the Pregnancy Risk Assessment Monitoring System (PRAMS). PRAMS is a surveillance project of the Centers for Disease Control and Prevention and health departments that annually includes a representative sample of 1,300 to 3,400 births per state, selected from birth certificates. Birthing parents' outcomes of interest included timing of prenatal care, gestational diabetes, hypertensive disorders of pregnancy, cigarette smoking during pregnancy, and postpartum care. Infant outcomes included initiation and duration of breastfeeding, preterm birth, and birth weight. The association between ACA Medicaid expansion and the birthing parent and infant outcomes were examined using difference-in-differences estimation. There was no association between Medicaid expansion and the outcomes examined after correcting for multiple testing. This finding was robust to several sensitivity analyses. Study findings suggest that expanded access to more complete insurance benefits with limited cost-sharing for pregnant people, a group that already had high rates of insurance coverage, did not impact the birthing parents' and infant health outcomes examined.",
+   "url": "",
+   "year": "2024",
+   "journal": "Maternal and child health journal",
+   "pmid": "38244182",
+   "doi": "10.1146/annurev-publhealth-040617-013507",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32897793",
+   "engine": "pubmed",
+   "title": "Medicaid Expansion Improved Perinatal Insurance Continuity For Low-Income Women.",
+   "text": "Insurance churn, or moving between different insurance plans or between insurance and uninsurance, is common during the perinatal period. We used survey data from the 2012-17 Pregnancy Risk Assessment Monitoring System to estimate the impact of Affordable Care Act-related state Medicaid expansions on continuity of insurance coverage for low-income women across three time points: preconception, delivery, and postpartum. We found that Medicaid expansion resulted in a 10.1-percentage-point decrease in churning between insurance and uninsurance, representing a 28 percent decrease from the prepolicy baseline in expansion states. This decrease was driven by a 5.8-percentage-point increase in the proportion of women who were continuously insured and a 4.2-percentage-point increase in churning between Medicaid and private insurance. Medicaid expansion improved insurance continuity in the perinatal period for low-income women, which may improve the quality of perinatal health care, but it also increased churning between public and private health insurance.",
+   "url": "",
+   "year": "2020",
+   "journal": "Health affairs (Project Hope)",
+   "pmid": "32897793",
+   "doi": "10.1377/hlthaff.2019.01835",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:33905119",
+   "engine": "pubmed",
+   "title": "Medicaid expansions, preconception insurance, and unintended pregnancy among new parents.",
+   "text": "To assess the relationship between recent changes in Medicaid eligibility and preconception insurance coverage, pregnancy intention, health care use, and risk factors for poor birth outcomes among first-time parents. This study used individual-level data from the national Pregnancy Risk Assessment Monitoring System (2006-2017), which surveys individuals who recently gave birth in the United States on their experiences before, during, and after pregnancy. Outcomes included preconception insurance status, pregnancy intention, stress from bills, early prenatal care, and diagnoses of high blood pressure and diabetes. Outcomes were regressed on an index measuring Medicaid generosity, which captures the fraction of female-identifying individuals who would be eligible for Medicaid based on state income eligibility thresholds, in each state and year. The sample included all individuals aged 20-44 with a first live birth in 2009-2017. Among all first-time parents, a 10-percentage point (ppt) increase in Medicaid generosity was associated with a 0.7 ppt increase (P = 0.017) in any insurance coverage and a 1.5 ppt increase (P < 0.001) in Medicaid coverage in the month before pregnancy. We also observed significant increases in insurance coverage and early prenatal care and declines in stress from bills and unintended pregnancies among individuals with a high-school degree or less. Increasing Medicaid generosity for childless adults has the potential to improve insurance coverage in the critical period before pregnancy and help improve maternal outcomes among first-time parents.",
+   "url": "",
+   "year": "2021",
+   "journal": "Health services research",
+   "pmid": "33905119",
+   "doi": "10.1177/003335491312800612",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:36735410",
+   "engine": "pubmed",
+   "title": "Rural and Urban Differences in Insurance Coverage at Prepregnancy, Birth, and Postpartum.",
+   "text": "To measure insurance coverage at prepregnancy, birth, and postpartum, and insurance coverage continuity across these periods among rural and urban U.S. residents. We performed a pooled, cross-sectional analysis of survey data from 154,992 postpartum individuals in 43 states and two jurisdictions that participated in the 2016-2019 PRAMS (Pregnancy Risk Assessment Monitoring System). We calculated unadjusted estimates of insurance coverage (Medicaid, commercial, or uninsured) during three periods (prepregnancy, birth, and postpartum), as well as insurance continuity across these periods among rural and urban U.S. residents. We conducted subgroup analyses to compare uninsurance rates among rural and urban residents by sociodemographic and clinical characteristics. We used logistic regression models to generate adjusted odds ratios (aORs) for each comparison. Rural residents experienced greater odds of uninsurance in each period and continuous uninsurance across all three periods, compared with their urban counterparts. Uninsurance was higher among rural residents compared with urban residents during prepregnancy (15.4% vs 12.1%; aOR 1.19, 95% CI 1.11-1.28], at birth (4.6% vs 2.8%; aOR 1.60, 95% CI 1.41-1.82), and postpartum (12.7% vs 9.8%, aOR 1.27, 95% CI 1.17-1.38]. In each period, rural residents who were non-Hispanic White, married, and with intended pregnancies experienced greater adjusted odds of uninsurance compared with their urban counterparts. Rural-urban differences in uninsurance persisted across both Medicaid expansion and non-expansion states, and among those with varying levels of education and income. Rural inequities in perinatal coverage were experienced by Hispanic, English-speaking, and Indigenous individuals during prepregnancy and at birth. Perinatal uninsurance disproportionately affects rural residents, compared with urban residents, in the 43 states examined. Differential insurance coverage may have important implications for addressing rural-urban inequities in maternity care access and maternal health.",
+   "url": "",
+   "year": "2023",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "36735410",
+   "doi": "10.1097/AOG.0000000000003647",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:38881220",
+   "engine": "pubmed",
+   "title": "Perinatal care among Hispanic birthing people: Differences by primary language and state policy environment.",
+   "text": "The study aims to examine maternal care among Hispanic birthing people by primary language and state policy environment. Pooled data from 2016 to 2020 Pregnancy Risk Assessment Monitoring System surveys from 44 states and two jurisdictions. Using multivariable logistic regression, we calculated adjusted predicted probabilities of maternal care utilization (visit attendance, timeliness, adequacy) and quality (receipt of guideline-recommended care components). We examined outcomes by primary language (Spanish, English) and two binary measures of state policy environment: (1) expanded Medicaid eligibility to those <133% Federal Poverty Level, (2) waived five-year waiting period for pregnant immigrants to access Medicaid. Survey responses from 35,779 postpartum individuals with self-reported Hispanic ethnicity who gave birth during 2016-2020. Compared to English-speaking Hispanic people, Spanish-speaking individuals reported lower preconception care attendance and worse timeliness and adequacy of prenatal care. In states without Medicaid expansion and immigrant Medicaid coverage, Hispanic birthing people had, respectively, 2.3 (95% CI:0.6, 3.9) and 3.1 (95% CI:1.6, 4.6) percentage-point lower postpartum care attendance and 4.2 (95% CI:2.1, 6.3) and 9.2 (95% CI:7.2, 11.2) percentage-point lower prenatal care quality than people in states with these policies. In states with these policies, Spanish-speaking Hispanic people had 3.3 (95% CI:1.3, 5.4) and 3.0 (95% CI:0.9, 5.1) percentage-point lower prenatal care adequacy, but 1.3 (95% CI:-1.1, 3.6) and 2.7 (95% CI:0.2, 5.1) percentage-point higher postpartum care quality than English-speaking Hispanic people. In states without these policies, those same comparisons were 7.3 (95% CI:3.8, 10.8) and 7.9 (95% CI:4.6, 11.1) percentage-points lower and 9.6 (95% CI:5.5, 13.7) and 5.3 (95% CI:1.8, 8.9) percentage-points higher. Perinatal care utilization and quality vary among Hispanic birthing people by primary language and state policy environment. States with Medicaid expansion and immigrant Medicaid coverage had greater equity between Spanish-speaking and English-speaking Hispanic people in adequate prenatal care and postpartum care quality among those who gave birth.",
+   "url": "",
+   "year": "2024",
+   "journal": "Health services research",
+   "pmid": "38881220",
+   "doi": "10.1377/hlthaff.2019.01835",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:38563909",
+   "engine": "pubmed",
+   "title": "Racial and Socioeconomic Disparities in Preconception Health Risk Factors and Access to Care.",
+   "text": "Background: Black birthing people have significantly higher risks of maternal mortality and morbidity compared with White people. Preconception chronic conditions increase the risk of adverse pregnancy outcomes, yet little is known about disparities in preconception health. This study applies an intersectional framework to examine the simultaneous contributions of racial marginalization and economic deprivation in determining disparities in preconception risk factors and access to care. Methods: Using data from the Pregnancy Risk Assessment Monitoring System, 2016-2020 (N = 123,697), we evaluated disparities by race and income in self-reported preconception hypertension, diabetes, obesity, depression, and smoking, as well as preconception insurance coverage and utilization of health care. We estimated linear regression models and calculated predicted probabilities. Results: Black respondents experienced higher probabilities of preconception obesity and high blood pressure at every income level compared with White respondents. Higher income did not attenuate the probability of obesity for Black respondents (linear trend p = 0.21), as it did for White respondents (p < 0.001). Conversely, while White respondents with low income were at higher risk of preconception depression and smoking than their Black counterparts, higher income was strongly associated with reduced risk, with significantly steeper reductions for White compared with Black respondents (difference in trends p < 0.001 for both risk factors). White respondents had higher probabilities of utilizing preconception care across all income levels, despite similar probabilities of insurance coverage. Conclusions: Higher income does not protect against the risk of preconception obesity and other preconception risk factors for Black birthing people as it does for White birthing people. Results point to the need to consider multiple forms of intersecting structural factors in policy and intervention research to improve preconception and maternal health.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "38563909",
+   "doi": "10.1016/j.semperi.2022.151661",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:30399105",
+   "engine": "pubmed",
+   "title": "Preconception Coverage Before and After the Affordable Care Act Medicaid Expansions.",
+   "text": "To estimate the effects of the Affordable Care Act Medicaid expansion provision that was largely implemented in 2014 on preconception insurance coverage among low-income women. We used a quasiexperimental, difference-in-difference design to compare changes in preconception insurance coverage among low-income women living in expansion compared with nonexpansion states before and after the Medicaid expansions. Women with family incomes 138% the federal poverty level or less who participated in the Pregnancy Risk Assessment Monitoring System from 2009 to 2015 from states that did or did not expand their Medicaid programs on January 1, 2014, were included. The exposure of interest was the state Medicaid expansion. The primary outcome was insurance status 1 month before conception. We conducted additional subgroup and sensitivity analyses to test the assumptions of the model and the robustness of the findings. The study sample included 30,495 women from eight states that expanded Medicaid under the Affordable Care Act and 26,561 patients from seven states in that did not. The rate of preconception Medicaid coverage was 30.8% prepolicy and 35.6% postpolicy in nonexpansion states and 43.2% prepolicy and 56.8% postpolicy in expansion states. There was a significantly greater increase in Medicaid coverage in expansion states after the policy implementation (adjusted difference-in-difference estimate +8.6% points, 95% CI 1.1-16.0). Rates of preconception uninsurance were 44.2% prepolicy and 34.3% postpolicy in nonexpansion states and 37.4% prepolicy and 23.5% postpolicy in expansion states. There was no significant difference in the changes in uninsurance between the two groups in the postpolicy period (adjusted difference-in-difference estimate -4.1, 95% CI -11.1 to 2.9). Non-Medicaid insurance coverage was 25.3% prepolicy and 30.5% postpolicy in nonexpansion states and 19.4% prepolicy and 19.7% postpolicy in expansion states. Relative to nonexpansion states, there was a significant decrease in non-Medicaid coverage in the expansion states in the postpolicy period (adjusted difference-in-difference estimate -4.7, 95% CI -8.3 to -1.1). The results were robust to alternate model specifications and study period definitions. Medicaid expansion was associated with increased enrollment in Medicaid before pregnancy among low-income women; however, there were no changes in the rates of uninsurance. Additional years of postpolicy data are needed to fully assess the effects of the policy change.",
+   "url": "",
+   "year": "2018",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "30399105",
+   "doi": "10.1097/AOG.0000000000002972",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42774999",
+   "engine": "pubmed",
+   "title": "Marketplace coverage during pregnancy: what can we learn from state-level variation?",
+   "text": "Little is known about the role of the Affordable Care Act Marketplaces in providing health insurance coverage for pregnant women. Using PRAMS survey data from 2018-2019 from 36 states and Washington, DC, we estimated the percentage of women with a pregnancy resulting in live birth who had Marketplace coverage during pregnancy, overall, by state, by federal poverty level (FPL) categories, and by state-based vs federal Marketplace status. We also describe the preconception and postpartum insurance status and sociodemographic and health characteristics of pregnant Marketplace enrollees. Overall, 4.9% of women who had a live birth had Marketplace coverage during pregnancy in 2018-2019. This percentage varied by state (1.6% in Iowa to 13.1% in Maryland) and was significantly higher in state-based Marketplaces vs federally-run/facilitated Marketplaces (8.0% vs 3.5%) and among premium subsidy-eligible women (ie, <400% FPL). Pregnant Marketplace enrollees were more similar to pregnant women with Medicaid than those with private insurance in terms of sociodemographic characteristics and clinical predictors of adverse pregnancy outcomes. Marketplace coverage is a small, but important coverage source for women who had a live birth, insuring 1 in 20 women in our sample. The extent to which pandemic-era and recent policies affected Marketplace coverage of this population merits further investigation.",
+   "url": "",
+   "year": "2026",
+   "journal": "Health affairs scholar",
+   "pmid": "42774999",
+   "doi": "10.26099/RNMW-1386",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:30570588",
+   "engine": "pubmed",
+   "title": "Affordable Care Act-dependent Insurance Coverage and Access to Care Among Young Adult Women With a Recent Live Birth.",
+   "text": "The Affordable Care Act (ACA)-dependent coverage Provision (the Provision), implemented in 2010, extended family insurance coverage to adult children until age 26. To examine the impact of the ACA Provision on insurance coverage and care among women with a recent live birth. We conducted a difference-in-difference analysis to assess the effect of the Provision using data from the Pregnancy Risk Assessment Monitoring System among 22,599 women aged 19-25 (treatment group) and 22,361 women aged 27-31 years (control group). Outcomes include insurance coverage in the month before and during pregnancy, and at delivery, and receipt of timely prenatal care, a postpartum check-up, and postpartum contraceptive use. Compared with the control group, the Provision was associated with a 4.7-percentage point decrease in being uninsured and a 5.9-percentage point increase in private insurance coverage in the month before pregnancy, and a 5.4-percentage point increase in private insurance coverage and a 5.9-percentage point decrease in Medicaid coverage during pregnancy, with similar changes in insurance coverage at delivery. Findings demonstrated a 3.6-percentage point increase in receipt of timely prenatal care, and no change in receipt of a postpartum check-up or postpartum contraceptive use. Among women with a recent live birth, the Provision was associated with a decreased likelihood of being uninsured and increased private insurance coverage in the month before pregnancy, a shift from Medicaid to private insurance coverage during pregnancy and at delivery, and an increased likelihood of receiving timely prenatal care.",
+   "url": "",
+   "year": "2019",
+   "journal": "Medical care",
+   "pmid": "30570588",
+   "doi": "10.1097/MLR.0000000000001044",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36464580",
+   "engine": "pubmed",
+   "title": "Trends in Postpartum Contraceptive Use in 20 U.S. States and Jurisdictions: The Pregnancy Risk Assessment Monitoring System, 2015-2018.",
+   "text": "In the last decade, state and national programs and policies aimed to increase access to postpartum contraception; however, recent data on population-based estimates of postpartum contraception is limited. Using Pregnancy Risk Assessment Monitoring System data from 20 sites, we conducted multivariable-adjusted weighted multinomial regression to assess variation in method use by insurance status and geographic setting (urban/rural) among people with a recent live birth in 2018. We analyzed trends in contraceptive method use from 2015 to 2018 overall and within subgroups using weighted multinomial logistic regression. In 2018, those without insurance had lower odds of using permanent methods (adjusted odds ratio [AOR], 0.72; 95% confidence interval [CI], 0.53-0.98), long-acting reversible contraception (LARC) (AOR, 0.67; 95% CI, 0.51-0.89), and short-acting reversible contraception (SARC) (AOR, 0.61; 95% CI, 0.47-0.81) than those with private insurance. There were no significant differences in these method categories between public and private insurance. Rural respondents had greater odds than urban respondents of using all method categories: permanent (AOR, 2.15; 95% CI, 1.67-2.77), LARC (AOR, 1.31; 95% CI, 1.04-1.65), SARC (AOR, 1.42; 95% CI, 1.15-1.76), and less effective methods (AOR, 1.38; 95% CI, 1.11-1.72). From 2015 to 2018, there was an increase in LARC use (odds ratio [OR], 1.03; 95% CI, 1.01-1.05) and use of no method (OR, 1.05; 95% CI, 1.02-1.07) and a decrease in SARC use (OR, 0.97; 95% CI, 0.95-0.99). LARC use increased among those with private insurance (OR, 1.05; 95% CI, 1.02-1.08) and in urban settings (OR, 1.04; 95% CI, 1.02-1.07), but not in other subgroups. We found that those without insurance had lower odds of using effective contraception and that LARC use increased among those who had private insurance and lived in urban areas. Strategies to increase access to contraception, including increasing insurance coverage and investigating whether effectiveness of existing initiatives varies by geographic setting, may increase postpartum contraceptive use and address these differences.",
+   "url": "",
+   "year": "2023",
+   "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+   "pmid": "36464580",
+   "doi": "10.1016/j.whi.2022.10.002",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37939459",
+   "engine": "pubmed",
+   "title": "The association of state percent uninsured and the likelihood of low birth weight: evidence from the 2016-2019 Pregnancy Risk Assessment Monitoring System.",
+   "text": "To evaluate the association of state-level lack of health insurance among women of reproductive age with variation in state low birth weight (LBW) rates. This cross-section study analyzes data from the 2016-2019 Pregnancy Risk Assessment Monitoring Survey for respondents with singleton, live births. Respondents were divided into groups by state-level percent of uninsured women aged 19-44 years. Poisson regression was used to model the association between state percent uninsured and likelihood of LBW, controlling for individual sociodemographic and clinical risk factors. Sensitivity analyses were done for Medicaid and non-Hispanic Black subpopulations and alternative state characteristics, including Gini coefficients, total and public welfare expenditures, and state reproductive rights rankings. In adjusted multiple regression analyses, compared to respondents from states with <7% uninsured, respondents from states with 7% or more uninsured had an increased risk of LBW status (7-8.99% uninsured: adjusted incidence rate ratio [aIRR] 1.11, 95% confidence interval [CI] 1.04-1.18; 9-11.99% uninsured: aIRR 1.09, 95% CI 1.02-1.17; >11.99% uninsured: aIRR 1.15, 95% CI 1.08-1.22). However, there was no evident dose-response gradient. Sensitivity analyses produced virtually identical findings for subpopulations, and no other state characteristics were significant. States with the highest level of insurance coverage had a significantly lower LBW rate than other states. However, there was little evidence for greater odds of LBW with the highest levels of uninsured. Individual risk factors dominated LBW models, while state differences in income inequality, reproductive health policy, and per capita spending explained little of the variance in LBW.",
+   "url": "",
+   "year": "2023",
+   "journal": "Public health",
+   "pmid": "37939459",
+   "doi": "10.1016/j.puhe.2023.10.005",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34802860",
+   "engine": "pubmed",
+   "title": "ACA and Medicaid Expansion Increased Breast Pump Claims and Breastfeeding for Women with Public and Private Insurance.",
+   "text": "The Patient Protection and Affordable Care Act (ACA) required new private insurance plans to provide breast pumps with no cost sharing beginning August 2012, and in January 2014 expanded this requirement to Marketplace plans and expanded Medicaid coverage. We first examined the associations between the ACA reforms in 2012 and 2014 with rates of breast pump claims between Medicaid enrollees and those with private insurance. We next examined the associations between the monthly rate of breast pump claims with breastfeeding initiation and duration by insurance type. Using 2011-2015 public and private health insurance claims in All-Payer Claims Databases from Massachusetts, Maine, and New Hampshire, we conducted a linear regression model to evaluate the associations between the 2012 and 2014 ACA health insurance reforms with rates of breast pump claims by health insurance status. We then linked the monthly rates of breast pump claims per 1,000 live births to the Pregnancy Risk Assessment Monitoring System with self-reported breastfeeding initiation and duration. We estimated probit regression models to examine the associations between monthly rates of breast pump claims per state, insurance type, age group, and breastfeeding outcomes. For the 2012 ACA reform, breast pump claims increased by 183.4 (143.7-223.1) per 1,000 live births for women with private insurance, but decreased for Medicaid enrollees (-99.3 [-139.0 to -59.6]). For the 2014 ACA reforms, the opening of health insurance Marketplaces had no effect on breast pump claims for women with private insurance (8.3 [-43.6 to 60.2]), whereas Medicaid expansion increased claims by 119.4 (67.5-171.3) per 1,000 live births for Medicaid enrollees. Every additional 10 breast pump claims per 1,000 live births was associated with a 1.08 percentage point increase in breastfeeding initiation among women with private insurance (0.108 [0.018-0.198]), but not Medicaid enrollees (0.076 [-0.078 to 0.230]). In contrast, every additional 10 breast pump claims per 1,000 live births was associated with a 1.79 percentage point increase in breastfeeding for 4 or more weeks for women with private insurance (0.179 [0.063-0.294]) and a 2.05 percentage point increase among women with public insurance (0.205 [0.033-0.376]). Interaction analysis revealed no significant differences in associations by insurance type across breastfeeding outcomes. The ACA breastfeeding coverage requirements fill a gap for women wanting to obtain a breast pump to support breastfeeding. The monthly rate of breast pump claims, as an indicator of access, translated into higher levels of breastfeeding for women with private and public insurance with the potential to reduce socioeconomic disparities.",
+   "url": "",
+   "year": "2022",
+   "journal": "Women's health issues : official publication of the Jacobs Institute of Women's Health",
+   "pmid": "34802860",
+   "doi": "10.1016/j.whi.2021.10.005",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:41329885",
+   "engine": "pubmed",
+   "title": "New York's Basic Health Program Increased Subsidized Insurance Coverage From Preconception To The Postpartum Period.",
+   "text": "Prepregnancy access to care and continuous health insurance coverage from preconception to postpartum are modifiable drivers of maternal health. The Basic Health Program (BHP) provision of the Affordable Care Act (ACA) allows states to provide low-income people with earnings above the Medicaid income threshold with insurance coverage that is more affordable than Marketplace plans. This study used data from the Pregnancy Risk Assessment Monitoring System from the period 2015-20 and a difference-in-differences design to evaluate the impact of New York's BHP on two insurance outcomes: preconception coverage through New York's state BHP or Marketplace and continuous publicly subsidized coverage during and after pregnancy following prepregnancy BHP or Marketplace coverage. Compared with coverage in comparison states with no BHP, New York's BHP increased preconception BHP and Marketplace coverage by 8.8 percentage points and increased continuous publicly subsidized coverage pre- to postpregnancy by 6.9 percentage points. The BHP was not associated with a change in preconception uninsurance. The BHP could be an important state-level policy to improve coverage affordability and stability from preconception to the postpartum period, especially given the present uncertainty of federal funding for Medicaid and Marketplace coverage.",
+   "url": "",
+   "year": "2025",
+   "journal": "Health affairs (Project Hope)",
+   "pmid": "41329885",
+   "doi": "10.1377/forefront.20250505.432816/full/",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:40135503",
+   "engine": "pubmed",
+   "title": "Association of COVID-19 Continuous Enrollment With Self-Reported Postpartum Medicaid Continuity and Coverage Inequities.",
+   "text": "To examine the impact of extended postpartum Medicaid eligibility under the Families First Coronavirus Response Act (FFCRA) on self-reported postpartum insurance status among prenatal Medicaid recipients, and differences by state Medicaid expansion status and race, and ethnicity. We used a global polynomial linear regression discontinuity design (RDD) approach to estimate the effect of extended postpartum Medicaid eligibility during the FFCRA on changes in self-reported postpartum Medicaid, private coverage, and uninsurance. This approach compares individuals who gave birth before FFCRA exposure with those who gave birth during extended postpartum Medicaid eligibility, using birth timing to determine FFCRA exposure. We estimated RDD models overall, by state Medicaid expansion status, and by race and ethnicity. This study used 2018-2021 Pregnancy Risk Assessment Monitoring System data, a multi-state survey of individuals with a recent live birth, and a sample of prenatal Medicaid recipients age 20 or older in 29 study jurisdictions. In adjusted RDD models, extended Medicaid eligibility was associated with a 10.7 percentage point (pp) (95% CI: 8.7, 12.6) increase in postpartum Medicaid, a 3.5 pp (95% CI: -5.2, -1.8) decrease in postpartum private coverage, and a 6.5 pp (95% CI: -8.0, -5.0) decrease in postpartum uninsurance. In stratified RDD models, we found larger increases in postpartum Medicaid and larger decreases in uninsurance in non-expansion states than in Medicaid expansion states. In RDD models by race and ethnicity, we found similar increases in postpartum Medicaid and similar decreases in postpartum uninsurance among non-Hispanic Black respondents, Hispanic respondents, and non-Hispanic White respondents. We found significant improvements in postpartum Medicaid continuity and reductions in uninsurance during extended postpartum Medicaid eligibility. Postpartum Medicaid extensions under the American Rescue Plan could help maintain some coverage gains under the FFCRA.",
+   "url": "",
+   "year": "2025",
+   "journal": "Health services research",
+   "pmid": "40135503",
+   "doi": "10.1377/hlthaff.2022.01469",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34870677",
+   "engine": "pubmed",
+   "title": "Association of Medicaid vs Marketplace Eligibility on Maternal Coverage and Access With Prenatal and Postpartum Care.",
+   "text": "Policy makers are considering insurance expansions to improve maternal health. The tradeoffs between expanding Medicaid or subsidized private insurance for maternal coverage and care are unknown. To compare maternal coverage and care by Medicaid vs marketplace eligibility. A retrospective cohort study using a difference-in-difference research design was conducted from March 14, 2020, to April 22, 2021. Maternal coverage and care use were compared among women with family incomes 100% to 138% of the federal poverty level (FPL) residing in 10 Medicaid expansion sites (exposure group) who gained Medicaid eligibility under the Affordable Care Act and in 5 nonexpansion sites (comparison group) who gained marketplace eligibility before (2011-2013) and after (2015-2018) insurance expansion implementation. Participants included women aged 18 years or older from the 2011-2018 Pregnancy Risk Assessment Monitoring System survey. Eligibility for Medicaid or marketplace coverage under the Affordable Care Act. Outcomes included coverage in the preconception and postpartum periods, early and adequate prenatal care, and postpartum checkups and effective contraceptive use. The study population included 11 432 women age 18 years and older (32% age 18-24 years, 33% age 25-29 years, 35% age ≥30 years) with incomes 100% to 138% FPL: 7586 in a Medicaid state (exposure group) and 3846 in a nonexpansion marketplace state (comparison group). Women in marketplace states were younger, had higher educational level and marriage rates, and had less racial and ethnic diversity. Medicaid relative to marketplace eligibility was associated with increased Medicaid coverage (20.3 percentage points; 95% CI, 12.8 to 30.0 percentage points), decreased private insurance coverage (-10.8 percentage points; 95% CI, -13.3 to -7.5 percentage points), and decreased uninsurance (-8.7 percentage points; 95% CI, -20.1 to -0.1 percentage points) in the preconception period, increased postpartum Medicaid (17.4 percentage points; 95% CI, 1.7 to 34.3 percentage points) and increased adequate prenatal care (4.4 percentage points; 95% CI, 0.1 to 11.0 percentage points) in difference-in-difference models. No evidence of significant differences in early prenatal care, postpartum check-ups, or postpartum contraception was identified. In this cohort study, eligibility for Medicaid was associated with increased Medicaid, lower preconception uninsurance, and increased adequate prenatal care use. The lower rates of preconception uninsurance among Medicaid-eligible women suggest that women with low incomes were facing barriers to marketplace enrollment, underscoring the potential importance of reducing financial barriers for the population with low incomes.",
+   "url": "",
+   "year": "2021",
+   "journal": "JAMA network open",
+   "pmid": "34870677",
+   "doi": "10.1007/s10995-021-03118-2",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:39110334",
+   "engine": "pubmed",
+   "title": "Postpartum Insurance Loss: Predicting Factors, Associations with Postpartum Health Service Utilization, and the Role of Medicaid Expansion.",
+   "text": "This study investigated the predictors of postpartum insurance loss (PPIL), assessed its association with postpartum healthcare receipt, and explored the potential buffering role of Medicaid expansion. Data from the 2016-2020 Pregnancy Risk Assessment Monitoring System (PRAMS) were analyzed, covering 197,820 individuals with live births. PPIL was determined via self-reported insurance status before and after pregnancy. Postpartum visits and depression screening served as key health service receipt indicators. The association between PPIL and maternal characteristics was examined using bivariate analysis. The association of PPIL with health service receipt was assessed through odds ratios derived from multivariate logistic regression models. The role of Medicaid expansion was explored by interacting ACA Medicaid expansion status with the dichotomous PPIL indicator. PPIL was experienced by 7.8% of postpartum people, with higher rates in Medicaid non-expansion states (13.6%) compared to 6.1% in expansion states (p < 0.05). Racial and ethnic disparities were observed, with 16.5% of Hispanic and 4.6% of white people experiencing PPIL. Individuals who experienced PPIL had decreased odds of attending postpartum visits (adjusted odds ratio (aOR) = 0.81, 95% CI = 0.73-0.90) and receiving screening for postpartum depression (aOR = 0.86, 95% CI = 0.78-0.96) compared to those who maintained insurance coverage. People in expansion states with no PPIL had higher odds of postpartum depression screening (aOR = 1.33, 95% CI = 1.08-1.62). No differences in postpartum visits in expansion versus non-expansion were noted (aOR = 1.13, 95% CI = 0.93-1.36). Ensuring consistent postpartum insurance coverage offers policymakers a chance to enhance healthcare access and outcomes, particularly for vulnerable groups.",
+   "url": "",
+   "year": "2024",
+   "journal": "Maternal and child health journal",
+   "pmid": "39110334",
+   "doi": "10.1007/s10995-024-03979-3",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34670222",
+   "engine": "pubmed",
+   "title": "The Effect of the Affordable Care Act on Women's Postpartum Insurance and Depression in 5 States That Did Not Expand Medicaid, 2012-2015.",
+   "text": "Before the Affordable Care Act (ACA), most women who gained pregnancy-related Medicaid were not eligible for Medicaid as parents postpartum. The ACA aimed to expand health insurance coverage, in part, by expanding Medicaid; introducing mandates; reforming regulations; and establishing exchanges with federal subsidies. Federal subsidies offer a means to coverage for individuals with income at 100%-400% of the federal poverty level who do not qualify for Medicaid. The objective of this study was to identify the effects of the ACA's non-Medicaid provisions on women's postpartum insurance coverage and depressive symptoms in nonexpansion states with low parental Medicaid thresholds. Women with incomes at 100%-400% of the federal poverty level who had prenatal insurance and completed the Pregnancy Risk Assessment Monitoring System (2012-2015). Five non-Medicaid expansion states with Medicaid parental eligibility thresholds below the federal poverty level. Interrupted time-series analyses were conducted to examine changes between pre-ACA (January 2012-November 2013) and post-ACA (December 2013-December 2015) trends for self-reported loss of postpartum insurance and symptoms of postpartum depression. The sample included 9,472 women. Results showed significant post-ACA improvements where the: (1) trend for loss of postpartum insurance reversed (change of -0.26 percentage points per month, P=0.047) and (2) level of postpartum depressive symptoms decreased (change of -3.5 percentage points, P=0.042). In these 5 states, the ACA's non-Medicaid provisions were associated with large increases in retention of postpartum insurance and reductions in postpartum depressive symptoms, although depressive symptoms findings are sensitive to model specification.",
+   "url": "",
+   "year": "2022",
+   "journal": "Medical care",
+   "pmid": "34670222",
+   "doi": "10.1097/MLR.0000000000001652",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39402851",
+   "engine": "pubmed",
+   "title": "Effects of the continuous Medicaid coverage provision of the family first coronavirus response act on postpartum Medicaid coverage, depression symptoms, and birth control use.",
+   "text": "The 2020 Family First Coronavirus Response Act (FFCRA) extended Medicaid coverage for enrollees without rechecking eligibility. Before that, women were eligible for Medicaid coverage up to 60 days postpartum. We examine the FFCRA's effect on Medicaid postpartum coverage, depression symptoms, and birth control use beyond 60 days after delivery. We use data from the 2016-2021 Pregnancy Risk Assessment Monitoring System (PRAMS). The primary sample includes 56,828 women who were income eligible up to 60 days postpartum or beyond in their state. We employ a difference-in-differences design comparing outcomes before and after the FFCRA between women who were not income eligible for Medicaid coverage beyond 60 days postpartum in their state and those who were income eligible. We estimate models without and with controlling for state-specific trends in outcomes over time. N/A. There is an 8.1 percentage-point increase in the likelihood of having Medicaid coverage without controlling for state-specific trends, and 5.4 percentage-points when controlling for state-specific trends (both p < 0.05). There is a decline in likelihood of being uninsured by 3 percentage-points (p < 0.05) without state-specific trends and a smaller and non-significant decline when including state-specific trends. Estimated effects on depression symptoms and birth control use are small and statistically non-significant. Following the FFCRA, there was an increase in Medicaid coverage beyond 60 days postpartum among women who would have been income ineligible for Medicaid after 60 days. However, there is a less pronounced effect on likelihood of being uninsured, which might be partly due to some switching from private to Medicaid coverage. There were no discernable effects on depression symptoms and birth control use. Examining additional health and health care utilization measures over a longer postpartum period is needed to further understand the FCCRA effects on these outcomes.",
+   "url": "",
+   "year": "2025",
+   "journal": "Health services research",
+   "pmid": "39402851",
+   "doi": "10.1001/jamanetworkopen.2021.37383",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29282721",
+   "engine": "pubmed",
+   "title": "State Medicaid Expansions for Parents Led to Increased Coverage and Prenatal Care Utilization among Pregnant Mothers.",
+   "text": "To evaluate impacts of state Medicaid expansions for low-income parents on the health insurance coverage, pregnancy intention, and use of prenatal care among mothers who became pregnant. Person-level data for women with a live birth from the 1997-2012 Pregnancy Risk Assessment Monitoring System. The sample was restricted to women who were already parents using information on previous live births and combined with information on state Medicaid policies for low-income parents. I used a measure of expanded generosity of state Medicaid eligibility for low-income parents to estimate changes in health insurance, pregnancy intention, and prenatal care for pregnant mothers associated with Medicaid expansion. I found an increase in prepregnancy health insurance coverage and coverage during pregnancy among pregnant mothers, as well as earlier initiation of prenatal care, associated with the expansions. Among pregnant mothers with less education, I found an increase in the adequacy of prenatal care utilization. Expanded Medicaid coverage for low-income adults has the potential to increase a woman's health insurance coverage prior to pregnancy, as well as her insurance coverage and medical care receipt during pregnancy.",
+   "url": "",
+   "year": "2018",
+   "journal": "Health services research",
+   "pmid": "29282721",
+   "doi": "10.1111/1475-6773.12820",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:26086743",
+   "engine": "pubmed",
+   "title": "Patterns of Health Insurance Coverage Around the Time of Pregnancy Among Women with Live-Born Infants--Pregnancy Risk Assessment Monitoring System, 29 States, 2009.",
+   "text": "In 2009, before passage of the 2010 Patient Protection and Affordable Care Act (ACA), approximately 20% of women aged 18-64 years had no health insurance coverage. In addition, many women experienced transitions in coverage around the time of pregnancy. Having no health insurance coverage or experiencing gaps or shifts in coverage can be a barrier to receiving preventive health services and treatment for health problems that could affect pregnancy and newborn health. With the passage of ACA, women who were previously uninsured or had insurance that provided inadequate coverage might have better access to health services and better coverage, including additional preventive services with no cost sharing. Because certain elements of ACA (e.g., no lifetime dollar limits, dependent coverage to age 26, and provision of preventive services without cost sharing) were implemented as early as September 2010, data from 2009 can be used as a baseline to measure the incremental impact of ACA on the continuity of health care coverage for women around the time of pregnancy. 2009. The Pregnancy Risk Assessment Monitoring System (PRAMS) is an ongoing state- and population-based surveillance system designed to monitor selected maternal behaviors and experiences that occur before, during, and shortly after pregnancy among women who deliver live-born infants in selected U.S. states and New York City, New York. PRAMS uses mixed-mode data collection, in which up to three self-administered surveys are mailed to a sample of mothers, and those who do not respond are contacted for telephone interviews. Self-reported survey data are linked to birth certificate data and weighted for sample design, nonresponse, and noncoverage. Annual PRAMS data sets are created and used to produce statewide estimates of preconception and perinatal health behaviors and experiences in selected states and New York City. This report summarizes data from 29 states that conducted PRAMS in 2009, before the passage of ACA, and achieved an overall weighted response rate of ≥65%. Data on the prevalence of health insurance coverage stability (stable coverage, unstable coverage, and uninsured) across three time periods (the month before pregnancy, during pregnancy, and at the time of delivery) are reported by state and selected maternal characteristics. Women with stable coverage had the same type of health insurance (private or Medicaid) for all three time periods. Women with unstable coverage experienced a change in health insurance coverage between any of the three time periods. This includes movement from having no insurance coverage to gaining coverage, movement from one type of coverage to another, and loss of coverage. Women in the uninsured group had no insurance coverage during any of the three time periods. Estimates for health insurance stability across the three time periods and estimates of coverage during each time period are presented by state. Patterns of movement between the different types of health insurance coverage among women with unstable coverage are described by state and selected maternal characteristics. In 2009, 30.1% of women who had a live birth experienced changes in health insurance coverage in the period between the month before pregnancy and the time of delivery, either because they lacked coverage at some point or because they moved between different types of coverage. Most women had stable coverage across the three time periods, reporting either private coverage (52.8%) or Medicaid coverage (16.1%) throughout. A small percentage of women (1.1%) reported having no health insurance coverage at any point. Overall, Medicaid coverage increased from 16.6% in the month before pregnancy to 43.9% at delivery. Private coverage decreased from 59.9% in the month before pregnancy to 54.6% at delivery. The percentage of women who were uninsured decreased from 23.4% in the month before pregnancy to 1.5% at the time of delivery. Among those who experienced changes in coverage, 74.4% reported having no insurance the month before pregnancy, 23.9% reported having private insurance, and 1.8% reported having Medicaid. Among those who started out uninsured before pregnancy, 70.2% reported Medicaid coverage, and 4.1% reported private coverage at the time of delivery. Among those who started out with private coverage, 21.3% reported Medicaid coverage at delivery, and 1.4% reported being uninsured. As a result of these transitions in health insurance coverage, 92.4% of all women who experienced a change in health insurance around the time of pregnancy reported Medicaid coverage at delivery. No women with unstable coverage who started out without insurance in the month before pregnancy reported being uninsured at the time of delivery. Women who reported unstable coverage were more likely to be young (aged <35 years), be a minority (black, Hispanic, or American Indian/Alaska Native), have a high school education or less, be unmarried, have incomes ≤200% of the federal poverty level (FPL), or have an unintended pregnancy compared with women with stable private coverage. Compared with women with stable Medicaid coverage, women with unstable coverage were more likely to be Hispanic but less likely to be teenagers (aged ≤19 years), be black, have a high school education or less, have incomes ≤200% of the FPL, or have an unintended pregnancy. Women with unstable coverage were more likely than women in either stable coverage group (private or Medicaid) to report entering prenatal care after the first trimester. In 2009, nearly one third of women reported lacking health insurance or transitioning between types of health insurance coverage around the time of pregnancy. The majority of women who changed health insurance status obtained coverage for prenatal care, delivery, or both through Medicaid. Health insurance coverage during pregnancy can help facilitate access to health care and allow for the identification and treatment of health-related issues; however, prenatal coverage might be too late to prevent the consequences of preexisting conditions and preconception exposures that could affect maternal and infant health. Continuous access to health insurance and health care for women of reproductive age could improve maternal and infant health by providing the opportunity to manage or treat conditions that are present before and between pregnancies. PRAMS data can be used to identify patterns of health insurance coverage among women around the time of pregnancy. Removing barriers to obtaining health insurance for women who lack coverage, particularly before pregnancy, could improve the health of women and their infants. The findings in this report can be used by public health professionals, policy analysts, and others to monitor health insurance coverage for women around the time of pregnancy. In particular, 2009 state-specific data can serve as baseline information to assess and monitor changes in health insurance coverage since the passage of ACA.",
+   "url": "",
+   "year": "2015",
+   "journal": "Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 2002)",
+   "pmid": "26086743",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

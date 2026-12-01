@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"Infant, Premature\"[Mesh] OR \"Premature Birth\"[Mesh] OR prematurity[tiab] OR \"preterm birth\"[tiab] OR preterm[tiab] OR \"gestational age\"[tiab]) AND (\"Sudden Infant Death\"[Mesh] OR SIDS[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab])",
+ "retrieved_at": "2026-12-01T01:44:55.468776Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

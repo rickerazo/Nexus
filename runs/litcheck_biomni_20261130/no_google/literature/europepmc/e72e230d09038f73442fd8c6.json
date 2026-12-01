@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"preconception care\"[tiab] OR \"preconception health\"[tiab]) AND (hypertension OR diabetes OR depression OR anxiety) AND (\"sudden infant death\"[tiab] OR SUID[tiab] OR \"infant mortality\"[tiab])",
+ "retrieved_at": "2026-12-01T01:46:36.562536Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:38538469",
+   "quote": "This study confirms prematurity as a risk factor for SUID",
+   "bears_on": "The core association: French SUID registry incidence was 0.60‰ among very premature infants versus 0.18‰ among full-term infants"
+  },
+  {
+   "record_id": "pmid:23292938",
+   "quote": "Infants at increased risk include males, premature infants, infants of low birth weight or growth-restricted infants",
+   "bears_on": "Review of more than 85 case-control and cohort studies naming prematurity as a SIDS risk factor"
+  },
+  {
+   "record_id": "pmid:17446144",
+   "quote": "premature or low birth weight (<2500-g) infants have a 2- to 40-fold greater risk of dying of SIDS",
+   "bears_on": "Size of the excess SIDS risk in premature infants"
+  },
+  {
+   "record_id": "pmid:29804322",
+   "quote": "Preterm infants are at higher risk of sudden infant death syndrome (SIDS) compared with term born infants and the risk is inversely proportional to the gestational age and birthweight",
+   "bears_on": "The association, with a gradient by gestational age"
+  },
+  {
+   "record_id": "pmid:42963031",
+   "quote": "supporting epidemiological evidence that premature infants have a substantially increased risk of sudden unexpected infant death (SUID) during the first year of life",
+   "bears_on": "Recent review stating that the preterm–SUID association is established"
+  },
+  {
+   "record_id": "pmid:40252961",
+   "quote": "Sudden unexpected infant death was the leading cause of death for AI/AN, NHB, and NHW infants born preterm.",
+   "bears_on": "National US linked-data cohort showing SUID is the leading cause of death among preterm infants after 44 weeks postmenstrual age"
+  }
+ ],
+ "what_is_known": "Many studies and reviews agree that preterm birth raises the risk of SIDS/SUID, and the risk grows as gestational age falls. A French registry found SUID about three times as often in very preterm infants as in term infants (0.60‰ vs 0.18‰). Large US linked birth–infant death data show SUID is the leading cause of death among preterm infants who survive past 44 weeks postmenstrual age.",
+ "what_remains_open": ""
+}

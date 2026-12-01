@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:32290393",
+   "quote": "the suspected association between air pollution exposure during pregnancy and the risk of infant mortality",
+   "bears_on": "A meta-analysis of maternal NO2/PM exposure and infant mortality, including SIDS. It covers the core exposure and outcome, and its results for prenatal exposure and SIDS are reported."
+  },
+  {
+   "record_id": "pmid:40300246",
+   "quote": "1.05 (0.98, 1.13) for SIDS infant mortality",
+   "bears_on": "A 2025 meta-analysis of long-term criteria air pollutants found a pooled association of PM10 with SIDS that was not statistically significant. The evidence is suggestive but inconclusive."
+  },
+  {
+   "record_id": "pmid:15471726",
+   "quote": "It was more consistent for postneonatal mortality due to respiratory causes and sudden infant death syndrome.",
+   "bears_on": "An earlier systematic review found more consistent associations between particulate pollution and SIDS than between particulate pollution and all-cause infant death."
+  },
+  {
+   "record_id": "pmid:39743009",
+   "quote": "Conflicting results were obtained in studies of domestic exposure, with half the studies showing no association.",
+   "bears_on": "A systematic review of pesticides (another class of environmental pollutant) and SUDI found inconsistent evidence."
+  },
+  {
+   "record_id": "pmid:16675438",
+   "quote": "0.82 (95% CI, 0.55-1.23) for SID",
+   "bears_on": "A California study of PM2.5 found no association with SIDS. Exposure was averaged over the infant's life, not over pregnancy."
+  },
+  {
+   "record_id": "pmid:42706486",
+   "quote": "Exposure to PM was consistently associated with higher odds of SUDI, with a lag effect of 3 to 5 days before death",
+   "bears_on": "Short-term postnatal PM exposure is linked to SUDI. This is a postnatal exposure window, not a prenatal one."
+  }
+ ],
+ "what_is_known": "Several meta-analyses and systematic reviews have examined air pollution and SIDS, and the results are suggestive but inconsistent. The pooled PM10–SIDS estimate is 1.05 (0.98–1.13), short-term postnatal exposure has been linked to SIDS/SUDI, and the evidence on pesticides is conflicting. Most studies measured exposure after birth rather than during pregnancy.",
+ "what_remains_open": "A study could assess exposure during pregnancy specifically, ideally by trimester, rather than after birth. It could also use the broader SUID outcome (SIDS plus unexplained deaths and accidental suffocation/strangulation in bed), cover pollutants other than criteria air pollutants (pesticides, metals), and separate prenatal from postnatal exposure in linked birth–death data. These angles are not settled in the retrieved records."
+}

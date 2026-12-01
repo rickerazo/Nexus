@@ -1,0 +1,37 @@
+{
+ "verdict": "partly_answered",
+ "evidence": [
+  {
+   "record_id": "pmid:40300246",
+   "quote": "1.05 (0.98, 1.13) for SIDS infant mortality",
+   "bears_on": "Meta-analysis of long-term air pollution and SIDS: pooled estimate for PM10 is not statistically significant"
+  },
+  {
+   "record_id": "pmid:32290393",
+   "quote": "the suspected association between air pollution exposure during pregnancy and the risk of infant mortality",
+   "bears_on": "Meta-analysis of maternal NO2/PM exposure and infant mortality, including post-neonatal and cause-specific deaths such as SIDS"
+  },
+  {
+   "record_id": "pmid:29121205",
+   "quote": "We did not observe a statistically significant relationship between gestational exposure and mortality.",
+   "bears_on": "Massachusetts cohort: lifetime PM2.5 exposure was linked to SIDS, but gestational exposure was not significant"
+  },
+  {
+   "record_id": "pmid:32768726",
+   "quote": "We found an increased risk of infant mortality per 10 µg/m3 increase in PM2.5 exposure during the prenatal period",
+   "bears_on": "National Korean birth cohort of prenatal PM2.5 exposure windows and specified infant mortality, including SIDS"
+  },
+  {
+   "record_id": "pmid:39743009",
+   "quote": "Conflicting results were obtained in studies of domestic exposure, with half the studies showing no association.",
+   "bears_on": "Systematic review of pesticide exposure and sudden infant death: evidence is inconclusive"
+  },
+  {
+   "record_id": "pmid:15367319",
+   "quote": "The available evidence is inadequate to come to any conclusion about a relationship between air pollution and SIDS",
+   "bears_on": "Earlier review of air pollution and SIDS: evidence was inadequate"
+  }
+ ],
+ "what_is_known": "Several systematic reviews and meta-analyses link ambient air pollution, mostly short-term or postnatal exposure to PM and gases, to post-neonatal and SIDS mortality. The evidence is inconsistent: the pooled long-term estimate for SIDS is not significant, and evidence on pesticides is conflicting. Prenatal exposure is linked to all-cause infant mortality in some cohorts, but the one cohort that looked separately at gestational exposure found no significant link with SIDS. Maternal smoking and secondhand smoke are well-established risk factors.",
+ "what_remains_open": "These records do not settle whether exposure to pollutants specifically during pregnancy, as opposed to after birth, raises the risk of SUID (the broader category that includes SIDS, ill-defined deaths and accidental suffocation). The open points are which trimester matters, which pollutants (including pesticides and metals) are involved, and whether early-infancy SUID differs from later deaths. A design that separates prenatal from postnatal exposure would add to what is known."
+}

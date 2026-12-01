@@ -1,0 +1,32 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:17984401",
+   "quote": "Psychiatric admission history in either parent doubled the risk of sudden infant death syndrome",
+   "bears_on": "Severe parental (including maternal) mental illness and SIDS risk in a national cohort"
+  },
+  {
+   "record_id": "pmid:34852708",
+   "quote": "maternal depression (0.11%; aHR 1.8, 95% CI 1.0, 3.4)",
+   "bears_on": "Maternal depression and higher SUID risk in a large US birth cohort"
+  },
+  {
+   "record_id": "pmid:33386983",
+   "quote": "Another 13 studies evaluated the association between severe maternal mental illness and stillbirth/infant mortality, pooled OR, 1.47 (95% CI, 1.28-1.68",
+   "bears_on": "Meta-analysis: maternal prenatal mental health disorders, including severe illness, raise infant mortality"
+  },
+  {
+   "record_id": "pmid:42684701",
+   "quote": "explore heterogeneity across leading causes of infant mortality",
+   "bears_on": "US population cohort linking perinatal depression to infant death, broken down by cause"
+  },
+  {
+   "record_id": "pmid:35804094",
+   "quote": "pregnancy, delivery, neonatal complications, and infant mortality among women with schizophrenia",
+   "bears_on": "Severe maternal mental illness (schizophrenia) and infant mortality"
+  }
+ ],
+ "what_is_known": "A Danish national cohort found that infants whose mother or father had been admitted for psychiatric care had about twice the risk of SIDS. A large California cohort found that maternal depression was linked to higher SUID risk (aHR 1.8). A meta-analysis also shows that maternal prenatal mental disorders, including severe mental illness, are linked to higher infant mortality (pooled OR 1.47).",
+ "what_remains_open": ""
+}

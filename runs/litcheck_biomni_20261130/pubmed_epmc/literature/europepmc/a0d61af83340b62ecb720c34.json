@@ -1,0 +1,318 @@
+{
+ "engine": "europepmc",
+ "query": "(\"air pollution\" OR \"particulate matter\" OR PM2.5 OR \"nitrogen dioxide\" OR \"environmental pollutants\" OR \"Air Pollution\" OR \"Particulate Matter\") AND (\"sudden infant death\" OR SIDS OR SUID OR \"sudden unexpected infant death\" OR \"Sudden Infant Death\")",
+ "retrieved_at": "2026-12-01T02:20:08.949287Z",
+ "total": 11787,
+ "results": [
+  {
+   "id": "pmid:42591739",
+   "engine": "europepmc",
+   "title": "Global trends, projections, and inequalities in neonatal sudden infant death syndrome mortality attributable to risk factors from 1990 to 2021.",
+   "text": "Background Sudden infant death syndrome (SIDS) remains a leading cause of infant mortality. The neonatal period, as a distinct stage within infancy, has been a focus due to its associated mortality burden. We evaluated the global mortality burden and temporal trends of neonatal SIDS attributable to each risk factor from 1990 to 2021, assessed socioeconomic inequalities across these risk factors, and projected these trends through 2035. Methods Data on neonatal SIDS deaths and the proportions attributable to risk factors were obtained from the Global Burden of Disease (GBD) 2021 study. Temporal trends in mortality rates were assessed using the average annual percent change (AAPC), socioeconomic inequalities were evaluated using the slope index of inequality (SII) and the concentration index, and future mortality burden through 2035 was projected using autoregressive integrated moving average (ARIMA) models. Results Behavioral risks, child and maternal malnutrition, and low birth weight and short gestation were the leading contributors to neonatal SIDS mortality, with the burden concentrated in lower sociodemographic index (SDI) regions. Between 1990 and 2021, mortality attributable to these risk factors declined globally but remained unevenly distributed across socioeconomic groups. Inequality analyses indicated a persistent concentration of deaths in disadvantaged settings. Projections to 2035 suggest continued declines for most risk factors, although environmental risks may decrease more slowly. Conclusions SIDS in the neonatal period remains a major global health challenge, particularly in low-SDI regions. Interventions targeting behavioral risks, child and maternal malnutrition, and low birth weight and short gestation are urgently needed.",
+   "url": "https://europepmc.org/article/MED/42591739",
+   "year": "2026",
+   "journal": "Translational pediatrics",
+   "pmid": "42591739",
+   "doi": "10.21037/tp-2026-0356",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42706486",
+   "engine": "europepmc",
+   "title": "Short-Term Effect of Air Pollutants on Sudden Unexpected Death in Infancy: A Case-Crossover Study Based on the French National Registry.",
+   "text": "Background Sudden unexpected death in infancy (SUDI) remains poorly understood, and the potential contribution of air pollution exposure is largely unexplored. Given its known impact on infant health, air pollution may influence the risk of SUDI, particularly through short-term effects. Objectives We aimed to evaluate the short-term effect of exposure to ambient air pollutants on SUDI in France. Methods Using data from the French national SUDI registry (2015-2022) and modelled air pollution data, we assigned daily concentrations of particulate matter (PM 10 and PM 2.5 , μg/m 3 ), nitrogen dioxide (NO 2 , μg/m 3 ) and ozone (O 3 , μg/m 3 ) at each infant's residence. We conducted a time-stratified case-crossover analysis comparing single- and multi-pollutant exposure on the day of death with matched control days, considering lagged effects up to 6 days. Odds ratios (ORs) and 95% confidence intervals (CIs) were estimated using conditional logistic regression, adjusted for public holiday, influenza-like syndrome and daily mean temperature. We assessed the potential effect of several effect modifiers, such as biological sex, age at death, season, urban or rural residence, social deprivation and sleeping position at discovery. Results A total of 1078 SUDI cases were included. Exposure to PM was consistently associated with higher odds of SUDI, with a lag effect of 3 to 5 days before death and during the last week of life. NO 2 exposure presented a trend of association. Higher effects were observed for PM and NO 2 with cumulative exposure, especially for PM and consistent with the multi-pollutant model. We observed seasonal heterogeneity, with higher ORs in the spring for PM and O 3 . Conclusions Our findings support a plausible short-term trigger effect of air pollution on SUDI. These results highlight the need to integrate environmental determinants, particularly for NO 2 and PM, into SUDI prevention strategies.",
+   "url": "https://europepmc.org/article/MED/42706486",
+   "year": "2026",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "42706486",
+   "doi": "10.1111/ppe.70196",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42996647",
+   "engine": "europepmc",
+   "title": "Associations between air pollution and pediatric pneumonia incidence in Ulaanbaatar, Mongolia: age and sex susceptibility.",
+   "text": "Background Childhood pneumonia is a major public health issue in Mongolia and other low- and middle-income countries (LMIC). Identifying modifiable environmental risk factors and vulnerable populations is essential for developing effective prevention strategies. We investigated whether short-term exposure to ambient air pollutants was associated with daily outpatient visits for pneumonia among children under 5 years of age in Ulaanbaatar, Mongolia, and assessed whether age and sex modified these associations. Methods We conducted a time-series analysis from 2014 to 2019 using daily outpatient visits for pneumonia among children under 5 years of age and daily concentrations of particulate matter with an aerodynamic diameter ≤2.5 μm (PM 2.5 ), particulate matter with an aerodynamic diameter ≤1 μm (PM 1 ), particulate matter with an aerodynamic diameter ≤10 μm (PM 10 ), sulfur dioxide (SO 2 ), nitrogen dioxide (NO 2 ), and ozone (O 3 )in Ulaanbaatar. Associations between ambient air pollutants and daily pneumonia outpatient visits were estimated using generalized additive models (GAMs) with a quasi-Poisson distribution. The models estimated relative risks (RRs) per interquartile range (IQR) increase in pollutant concentrations while adjusting for long-term trends, seasonality, temperature, humidity, day of the week (DOW), holidays, and raw coal ban policy. We examined pollutant effects across different lag periods, assessed effect modification by age and sex, and evaluated the robustness of associations using multi-pollutant models. Results A total of 48,488 outpatient visits for pneumonia were recorded. At lag day 2, each IQR increase in pollutant concentration was associated with an increased risk of outpatient visits: PM 2.5 [RR =1.057; 95% confidence interval (CI): 1.015-1.100], PM 1 (1.065; 1.025-1.106), SO 2 (1.136; 1.023-1.261), and NO 2 (1.383; 1.108-1.726). PM 10 and O 3 showed positive but non-significant associations. We observed effects based on age and sex where infants under 1 year old demonstrated significant effect on pneumonia outpatient visits at lag day 0 for NO 2 (RR =1.565; 95% CI: 1.161-2.110) and PM 1 (RR =1.098; 95% CI: 1.046-1.152) and male exhibited a greater effect size for PM 2.5 , PM 1 and NO 2 . In multi-pollutant models, PM 2.5 and NO 2 remained positively associated with pneumonia outpatient visits after adjustment for co-pollutants, whereas the associations for PM 1 were attenuated. Conclusions Short-term exposure to ambient air pollution, particularly NO 2 , PM 1 , SO 2 and PM 2.5 , was associated with increased risk of daily outpatient visits for clinically diagnosed pneumonia among children under 5 years of age in Ulaanbaatar. The consistency of PM 2.5 and NO 2 associations in multi-pollutant models suggests that these pollutants may represent important independent contributors to childhood pneumonia risk. Boys and infants appeared to be more susceptible, highlighting vulnerable populations that may benefit from targeted air pollution mitigation strategies.",
+   "url": "https://europepmc.org/article/MED/42996647",
+   "year": "2026",
+   "journal": "Journal of thoracic disease",
+   "pmid": "42996647",
+   "doi": "10.21037/jtd-2026-1940",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42644138",
+   "engine": "europepmc",
+   "title": "Associations Between Air Pollution and Hospitalization of Patients with Chronic Obstructive Pulmonary Disease in Kashi, China: A Time-Stratified Case-Crossover Study.",
+   "text": "Objective To investigate associations between air pollutants and hospitalization of patients with chronic obstructive pulmonary disease (COPD) in Kashi, and to identify susceptible populations. Methods We conducted a retrospective study of COPD patients in Kashi between 2012 and 2022. Daily pollutant concentrations were matched to residential addresses for individual exposure assessment. A time-stratified case-crossover design with conditional logistic regression was used to evaluate associations between pollutants and COPD hospitalization. Stratified analyses were performed by age, gender, smoking history and hospitalization season. Sensitivity analysis was conducted by excluding hospitalizations during the COVID-19 pandemic to test result robustness. Results A total of 68,482 patients were included. The strongest significant association between particulate matter (PM 10 ) and COPD hospitalization was identified at lag day 4, particulate matter (PM 2.5 ), PM 10 , nitrogen dioxide (NO2) and carbon monoxide (CO) exposures generally had relationships of COPD hospitalization [OR (95% CI): 1.015 (1.002-1.032), 1.008 (1.002-1.016), 1.034 (1.008-1.067), and 1.034 (1.005-1.065), respectively]. Individuals who are young, patients with a history of severe acute exacerbations, farmers, smokers, and individuals admitted in cooler seasons may be particularly susceptible. Sensitivity analyses omitting COVID-19 cases showed barely significant associations for PM 2.5 , PM 10 and NO 2 , with CO displaying only a faint, non-significant relationship. Conclusion PM 2.5 , PM 10 , NO 2 , and CO exposures were associated with COPD hospitalization in Kashi, precautionary measures should be taken with a focus on vulnerable subgroups, to control hospitalization for COPD associated with air pollutants.",
+   "url": "https://europepmc.org/article/MED/42644138",
+   "year": "2026",
+   "journal": "International journal of chronic obstructive pulmonary disease",
+   "pmid": "42644138",
+   "doi": "10.2147/copd.s617521",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42608143",
+   "engine": "europepmc",
+   "title": "Association between short-term exposure to air pollution and COVID-19: a case-crossover cohort study.",
+   "text": "Objective To investigate associations between short-term fluctuations in urban background air pollution and the incidence of COVID-19 across three Swedish cities using detailed individual-level data. Methods A case-crossover analysis was conducted using individual-level data from a prospective cohort of adults across three Swedish cities (Stockholm, Gothenburg and Uppsala), including 3999 confirmed COVID-19 cases. Subjects were classified as cases on the date of their first positive PCR test, which occurred between 7 March 2020 and 26 January 2022. Exposure data for daily levels of PM2.5, PM10 and NO 2 were obtained from urban background monitoring stations. Lag-specific and cumulative associations were examined using distributed lag models and distributed lag non-linear models, adjusting for meteorological variables. Results A significant association was observed between elevated PM2.5 levels and testing positive for COVID-19 on the same day (lag 0), with an OR of 1.084 (95% CI 1.011 to 1.162) per IQR (3.3 µg/m³) increase. Similar lag 0 effects were found across the three cities. For PM10, the most consistent associations were observed at lag 3. For NO 2 , significant effects at lag 0 emerged only after excluding the final COVID-19 wave. Subgroup analyses showed similar effects among individuals with pre-existing respiratory conditions, though results were less consistent. Conclusions Our findings suggest that short-term fluctuations in air pollution, particularly for PM2.5, are associated with the timing of confirmed COVID-19 cases. A possible explanation for the short lag association is that air pollution exacerbates symptoms, prompting individuals to seek testing, rather than directly facilitating new infections.",
+   "url": "https://europepmc.org/article/MED/42608143",
+   "year": "2026",
+   "journal": "BMJ open respiratory research",
+   "pmid": "42608143",
+   "doi": "10.1136/bmjresp-2025-003279",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43081030",
+   "engine": "europepmc",
+   "title": "Air pollution and pathogen-specific acute exacerbations of COPD.",
+   "text": "Background Air pollution plays a critical role in disease progression and acute exacerbations of COPD (AECOPD). However, the interaction between air pollution and infectious pathogens in triggering AECOPD remains incompletely understood. We investigated associations between air pollution levels and specific respiratory pathogens in patients with AECOPD. Methods We conducted a multicentre retrospective cohort study of 657 patients with moderate-to-severe AECOPD between 2015 and 2019. Air pollutant data and respiratory viral pathogen data were analysed using Spearman correlation, dynamic time warping and Poisson regression models with lagged variables to assess both temporal similarity and short-term exposure effects. Results Spearman correlation analysis showed that influenza virus (IFV) and respiratory syncytial virus (RSV) were positively correlated with particulate matter with aerodynamic diameter 2.5 ) and nitrate (NO 3 - ). Parainfluenza virus was positively correlated with sulfate (SO 4 2- ) and negatively correlated with NO 3 - . Dynamic time warping analysis demonstrated strong seasonal synchronisation between air pollutants and IFV and rhinovirus (RV). In Poisson regression models, a 1-μg·m -3 increase in PM 2.5 was associated with an 8.0% increase in RV incidence (p=0.013) and a 6.2% increase in IFV incidence (p=0.032). By contrast, RSV incidence decreased by 13.0% per 0.1-ppb increase in SO 4 2- (p=0.040). Conclusions Air pollution shows association with viral-induced AECOPD, with the magnitude and direction of effects varying by pollutant, viral pathogen and temporal context.",
+   "url": "https://europepmc.org/article/MED/43081030",
+   "year": "2026",
+   "journal": "ERJ open research",
+   "pmid": "43081030",
+   "doi": "10.1183/23120541.00111-2026",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42422320",
+   "engine": "europepmc",
+   "title": "Maternal ambient air pollution exposure and risk of stillbirth in Georgia, USA.",
+   "text": "Background Evidence suggests maternal exposure to ambient air pollution increases the risk of stillbirth, but few studies conducted in the United States have evaluated temporally varying exposures or susceptibility across gestational windows. Moreover, the generalizability of existing findings is often limited by restricted geographic coverage or reliance on selected study populations. Methods Using Georgia vital records from 2005 to 2014, we conducted a matched case-control study including 8,384 stillbirths and 33,459 live birth controls matched on maternal county of residence and conception month. We used stratified Cox proportional hazards models with time-varying covariates to estimate hazard ratios (HRs) for 10 air pollutants across five exposure windows (first month, weekly, and first, second, and third trimester). Our primary analysis included all stillbirths combined, with subgroup analyses separating second- and third trimester losses. Results Stillbirths had a median gestational age of 27 weeks (interquartile range [IQR], 6.67) compared with 38 weeks for live births (IQR, 2.13). Particulate matter showed strong associations in the second trimester exposure window for all stillbirths (PM 10 : HR = 1.07; 95% confidence interval [CI] = 1.04, 1.11; PM 2.5 : HR = 1.05; 95% CI = 1.01, 1.09). This pattern was consistent for NO 2 and NH 4 , which also exhibited positive associations across early and entire pregnancy exposure windows (first month, first trimester, and weekly), with the strongest associations for the second trimester exposures. Associations were larger for second-trimester stillbirths, whereas estimates for third-trimester stillbirths were largely null or negative. Conclusions In this population-based study in Georgia, time-varying ambient air pollution exposures during pregnancy were associated with an increased risk of stillbirth, particularly for second-trimester exposures and for stillbirths occurring earlier in pregnancy. These findings highlight the importance of considering gestational timing when evaluating environmental risk factors for stillbirth.",
+   "url": "https://europepmc.org/article/MED/42422320",
+   "year": "2026",
+   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
+   "pmid": "42422320",
+   "doi": "10.1097/ee9.0000000000000505",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42504319",
+   "engine": "europepmc",
+   "title": "Neurodegeneration in Parkinson's Disease: The Role of Environmental Toxins.",
+   "text": "Parkinson's disease (PD) is a rapidly growing global health challenge, with prevalence projected to reach 13-14 million cases by 2040. While aging and improved diagnostic awareness partly explain this trend, mounting evidence implicates environmental factors as critical contributors. This review synthesizes current literature on exposures such as pesticides, solvents, heavy metals, air pollutants, and infectious agents, emphasizing their mechanistic links to neurodegeneration. These factors interact with genetic susceptibility and aging, supporting the \"multiple-hit\" hypothesis, which posits that PD arises from cumulative insults rather than a single cause. Mitochondrial dysfunction, oxidative stress, neuroinflammation, and impaired protein clearance emerge as convergent pathways underlying dopaminergic vulnerability. Recent findings highlight viral infections-particularly SARS-CoV-2-as potential triggers or amplifiers of PD pathogenesis, raising concerns about long-term neurological sequelae following pandemics. Beyond individual toxins, the exposome concept underscores the lifelong interplay of physical, chemical, and social exposures in shaping disease risk. Climate-related changes, including increased air pollution and wildfire frequency, further compound these risks, suggesting a systemic dimension to PD etiology. Understanding these complex interactions is essential for developing preventive strategies, refining experimental models, and informing public health policies aimed at mitigating environmental contributions to neurodegeneration. This multifactorial perspective offers a foundation for future research targeting modifiable risk factors and resilience mechanisms in PD.",
+   "url": "https://europepmc.org/article/MED/42504319",
+   "year": "2026",
+   "journal": "Journal of central nervous system disease",
+   "pmid": "42504319",
+   "doi": "10.1177/11795735261461554",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42784097",
+   "engine": "europepmc",
+   "title": "The Impact of Climate Change on Pregnant Women's Health: A Scoping Review of Reviews.",
+   "text": "Background/Objectives : Records through early 2026 mark 2025 as the warmest year in over 170 years. Pregnant women are among the populations most vulnerable to climate change. The objective of this study was to conduct a review that synthesizes existing knowledge on how the different dimensions of climate change are affecting the vulnerable population of pregnant women. Methods : A scoping review of reviews (PROSPERO: CRD420261400815) was conducted in the Health Sciences databases: PubMed, SCOPUS, PsycInfo, CINAHL and WOS, with no time or language restriction until February 2026. A qualitative synthesis was carried out on data extracted from the different reviews, and a frequency mapping of reported maternal and perinatal outcomes was performed. The methodological quality of the individual reviews included in this review was evaluated using the CASPe tool. Results : Air pollution primarily links to developmental issues and gestational hypertension (four reviews), while extreme heat was most frequently reported in relation to preterm birth (eight reviews). Natural disasters mostly compromise maternal mental health (five reviews), vector-borne diseases were most frequently associated with perinatal complications like low birth weight and preterm delivery (three reviews), and chemical exposure is chiefly associated with gestational diabetes (two reviews). Conclusions : Given all the maternal and perinatal outcomes reported in relation to climate change, healthcare professionals play a key role in advising pregnant women on their actual and perceived knowledge, risk perception, affective evaluation, self-efficacy, intention to adopt protective behaviors, and subsequent information-seeking behavior.",
+   "url": "https://europepmc.org/article/MED/42784097",
+   "year": "2026",
+   "journal": "Nursing reports (Pavia, Italy)",
+   "pmid": "42784097",
+   "doi": "10.3390/nursrep16090332",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41822770",
+   "engine": "europepmc",
+   "title": "Association Between Air Pollutants and Infectious Epiglottitis Incidence: A Observational Study.",
+   "text": "Background and aims Infectious epiglottitis is inflammation of epiglottis and surrounding structures and may be life-threatening without treatment. Air pollution is a critical risk factor for human health. This study aims to explore the correlation between infectious epiglottitis and air pollutants. Methods We collected the daily infectious epiglottitis cases in our hospital and the daily meteorological data, including average temperature, relative humidity, and the daily concentrations of air pollutants of Shanghai, China, from January, 2015 to December, 2019. Air pollutants include particulate matter (PM 2.5 and PM 10 ), sulfur dioxide (SO 2 ) and nitrogen dioxide (NO 2 ). Generalized additive Poisson regression models were applied to assess the association between the corresponding pollutants and hospital visits for infectious epiglottitis. Results A total of 3280 infectious epiglottitis cases were identified with 1.80 hospital visits per day for all subjects. The mean daily concentrations of PM 2.5 , PM 10 , SO 2 , and NO 2 were 39.7 μg/m 3 , 53.9 μg/m 3 ,11.0 μg/m 3 , and 40.5 μg/m 3 , respectively. Spearman correlation analyses indicated a moderate to strong and positive correlation among air pollutants. There was a linear and increasing association between the daily concentration of PM 2.5 and hospital visits ( p 2.5 for 1-day lag (RR = 1.041, 95% CI 1.003, 1.079). No significant association was observed among all lag days for other pollutants. Conclusion Particulate matter 2.5, SO 2 , and NO 2 were significantly associated with infectious epiglottitis incidence in Shanghai. The estimated hospital visits were increased by 4.1% for a 10-μg/m 3 increase in PM 2.5 for 1-day lag.",
+   "url": "https://europepmc.org/article/MED/41822770",
+   "year": "2026",
+   "journal": "Health science reports",
+   "pmid": "41822770",
+   "doi": "10.1002/hsr2.72076",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40300246",
+   "engine": "europepmc",
+   "title": "Long-term exposure to criteria air pollutants and infant mortality: a systematic review and meta-analysis.",
+   "text": "Aim We conducted a systematic review/meta-analysis for epidemiologic evidence of the association between long-term criteria air pollution (nitrogen dioxide (NO 2 ), sulfur dioxide (SO 2 ), coarse particulate matter (PM 10 ), fine particulate matter (PM 2.5 ), ozone (O 3 ), carbon monoxide (CO)) exposure and all-cause, respiratory, and sudden infant death syndrome (SIDS) infant mortality. Methods Studies were identified through PubMed/Web of Science databases using comprehensive search terms, then screened using predefined criteria. For studies eligible for inclusion in meta-analyses, we applied a systematic rubric for evaluating study quality across domains: participant selection, outcome, exposure, confounding, analysis, selective reporting, sensitivity, overall quality. When ≥3 eligible studies provided effect estimates, we performed meta-analyses to estimate pooled odds ratios (ORs) and 95% confidence intervals (95% CI) for air pollutants and infant mortality. Results Of the 701 initial studies, we excluded 678 studies in the abstract screening and full text screening phases, leaving 23 studies for inclusion. Four studies included extractable effect estimates for PM 10 and seven for PM 2.5 . We could not conduct meta-analyses for CO, O 3 , NO 2 , or SO 2 because each had 3 increase in PM 10 concentration was 1.04 (1.02, 1.06) for all-cause, 1.11 (1.02, 1.21) for respiratory, and 1.05 (0.98, 1.13) for SIDS infant mortality. The pooled OR for a 5-μg/m 3 increase in PM 2.5 concentration was 1.02 (0.98, 1.05) for all-cause, 0.83 (0.30, 2.27) for respiratory, and 0.97 (0.88, 1.08) for SIDS infant mortality. Conclusions Long-term exposure to PM 10 is associated with all-cause and respiratory infant mortality across studies.",
+   "url": "https://europepmc.org/article/MED/40300246",
+   "year": "2025",
+   "journal": "International journal of hygiene and environmental health",
+   "pmid": "40300246",
+   "doi": "10.1016/j.ijheh.2025.114587",
+   "pub_types": [
+    "Meta-Analysis",
+    "research-article",
+    "Systematic Review",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42982494",
+   "engine": "europepmc",
+   "title": "Climate change as a modifier of paediatric lung-function trajectories.",
+   "text": "Lung function follows a life-course trajectory, rising through childhood and adolescence to a peak in early adulthood; a low peak is associated with later COPD, cardiovascular morbidity and premature mortality. Childhood and adolescence are therefore the key periods during which adult respiratory reserve is built. Climate change is relevant to paediatric respiratory health not only because it triggers acute symptoms, but because it intensifies, prolongs and reschedules exposures already known to affect the developing lung, including heat, air pollution, wildfire smoke, aeroallergens and indoor damp. In this mini-review, we use lung-function trajectories as the organising framework and examine how climate-sensitive exposures may shift them downwards through three developmental pathways. First, early developmental disruption, including gestational air pollution and ambient temperature, may lower the starting point of the trajectory through fetal growth restriction, preterm birth and possibly direct effects on developing airways. Second, sustained exposure to air pollution, heat and indoor dampness across childhood and adolescence may impair postnatal lung growth and reduce lung-function growth and the peak attained. Third, climate-sensitive triggers increasingly precipitate exacerbations followed by incomplete recovery, particularly in asthma and cystic fibrosis, resulting in exacerbation-related step-down events. Crucially, these trajectories are not fixed; evidence that improving air quality accelerates lung-function growth shows that respiratory reserve can still be protected. We translate this trajectory-centred evidence into practical, climate-aware paediatric care, shifting the focus from short-term symptom prevention to preserving the lung-function reserve children carry into adulthood.",
+   "url": "https://europepmc.org/article/MED/42982494",
+   "year": "2026",
+   "journal": "European respiratory review : an official journal of the European Respiratory Society",
+   "pmid": "42982494",
+   "doi": "10.1183/16000617.0222-2026",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40787009",
+   "engine": "europepmc",
+   "title": "Global, regional, and national burden of sudden infant death syndrome and the impact of COVID-19: a trend and health inequality analysis based on the global burden of disease study 2021.",
+   "text": "Background Current sudden infant death syndrome (SIDS) epidemiological patterns and COVID-19 impacts remain uncertain. We therefore conducted this global, regional, and national epidemiological study using data from the Global Burden of Disease Study (GBD) 2021. Methods This study analyzed GBD-based population data on SIDS disability-adjusted life years (DALYs). Age-standardized DALY rates (ASDR; per 100,000 population) with 95% uncertainty intervals (UIs) were calculated for 204 countries and territories, stratified by age, location, and socio-demographic index (SDI). Results In 2021, the ASDR of SIDS accounted for 44.16 (95% UI: 25.70-59.26) per 100,000 population globally, which was a 58.97% decrease from 1990. The low and low-middle SDI quintiles exhibited a disproportionately higher disease burden of SIDS among the five SDI quintiles in 2021. Higher sociodemographic status showed an inverse association with SIDS burden, with high-SDI countries demonstrating a greater reduction compared to low-SDI counterparts from 1990 to 2021 based on age-period-cohort analysis. Although the global burden of SIDS had maintained a sustained downward trend prior to the pandemic, COVID-19 disruptions may have attenuated mitigation progress, with trend analysis suggesting a possible plateau in SIDS burden during this period rather than continued decline. Study findings indicate that although the global incidence of SIDS has shown a steady decline, persistent regional disparities underscore long-standing public health challenges. Conclusion The burden of SIDS-related DALYs remains substantial, and its post-pandemic evolution trends necessitate dynamic tracking through robust epidemiological surveillance systems.",
+   "url": "https://europepmc.org/article/MED/40787009",
+   "year": "2025",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "40787009",
+   "doi": "10.3389/fped.2025.1623238",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41759880",
+   "engine": "europepmc",
+   "title": "Matched case-control study of air pollution and infant mortality in North Carolina.",
+   "text": "Background Infant mortality is an indicator of overall population health but has been evaluated in relatively few studies of air pollution. We estimated associations between postnatal exposure to air pollution and postneonatal infant mortality in a North Carolina birth cohort. Methods We identified cases of infant mortality with dates of birth between 2003 and 2015. For each case, we randomly selected 10 controls from at-risk infants without replacement, matched on year of birth and geographic region. Air pollutant concentrations - fine particulate matter (PM 2.5 ); 5 PM 2.5 components; nitrogen dioxide (NO 2 ); and ozone (O 3 ) - were assigned to each day between birth and death for cases and averaged for postnatal exposure. Controls were assigned exposure for the same number of postnatal days as matched cases. We estimated adjusted odds ratios (ORs) and 95% confidence intervals (CIs) using conditional logistic regression models. Results We observed a positive association between postnatal PM 2.5 exposure and postneonatal infant mortality (OR [95%CI]: 1.08 [0.97, 1.21]). For cause-specific postneonatal infant mortality, PM 2.5 associations were stronger for cardiovascular (1.65 [1.11, 2.45]) and respiratory deaths (1.45 [0.94, 2.25]). PM 2.5 components generally followed similar patterns. NO 2 and O 3 showed elevated associations with postneonatal infant mortality due to congenital heart defects and cardiovascular or respiratory causes. O 3 was also positively associated with deaths due to SIDS. Conclusions Our results underscore infants with pre-existing conditions as particularly at risk to the effects of air pollution. Additional research and public health messaging are important for addressing this threat to children's health.",
+   "url": "https://europepmc.org/article/MED/41759880",
+   "year": "2026",
+   "journal": "Environmental research",
+   "pmid": "41759880",
+   "doi": "10.1016/j.envres.2026.124117",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41736061",
+   "engine": "europepmc",
+   "title": "Seasonal viruses modify short-term air pollution effects on pediatric wheeze and asthma: a time-series study.",
+   "text": "Background Short-term exposure to air pollution is a known trigger for pediatric wheeze-associated disorders (WAD), such as acute asthma and virus-induced wheezing, yet few air pollution studies account for concurrent viral circulation, which may confound or modify the observed associations. This study aims to assess whether viral circulation confounds or modifies the association between daily levels of air pollution and pediatric WAD emergency department (ED) visits. Methods We conducted a time-series analysis of 12,603 WAD ED visits among children 2-18 years old across eight hospitals in the Netherlands (2016-2023). Quasi-Poisson models estimated associations between same-day nitrogen dioxide (NO₂), fine and coarse particulate matter (PM₂․₅, PM₁₀) and ozone (O₃) and daily WAD ED visits, and adjusted for seasonality, meteorology and pollen. Base models were compared with confounding and interaction models, which included weekly rhinovirus (RV) or respiratory syncytial virus (RSV) positivity ratios as covariates or interaction terms. Results In the base models, 3-day lag exposure to NO₂ and PM2.5 was associated with an increase in WAD ED visits (NO 2 : ER% 2.9, 95% CI 0.4-5.6; p = 0.025. PM 2.5 : ER% 3.6, 95% CI 0.4 - 6.9; p = 0.026). Associations were similar after adjustment for viral activity. The interaction models revealed attenuated effect estimates for NO 2 , PM 2.5 and PM 10 during relatively high RV activity. O₃ showed a negative association during low RV periods. Conclusions In this study, circulating RV modifies, rather than confounds, the association between short-term air pollution and pediatric WAD ED visits. Considering viral activity improves the interpretation of pollution-health associations and may explain inconsistencies across studies.",
+   "url": "https://europepmc.org/article/MED/41736061",
+   "year": "2026",
+   "journal": "Environmental health : a global access science source",
+   "pmid": "41736061",
+   "doi": "10.1186/s12940-026-01274-y",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41767797",
+   "engine": "europepmc",
+   "title": "Global, Regional, and National Burden Attributed to Particulate Matter Pollution, 1990-2021: A Systematic Analysis for the Global Burden of Disease Study 2021.",
+   "text": "Background: Particulate matter pollution (PMP), both ambient (APMP) and household (HPMP), significantly contributes to global health issues, affecting mortality and disability-adjusted life years (DALYs) across different populations. This study aims to analyze the temporal and spatial trends of deaths and DALYs attributable to APMP and HPMP from 1990 to 2021, stratified by age, sex, and SDI, to understand the evolving global health burden. Method: In this study, data on deaths, DALYs, and population attributable fractions due to overall PMP, APMP, and HPMP from 1990 to 2021 were obtained from the Global Burden of Disease Study 2021. The counts, rates per 100,000 population, and their estimated annual percentage changes, with 95% uncertainty intervals, were reported for each estimate. Results: This study reveals that the global PMP-attributable deaths increased, driven by the doubling of APMP-attributable deaths. Rates attributable to overall PMP and HPMP decreased with rising SDI, while APMP-attributable rates followed an inverted U-shaped pattern, from 1990 to 2021. In 2021, the highest age-specific death and DALY rates occurred in infants and the elderly, with males consistently exhibiting higher rates than females. Regionally, North Africa and the Middle East, and Oceania had the highest rates attributable to APMP and HPMP, respectively, while South Asia showed the largest increase in APMP-attributable rates. The leading PMP-attributable diseases were cardiovascular diseases, maternal and neonatal disorders, and respiratory infections. APMP primarily contributed to chronic obstructive pulmonary disease (COPD), ischemic heart disease, and stroke, while HPMP had the greatest impact on lower respiratory infections, COPD, and neonatal disorders. Conclusions: This study revealed that the burden of different PMP-attributable diseases varied by region, gender, and age. In addition, APMP-attributable deaths and DALYs doubled, with significant regional, gender, and age disparities, underscoring the need for targeted prevention and control strategies.",
+   "url": "https://europepmc.org/article/MED/41767797",
+   "year": "2026",
+   "journal": "Annals of global health",
+   "pmid": "41767797",
+   "doi": "10.5334/aogh.4965",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39168593",
+   "engine": "europepmc",
+   "title": "Tobacco retailer density and its association with birth outcomes in the USA: 2000-2016.",
+   "text": "Introduction Significant progress has been made in reducing maternal exposure to tobacco smoke and subsequent adverse birth outcomes, however, reductions may require strategies that reduce the availability of tobacco retailers. In this study, we investigated the relationship between tobacco retailer density and birth outcomes across the USA and predicted the potential impact of a tobacco retailer density cap on these outcomes. Methods Annual US county (n=3105), rates of preterm birth, low birth weight, small-for-gestational age, all-cause infant mortality and sudden infant death syndrome (SIDS) were calculated using National Vital Statistics System data. Tobacco retailers were identified from the National Establishment Time-Series Database. We used Poisson regression to estimate the effect of capping retailer density at 1.4 retailers per 1000 population, controlling for county demographics and air pollution, using propensity score weighting. Results Tobacco retailer density was positively associated with most adverse birth outcomes. We estimate that a nationwide cap on tobacco retailer density, implemented in 2016, would have resulted in a reduction of 4275 (95% CI 2210 to 6392) preterm births, 6096 (95% CI 4421 to 7806) small-for-gestational-age births, 3483 (95% CI 2615 to 4378) low birthweight births, 538 (95% CI 345 to 733) all-cause infant deaths and 107 (95% CI 55 to 158) SIDS deaths in that year. Conclusion Higher rates of adverse birth outcomes were seen in counties with high tobacco retailer density compared with those with low density. These results provide further support for regulating tobacco retail density to reduce adverse health outcomes associated with tobacco use.",
+   "url": "https://europepmc.org/article/MED/39168593",
+   "year": "2025",
+   "journal": "Tobacco control",
+   "pmid": "39168593",
+   "doi": "10.1136/tc-2024-058779",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:41857573",
+   "engine": "europepmc",
+   "title": "The effect of air pollution on the risk of hospitalization for H1N1 influenza based on GAM and DLNM models.",
+   "text": "BACKGROUND: With the rapid advancement of industrialization and urbanization, air pollution is becoming increasingly serious, posing a huge threat to human health. There is ambiguity in the research on the impact of air pollutants on the severity of influenza. Therefore, exploring the link between air pollution and the risk of hospitalization for Influenza A (H1N1) is of great significance. METHODS: A 9-year time series data was collected from Luoyang from 2014 to 2022 to investigate the impact of air pollutants (PM2.5, PM10, SO2, NO2, O3, and CO) on the risk of hospitalization for H1N1 influenza. Generalized additive model (GAM) and Distributed Lag Nonlinear Model(DLNM) based on Poisson regression were established and population stratification analysis was used to explore the differences in the population by gender, age, place of residence, and season. RESULTS: There were 363,339 hospital admissions for H1N1 influenza in Luoyang from January 1, 2014 to November 4th, 2022. Among them, there are 199,800 female (54.99%), 163,539 male(45.01%); There are different lag effects of six air pollutants on the hospitalization of patients with H1N1 influenza, and patients showed a non-linear increasing trend with the increase of pollutants concentration. For every 10 µg/m3 increase in PM2.5, PM10, O3 and SO2 concentrations (1 mg/m3 increase in CO), the excess risk (ER) in hospitalizations increased by 0.532% (95% CI: 0.400% -0.663%), 1.039% (95% CI: 0.897% -1.181%), 1.025% (95% CI: 0.758% -1.292%), 1.982% (95% CI: 0.48% -3.506%) and 4.815% (95% CI: 3.480% -6.168%), respectively. The stratified analysis results show that male, age < 18 years old, and urban populations may be more sensitive to pollutants, especially in Summer. CONCLUSIONS: This time-series study suggests that short-term exposure to air pollution may increase the risk of hospitalization for H1N1 influenza. As the concentration of pollutants increases, the risk of hospitalization for H1N1 influenza exhibit a non-linear increasing trend. These findings have important implications for policymakers to take concrete actions to reduce atmospheric pollution concentrations and protect the environment.",
+   "url": "https://europepmc.org/article/MED/41857573",
+   "year": "2026",
+   "journal": "BMC infectious diseases",
+   "pmid": "41857573",
+   "doi": "10.1186/s12879-026-13110-2",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41664350",
+   "engine": "europepmc",
+   "title": "Air Pollution and the Risk and Progression of Multiple Sclerosis: A Systematic Review and Meta-Analysis.",
+   "text": "Purpose Air pollution has been linked to several neurological conditions, including stroke and neurodegenerative diseases. Evidence regarding its association with multiple sclerosis (MS) remains conflicting, limited by small sample sizes. Methods PubMed, Embase, Scopus, and Cochrane controlled register of trials (CENTRAL) were searched on September 9, 2025 without any language or time restrictions. The inclusion criteria were observational studies that evaluated the association between exposure to air pollutants and MS development or severity. Hazard ratios (HRs) with 95% confidence intervals (CIs) were pooled as effect estimates using the fixed or random effects model. Exposures included PM2.5, PM10, nitrogen dioxide (NO 2 ), carbon monoxide (CO), sulfur dioxide (SO 2 ), and ozone (O 3 ). Outcomes were MS risk and severity, including relapses, disability progression measured with the Expanded Disability Status Scale (EDSS), and contrast-enhancing lesions (CELs) development. Results Twenty-two studies comprising 16,585,206 participants were included. Long-term exposure to PM2.5 (HR = 1.21; 95% CI: 1.07-1.38), PM10 (HR = 1.20; 95% CI: 1.02-1.42), and CO (HR = 3.85; 95% CI: 1.34-11.08) were associated with increased MS risk. Short-term exposure to PM2.5 (HR = 1.20; 95% CI: 1.01-1.43), PM10 (HR = 1.20; 95% CI: 1.01-1.45), NO 2 (HR = 1.13; 95% CI: 1.02-1.25), and O 3 (HR = 1.15; 95% CI: 1.04-1.27) were associated with relapses. Short-term exposure to PM2.5 (HR = 2.20; 95% CI: 1.05-4.60) and PM10 (HR = 1.02; 95% CI: 1.01-1.03) were linked to CELs, while PM10 (HR = 1.31; 95% CI: 1.04-1.65) was associated with disability progression. Interpretation Long-term air pollution exposure was associated with higher MS risk, and short-term exposure with greater disease severity. Reducing air pollution may be a key strategy to protect brain health in MS.",
+   "url": "https://europepmc.org/article/MED/41664350",
+   "year": "2026",
+   "journal": "Annals of clinical and translational neurology",
+   "pmid": "41664350",
+   "doi": "10.1002/acn3.70330",
+   "pub_types": [
+    "Meta-Analysis",
+    "research-article",
+    "Systematic Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41799551",
+   "engine": "europepmc",
+   "title": "Exposure-Response Associations Between Air Pollution and Laboratory-Confirmed Influenza Cases in Anhui Province, China: A Two-Stage Modeling Study.",
+   "text": "Influenza remains a global public health and socio-economic threat, and air pollution is believed to increase its risk. However, relatively few studies have focused specifically on laboratory-confirmed influenza (LCI), which limits the precision and reliability of existing evidence on this association. We sought to explore the relationship between air pollution and LCI cases in Anhui province, China. We employed a two-stage time series analysis to evaluate the associations between PM 2.5 , PM 10, CO, SO 2 , O 3 , NO 2 and daily LCI cases between January 2015 and March 2023. In the first stage, we applied distributed lag nonlinear model to characterize the lagged effects of each air pollutant in individual cities, followed by a meta-analysis to pool city-specific estimates in the second-stage. We performed sub-group analysis by age and gender, and explored modification effect of population density, median pollution levels, longitude, and latitude, using a meta-regression. A total of 43, 872 LCI cases were reported in Anhui over study period. There was a positive associations between influenza and a 10 μg/m 3 increase in PM 2.5 : RR = 1.0045 (95%CI: 1.0035-1.0054), SO 2 : RR = 1.0035 (95%CI: 1.0001-1.0069), NO 2 : RR = 1.0122 (95%CI: 1.0881-1.0162), PM 10 : RR = 1.0025 (95%CI: 1.0017-1.0033) and CO: RR = 1.2641 (95%CI: 1.1294-1.4150) in a single-day lag model. In the cumulative-day lag model, a 10 μg/m 3 increase in PM 2.5 ; RR = 1.0043 (95%CI: 1.0018-1.0068), NO 2 ; RR = 1.0076 (95%CI: 1.0006-1.0145), PM 10 ; RR = 1.0024 (95%CI: 1.0001-1.0046), and CO; RR = 1.3026 (95%CI: 0.8139-2.0849) positively associated with LCI cases. The associations were more pronounced in males and ages 5-24 years. Population density modified the associations. Our findings suggest the need to integrate air quality management in intervention strategies for influenza.",
+   "url": "https://europepmc.org/article/MED/41799551",
+   "year": "2026",
+   "journal": "GeoHealth",
+   "pmid": "41799551",
+   "doi": "10.1029/2025gh001611",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,298 @@
+{
+ "engine": "pubmed",
+ "query": "(\"maternal education\"[tiab] OR income[tiab] OR Medicaid[tiab] OR \"neighborhood deprivation\"[tiab] OR \"area-level\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR SIDS[tiab]) AND (disparit*[tiab] OR inequalit*[tiab] OR trend*[tiab])",
+ "retrieved_at": "2026-12-01T01:39:27.521091Z",
+ "total": 30,
+ "results": [
+  {
+   "id": "pmid:40622733",
+   "engine": "pubmed",
+   "title": "Trends in US Children's Mortality, Chronic Conditions, Obesity, Functional Status, and Symptoms.",
+   "text": "Recent scientific and policy statements suggest that child health may be worsening in the US. To determine how US children's health has been changing from 2007 to 2023 using multiple data collection methods and a comprehensive set of health indicators. Repeated, cross-sectional analyses using mortality statistics from the US and 18 comparator high-income nations from the Organisation for Economic Co-operation and Development (OECD18), 5 nationally representative surveys, and electronic health records from 10 pediatric health systems (PEDSnet). The populations included individuals younger than 20 years old. Unweighted denominator sample size ranges were 1623 to 95 677 across the surveys, 1 026 926 to 2 114 638 for PEDSnet, 81.9 million to 83.2 million in the US, and 118.4 million to 121.1 million in the OECD18 for mortality statistics. Calendar time. Rate ratios (RRs) and annual incidence for mortality and prevalence for chronic physical, developmental, and mental health conditions, functional status, and symptoms. From 2007 to 2022, infants (<1 year old) were 1.78 (95% CI, 1.78-1.79) and 1- to 19-year-old individuals were 1.80 (95% CI, 1.80-1.80) times more likely to die in the US than in the OECD18. The 2 causes of death with the largest net difference between the US and OECD18 were prematurity (RR, 2.22 [95% CI, 2.20-2.24]) and sudden unexpected infant death (RR, 2.39 [95% CI, 2.35-2.43]) for infants 12 months or younger, and firearm-related incidents (RR, 15.34 [95% CI, 14.89-15.80]) and motor vehicle crashes (RR, 2.45 [95% CI, 2.42-2.48]) for 1- to 19-year-old individuals. From 2011 to 2023, the prevalence of 3- to 17-year-old individuals with a chronic condition rose from 39.9% to 45.7% (RR, 1.15 [95% CI, 1.14-1.15]) within PEDSnet, and from 25.8% to 31.0% (RR, 1.20 [95% CI, 1.20-1.20]) within the general population. Rates of obesity, early onset of menstruation, trouble sleeping, limitations in activity, physical symptoms, depressive symptoms, and loneliness all increased during the study period. The health of US children has worsened across a wide range of health indicator domains over the past 17 years. The broad scope of this deterioration highlights the need to identify and address the root causes of this fundamental decline in the nation's health.",
+   "url": "",
+   "year": "2025",
+   "journal": "JAMA",
+   "pmid": "40622733",
+   "doi": "10.1001/jama.2024.3908",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:36283440",
+   "engine": "pubmed",
+   "title": "Air pollution, climate conditions and risk of hospital admissions for psychotic disorders in U.S. residents.",
+   "text": "The physical environmental risk factors for psychotic disorders are poorly understood. This study aimed to examine the associations between exposure to ambient air pollution, climate measures and risk of hospitalization for psychotic disorders and uncover potential disparities by demographic, community factors. Using Health Cost and Utilization Project (HCUP) State Inpatient Databases (SIDs), we applied zero-inflated negative binomial regression to obtain relative risks of hospitalization due to psychotic disorders associated with increases in residential exposure to ambient air pollution (fine particulate matter, PM2.5; nitrogen dioxide, NO2), temperature and cumulative precipitation. The analysis covered all-age residents in eight U.S. states over the period of 2002-2016. We additionally investigated modification by age, sex and area-level poverty, percent of blacks and Hispanics. Over the study period and among the covered areas, we identified 1,211,100 admissions due to psychotic disorders. For each interquartile (IQR) increase in exposure to PM2.5 and NO2, we observed a relative risk (RR) of 1.11 (95% confidence interval (CI) = 1.09, 1.13) and 1.27 (95% CI = 1.24, 1.31), respectively. For each 1 °C increase of temperature, the RR was 1.03 (95% CI = 1.03, 1.04). Males were more affected by NO2. Older age residents (≥30 yrs) were more sensitive to PM2.5 and temperature. Population living in economically disadvantaged areas were more affected by air pollution. The study suggests that living in areas with higher levels of air pollutants and ambient temperature could contribute to additional risk of inpatient care for individuals with psychotic disorders.",
+   "url": "",
+   "year": "2023",
+   "journal": "Environmental research",
+   "pmid": "36283440",
+   "doi": "10.3334/ORNLDAAC/1852",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:30136404",
+   "engine": "pubmed",
+   "title": "Sudden infant death and social justice: A syndemics approach.",
+   "text": "Sudden unexpected infant death (SUID) and sudden infant death syndrome (SIDS) prevention has focused on modifying individual behavioural risk factors, especially bedsharing. Yet these deaths are most common among poor and marginalized people in wealthy countries, including U.S. Blacks, American Indians/Alaskan Natives, New Zealand Māori, Australian Aborigines, indigenous Canadians, and low-income British people. The United States now has the world's highest prevalence of SUID/SIDS, where even Whites' SIDS prevalence now approaches that of the Māori. Using public databases and the literature, we examine SUID/SIDS prevalence and the following risk factors in selected world populations: maternal smoking, preterm birth, alcohol use, poor prenatal care, sleep position, bedsharing, and formula feeding. Our findings suggest that risk factors cluster in high-prevalence populations, many are linked to poverty and discrimination and have independent effects on perinatal outcomes. Moreover, populations with the world's lowest rates of SUID/SIDS have low income-inequality or high relative wealth, yet have high to moderate rates of bedsharing. Employing syndemics theory, we suggest that disproportionately high prevalence of SUID/SIDS is primarily the result of socially driven, co-occurring epidemics that may act synergistically to amplify risk. SUID must be examined through the lens of structural inequity and the legacy of historical trauma. Emphasis on bedsharing may divert attention from risk reduction from structural interventions, breastfeeding, prenatal care, and tobacco cessation. Medical organizations play an important role in advocating for policies that address the root causes of infant mortality via poverty and discrimination interventions, tobacco control, and culturally appropriate support to families.",
+   "url": "",
+   "year": "2019",
+   "journal": "Maternal & child nutrition",
+   "pmid": "30136404",
+   "doi": "10.1016/j.legalmed.2012.10.007",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34956982",
+   "engine": "pubmed",
+   "title": "Risk Factors for Sudden Infant Death in North Carolina.",
+   "text": "Background: Sudden infant death syndrome (SIDS) is the sudden, unexplained death of infants <1 year old. SIDS remains a leading cause of death in US infants. We aim to identify associations between SIDS and race/ethnicity, birth weight/gestational age, and socioeconomic/environmental factors in North Carolina (NC) to help identify infants at risk for SIDS. Methods and Results: In this IRB-approved study, infant mortality 2007-2016 and death certificate-linked natality 2007-2014 were obtained from the NC Department of Health and Human Services. General, NC natality statistics 2007-2016 were obtained from CDC Wonder. Association between SIDS/total infant death and covariates (below) were calculated. Total infant mortality decreased 2007-2016 by an average of 14 deaths/100,000 live births per year, while SIDS incidence remained constant. Risk ratios of SIDS/total infant deaths, standardized to Non-Hispanic White, were 1.76/2.41 for Non-Hispanic Black and 0.49/0.97 for Hispanic infants. Increased SIDS risk was significantly and independently associated with male infant sex, Non-Hispanic Black maternal race/ethnicity, young maternal age, low prenatal care, gestational age <39 weeks, birthweight <2500 g, low maternal education, and maternal tobacco use (p < 0.01). Maternal previous children now deceased also trended toward association with increased SIDS risk. Conclusions: A thorough SIDS risk assessment should include maternal, socioeconomic, and environmental risk factors as these are associated with SIDS in our population.",
+   "url": "",
+   "year": "2021",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "34956982",
+   "doi": "10.1007/s10995-006-0166-z",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35962382",
+   "engine": "pubmed",
+   "title": "Mental health systems in six Caribbean small island developing states: a comparative situational analysis.",
+   "text": "Small island developing states (SIDS) have particular mental health system needs due to their remoteness and narrow resource base. We conducted situational analyses to support mental health system strengthening in six SIDS: Anguilla, Bermuda, British Virgin Islands, Cayman Islands, Montserrat and Turks and Caicos Islands. The situational analyses covered five domains: 1. Socio-economic context and burden of mental disorders, 2. Leadership and governance for mental health 3. Mental health and social care services 4. Strategies for promotion and prevention in mental health and 5. Information systems, evidence and research for mental health. First, a desk-based exercise was conducted, in which data was drawn from the public domain. Second, a field visit was conducted at each site, comprising visits to facilities and consultation meetings with key stakeholders. Our key findings were 1. Despite most of these SIDS being high-income economies, social inequalities within states exist. There was no population-level data on mental health burden. 2. All SIDS have a mental health policy or plan, but implementation is typically limited due to lack of funds or staff shortages. There was minimal evidence of service user involvement in policy or service development. 3. All SIDS have a specialist, multi-disciplinary mental health workforce, however Montserrat and Anguilla rely on visiting psychiatrists. Child and adolescent and dedicated crisis intervention services were found in only two and one SIDS respectively. A recovery-oriented ethos was not identified in any SIDS. 4. Mental illness stigma was prevalent in all SIDS. Promotion and prevention were objectives of mental health strategies for all SIDS, however activities tended to be sporadic. No mental health non-Governmental organisations were identified in three SIDS. 5. Health information systems are generally underdeveloped, with paper-based systems in three SIDS. There has been no rigorous local mental health research. Cross-cutting recommendations include: to develop mental health action plans that include clear implementation indicators; to facilitate community surveys to ascertain the prevalence of mental disorders; to explore task-sharing approaches to increase access to primary mental health care; and to develop programmes of mental health promotion and prevention.",
+   "url": "",
+   "year": "2022",
+   "journal": "International journal of mental health systems",
+   "pmid": "35962382",
+   "doi": "10.1001/jama.2015.3656",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35628011",
+   "engine": "pubmed",
+   "title": "Impact of Statewide Mandatory Medicaid Managed Care (SMMC) Programs on Hospital Obstetric Outcomes.",
+   "text": "The state of Florida implemented mandatory managed care for Medicaid enrollees via the Statewide Medicaid Managed Care (SMMC) program in April of 2014. The objective of this study was to examine the impact of the implementation of the SMMC program on the access to care and quality of maternal care for Medicaid enrollees, as measured by several hospital obstetric outcomes. The primary data source for this retrospective observational study was the Hospital Cost and Utilization Project (HCUP) all-payer State ED (SED) visit and State Inpatient Databases (SIDs) from 2010 to 2017. The primary health outcomes for obstetric care were primary cesarean, preterm birth, postpartum preventable ED visits, postpartum preventable readmissions, and vaginal delivery after cesarean (VBAC) rates. Using difference-in-differences (DID) estimation, selected health outcomes were examined for Florida residents with Medicaid beneficiaries (treatment) and the commercially insured population (comparison), before and after the implementation of SMMC. Improvement in disparities for racial/ethnic minority Medicaid enrollees was estimated relative to whites, compared to the relative change among commercially insured patients. From the DID estimation, the findings showed that SMMC is statistically significantly associated with a higher reduction in primary cesarean rates, preterm births, preventable postpartum ED visits, and readmissions among Medicaid beneficiaries relative to their commercially insured counterparts. However, this study did not find any significant reduction in racial/ethnic disparities in obstetric outcomes. In general, this study highlights the impact of SMMC implementation on obstetric outcomes in Florida and provides important insights and potential scope for improvement in obstetric care quality and associated racial/ethnic disparities.",
+   "url": "",
+   "year": "2022",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "35628011",
+   "doi": "10.1111/birt.12411",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33947123",
+   "engine": "pubmed",
+   "title": "Difficulties in Accessing Cancer Care in a Small Island State: A Community-Based Pilot Study of Cancer Survivors in Saint Lucia.",
+   "text": "Developing robust systems for cancer care delivery is essential to reduce the high cancer mortality in small island developing states (SIDS). Indigenous data are scarce, but community-based cancer research can inform care in SIDS where formal research capacity is lacking, and we describe the experiences of cancer survivors in Saint Lucia in accessing health services. Purposive and snowball sampling was used to constitute a sample of survivors for interviews. Subjects were interviewed with a questionnaire regarding socio-demographics, clinical characteristics, health services accessed (physicians, tests, treatment), and personal appraisal of experience. We recruited 50 survivors (13 men, 37 women). Only 52% of first presentations were with general practitioners. The mean turnaround for biopsy results in Saint Lucia was three times longer than overseas (p = 0.0013). Approximately half of survivors commenced treatment more than one month following diagnosis (median of 32 days, IQR 19-86 days), and 56% of survivors traveled out-of-country for treatment. Most survivors (60%) paid for care with family/friends support, followed by savings and medical insurance (38% each). In conclusion, cancer survivors in Saint Lucia are faced with complex circumstances, including access-to-care and health consequences. This study can guide future research, and possibly guide practice improvements in the near term.",
+   "url": "",
+   "year": "2021",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "33947123",
+   "doi": "10.1186/s12913-018-3476-0",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24387772",
+   "engine": "pubmed",
+   "title": "Socioeconomic factors affecting infant sleep-related deaths in St. Louis.",
+   "text": "Though the Back to Sleep Campaign that began in 1994 caused an overall decrease in sudden infant death syndrome (SIDS) rates, racial disparity has continued to increase in St. Louis. Though researchers have analyzed and described various sociodemographic characteristics of SIDS and infant deaths by unintentional suffocation in St. Louis, they have not simultaneously controlled for contributory risk factors to racial disparity such as race, poverty, maternal education, and number of children born to each mother (parity). To determine whether there is a relationship between maternal socioeconomic factors and sleep-related infant death. This quantitative case-control study used secondary data collected by the Missouri Department of Health and Senior Services between 2005 and 2009. The sample includes matched birth/death certificates and living birth certificates of infants who were born/died within time frame. Descriptive analysis, Chi-square, and logistic regression. The controls were birth records of infants who lived more than 1 year. Chi-square and logistic regression analyses confirmed that race and poverty have significant relationships with infant sleep-related deaths. The social significance of this study is that the results may lead to population-specific modifications of prevention messages that will reduce infant sleep-related deaths.",
+   "url": "",
+   "year": "2014",
+   "journal": "Public health nursing (Boston, Mass.)",
+   "pmid": "24387772",
+   "doi": "10.1111/phn.12052",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34787305",
+   "engine": "pubmed",
+   "title": "The Epidemic of Despair and Infant Mortality: A Research Note.",
+   "text": "This research note documents that progress against infant mortality in the United States has stalled in the twenty-first century among infants born to White non-Hispanic women without a bachelor's degree. In contrast, the mortality rate fell considerably among infants born to White non-Hispanic women with a bachelor's degree, Black non-Hispanic women across levels of education, and Hispanic women with a bachelor's degree. The decline in infant mortality for Hispanic women without a bachelor's degree was small, but still greater than the decline for White non-Hispanic women without a bachelor's after adjusting for changes in the distribution of maternal age within groups. I also document a marked difference in trends for sudden unexpected infant death (SUID) rates by maternal education. The SUID rate increased among those born to women without a bachelor's degree across racial and ethnic groups, while declining or staying constant for those born to women with a bachelor's degree. The lack of progress against infant mortality for White non-Hispanic women without a bachelor's degree was driven by a relatively large increase in SUID rates, coupled with relatively slow progress against other types of infant mortality.",
+   "url": "",
+   "year": "2022",
+   "journal": "Demography",
+   "pmid": "34787305",
+   "doi": "10.1215/00703370-9621725",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24889117",
+   "engine": "pubmed",
+   "title": "Revisiting safe sleep recommendations for African-American infants: why current counseling is insufficient.",
+   "text": "The American Academy of Pediatrics recommends that children be placed in the supine position on firm bedding and not bed share with parents or other children. Health professionals increasingly understand that many African-American parents do not follow these recommendations, but little research exists on provider reactions to this non-compliance. This study was intended to better understand how low-income, African-American mothers understand and act upon safe sleep recommendations for newborns and how providers counsel these mothers. We conducted focus groups with 60 African-American, low-income, first-time mothers and telephone interviews with 20 providers serving these populations to explore provider counseling and patient decision making. The large majority of mothers reported understanding, but not following, the safe-sleeping recommendations. Key reasons for non-compliance included perceived safety, convenience, quality of infant sleep and conflicting information from family members. Mothers often take measures intended to mitigate risk associated with noncompliance, instead increasing SIDS risk. Providers recognize that many mothers are non-compliant and attribute non-compliance largely to cultural and familial influence. However, few provider attempts are made to mitigate SIDS risks from non-compliant behaviors. We suggest that counseling strategies should be adapted to: (1) provide greater detailed rationale for SIDS prevention recommendations; and (2) incorporate or acknowledge familial and cultural preferences. Ignoring the reasons for sleep decisions by African-American parents may perpetuate ongoing racial/ethnic disparities in SIDS.",
+   "url": "",
+   "year": "2015",
+   "journal": "Maternal and child health journal",
+   "pmid": "24889117",
+   "doi": "10.1007/s10995-014-1530-z",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:29394482",
+   "engine": "pubmed",
+   "title": "Factors Associated with Parental Compliance with Supine Infant Sleep: An Integrative Review.",
+   "text": "Despite educational programs, sudden infant death syndrome (SIDS) rates remain unacceptably high, especially among low-income and African-American populations. The purpose of this review is to examine reasons for parental noncompliance with supine sleep recommendations. A database search in Cochrane Database of Systematic Reviews, PubMed, EBSCOhost, and CINAHL was conducted using keywords SIDS, prevention and control, parental compliance, nursing, supine position, Back to Sleep campaign, and Safe to Sleep campaign. Literature was included from 2002 to 2014. Types of studies included randomized control trials, literature reviews, and descriptive studies. Literature from academic journals was also included. Included literature discussed parental knowledge, the Back to Sleep and the Safe to Sleep campaigns, compliance with recommendations from the American Academy of Pediatrics (AAP), and interventions and education. Seventeen studies were included that used data collection methods, including surveys, focus groups, face-to-face interviews, and questionnaires. Major trends identified as being associated with noncompliance included parent knowledge, sources of advice, infant comfort and quality of infant sleep, safety concerns (i.e., choking), race/ethnicity, education level, and income. Noncompliance was highest among single, less-educated, low-income, or African-American parents.",
+   "url": "",
+   "year": "2017",
+   "journal": "Pediatric nursing",
+   "pmid": "29394482",
+   "doi": null,
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:35385121",
+   "engine": "pubmed",
+   "title": "The global burden of sudden infant death syndrome from 1990 to 2019: a systematic analysis from the Global Burden of Disease study 2019.",
+   "text": "Sudden infant death syndrome (SIDS) still remains one of the leading causes of infant death worldwide, especially in high-income countries. To date, however, there is no detailed information on the global health burden of SIDS. To characterize the global disease burden of SIDS and its trends from 1990 to 2019 and to compare the burden of SIDS according to the socio-demographic index (SDI). Systematic analysis based on the Global Burden of Disease (GBD) 2019 data. Epidemiological data of 204 countries from 1990 to 2019 were collected via various methods including civil registration and vital statistics in the original GBD study. Estimates for mortality and disease burden of SIDS were modeled. Crude mortality and mortality rates per 100 000 population were analyzed. Disability-adjusted life years (DALYs) and DALY rates were also assessed. In 2019, mortality rate of SIDS accounted for 20.98 [95% Uncertainty Interval, 9.15-46.16] globally, which was a 51% decrease from 1990. SIDS was most prevalent in Western sub-Saharan Africa, High-income North America and Oceania in 2019. The burden of SIDS was higher in males than females consistently from 1990 to 2019. Higher SDI and income level was associated with lower burden of SIDS; furthermore, countries with higher SDI and income had greater decreases in SIDS burden from 1990 to 2019. The burden of SIDS has decreased drastically from 1990 to 2019. However, the improvements have occurred disproportionately between regions and SDI levels. Focused preventive efforts in under-resourced populations are needed.",
+   "url": "",
+   "year": "2022",
+   "journal": "QJM : monthly journal of the Association of Physicians",
+   "pmid": "35385121",
+   "doi": "10.1093/qjmed/hcac093",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:26163119",
+   "engine": "pubmed",
+   "title": "International comparison of sudden unexpected death in infancy rates using a newly proposed set of cause-of-death codes.",
+   "text": "Comparing rates of sudden unexpected death in infancy (SUDI) in different countries and over time is difficult, as these deaths are certified differently in different countries, and, even within the same jurisdiction, changes in this death certification process have occurred over time. To identify if International Classification of Diseases-10 (ICD-10) codes are being applied differently in different countries, and to develop a more robust tool for international comparison of these types of deaths. Usage of six ICD-10 codes, which code for the majority of SUDI, was compared for the years 2002-2010 in eight high-income countries. There was a great variability in how each country codes SUDI. For example, the proportion of SUDI coded as sudden infant death syndrome (R95) ranged from 32.6% in Japan to 72.5% in Germany. The proportion of deaths coded as accidental suffocation and strangulation in bed (W75) ranged from 1.1% in Germany to 31.7% in New Zealand. Japan was the only country to consistently use the R96 code, with 44.8% of SUDI attributed to that code. The lowest, overall, SUDI rate was seen in the Netherlands (0.19/1000 live births (LB)), and the highest in New Zealand (1.00/1000 LB). SUDI accounted for one-third to half of postneonatal mortality in 2002-2010 for all of the countries except for the Netherlands. The proposed set of ICD-10 codes encompasses the codes used in different countries for most SUDI cases. Use of these codes will allow for better international comparisons and tracking of trends over time.",
+   "url": "",
+   "year": "2015",
+   "journal": "Archives of disease in childhood",
+   "pmid": "26163119",
+   "doi": "10.1136/archdischild-2015-308239",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:27747680",
+   "engine": "pubmed",
+   "title": "Using surveillance data to inform a SUID reduction strategy in Massachusetts.",
+   "text": "Non-supine infant sleep positions put infants at risk for sudden unexpected infant death (SUID). Disparities in safe sleep practices are associated with maternal income and race/ethnicity. The Special Supplemental Nutrition Program for Women, Infants and Children (WIC) is a nutrition supplement program for low-income (≤185% Federal Poverty Level) pregnant and postpartum women. Currently in Massachusetts, approximately 40% of pregnant/postpartum women are WIC clients. To inform the development of a SUID intervention strategy, the Massachusetts Department of Public Health (MDPH) investigated the association between WIC status and infant safe sleep practices among postpartum Massachusetts mothers using data from the Pregnancy Risk Assessment Monitoring System (PRAMS) survey. PRAMS is an ongoing statewide health surveillance system of new mothers conducted by the MDPH in collaboration with the Centers for Disease Control and Prevention (CDC). PRAMS includes questions about infant sleep position and mothers' prenatal WIC status. Risk Ratio (RR) and 95 percent confidence intervals (CI) were calculated for infant supine sleep positioning by WIC enrollment, yearly and in aggregate (2007-2010). The aggregate (2007-2010) weighted sample included 276,252 women (weighted n ≈ 69,063 women/year; mean survey response rate 69%). Compared to non-WIC mothers, WIC mothers were less likely to usually or always place their infants in supine sleeping positions [RR = 0.81 (95% CI: 0.80, 0.81)]. Overall, significant differences were found for each year (2007, 2008, 2009, 2010), and in aggregate (2007-2010) by WIC status. Massachusetts WIC mothers more frequently placed their babies in non-supine positions than non-WIC mothers. While this relationship likely reflects the demographic factors associated with safe sleep practices (e.g., maternal income and race/ethnicity), the finding informed the deployment of an intervention strategy for SUID prevention. Given WIC's statewide infrastructure and the large proportion of pregnant/postpartum women in Massachusetts that are enrolled in WIC, a WIC-based safe sleep intervention may be an effective SUID reduction strategy with potential national application.",
+   "url": "",
+   "year": "2014",
+   "journal": "Injury epidemiology",
+   "pmid": "27747680",
+   "doi": "10.1001/jama.283.16.2135",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23823880",
+   "engine": "pubmed",
+   "title": "Neighbourhood income and neonatal, postneonatal and sudden infant death syndrome (SIDS) mortality in Canada, 1991-2005.",
+   "text": "Rates of infant mortality declined in Canada in the 1990s and 2000s, but the extent to which all socio-economic levels benefitted from this progress is unknown. This study investigated differences and time trends in neonatal, postneonatal and sudden infant death syndrome (SIDS) mortality across neighbourhood income quintiles among live births in Canada from 1991 through 2005. The Canadian linked live birth and infant death file was used, excluding births from Ontario, Yukon, Northwest Territories and Nunavut. Mortality rates for neonatal, postneonatal and sudden infant death syndrome (SIDS) were calculated by neighbourhood income quintile and period (1991-1995, 1996-2000, 2001-2005). Hazard ratios (HR) for neighbourhood income quintile and period were computed, adjusting for province of residence, maternal age, parity, infant sex and multiple birth. In urban areas, for the entire study period (1991-2005), the poorest neighbourhood income quintile had a higher hazard of neonatal death (adjusted HR 1.24, 95% CI 1.15-1.34), postneonatal death (adjusted HR 1.58, 95% CI 1.41-1.76) and SIDS (adjusted HR 1.83, 95% CI 1.49-2.26) compared to the richest quintile. Postneonatal and SIDS mortality rates declined by 37% and 57%, respectively, between 1991-1995 and 2001-2005 whereas no significant change was observed in neonatal mortality. The decrease in postneonatal and SIDS mortality rates occurred across all income quintiles. This study shows that despite a decrease in infant mortality and SIDS across all neighbourhood income quintiles over time in Canada, socio-economic inequalities persist. This finding highlights the need for effective infant health promotion strategies in vulnerable populations.",
+   "url": "",
+   "year": "2013",
+   "journal": "Canadian journal of public health = Revue canadienne de sante publique",
+   "pmid": "23823880",
+   "doi": "10.1542/peds.2010-3000",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36168958",
+   "engine": "pubmed",
+   "title": "An assessment of people living by coral reefs over space and time.",
+   "text": "Human populations near ecosystems are used as both a proxy for dependency on ecosystems, and conversely to estimate threats. Consequently, the number of people living near coral reefs is often used in regional coral reef management, evaluation of risk at regional and global scales, and even considerations of funding needs. Human populations and their statistics, are ever-changing and data relating to coral reefs have not been updated regularly. Here, we present an up-to-date analysis of the abundance, and density of people living within 5-100 km of coral reef ecosystems along with population proportion, using freely available data sets and replicable methods. We present trends of changes in human populations living near coral reefs over a 20-year time period (2000-2020), divided by region and country, along with socio-economic denominations such as country income category and Small Island Developing States (SIDS). We find that across 117 coral reef countries there are currently close to a billion people living within 100 km of a coral reef (~13% of the global population) compared with 762 million people in 2000. Population growth by coral reefs is higher than global averages. The Indian Ocean saw a 33% increase in populations within 100 km of a coral reef and 71% at 5 km. There are 60 countries with 100% of their population within 100 km of coral reefs. In SIDS, the proportion of the total population within 100 km of a coral reef is extremely high: 94% in 2020. Population density 5-10 km from coral reefs is 4× the global average. From 5 to 100 km, more people from lower-middle-income countries live by coral reefs than any other income category. Our findings provide the most up-to-date and extensive statistics on the regional and nation-level differences in population trends that play a large role in coral reef health and survival.",
+   "url": "",
+   "year": "2022",
+   "journal": "Global change biology",
+   "pmid": "36168958",
+   "doi": "10.1002/ss",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37868558",
+   "engine": "pubmed",
+   "title": "Trends and Factors Associated With Mortality Rates of Leading Causes of Infant Death: A CDC Wide-Ranging Online Data for Epidemiologic Research (CDC WONDER) Database Analysis.",
+   "text": "Infant mortality is a critical indicator of a nation's healthcare system and social well-being. This study explores trends and factors associated with mortality rates for three leading causes of infant death: congenital malformations, deformations, and chromosomal abnormalities; disorders related to short gestation and low birth weight, not elsewhere classified; and sudden infant death syndrome (SIDS). Utilizing the CDC WONDER (CDC Wide-Ranging Online Data for Epidemiologic Research) database, we conducted a retrospective observational analysis of infant mortality rates and associated factors. Data encompassed multiple years, allowing for trend analysis and exploration of influencing variables. Study variables included demographic, maternal, prenatal, and leading cause as factors. Trends in infant mortality rates varied across causes. The overall mortality rate was 2.69 per 1,000 (p=0.000) people during 2007-2020. The highest rates were observed in 2007 (3.05), 2008 (3.01), and 2009 (2.93) per 1,000 infants. For congenital malformations, deformations, and chromosomal abnormalities, the rate ranged from 1.35 to 1.12 (2007-2020). Gender-based mortality differences were subtle (male rate 2.88 per 1,000 infants, p=0.000; female infants 2.50 per 1,000 infants, p=0.000). The examination of infant mortality trends also explored maternal variables, including maternal age, education, and delivery method. The analysis revealed disparities across variables. Teenage maternal age correlated with higher mortality rates, while maternal education was associated with lower rates. Vaginal delivery (2.61 per 1,000 infants, p=0.199) showed slightly lower rates compared to cesarean section (2.86 per 1,000 infants, p=0.076). This study utilizes the CDC WONDER database and offers evidence of changing trends in infant mortality rates for the selected causes. Factors such as maternal age (30-34 years and 35-39 years), race/ethnicity (Black or African-American and White), birthplace (in hospital), and mother's education (master's degree) were identified as influencing mortality rates. These findings contribute to informed policymaking and interventions aimed at mitigating infant mortality and improving the well-being of infants and their families. Further research is needed to fully understand the underlying dynamics of these trends and factors.",
+   "url": "",
+   "year": "2023",
+   "journal": "Cureus",
+   "pmid": "37868558",
+   "doi": "10.7759/cureus.45652",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:12280339",
+   "engine": "pubmed",
+   "title": "The epidemiology of sudden infant death syndrome in Hawaii.",
+   "text": "",
+   "url": "",
+   "year": "1984",
+   "journal": "R & S report. Hawaii. Department of Health. Research and Statistics Office",
+   "pmid": "12280339",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41030357",
+   "engine": "pubmed",
+   "title": "Beyond the rules: an integrative review of parental perspectives on safer infant sleep in shared environments.",
+   "text": "Despite public health campaigns promoting infant sleep safety, SUDI (including SIDS and fatal sleep accidents) remains one of the most significant contributors to post-neonatal infant death in many high-income countries. Bedsharing remains common despite predominant risk elimination guidelines, with many families struggling to follow rigid rules of avoidance. Risk minimisation considers the complexities of family life and recognises most infant deaths in shared sleep environments are associated with additional risk factors. Integrative review methodology was used to investigate the information parents need to minimise risk for infants under 12 months who share a sleep surface. Database searches included Scopus, CINAHL, PubMed, PsycNET and Emcare to identify peer-reviewed publications published January 2013-March 2025. Quality appraisal was undertaken using the QuADs tool. A total of 60 articles met eligibility criteria. Twelve themes were generated from the data and grouped under four key domains: 1. Challenges in creating safer shared sleep environments, 2. Solutions/strategies used by parents to address challenges, 3. Family experiences when risk factors are present, and 4. Information needs of parents and caregivers. Families reported sharing sleep with infants, intentionally and accidentally, including those at a higher risk of SUDI. Bedsharing often occurs outside of a conscious parental 'choice', while families frequently refrain from disclosing bedsharing practices to health professionals. In the absence of formal guidance on safer shared sleep strategies, families generated their own solutions potentially increasing risk. Parents need universal access to non-judgmental, neutrally-worded support that allows them to 'prepare to share' and employ strategies to enhance infant sleep safety wherever, and whenever it occurs.",
+   "url": "",
+   "year": "2025",
+   "journal": "Frontiers in public health",
+   "pmid": "41030357",
+   "doi": "10.1093/sleep/20.2.142",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:26645613",
+   "engine": "pubmed",
+   "title": "Disparities in Maternal Child and Health Outcomes Attributable to Prenatal Tobacco Use.",
+   "text": "Previous estimates of smoking-attributable adverse outcomes, such as preterm births (PTBs), low birth weight (LBW) and Sudden Infant Death Syndrome (SIDs) generally do not address disparities by maternal age, racial/ethnic group or socioeconomic status (SES). This study develops estimates of smoking-attributable PTB, LBW and SIDS for the US by age, SES and racial/ethnic groupings. Data on the number of births and the prevalence of PTB, LBW and SIDS were used to develop the number of outcomes by age, race/ethnicity, and SES. The prevalence of prenatal smoking by age, race/ethnic and education and the relative risk of outcomes for smokers were used to calculate smoking-attributable fractions of outcomes. Prenatal smoking among ages 15-24 is above 12 %, with 20-24 year olds representing at least 35 % of PTB, LBW SIDS cases. Women with a high school education or less represented more than 50 % of PTB and LBW births, and 44 % of SIDS cases. While non-Hispanic Whites had the majority of smoking-attributable outcomes, non-Hispanic Blacks represented a disproportionately high percentage of PTBs (18 %), LBW births (22 %), and SIDS cases (13 %). Reducing prenatal smoking has the potential to reduce adverse birth outcomes and costs with long-term implications, especially among the young, non-Hispanic Blacks and those of lower SES. Stricter tobacco control policies, especially higher cigarette taxes, higher minimum purchase ages for tobacco and improved cessation interventions can help reduce disparities and the cost to insurers, especially public costs through Medicaid.",
+   "url": "",
+   "year": "2016",
+   "journal": "Maternal and child health journal",
+   "pmid": "26645613",
+   "doi": "10.1007/s10995-015-1870-3",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  }
+ ],
+ "note": ""
+}

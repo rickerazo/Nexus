@@ -1,0 +1,307 @@
+{
+ "engine": "pubmed",
+ "query": "(\"healthcare access\"[tiab] OR \"barriers to care\"[tiab] OR \"Health Services Accessibility\"[Mesh] OR \"health insurance\"[tiab] OR Medicaid[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab])",
+ "retrieved_at": "2026-12-01T01:55:01.273395Z",
+ "total": 42,
+ "results": [
+  {
+   "id": "pmid:35489960",
+   "engine": "pubmed",
+   "title": "Differences in Mortality Among Infants With Neonatal Opioid Withdrawal Syndrome.",
+   "text": "Prior studies are mixed regarding whether infants diagnosed with neonatal opioid withdrawal syndrome have a higher risk of mortality than other infants. However, these studies have not accounted for whether mothers of infants with neonatal opioid withdrawal syndrome received medication for opioid use disorder in pregnancy. Linked data from 2016‒2018 North Carolina birth certificates, maternal and infant Medicaid claims, and infant death certificates were analyzed in summer 2021 to compare mortality and causes of mortality before age 1 year among infants diagnosed with neonatal opioid withdrawal syndrome whose mothers did and did not have claims for medication for opioid use disorder in pregnancy (N=4,480). Compared with mothers with medication for opioid use disorder claims in pregnancy (45.5%), mothers without medication for opioid use disorder claims (55.5%) were younger, more likely to be Black non-Hispanic, less likely to have paternity established, and more likely to have no prenatal care. The proportion (1.3%, n=31 vs 1.0%, n=21) and rate (3.5 vs 2.9 deaths per 100,000 infant days) of mortality was higher among infants of mothers without medication for opioid use disorder claims than infants of mothers with medication for opioid use disorder claims. Sudden unexpected infant death syndrome was the primary cause of death for infants of mothers with (90.5%) and without (58.1%) medication for opioid use disorder claims. Results highlight the importance of assessing for potential differences in outcomes according to whether infants with neonatal opioid withdrawal syndrome were exposed to medication for opioid use disorder. Efforts to ensure equitable access to medication for opioid use disorder and other support services in pregnancy are needed to promote healthy maternal and infant outcomes.",
+   "url": "",
+   "year": "2022",
+   "journal": "American journal of preventive medicine",
+   "pmid": "35489960",
+   "doi": "10.1016/j.amepre.2022.03.018",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:27221207",
+   "engine": "pubmed",
+   "title": "Safe sleep for pediatric inpatients.",
+   "text": "To improve sleep environment safety for inpatient infants. This quality improvement project involved assessment of sleep environment safety for inpatient infants before and after a bundled intervention of staff education and introduction of swaddle sacks and bedside storage bins. The proportion of infant cribs without loose objects in them increased (32-72%, p = .025), and safe sleep positioning remained stable (82% vs. 95%, p = .183). Staff education, swaddle sleep sacks, and bedside storage containers were associated with improved sleep safety among pediatric inpatients at our institution and may help at other institutions.",
+   "url": "",
+   "year": "2016",
+   "journal": "Journal for specialists in pediatric nursing : JSPN",
+   "pmid": "27221207",
+   "doi": "10.1111/jspn.12146",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:26645613",
+   "engine": "pubmed",
+   "title": "Disparities in Maternal Child and Health Outcomes Attributable to Prenatal Tobacco Use.",
+   "text": "Previous estimates of smoking-attributable adverse outcomes, such as preterm births (PTBs), low birth weight (LBW) and Sudden Infant Death Syndrome (SIDs) generally do not address disparities by maternal age, racial/ethnic group or socioeconomic status (SES). This study develops estimates of smoking-attributable PTB, LBW and SIDS for the US by age, SES and racial/ethnic groupings. Data on the number of births and the prevalence of PTB, LBW and SIDS were used to develop the number of outcomes by age, race/ethnicity, and SES. The prevalence of prenatal smoking by age, race/ethnic and education and the relative risk of outcomes for smokers were used to calculate smoking-attributable fractions of outcomes. Prenatal smoking among ages 15-24 is above 12 %, with 20-24 year olds representing at least 35 % of PTB, LBW SIDS cases. Women with a high school education or less represented more than 50 % of PTB and LBW births, and 44 % of SIDS cases. While non-Hispanic Whites had the majority of smoking-attributable outcomes, non-Hispanic Blacks represented a disproportionately high percentage of PTBs (18 %), LBW births (22 %), and SIDS cases (13 %). Reducing prenatal smoking has the potential to reduce adverse birth outcomes and costs with long-term implications, especially among the young, non-Hispanic Blacks and those of lower SES. Stricter tobacco control policies, especially higher cigarette taxes, higher minimum purchase ages for tobacco and improved cessation interventions can help reduce disparities and the cost to insurers, especially public costs through Medicaid.",
+   "url": "",
+   "year": "2016",
+   "journal": "Maternal and child health journal",
+   "pmid": "26645613",
+   "doi": "10.1007/s10995-015-1870-3",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:42721075",
+   "engine": "pubmed",
+   "title": "Characteristics of Sudden Unexpected Infant Deaths - United States, 2020-2024.",
+   "text": "Sudden unexpected infant death (SUID) accounts for approximately 3,400 deaths among infants aged <1 year in the United States annually. To reduce SUID risk, the American Academy of Pediatrics recommends that infants be placed to sleep supine on a flat, firm, nonshared surface, without soft bedding. SUID vital statistics data do not include details on sleep environment and other contextual factors that are critical for SUID surveillance and prevention. CDC's SUID and Sudden Death in the Young Case Registry (case registry) helps fill this gap. The case registry, a multijurisdictional, population-based active surveillance system, builds on child death review programs, compiling detailed information on deaths in persons aged 0-18 years from multiple data sources. CDC analyzed 2020-2024 case registry data to describe 1) SUID by sociodemographic and sleep environment characteristics, 2) the case registry classification algorithm SUID categories, and 3) death investigation components. Among the 4,861 SUIDs included in this analysis, most decedents were aged 0-3 months, male, Black or African American or White, born full-term, and insured by Medicaid. Unsafe sleep factors were present in at least three fourths of SUIDs. Almost all infants had an autopsy and death investigation, although completed components varied. This newly reported, detailed case registry information can be used by public health professionals and clinicians to improve death investigations, increase understanding of etiologies and risk factors, and enhance focused prevention efforts to reduce SUIDs.",
+   "url": "",
+   "year": "2026",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "42721075",
+   "doi": "10.1016/j.wombi.2022.07.074",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:31244494",
+   "engine": "pubmed",
+   "title": "Community Based Efforts to Address Infant Mortality and Disparities in Oklahoma.",
+   "text": "Oklahoma's infant mortality remains among the highest in the nation.1 Infant mortality rates are highest within the African American community.2 Physician and community partner efforts to decrease infant mortality are discussed to encourage more involvement in addressing infant mortality. The purpose of this article is to describe both provider and community-based efforts to combat infant mortality, particularly those focused on infant mortality disparities. The leading causes of infant deaths are prematurity, congenital malformations and/or chromosomal anomalies, and unclassified deaths such as Sudden Infant Death Syndrome or accidents. Prematurity accounts for the highest number of infant deaths. Efforts in Oklahoma focus on prematurity and SIDS prevention. Fetal Infant Mortality Review programs in Oklahoma and Tulsa Counties focus on local issues contributing to infant mortality and promote community engagement. In central Oklahoma, an Infant Mortality Alliance (IMA) was formed including over 180 stakeholders focusing on healthcare access, community and faith engagement, and health disparities. In the year following the IMA's initial work, the non-Hispanic African American infant mortality rate in Oklahoma County decreased by 18.8%.12. Infant mortality is multifactorial and requires multiple strategies to combat. To address infant mortality and disparities, all aspects of the community must be involved. No individual alone can improve infant mortality. Physicians providing prenatal care make an impact by implementing recommended guidelines for progesterone therapy. Physicians seeing infants can encourage safe sleep practices among their families and local hospitals. While progress has been made addressing Oklahoma's infant mortality, much work remains.",
+   "url": "",
+   "year": "2018",
+   "journal": "The Journal of the Oklahoma State Medical Association",
+   "pmid": "31244494",
+   "doi": "10.1023/B:MACI.0000047418.14086.fc",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:8987217",
+   "engine": "pubmed",
+   "title": "Estimating nonparticipation bias in a longitudinal study of bereavement.",
+   "text": "Nonparticipants in epidemiological studies may differ in important respects from participants but the magnitude of this potential bias is rarely quantified. This study estimates the effect of nonparticipation on estimates of mental health problems following stillbirth, neonatal death or sudden infant death syndrome. Of 805 families approached, 512 (64 per cent) were recruited, of whom 77 per cent of mothers and 71 per cent of fathers completed four study interviews. Younger, unmarried, unemployed parents without private health insurance were less often recruited, and even if recruited, were less likely to complete the interview. By evaluating several possible scenarios, we estimated that had mothers lost to follow-up remained in the study, anxiety rates would have varied by no more than +/-4 per cent. Relative risks associated with bereaved-control comparisons would have differed little from the observed estimate of 2.33. Estimating the effects of initial nonresponse is more difficult but the adoption of a worst-case scenario produced a relative risk of 3.47. Despite systematic nonparticipation suggestive of social disadvantage, attrition-related bias may have had only a modest effect on anxiety and depression rate estimates. However, this may not be the case when sample loss is high, when associations between attrition and outcome are strong, and when attrition-related behaviour differs across comparison groups.",
+   "url": "",
+   "year": "1996",
+   "journal": "Australian and New Zealand journal of public health",
+   "pmid": "8987217",
+   "doi": "10.1111/j.1467-842x.1996.tb01626.x",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:38388362",
+   "engine": "pubmed",
+   "title": "\"I think they should give primary health care a little more priority\". The primary health care in Caribbean SIDS: what can be said about adaptation to the changing climate? The case of Dominica- a qualitative study.",
+   "text": "Adaptation to climate change (CC) is a priority for Small Island Developing States (SIDS) in the Caribbean, as these countries and territories are particularly vulnerable to climate-related events. Primary health care (PHC) is an important contributor to CC adaptation. However, knowledge on how PHC is prepared for CC in Caribbean SIDS is very limited. The aim of this paper is to discuss health system adaptation to climate change, with a focus on PHC. We explored the perspectives of PHC professionals in Dominica on PHC adaptation to climate change. Focus group discussions (FGDs) were conducted in each of the seven health districts in Dominica, a Caribbean SIDS, between November 2021 and January 2022. The semi-structured interview guide was based on the Essential Public Health Functions: assessment, access to health care services, policy development and resource allocation. Data coding was organized accordingly. Findings suggest that health care providers perceive climate change as contributing to an increase in NCDs and mental health problems. Climate-related events create barriers to care and exacerbate the chronic deficiencies within the health system, especially in the absence of high-level policy support. Healthcare providers need to take a holistic view of health and act accordingly in terms of disease prevention and health promotion, epidemiological surveillance, and ensuring the widest possible access to healthcare, with a particular focus on the environmental and social determinants of vulnerability. The primary health care system is a key stakeholder in the design and operationalization of adaptation and transformative resilience. The Essential Public Health Functions should integrate social and climate and other environmental determinants of health to guide primary care activities to protect the health of communities. This study highlights the need for improved research on the linkages between climate events and health outcomes, surveillance, and development of plans informed by contextual knowledge in the SIDS.",
+   "url": "",
+   "year": "2024",
+   "journal": "BMC primary care",
+   "pmid": "38388362",
+   "doi": "10.1016/j.joclim.2021.100036",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:28717976",
+   "engine": "pubmed",
+   "title": "[Trauma surgery in Pacific Small Island Developing States (SIDS)].",
+   "text": "The small developing countries in the Pacific are grouped together as Small Island Development States (SIDS) because they face similar problems which they cannot cope with nationally. They are developing countries, so-called low and lower middle income countries (LMIC), are economically weak and the islands of the different nations are widely scattered. Approximately 80% of the 10 million inhabitants live in rural regions. Over 40% of patients in the surgical departments of hospitals are hospitalized for injuries, and this tendency is increasing. Fractures of the upper extremities are relatively more frequent in the Pacific than in the countries of the North. Long distances, lack of possibilities for treatment and lack of transport often cause complications, such as infected open fractures, pseudarthrosis and posttraumatic malformations. There are too few hospitals with sufficiently competent surgeons, anesthetists and obstetricians (SAO) and appropriate equipment. The PIOA was founded in Honiara, Solomon Islands, and offers surgeons of the Pacific SIDS a comprehensive, structured trauma and orthopedic surgery training in their own countries. It lasts 4 years and leads to an M‑Med (orthopaedic surgery) diploma and to a Fellowship of the International College of Surgeons (FICS), which are both recognized by the participating hospitals. It is free for participants. The AOAF is an independent organization with the only aim to enhance trauma surgery capacity in LMICs. The AOAF supports the PIOA program together with the Wyss Medical Foundation. Currently, 18 trainees from 8 Pacific SIDS are participating in the PIOA training program.",
+   "url": "",
+   "year": "2017",
+   "journal": "Der Unfallchirurg",
+   "pmid": "28717976",
+   "doi": "10.1007/s00113-017-0376-4",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:41455849",
+   "engine": "pubmed",
+   "title": "Health Equity: The Saint Lucian Experience - Challenges, Progress, and the Path Forward.",
+   "text": "Health equity – defined as the absence of unfair and avoidable differences in health outcomes- is a critical concern for Small Island Developing States (SIDS) such as Saint Lucia where limited fiscal space, demographic transition and environmental vulnerability converge. Although Saint Lucia has made notable investments in health infrastructure and service expansion, inequities persist along socio-economic, geographic, gender and linguistic lines. This policy-oriented paper situates Saint Lucia within the global and Caribbean health equity literature and uses a health equity framework to examine how structural determinants (income, employment, education, housing), health system arrangements (financing, service organization, human resources) and cultural-linguistic factors (Saint Lucian Creole, trust in institutions, gender norms) interact to shape health outcomes. Drawing on national statistics, regional reports and emerging local research, the paper highlights persistent inequities in non-communicable diseases, maternal and child health, and access to preventive and specialist care between urban and rural communities and between income groups. It also documents recent progress, including mental health reform and community integration, steps towards Universal Health Coverage and National Health Insurance, and the expansion of social protection and equity-oriented governance initiatives. Building on these experiences, the paper proposes a set of context-specific pathways for advancing health equity in Saint Lucia, centred on equity-focused policy and planning, strengthened primary health care, cross sectoral action on social determinants, fair health financing, culturally competent care, and improved use of disaggregated data. The Saint Lucian case illustrates how a small island state can begin to operationalise health equity as both a justice imperative and a core metric of health system performance in a resource-constrained setting.",
+   "url": "",
+   "year": "2025",
+   "journal": "Journal of racial and ethnic health disparities",
+   "pmid": "41455849",
+   "doi": "10.1111/1468-0009.12349",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:30873502",
+   "engine": "pubmed",
+   "title": "Neonatal circumcision and prematurity are associated with sudden infant death syndrome (SIDS).",
+   "text": "Sudden infant death syndrome (SIDS) is the most common cause of postneonatal unexplained infant death. The allostatic load hypothesis posits that SIDS is the result of cumulative perinatal painful, stressful, or traumatic exposures that tax neonatal regulatory systems. To test the predictions of the allostatic load hypothesis we explored the relationships between SIDS and two common phenotypes, male neonatal circumcision (MNC) and prematurity. We collated latitudinal data from 15 countries and 40 US states sampled during 2009 and 2013. We used linear regression analyses and likelihood ratio tests to calculate the association between SIDS and the phenotypes. SIDS mortality rate was significantly and positively correlated with MNC. Globally (weighted): Increase of 0.06 (95% CI: 0.01-0.1, t = 2.86, p = 0.01) per 1000 SIDS mortality per 10% increase in circumcision rate. US (weighted): Increase of 0.1 (95% CI: 0.03-0.16, t = 2.81, p = 0.01) per 1000 unexplained mortality per 10% increase in circumcision rate. US states in which Medicaid covers MNC had significantly higher MNC rates (χ̄ = 0.72 vs 0.49, p = 0.007) and male/female ratio of SIDS deaths (χ̄ = 1.48 vs 1.125, p = 0.015) than other US states. Prematurity was also significantly and positively correlated with MNC. Globally: Increase of 0.5 (weighted: 95% CI: 0.02-0.086, t = 3.37, p = 0.004) per 1000 SIDS mortality per 10% increase in the prematurity rates. US: Increase of 1.9 (weighted: 95% CI: 0.06-0.32, t = 3.13, p = 0.004) per 1000 unexplained mortalities per 10% increase in the prematurity rates. Combined, the phenotypes increased the likelihood of SIDS. Epidemiological analyses are useful to generate hypotheses but cannot provide strong evidence of causality. Biological plausibility is provided by a growing body of experimental and clinical evidence linking aversive preterm and early-life SIDS events. Together with historical and anthropological evidence, our findings emphasize the necessity of cohort studies that consider these phenotypes with the aim of improving the identification of at-risk infants and reducing infant mortality. Preterm birth and neonatal circumcision are associated with a greater risk of SIDS, and efforts should be focused on reducing their rates.",
+   "url": "",
+   "year": "2019",
+   "journal": "Journal of clinical and translational research",
+   "pmid": "30873502",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:25423440",
+   "engine": "pubmed",
+   "title": "Variation in Inpatient Rehabilitation Utilization After Hospitalization for Burn Injury in the United States.",
+   "text": "Approximately 45,000 individuals are hospitalized annually for burn treatment. Rehabilitation after hospitalization can offer a significant improvement in functional outcomes. Very little is known nationally about rehabilitation for burns, and practices may vary substantially depending on the region based on observed Medicare post-hospitalization spending amounts. This study was designed to measure variation in rehabilitation utilization by state of hospitalization for patients hospitalized with burn injury. This retrospective cohort study used nationally collected data over a 10-year period (2001 to 2010), from the Healthcare Cost and Utilization Project (HCUP) State Inpatient Databases (SIDs). Patients hospitalized for burn injury (n = 57,968) were identified by ICD-9-CM codes and were examined to see specifically if they were discharged immediately to inpatient rehabilitation after hospitalization (primary endpoint). Both unadjusted and adjusted likelihoods were calculated for each state taking into account the effects of age, insurance status, hospitalization at a burn center, and extent of burn injury by TBSA. The relative risk of discharge to inpatient rehabilitation varied by as much as 6-fold among different states. Higher TBSA, having health insurance, higher age, and burn center hospitalization all increased the likelihood of discharge to inpatient rehabilitation following acute care hospitalization. There was significant variation between states in inpatient rehabilitation utilization after adjusting for variables known to affect each outcome. Future efforts should be focused on identifying the cause of this state-to-state variation, its relationship to patient outcome, and standardizing treatment across the United States.",
+   "url": "",
+   "year": "2015",
+   "journal": "Journal of burn care & research : official publication of the American Burn Association",
+   "pmid": "25423440",
+   "doi": "10.1097/BCR.0000000000000200",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:27840622",
+   "engine": "pubmed",
+   "title": "A \"Wear and Tear\" Hypothesis to Explain Sudden Infant Death Syndrome.",
+   "text": "Sudden infant death syndrome (SIDS) is the leading cause of death among USA infants under 1 year of age accounting for ~2,700 deaths per year. Although formally SIDS dates back at least 2,000 years and was even mentioned in the Hebrew Bible (Kings 3:19), its etiology remains unexplained prompting the CDC to initiate a sudden unexpected infant death case registry in 2010. Due to their total dependence, the ability of the infant to allostatically regulate stressors and stress responses shaped by genetic and environmental factors is severely constrained. We propose that SIDS is the result of cumulative painful, stressful, or traumatic exposures that begin in utero and tax neonatal regulatory systems incompatible with allostasis. We also identify several putative biochemical mechanisms involved in SIDS. We argue that the important characteristics of SIDS, namely male predominance (60:40), the significantly different SIDS rate among USA Hispanics (80% lower) compared to whites, 50% of cases occurring between 7.6 and 17.6 weeks after birth with only 10% after 24.7 weeks, and seasonal variation with most cases occurring during winter, are all associated with common environmental stressors, such as neonatal circumcision and seasonal illnesses. We predict that neonatal circumcision is associated with hypersensitivity to pain and decreased heart rate variability, which increase the risk for SIDS. We also predict that neonatal male circumcision will account for the SIDS gender bias and that groups that practice high male circumcision rates, such as USA whites, will have higher SIDS rates compared to groups with lower circumcision rates. SIDS rates will also be higher in USA states where Medicaid covers circumcision and lower among people that do not practice neonatal circumcision and/or cannot afford to pay for circumcision. We last predict that winter-born premature infants who are circumcised will be at higher risk of SIDS compared to infants who experienced fewer nociceptive exposures. All these predictions are testable experimentally using animal models or cohort studies in humans. Our hypothesis provides new insights into novel risk factors for SIDS that can reduce its risk by modifying current infant care practices to reduce nociceptive exposures.",
+   "url": "",
+   "year": "2016",
+   "journal": "Frontiers in neurology",
+   "pmid": "27840622",
+   "doi": "10.1016/j.pain.2003.11.006",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35628011",
+   "engine": "pubmed",
+   "title": "Impact of Statewide Mandatory Medicaid Managed Care (SMMC) Programs on Hospital Obstetric Outcomes.",
+   "text": "The state of Florida implemented mandatory managed care for Medicaid enrollees via the Statewide Medicaid Managed Care (SMMC) program in April of 2014. The objective of this study was to examine the impact of the implementation of the SMMC program on the access to care and quality of maternal care for Medicaid enrollees, as measured by several hospital obstetric outcomes. The primary data source for this retrospective observational study was the Hospital Cost and Utilization Project (HCUP) all-payer State ED (SED) visit and State Inpatient Databases (SIDs) from 2010 to 2017. The primary health outcomes for obstetric care were primary cesarean, preterm birth, postpartum preventable ED visits, postpartum preventable readmissions, and vaginal delivery after cesarean (VBAC) rates. Using difference-in-differences (DID) estimation, selected health outcomes were examined for Florida residents with Medicaid beneficiaries (treatment) and the commercially insured population (comparison), before and after the implementation of SMMC. Improvement in disparities for racial/ethnic minority Medicaid enrollees was estimated relative to whites, compared to the relative change among commercially insured patients. From the DID estimation, the findings showed that SMMC is statistically significantly associated with a higher reduction in primary cesarean rates, preterm births, preventable postpartum ED visits, and readmissions among Medicaid beneficiaries relative to their commercially insured counterparts. However, this study did not find any significant reduction in racial/ethnic disparities in obstetric outcomes. In general, this study highlights the impact of SMMC implementation on obstetric outcomes in Florida and provides important insights and potential scope for improvement in obstetric care quality and associated racial/ethnic disparities.",
+   "url": "",
+   "year": "2022",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "35628011",
+   "doi": "10.1111/birt.12411",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:17995554",
+   "engine": "pubmed",
+   "title": "Effect of critical access hospital conversion on patient safety.",
+   "text": "The Medicare Rural Hospital Flexibility Program of the 1997 Balanced Budget Act allowed hospitals meeting certain criteria to convert to critical access hospitals (CAH) and changed their Medicare reimbursement mechanism from prospective payment system (PPS) to cost-based. To examine the impact of CAH conversion on hospital patient safety. Secondary data on hospital patient safety indicators (PSIs), hospital CAH status, patient case-mix, and market variables, for 89 Iowa rural hospitals during 1997-2004. We employed quasi-experimental designs that use both control groups and pretests. The hospital-year was the unit of analysis. We used generalized estimating equations logit and random-effects Tobit models to assess the effects of CAH conversion on hospital patient safety. The models were adjusted for patient case-mix and market variables. Sensitivity analyses, which varied by sample and statistical model, were used to examine the robustness of our findings. PSIs were computed from Iowa State Inpatient Databases (SIDs) using Agency for Healthcare Research and Quality indicators software. Hospital CAH status was extracted from Iowa Hospital Association. Patient case-mix variables were extracted from Iowa SIDs. Market variables came from Area Resource File (ARF). CAH conversion in Iowa rural hospitals was associated with better performance of risk-adjusted rates of iatrogenic pneumothorax, selected infections due to medical care, accidental puncture or laceration, and composite score of four PSIs, but had no significant impact on the observed rates of death in low-mortality diagnosis-related groups (DRGs), foreign body left during procedure, risk-adjusted rate of decubitus ulcer, or composite score of six PSIs. Conclusion. CAH conversion is associated with enhanced performance of certain PSIs.",
+   "url": "",
+   "year": "2007",
+   "journal": "Health services research",
+   "pmid": "17995554",
+   "doi": "10.1111/j.1475-6773.2007.00731.x",
+   "pub_types": [
+    "Evaluation Study",
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:1895969",
+   "engine": "pubmed",
+   "title": "Early parental responses to sudden infant death, stillbirth or neonatal death.",
+   "text": "To examine the mental health of parents after stillbirth (SB), neonatal death (NND) or sudden infant death syndrome (SIDS). The sampling frame from southeast Queensland was observed over 2.5 years. Control families were matched for birth date, sex of child, hospital and health insurance status. Home interviews, by specially trained social workers, took place two months after the death of the infant. Results were based on 918 responses from 260 bereaved families (99 SB, 109 NND, 52 SIDS) and 252 control families, with a 63.6% overall participation rate. Questionnaires included standardised measures of anxiety, depression, biographic and demographic data. It was hypothesised that subject families would show more symptoms of anxiety and depression than control families, with mothers and parents affected by SIDS having the highest levels. Affected parents report significantly more psychological symptoms than controls, mothers more than fathers (P less than 0.001). Parents affected by SIDS showed more symptoms than other affected parents. High levels of anxiety were 14 times more likely in mothers affected by SIDS than controls (95% confidence interval, 5.4-36.6), with depression 12 times more likely (95% confidence interval, 3.8-43.5). Anxiety for groups affected by SB and NND were respectively 3.9 (2.1-10.5) and 6.5 (2.6-16.3) times more likely than for controls, and depression 6.9 (2.1-22.5) and 8.5 (2.7-26.7) times more likely. Differences were less marked for fathers, except for fathers affected by SIDS. Parents affected by stillbirth, neonatal death or sudden infant death syndrome manifest high levels of anxiety and depression two months after the death. Mothers have more symptoms than fathers, and parents affected by SIDS have the most symptoms of anxiety and depression.",
+   "url": "",
+   "year": "1991",
+   "journal": "The Medical journal of Australia",
+   "pmid": "1895969",
+   "doi": "10.5694/j.1326-5377.1991.tb142283.x",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:40564705",
+   "engine": "pubmed",
+   "title": "Sudden Infant Death Syndrome Mortality Trends and Socioeconomic Inequalities Worldwide: Evidence from the Global Burden of Disease Study.",
+   "text": "Background: Sudden Infant Death Syndrome (SIDS) remains an important global health concern despite its decline in recent decades. This research assesses the global, regional, and national tendencies in SIDS mortality and DALYs from 1991 to 2021, highlighting the differences across various sociodemographic indexes (SDIs). Methods: Utilizing data from the Global Burden of Disease (GBD) study 2021, SIDS mortality and DALYs were evaluated across different global regions, SDI categories, and age groups. The trends over the study period were determined by conducting estimated annual percentage change (EAPC) analyses. Results: Between 1991 and 2021, the global SIDS mortality rate reduced greatly from 74,782 deaths (58.72 per 100,000 infants) to 30,608 deaths (24.16 per 100,000 infants), showing an EAPC of -3.01%. Similarly, the global DALYs decreased from 6,710,608 to 2,746,174. The biggest decline (EAPC: -5.25%) occurred in the high-SDI regions, whereas the low-SDI regions displayed a minimal decline (EAPC: -2.74%). Infants who were 1-5 months old uniformly had the highest mortality and DALY rates. Gender differences persisted, with larger rates discovered among males. The regional differences remained prominent, with the low-SDI states experiencing a much higher burden. Conclusions: Although there have been remarkable global advancements, great differences in the SIDS burden persist, mainly boosted by socioeconomic unfairness and healthcare access. Improved targeted interventions mitigating these modifiable risks and enhancing healthcare infrastructure in low-SDI regions are the keys to further reducing the global SIDS burden.",
+   "url": "",
+   "year": "2025",
+   "journal": "Children (Basel, Switzerland)",
+   "pmid": "40564705",
+   "doi": "10.1016/j.carpath.2024.107698",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:3261837",
+   "engine": "pubmed",
+   "title": "Risk of sudden infant death syndrome after immunization with the diphtheria-tetanus-pertussis vaccine.",
+   "text": "To evaluate recent immunization against diphtheria, tetanus, and pertussis (DTP) as a possible risk factor for sudden infant death syndrome (SIDS), we studied the rates of SIDS after the administration of DTP vaccine in a cohort of 129,834 children who were born in four urban Tennessee counties during the period from 1974 through 1984. All the children received at least one DTP immunization in the first year of life at county health-department clinics or from Medicaid providers. Computerized immunization records from these sources were linked with Tennessee birth and death certificates to establish the cohort, ascertain the timing of immunization, and identify cases of SIDS. These children represented 42 percent of the births in the four counties. Among these children, 204 deaths occurred at the ages of 29 to 365 days; 109 deaths were classified as due to SIDS. We estimated the risk of SIDS according to the length of time, up to 30 days, since DTP immunization and compared it with the risk 31 days or more after immunization to calculate the relative risk. With control for age, the relative risk from 0 to 3 days after DTP immunization was 0.18 (95 percent confidence interval, 0.04 to 0.8); from 4 to 7 days, 0.17 (95 percent confidence interval, 0.04 to 0.7); from 8 to 14 days, 0.75 (95 percent confidence interval, 0.4 to 1.5); and from 15 to 30 days, 1.0 (95 percent confidence interval, 0.6 to 1.6). A multivariate analysis in which we controlled for age, sex, race, year, birth weight, and Medicaid enrollment, produced similar results. We conclude that in this large population of children there was no increase in the risk of SIDS after immunization with the DTP vaccine.",
+   "url": "",
+   "year": "1988",
+   "journal": "The New England journal of medicine",
+   "pmid": "3261837",
+   "doi": "10.1056/NEJM198809083191006",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:12949333",
+   "engine": "pubmed",
+   "title": "A history of child health equity legislation in the United States.",
+   "text": "The mission of the Maternal and Child Health Bureau (MCHB) is comprehensive in scope and establishes the capacity, structure, and function for the MCHB to continually improve the health and well-being of pregnant women and children. The MCHB works in partnership with states and has broad authority to improve access to care and ensure the provision of quality preventive and primary care services. Specific provisions of legislation establish the framework for accomplishing this mission. With the increasing recognition of the social, economic, and environmental determinants of child health and the inequities that exist in access and quality of care for children, the Maternal and Child Health Bureau (MCHB) has set the following 3 goals for year 2003: 1) To eliminate disparities in health status outcomes through the removal of economic, social, and cultural barriers to receiving comprehensive, timely, and appropriate health care; 2) To ensure the highest quality of care through the development of practice guidance and data monitoring and evaluation tools; the use of evidence-based research; and the availability of a well-trained, culturally diverse workforce; and 3) To facilitate access to care through the development and improvement of the maternal and child health infrastructure and systems of care to enhance the provision of necessary, coordinated, quality health care. Priority MCHB strategies to accomplish these goals include improving and expanding 1) the cultural competence of providers (in particular to decrease sudden infant death syndrome [SIDS] among minorities), 2) emergency medical services for children, 3) health and safety in child care, 4) quality of primary pediatric care, and 5) the providing of every child with a medical home.",
+   "url": "",
+   "year": "2003",
+   "journal": "Pediatrics",
+   "pmid": "12949333",
+   "doi": null,
+   "pub_types": [
+    "Historical Article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:11813223",
+   "engine": "pubmed",
+   "title": "Spatial mixture relative risk models applied to disease mapping.",
+   "text": "An important issue within health services research is the correct allocation of resources within health authority regions and the capability of public health professionals to make such allocation appropriately. This allocation is often based on a mapping of relevant disease incidence and the assessment of the geographical distribution of relative risk of disease in small areas within the health authority administrative domain. Existing methods for the statistical analysis of small area risk are mostly based on smoothing methods. However, these methods often smooth over large discontinuities in the risk surface which might be important to maintain for the purposes of resource allocation. In this paper we propose a method that involves the use of spatial mixtures of components that can provide a balance between smoothness and the maintenance of discontinuity. The method is applied to a sudden infant death incidence data set.",
+   "url": "",
+   "year": "2002",
+   "journal": "Statistics in medicine",
+   "pmid": "11813223",
+   "doi": "10.1002/sim.1022",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:23872346",
+   "engine": "pubmed",
+   "title": "Improving safe sleep environments for well newborns in the hospital setting.",
+   "text": "Following the \"Back to Sleep\" campaign, deaths from sudden infant death syndrome (SIDS) were reduced. However, SIDS and sleep-related deaths continue to occur. Studies demonstrate that modeling by health care workers influences parents to place infants supine for sleep. Recently, additional emphasis has been placed on environment. The purpose of this study was to improve sleep position and environment in the hospital. A Plan-Do-Study-Act cycle was initiated. Sleeping infants were observed at baseline. A bundled intervention was implemented; infants were again observed. Parents were surveyed. At baseline, 25% (36/144) of sleeping infants were safe; the majority of unsafe sleep was a result of environment. Postintervention, significantly more (58%; 145/249) had safe sleep (P < .0001). Most parents planned to use the supine position (95%; 96/101); none planned to cosleep. Many intended to adjust their infants' home sleep environment. Using a multifaceted approach significantly improved infant safe sleep practice in the hospital setting.",
+   "url": "",
+   "year": "2013",
+   "journal": "Clinical pediatrics",
+   "pmid": "23872346",
+   "doi": "10.1177/0009922813495954",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

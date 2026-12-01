@@ -1,0 +1,113 @@
+{
+ "engine": "pubmed",
+ "query": "(\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab]) AND (PRAMS[tiab] OR \"birth certificate\"[tiab]) AND (missing[tiab] OR completeness[tiab] OR validity[tiab] OR agreement[tiab] OR \"sudden infant death\"[tiab])",
+ "retrieved_at": "2026-12-01T01:59:02.180158Z",
+ "total": 7,
+ "results": [
+  {
+   "id": "pmid:30006732",
+   "engine": "pubmed",
+   "title": "Gestational Weight Loss: Comparison Between the Birth Certificate and the Medical Record, Florida, 2012.",
+   "text": "Objective Examine agreement with the medical record (MR) when gestational weight loss (GWL) on the Florida birth certificate (BC) is ≥ 0 pounds (lbs). Methods In 2012, 3923 Florida-resident women had a live, singleton birth where BC indicated GWL ≥ 0 lbs. Of these, we selected a stratified random sample of 2141 and abstracted from the MR prepregnancy and delivery weight data used to compute four estimates of GWL (delivery minus prepregnancy weight) from different sources found within the MR (first prenatal visit record, nursing admission record, labor/delivery records, BC worksheet). We assessed agreement between the BC and MR estimates for GWL categorized as 0, 1-10, 11-19, and ≥ 20 lbs. Results Prepregnancy or delivery weight was missing or source not in the MR for 23-81% of records. Overall agreement on GWL between the BC and the four MR estimates ranged from 39.1 to 57.2%. Agreement by GWL category ranged from 10.6 to 38.0% for 0 lbs, 47.6 to 64.3% for 1-10 lbs, 49.5 to 60.0% for 11-19 lbs, and 47.8 to 67.7% for ≥ 20 lbs. Conclusions Prepregnancy and delivery weight were frequently missing from the MR or inconsistently documented across the different sources. When the BC indicated GWL ≥ 0 lbs, agreement with different sources of the MR was moderate to poor revealing the need to reduce missing data and better understand the quality of weight data in the MR.",
+   "url": "",
+   "year": "2019",
+   "journal": "Maternal and child health journal",
+   "pmid": "30006732",
+   "doi": "10.1007/s10995-018-2604-0",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:30299405",
+   "engine": "pubmed",
+   "title": "Quality of Maternal Height and Weight Data from the Revised Birth Certificate and Pregnancy Risk Assessment Monitoring System.",
+   "text": "The 2003 revision of the US Standard Certificate of Live Birth (birth certificate) and Pregnancy Risk Assessment Monitoring System (PRAMS) are important for maternal weight research and surveillance. We examined quality of prepregnancy body mass index (BMI), gestational weight gain, and component variables from these sources. Data are from a PRAMS data quality improvement study among a subset of New York City and Vermont respondents in 2009. We calculated mean differences comparing prepregnancy BMI data from the birth certificate and PRAMS (n = 734), and gestational weight gain data from the birth certificate (n = 678) to the medical record, considered the gold standard. We compared BMI categories (underweight, normal weight, overweight, obese) and gestational weight gain categories (below, within, above recommendations), classified by different sources, using percent agreement and the simple κ statistic. For most maternal weight variables, mean differences between the birth certificate and PRAMS compared with the medical record were less than 1 kg. Compared with the medical record, the birth certificate classified similar proportions into prepregnancy BMI categories (agreement = 89%, κ = 0.83); PRAMS slightly underestimated overweight and obesity (agreement = 84%, κ = 0.73). Compared with the medical record, the birth certificate overestimated gestational weight gain below recommendations and underestimated weight gain within recommendations (agreement = 81%, κ = 0.69). Agreement varied by maternal and pregnancy-related characteristics. Classification of prepregnancy BMI and gestational weight gain from the birth certificate or PRAMS was mostly similar to the medical record but varied by maternal and pregnancy-related characteristics. Efforts to understand how misclassification influences epidemiologic associations are needed.",
+   "url": "",
+   "year": "2019",
+   "journal": "Epidemiology (Cambridge, Mass.)",
+   "pmid": "30299405",
+   "doi": "10.1097/EDE.0000000000000936",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:25522306",
+   "engine": "pubmed",
+   "title": "Validity of birth certificate-derived maternal weight data in twin pregnancies.",
+   "text": "Birth certificates are an important source of pre-pregnancy body mass index (BMI) and gestational weight gain (GWG) data for surveillance and aetiologic studies, but little is known about their validity in twin pregnancies. Twins experience high rates of adverse perinatal outcomes that have been associated with BMI and GWG in singletons. Our objective was to evaluate the accuracy of birth certificate-derived pre-pregnancy BMI and GWG compared with medical record-derived data in a sample of 186 twin pregnancies at a teaching hospital in Pennsylvania (2003-2010). Twelve strata were created by simultaneous stratification on pre-pregnancy BMI (underweight, normal weight/overweight, obese class 1, obese classes 2 and 3) and GWG (<20th, 20-80th, >80th percentile). The agreement of birth certificate-derived pre-pregnancy BMI category with medical record BMI category was lowest among underweight mothers [75% (95% confidence interval 51-91%) ] and highest among normal/overweight [97% (90-99%) ] and obese classes 2 and 3 mothers [97% (85-99%) ]. Agreement for GWG category from the birth certificate varied from 57% (41-70%) for GWG >80th percentile to 80% (65-91%) and 82% (72-89%) for GWG <20th and 20th-80th percentiles, respectively. The misclassification of BMI and GWG was primarily due to error in pre-pregnancy weight rather than weight at delivery or height. Agreement proportions for twins were not meaningfully different from the proportions in a comparable sample of singleton pregnancies. These data suggest that birth certificate-based BMI and GWG data are prone to error in twin pregnancies. Those who use these data should conduct internal validation studies and adjust their results using bias analyses.",
+   "url": "",
+   "year": "2016",
+   "journal": "Maternal & child nutrition",
+   "pmid": "25522306",
+   "doi": "10.1111/mcn.12160",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35317778",
+   "engine": "pubmed",
+   "title": "Validation of birth certificate and maternal recall of events in labor and delivery with medical records in the Iowa health in pregnancy study.",
+   "text": "Epidemiological research of events related to labor and delivery frequently uses maternal interview or birth certificates as a primary method of data collection; however, the validity of these data are rarely confirmed. This study aimed to examine the validity of birth certificate data and maternal interview of maternal demographics and events related to labor and delivery with data abstracted from medical records in a US setting. Birth certificate and maternal recall data from the Iowa Health in Pregnancy Study (IHIPS), a population-based case-control study of risk factors for preterm and small-for-gestational age births, were linked to medical record data to assess the validity of events that occurred during labor and delivery along with reported maternal demographics. Sensitivity, specificity, positive and negative predictive values, and kappa scores were calculated. Postpartum maternal recall and birth certificate data were excellent for infant characteristics (birth weight, gestational age, infant sex) and variables related to labor and delivery (mode of delivery) when compared with medical records. Birth certificate data for labor induction had low sensitivity (46.3%) and positive predictive value (18.3%) compared to medical records. Compared to maternal interview, birth certificate data also had poor agreement for smoking and alcohol use during pregnancy. Agreement between all three methods of data collection was very low for pregnancy weight gain (kappa = 0.07-0.08). Maternal interview and birth certificate data can be a valid source for collecting data on infant characteristics and events that occurred during labor and delivery. However, caution should be used if solely using birth certificate data to gather data on maternal demographic and/or lifestyle factors.",
+   "url": "",
+   "year": "2022",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "35317778",
+   "doi": "10.1177/0310057X0803600313",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33929655",
+   "engine": "pubmed",
+   "title": "Bias in Self-reported Prepregnancy Weight Across Maternal and Clinical Characteristics.",
+   "text": "Prepregnancy body mass index (BMI) and gestational weight gain (GWG) are known determinants of maternal and child health; calculating both requires an accurate measure of prepregnancy weight. We compared self-reported prepregnancy weight to measured weights to assess reporting bias by maternal and clinical characteristics. We conducted a retrospective cohort study among pregnant women using electronic health records (EHR) data from Kaiser Permanente Northwest, a non-profit integrated health care system in Oregon and southwest Washington State. We identified women age ≥ 18 years who were pregnant between 2000 and 2010 with self-reported prepregnancy weight, ≥ 2 measured weights between ≤ 365-days-prior-to and ≤ 42-days-after conception, and measured height in their EHR. We compared absolute and relative difference between self-reported weight and two \"gold-standards\": (1) weight measured closest to conception, and (2) usual weight (mean of weights measured 6-months-prior-to and ≤ 42-days-after conception). Generalized-estimating equations were used to assess predictors of misreport controlling for covariates, which were obtained from the EHR or linkage to birth certificate. Among the 16,227 included pregnancies, close agreement (± 1 kg or ≤ 2%) between self-reported and closest-measured weight was 44% and 59%, respectively. Overall, self-reported weight averaged 1.3 kg (SD 3.8) less than measured weight. Underreporting was higher among women with elevated BMI category, late prenatal care entry, and pregnancy outcome other than live/stillbirth (p < .05). Using self-reported weight, BMI was correctly classified for 91% of pregnancies, but ranged from 70 to 98% among those with underweight or obesity, respectively. Results were similar using usual weight as gold standard. CONCLUSIONS FOR PRACTICE: Accurate measure of prepregnancy weight is essential for clinical guidance and surveillance efforts that monitor maternal health and evaluate public-health programs. Identification of characteristics associated with misreport of self-reported weight can inform understanding of bias when assessing the influence of prepregnancy BMI or GWG on health outcomes.",
+   "url": "",
+   "year": "2021",
+   "journal": "Maternal and child health journal",
+   "pmid": "33929655",
+   "doi": "10.1007/s10995-015-1719-9",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:28810088",
+   "engine": "pubmed",
+   "title": "The Impact of Maternal Diabetes, Obesity and Race on Infant Birth Weights in South Dakota.",
+   "text": "Maternal obesity, high gestational weight gain and diabetes mellitus during pregnancy are known risk factors that correlate with high infant birth weight and the mother's race. Previous studies have focused on low birth weight, prematurity and infant mortality. This study examined the interaction between race, maternal risk factors and high infant birth weights at the population level in South Dakota to identify factors contributing to the high Native American infant birth weights. We hypothesized that high infant birth weights were associated with maternal diabetes, obesity and high gestational weight gain, and that Native American infants' higher birth weights were related to the prevalence of diabetes and obesity. De-identified birth certificate data was provided by the South Dakota Department of Health. We used data for live infant births to South Dakota resident mothers from 2006 through 2011. The mothers were categorized as Native American or white by the mother's self-reported primary race. Infants were excluded from the study population for missing data, birth weight less than 350 g or gestational age less than 24 weeks or greater than 45 weeks. The study population included 11,416 Native American infants and 59,263 white infants for a total study population of 70,679 infants. Maternal variables (race, pre-pregnancy weight and body mass index [BMI], gestational weight gain, pre-pregnancy diabetes mellitus [DM], gestational diabetes [GDM] and delivery BMI) and infant variables (gestational age and birth weight) were analyzed using SPSS software. The mean birth weight (BW) of Native American (NA) infants (3377 g) was significantly greater than the mean BW of white (W) infants (3315 g) even though NA infants had a younger mean gestational age (p = 0.006). More NA infants were categorized as high birth weight (HBW) (11.8 percent) than W infants (8.5 percent). Both DM and GDM were significantly more common among NA mothers. Infants of NA mothers with GDM had a higher mean BW than infants of W mothers with GDM. There were more overweight and obese NA mothers (p = 0.006). In each maternal BMI category, NA infants had a higher mean BW. Mean BW was even higher for infants born to mothers with excessive gestational weight gain (GWG) for their BMI. The infants with the highest mean BW were born to obese NA mothers with GDM and excessive GWG (3680 g). Multivariable linear regression showed that race was the most significant variable affecting infant BW (R2 = 0.57, F = 692). Pre-pregnancy BMI, GWG and excessive GWG were also significant. The most significant interaction variables were race and GDM and race and BMI. Native American race, gestational diabetes mellitus, overweight and obese BMI, and excessive gestational weight gain for BMI were the most significant maternal factors associated with high infant birth weight. Mothers with any one risk factor gave birth to heavier infants. Mothers with all risk factors had infants with the highest mean birth weights in South Dakota. This large population-based study provides evidence that Native American mothers in South Dakota with GDM, overweight or obese BMI and excessive GWG are more likely to give birth to high birth weight infants. At-risk mothers should be educated regarding the risks and potential complications of high birth weight infants.",
+   "url": "",
+   "year": "2017",
+   "journal": "South Dakota medicine : the journal of the South Dakota State Medical Association",
+   "pmid": "28810088",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24673550",
+   "engine": "pubmed",
+   "title": "Validity of birth certificate-derived maternal weight data.",
+   "text": "Studies using vital records-based maternal weight data have become more common, but the validity of these data is uncertain. We evaluated the accuracy of prepregnancy body mass index (BMI) and gestational weight gain (GWG) reported on birth certificates using medical record data in 1204 births at a teaching hospital in Pennsylvania from 2003 to 2010. Deliveries at this hospital were representative of births statewide with respect to BMI, GWG, race/ethnicity, and preterm birth. Forty-eight strata were created by simultaneous stratification on prepregnancy BMI (underweight, normal weight/overweight, obese class 1, obese classes 2 and 3), GWG (<20th, 20-80th, >80th percentile), race/ethnicity (non-Hispanic white, non-Hispanic black), and gestational age (term, preterm). The agreement of birth certificate-derived prepregnancy BMI category with medical record BMI category was highest in the normal weight/overweight and obese class 2 and 3 groups. Agreement varied from 52% to 100% across racial/ethnic and gestational age strata. GWG category from the birth registry agreed with medical records for 41-83% of deliveries, and agreement tended to be the poorest for very low and very high GWG. The misclassification of GWG was driven by errors in reported prepregnancy weight rather than maternal weight at delivery, and its magnitude depended on prepregnancy BMI category and gestational age at delivery. Maternal weight data, particularly at the extremes, are poorly reported on birth certificates. Investigators should devote resources to well-designed validation studies, the results of which can be used to adjust for measurement errors by bias analysis.",
+   "url": "",
+   "year": "2014",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "24673550",
+   "doi": "10.1111/ppe.12120",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Validation Study"
+   ]
+  }
+ ],
+ "note": ""
+}

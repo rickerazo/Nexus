@@ -1,0 +1,24 @@
+{
+ "exposure_terms": [
+  "preterm birth",
+  "prematurity",
+  "gestational age",
+  "preterm infants"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "SIDS",
+  "sudden infant death"
+ ],
+ "pubmed": [
+  "(\"preterm birth\" OR prematurity OR \"preterm infants\" OR \"gestational age\") AND (SUID OR SIDS OR \"sudden unexpected infant death\" OR \"sudden infant death\")",
+  "(\"preterm birth\" OR prematurity OR \"preterm infants\" OR \"gestational age\") AND (SUID OR SIDS OR \"sudden unexpected infant death\" OR \"sudden infant death\") AND (\"postconceptional age\" OR \"postmenstrual age\" OR \"corrected age\" OR \"postconceptional\")",
+  "(\"preterm birth\" OR prematurity OR \"gestational age\") AND (SUID OR SIDS OR \"sudden infant death\") AND (\"age at death\" OR \"postnatal age\" OR \"age distribution\" OR \"incidence rate\")",
+  "(\"preterm birth\" OR prematurity OR \"gestational age\") AND (SUID OR \"sudden unexpected infant death\") AND (\"linked birth/infant death\" OR cohort OR population-based)"
+ ],
+ "web": [
+  "preterm birth SIDS risk by postconceptional age",
+  "does prematurity change the age of peak SUID sudden unexpected infant death risk"
+ ]
+}

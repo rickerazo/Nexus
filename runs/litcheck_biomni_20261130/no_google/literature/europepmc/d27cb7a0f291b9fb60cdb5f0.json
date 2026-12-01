@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal mental illness\"[tiab] OR \"maternal psychiatric disorder\"[tiab] OR \"maternal depression\"[tiab] OR schizophrenia[tiab] OR \"bipolar disorder\"[tiab]) AND (\"sudden infant death syndrome\"[tiab] OR \"SIDS\"[tiab] OR \"infant mortality\"[tiab]) AND (cohort[tiab] OR registry[tiab] OR \"systematic review\"[pt] OR meta-analysis[pt])",
+ "retrieved_at": "2026-12-01T02:00:45.497464Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

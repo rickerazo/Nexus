@@ -1,0 +1,314 @@
+{
+ "engine": "europepmc",
+ "query": "(\"self-reported\" OR \"birth certificate\") AND (\"gestational weight gain\" OR \"pregnancy weight gain\") AND (validity OR accuracy OR agreement)",
+ "retrieved_at": "2026-12-01T02:16:28.403355Z",
+ "total": 3079,
+ "results": [
+  {
+   "id": "pmid:43021878",
+   "engine": "europepmc",
+   "title": "Early pregnancy weight gain in pregnant women and the risk of gestational diabetes: a dose-response meta-analysis.",
+   "text": "Background Gestational diabetes mellitus is the most common metabolic disorder of pregnancy, and its global prevalence continues to rise. Although excessive gestational weight gain has been linked to an increased risk of gestational diabetes mellitus, the precise dose-response relationship during the early pregnancy remains unclear. This study aimed to systematically evaluate the association between early pregnancy weight gain (defined as first-trimester weight gain, approximately 12-13 weeks) and the risk of developing gestational diabetes mellitus and to quantify the dose-response relationship. Methods A systematic search of PubMed, Embase, Web of Science, the Cochrane Library, China Biology Medicine disk, VIP Database for Chinese Technical Periodicals, WanFang Data, and China National Knowledge Infrastructure was conducted from database inception to December 2025 to identify studies examining the association between first-trimester weight gain and the risk of gestational diabetes mellitus. Two reviewers independently performed literature screening, data extraction, and risk of bias assessment. A traditional meta-analysis was performed using Stata 17.0 with a random-effects model using restricted maximum likelihood (REML) and Knapp-Hartung adjustment. The dose-response relationship was examined using restricted cubic spline regression and generalized least squares estimation. Subgroup analyses by GDM diagnostic criteria were performed. Results Nine cohort studies, encompassing 66,673 participants and 13,130 incident cases of gestational diabetes mellitus, were included in the meta-analysis. In the primary analysis restricted to seven studies with strict first-trimester weight gain, insufficient weight gain was associated with a lower risk of GDM (RR 0.84, 95% CI 0.79-0.90), whereas excessive weight gain was associated with a 32% higher risk (RR 1.32, 95% CI 1.20-1.45). Each 1-kg increment in first-trimester weight gain was associated with a 19% increase in GDM risk (RR 1.19, 95% CI 1.15-1.23). No statistically significant departure from linearity was observed ( P for non-linearity = 0.973). Subgroup analysis by GDM diagnostic criteria showed no significant between-subgroup difference for excessive weight gain ( p = 0.810) and a borderline difference for insufficient weight gain ( p = 0.082). Conclusion Current evidence indicates that excessive first-trimester weight gain is associated with an increased risk of gestational diabetes mellitus, and no statistically significant departure from linearity was observed for the dose-response association between first-trimester weight gain and the risk of gestational diabetes mellitus. Weight monitoring and early intervention during the first trimester should be prioritized in clinical practice to reduce the risk of gestational diabetes mellitus. Systematic review registration https://www.crd.york.ac.uk/PROSPERO/view/CRD420251140857.",
+   "url": "https://europepmc.org/article/MED/43021878",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "43021878",
+   "doi": "10.3389/fpubh.2026.1933184",
+   "pub_types": [
+    "Meta-Analysis",
+    "systematic-review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:43005067",
+   "engine": "europepmc",
+   "title": "Attitudes toward gestational weight gain and exercise avoidance tendencies: a latent profile analysis and mediation test of internalized weight bias in pregnant women.",
+   "text": "Objective This study aimed to examine the association between attitudes toward gestational weight gain and exercise avoidance tendencies among pregnant women from both variable-centered and person-centered perspectives. Specifically, it tested whether internalized weight bias in pregnancy statistically mediated this association and identified latent heterogeneous profiles of gestational weight-gain attitudes and their psychological and behavioral correlates. Methods A cross-sectional survey design was adopted. A total of 433 pregnant women were recruited from March to May 2026. Measures included the Pregnancy and Weight Gain Attitude Scale, the Weight Bias Internalization Tool for Use in Pregnancy, the Tendency to Avoid Physical Activity and Sport Scale, and essential demographic information. Results Attitudes toward gestational weight gain, internalized weight bias in pregnancy, and exercise avoidance tendencies were significantly and positively correlated with one another. The cross-sectional mediation model showed that attitudes toward gestational weight gain not only directly and positively was associated with exercise avoidance tendencies but also exerted a significant indirect association through internalized weight bias in pregnancy. Latent profile analysis supported the two-profile solution as the optimal model, classifying attitudes toward gestational weight gain into a \"low concern profile\" and a \"high concern profile.\" Pregnant women in the high concern profile reported significantly higher levels of internalized weight bias and exercise avoidance tendencies than those in the low concern profile. Conclusion Negative attitudes toward gestational weight gain are closely associated with exercise avoidance tendencies among pregnant women, and this association was statistically mediated by internalized weight bias in pregnancy. Because these findings are cross-sectional, they highlight the need for future research to examine whether non-stigmatizing perinatal care that attends to attitudes toward gestational weight gain and offers individualized psychological support may help reduce exercise avoidance and promote maternal and infant wellbeing.",
+   "url": "https://europepmc.org/article/MED/43005067",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "43005067",
+   "doi": "10.3389/fpubh.2026.1944847",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42008266",
+   "engine": "europepmc",
+   "title": "Maternal History of Weight Loss and Prospective Gestational Weight Gain.",
+   "text": "Importance Higher gestational weight gain is associated with adverse outcomes, including macrosomia. Weight cycling (cycles of weight loss followed by weight regain) is associated with increased risk of future weight gain, but little is known about how history of weight cycling is associated with pregnancy weight gain. Objective To assess whether an association exists between weight cycling history and gestational weight gain in a US pregnancy cohort. Design, setting, and participants This cohort study used data collected from participants recruited from prenatal clinics in New Hampshire for The New Hampshire Birth Cohort Study, an ongoing prospective cohort study initiated in 2009. Eligibility for the study included being between 18 and 45 years of age and experiencing a singleton pregnancy. The present analysis took place between April 2024 and September 2025 and reflects participants enrolled prior to June 2021. Exposure History of weight cycling, defined as the number of times an individual self-reported losing 20 pounds (9.1 kg) or more in adulthood (excluding after pregnancy). Main outcomes and measures The primary outcome was total gestational weight gain. Results Of 2628 enrolled participants, 1188 with complete exposure, outcome, and covariate data were included in the analytic sample. Among them, the mean (SD) age was 31.5 (4.7) years, and the mean (SD) prepregnancy body mass index (BMI; calculated as weight in kilograms divided by height in meters squared) was 25.6 (5.6). Approximately half the participants (n = 561 [47.2%]) reported any history of weight cycling, and the mean (SD) gestational weight gain was 16.9 (6.5) kg. In linear models adjusting for highest lifetime BMI, age, educational attainment, and smoking history, individuals reporting 1, 2, and 3 or more weight cycles gained a mean of 1.7 (95% CI, 0.8-2.6) kg, 3.2 (95% CI, 2.0-4.5) kg, and 6.2 (95% CI, 4.7-7.7) kg more, respectively, over their entire pregnancy than individuals who reported no history of weight cycling (P Conclusions and relevance This cohort study of pregnant individuals found that a history of weight cycling was positively associated with gestational weight gain, independent of BMI. These findings may have important clinical implications for identifying individuals at high risk of excessive gestational weight gain. Additional research is needed to assess potential implications for maternal and child health.",
+   "url": "https://europepmc.org/article/MED/42008266",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42008266",
+   "doi": "10.1001/jamanetworkopen.2026.7931",
+   "pub_types": [
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:41806090",
+   "engine": "europepmc",
+   "title": "Beyond the mirror: Exploring the impact of maternal body image attitudes on gestational weight gain and maternal and neonatal outcomes, a systematic review.",
+   "text": "Background Body image concerns before and during pregnancy can significantly influence gestational weight gain (GWG), psychological well-being, maternal behaviors, and perinatal outcomes. Objective This systematic review aims to synthesize quantitative evidence on the association between maternal body image attitudes and GWG, as well as other maternal and neonatal outcomes. Method We systematically searched MEDLINE, PsycINFO, and CINAHL Plus for studies published between January 1, 2000, and January 15, 2025. Eligible studies were quantitative in design and examined maternal body image attitudes before or during pregnancy in relation to GWG, maternal outcomes, neonatal outcomes, or breastfeeding practices. Two reviewers independently screened studies and assessed methodological quality using Joanna Briggs Institute (JBI) tools, resolving discrepancies through consensus. Data extraction was performed by one reviewer and cross-checked by a second; findings were narratively synthesized and summarized in tables. Results Of the 2524 studies identified, 19 met the inclusion criteria. Among the 15 studies assessing GWG, 10 reported significant associations between negative body image and higher or excessive GWG. Three studies linked body image concerns with antenatal or postpartum depressive symptoms, while two studies examined postpartum weight retention, yielding mixed findings. Only one study investigated neonatal outcomes, identifying an association between negative body image constructs and increased risk of small-for-gestational-age newborns. Two studies explored breastfeeding outcomes, showing that positive body image was associated with breastfeeding initiation and continuation, whereas negative body image was linked to formula use and early cessation. Conclusion Maternal body image concerns assessed before or during pregnancy were frequently associated with higher or excessive GWG. Evidence for associations with maternal depressive symptoms, breastfeeding outcomes, and neonatal outcomes was more limited and heterogeneous and should be interpreted with caution. Future research using standardized measures and longitudinal designs is needed to clarify directionality and mechanisms underlying these associations.",
+   "url": "https://europepmc.org/article/MED/41806090",
+   "year": "2026",
+   "journal": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+   "pmid": "41806090",
+   "doi": "10.1002/ijgo.70891",
+   "pub_types": [
+    "Systematic Review",
+    "review-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42626359",
+   "engine": "europepmc",
+   "title": "Combined counseling based on the Fogg behavior model for managing weight gain in pregnant women: A randomized controlled trial protocol.",
+   "text": "Appropriate weight gain during pregnancy is essential, as inappropriate weight gain (too much or too little) has complications for both mother and baby, and the ideal amount depends on the mother's body mass index. Balanced nutrition and exercise are the main foundations of a healthy pregnancy, and counseling during this period is an opportunity to promote maternal and fetal health and reduce risks such as preterm birth, gestational diabetes, and hypertension caused by excessive weight gain. This study aims to evaluate the effect of a combined counseling intervention program based on the fogg behavioral model using mobile phone technology (whatsapp or eta) on total gestational weight gain and perinatal outcomes. A randomized controlled trial in qom, iran, will recruit pregnant women to develop a whatsapp platform for individualized, continuous pregnancy weight management services based on the fogg behavior model. All participants will be included in the full analysis set (fas), while the per-protocol set (pps) will consist of women who completed the intervention and provided all outcome data. This study highlights the effectiveness of consultations utilizing the fogg model in managing appropriate weight gain during pregnancy. If the findings confirm that the fogg model-based counseling promotes healthy weight gain in pregnant women, this approach could be implemented during pregnancy to effectively minimize instances of excessive or inadequate weight gain to significantly reduce cases of excessive or insufficient weight gain.",
+   "url": "https://europepmc.org/article/MED/42626359",
+   "year": "2026",
+   "journal": "Journal of education and health promotion",
+   "pmid": "42626359",
+   "doi": "10.4103/jehp.jehp_1641_25",
+   "pub_types": [
+    "other",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42233181",
+   "engine": "europepmc",
+   "title": "Pregnancy Weight Gain and Longer-Term Maternal Cardiometabolic Conditions.",
+   "text": "Background We aimed to establish how weight gain patterns across successive pregnancies relate to longer-term maternal cardiometabolic health. Methods Obstetric records of all nulliparous pregnancies in Stockholm and Gotland (Sweden, 2008-2015) were linked with hospital discharges, outpatient visits, and prescription dispensations until 2019. Total pregnancy weight gain (kg) was standardized for gestational age and early pregnancy body mass index and classified as ≤ -1, > -1 and Z scores. Postpartum cardiometabolic conditions (type 2 diabetes, hypertension, cardiovascular diseases) were identified using International Classification of Diseases , Tenth Revision codes and medications. Hazard ratios were estimated using a Cox proportional hazards model. Results Among 58 333 individuals, 5.9% (n=3440) developed a cardiometabolic condition, with a median onset of 4 years [interquartile range, 2-6]. Hazard ratios were higher for those gaining ≥ +1 Z score (19.4 kg at 40 weeks in normal-weight individuals) in the first pregnancy (hazard ratio, 1.29 [95% CI, 1.19-1.40]). Among individuals developing conditions after the second pregnancy, risks were increased for those with high weight gain in the first pregnancy, but not the second (hazard ratios, 1.30 [95% CI, 1.13-1.50] versus 1.05 [95% CI, 0.88-1.26], respectively), compared with those gaining > -1 and Z score in both pregnancies. Conclusions Individuals with high weight gain in their first pregnancy were 30% more likely to develop a cardiometabolic condition than those with lower weight gain. Preventing excessive weight gain in the first pregnancy may be key to reducing maternal cardiometabolic risk.",
+   "url": "https://europepmc.org/article/MED/42233181",
+   "year": "2026",
+   "journal": "Hypertension (Dallas, Tex. : 1979)",
+   "pmid": "42233181",
+   "doi": "10.1161/hypertensionaha.125.26320",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42371571",
+   "engine": "europepmc",
+   "title": "Association Between First-Trimester Gestational Weight Gain and the Risks of Gestational Diabetes Mellitus and Macrosomia.",
+   "text": "Purpose To investigate the association between first-trimester gestational weight gain and the risks of gestational diabetes mellitus (GDM) and macrosomia. Patients and methods This single-center retrospective cohort study was based on our hospital's obstetric record-establishment database. Between January 2022 and January 2025, 516 women with singleton pregnancies were screened, and 500 eligible women were included in the final analysis. Data on pre-pregnancy weight, first-trimester weight, demographic characteristics, fasting plasma glucose, dietary energy intake, and physical activity were collected. Participants were categorized into low, appropriate, and excessive gestational weight gain groups according to weekly gestational weight gain during the first trimester. Multivariable logistic regression, ROC curve analysis, and sensitivity analyses across pre-pregnancy BMI strata were performed. Results The incidence of GDM (63.1%) and macrosomia (69.0%) was higher in excessive weight gain group. Excessive gestational weight gain in the first trimester was associated with higher odds of GDM (OR = 2.209, 95% CI: 1.313-3.717) and macrosomia (OR = 2.103, 95% CI: 1.235-3.579). Sensitivity analysis across BMI strata suggested a consistently elevated risk trend in the excessive weight gain group. Conclusion Excessive gestational weight gain during the first trimester was associated with higher risks of GDM and macrosomia. These findings suggest that first-trimester gestational weight gain may be useful as a potential early risk marker, although the conclusions should be interpreted cautiously and require confirmation in future prospective studies.",
+   "url": "https://europepmc.org/article/MED/42371571",
+   "year": "2026",
+   "journal": "Diabetes, metabolic syndrome and obesity : targets and therapy",
+   "pmid": "42371571",
+   "doi": "10.2147/dmso.s564746",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41351193",
+   "engine": "europepmc",
+   "title": "Trends in Gestational Weight Gain From 2007 to 2019: A Prospective Cohort Study.",
+   "text": "Background Gestational weight gain (GWG), the maternal weight gained between pre-pregnancy and delivery, is an important risk factor for adverse maternal and infant health outcomes. In 1990, the National Academy of Medicine released GWG recommendations based on pre-pregnancy body mass index (BMI). These guidelines were revised in 2009, yet few studies have assessed temporal trends in GWG following the change. Objectives To evaluate temporal trends in total GWG within a large, ongoing pregnancy cohort. Methods We used data from a prospective cohort in Boston, Massachusetts, of 3675 participants with deliveries between 2007 and 2019. Using 29,037 serial weight measures (median = 7/participant), we fit mixed-effect models to predict weight at delivery. Total GWG (kg) was defined as the difference between the model-predicted weight at delivery and self-reported pre-pregnancy weight. We categorised GWG as below, within or above the 2009 BMI-specific guidelines. We analysed proportional trends in GWG categories: (a) overall and (b) stratified by maternal characteristics (pre-pregnancy BMI, race/ethnicity, educational level and parity). We analysed trends in covariate-adjusted geometric mean (GMs) of GWG using multiple linear regression. Results The proportion of participants gaining weight within the GWG guidelines decreased from 46% in 2007-2008 to 24% in 2018-2019, which was driven by an increase in those gaining above the guidelines (40% to 73%). Across maternal characteristics, the largest increases of proportions above the guidelines were among those of normal pre-pregnancy BMI (19% to 62%) and of non-Hispanic Black (48% to 85%) or non-Hispanic White (37% to 74%) race/ethnicity. Consistently, GMs increased from 8.3 kg (95% confidence interval [CI] 6.3, 10.8) in 2007-2008 to 10.9 kg (95% CI 7.9, 14.9) in 2018-2019. Conclusions Results from this large cohort study provide evidence that fewer women have been meeting the revised GWG guidelines and more have been gaining above the recommendations.",
+   "url": "https://europepmc.org/article/MED/41351193",
+   "year": "2026",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "41351193",
+   "doi": "10.1111/ppe.70101",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41741596",
+   "engine": "europepmc",
+   "title": "Association between gestational weight gain and metabolic and inflammatory biomarkers in the ETCHED cohort.",
+   "text": "Gestational weight gain (GWG) is a critical determinant of maternal and neonatal health, with both excess (EGWG) and inadequate GWG (IGWG) linked to adverse pregnancy outcomes and metabolic risk. We investigated the association between maternal prenatal demographic, clinical, and metabolic biomarkers at baseline, and GWG in singleton pregnancies from the Early Tracking of Childhood Health Determinants (ETCHED) life-course cohort. GWG, defined as the difference between pregestational and pre-delivery weight, was the primary outcome. Among 120 eligible mothers, 79.2% self-identified as Hispanic and 16.0% as American Indian/Alaska Native. The cohort represented socioeconomically disadvantaged populations: 75% had a high school education or less, 31% were single mothers, and 52.5% reported an annual household income < $25,000. Compared with mothers with normal GWG, those with EGWG had significantly higher leptin and lower IL-8 levels (P < 0.05). A multivariate multinomial logistic regression identified leptin to be strongly associated with EGWG (OR/1 SD: 11.09; 95%CI 3.18–38.67; P = 0.001), followed by FGF21, IL8, and pregestational BMI. Higher cortisol levels were associated with increased risk of IGWG (OR/1 SD: 2.59; 95%CI 1.07–6.29; P = 0.03). EGWG was associated with higher rates of cesarean delivery and prematurity. These findings highlight distinct metabolic and inflammatory biomarkers associated with GWG in an understudied population.",
+   "url": "https://europepmc.org/article/MED/41741596",
+   "year": "2026",
+   "journal": "Scientific reports",
+   "pmid": "41741596",
+   "doi": "10.1038/s41598-026-41560-w",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42790849",
+   "engine": "europepmc",
+   "title": "First and second trimester concentrations of environmental phenols in association with gestational weight gain in the ECHO cohort.",
+   "text": "Inconsistent evidence links pregnancy concentrations of environmental phenols to altered gestational weight gain. We analyzed maternal urinary concentrations of 10 phenols in first trimester and 12 phenols in second trimester in the Environmental influences on Child Health Outcomes (ECHO) cohort study sites (n = 3960). Phenols ≥85% above the limit of detection (LOD) were modeled continuously; phenols with 55% - 85% of samples > LOD were modeled as three categories; and phenols with LOD were modeled as detected/non-detected. We used generalized estimating equations models to evaluate associations between each phenol and gestational weight gain (difference between pre-pregnancy and delivery weight). Bayesian Kernel Machine Regression assessed associations of the second trimester phenol mixture with gestational weight gain. We also evaluated effect modification by pre-pregnancy body mass index (BMI). First trimester concentrations of many phenols, including bisphenol A (BPA), bisphenol S (BPS), benzophenone-3 (BP3), ∑bisphenols (∑BPA, BPS, bisphenol F), and ∑parabens (ethyl, methyl, propyl, butyl paraben) were associated with greater total gestational weight gain. For example, each doubling in ∑bisphenols and ∑parabens were associated with 0.28 (95% confidence interval (CI): 0.18, 0.39) kg and 0.45 (95%CI: 0.07, 0.83) kg greater gestational weight gain, respectively. In contrast, associations between second trimester concentrations of phenols and total gestational weight gain were generally null both for individual phenols and the phenol mixture. Associations were not consistently modified by pre-pregnancy BMI. Early pregnancy exposure to environmental phenols is associated with greater gestational weight gain. Further investigation into potential windows for endocrine disruption is warranted.",
+   "url": "https://europepmc.org/article/MED/42790849",
+   "year": "2026",
+   "journal": "Environmental research",
+   "pmid": "42790849",
+   "doi": "10.1016/j.envres.2026.125767",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42570779",
+   "engine": "europepmc",
+   "title": "Gestational Weight Management in Underserved Mothers in the U.S.",
+   "text": "Introduction Underserved pregnant individuals experience a high risk for weight gain outside clinical guidelines and adverse perinatal outcomes. The federal Special Supplemental Nutrition Program for Women, Infants, and Children assists underserved pregnant individuals with supplemental nutrition. Special Supplemental Nutrition Program for Women, Infants, and Children is positioned to disseminate interventions that promote recommended gestational weight gain, increase access to efficacious programs, and complement clinical care. Methods Pregnant Special Supplemental Nutrition Program for Women, Infants, and Children participants were randomly assigned (2019-2023) to a codeveloped multicomponent electronic health intervention for gestational weight gain management or usual care between 10 and 16 weeks of gestation. The primary outcome (analyzed in 2025) was gestational weight gain guideline attainment. Secondary weight outcomes included study-observed weight gain, weekly weight gain, deviation from guidelines, fat mass gain, and change in energy balance behaviors. Adverse perinatal outcomes were explored. Results Pregnant participants (n=351; 57% non-Hispanic Black) were enrolled (179 intervention, 172 usual care) across 31 Special Supplemental Nutrition Program for Women, Infants, and Children clinics. The incidence of guideline attainment was not different between groups (both groups: 17%; OR=1.05; 95% CI=0.55, 2.01; p=0.89). Study-observed weight gain (adjusted mean difference= -1.4 kg; 95% CI= -2.8, -0.1; p=0.04), rate of weight gain (adjusted mean difference= -0.07 kg/wk; 95% CI= -0.13, -0.01; p=0.02), deviation from guidelines (adjusted mean difference= -0.05 kg/wk; 95% CI= -0.10, -0.00; p=0.03), and fat mass gain (adjusted mean difference= -1.3 kg; 95% CI= -2.1, -0.6; p Conclusions A remotely delivered lifestyle intervention concomitant with Special Supplemental Nutrition Program for Women, Infants, and Children care reduced gestational weight gain and fat mass gain. This approach demonstrates the potential for scalable interventions integrated into existing public health systems to expand access and inform public health strategies targeting maternal health disparities. Trial registration This study is registered at www. Clinicaltrials gov NCT04028843.",
+   "url": "https://europepmc.org/article/MED/42570779",
+   "year": "2026",
+   "journal": "American journal of preventive medicine",
+   "pmid": "42570779",
+   "doi": "10.1016/j.amepre.2026.108542",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42816438",
+   "engine": "europepmc",
+   "title": "Gestational Weight Gain, Postpartum Weight Retention, and Women's Mid-Life Cardiovascular Health in Project Viva.",
+   "text": "Objective This study aimed to examine associations of gestational weight gain (GWG) and postpartum weight retention (PPWR) with women's mid-life cardiovascular health. Methods We studied 838 Project Viva participants enrolled 1999-2002 (mean age: 32.6 years). We categorized GWG as inadequate, adequate, or excessive using 2009 Institute of Medicine guidelines and calculated PPWR at 6 months, 1 year, and 2 years. At the Mid-Life Visit (2017-2021; mean age: 51.0 years), we derived Life's Essential 8 (LE8) scores (0-100; higher = better). We used linear regression models adjusted for pre-pregnancy BMI, age at enrollment, pregnancy smoking status, household income, and educational attainment. Results Excessive versus adequate GWG was associated with worse weight status (β = -8.99, 95% CI: -12.81, -5.18) but not with the overall LE8 score (β = -1.93, 95% CI: -3.92, 0.07) or the biomedical domain score (β = -2.31, 95% CI: -5.66, 1.05). Each 1-kg higher 1-year PPWR was associated with worse biomedical domain (β = -0.49, 95% CI: -0.84, -0.14), weight status (β = -1.54, 95% CI: -1.90, -1.17), and blood pressure scores (β = -0.62, 95% CI: -1.15, -0.10). PPWR at 6 months and 2 years was also associated with worse glycemic traits scores. Conclusions Excessive GWG was associated primarily with worse mid-life weight status, whereas higher PPWR was associated with worse mid-life cardiovascular health.",
+   "url": "https://europepmc.org/article/MED/42816438",
+   "year": "2026",
+   "journal": "Obesity (Silver Spring, Md.)",
+   "pmid": "42816438",
+   "doi": "10.1002/oby.70312",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42441015",
+   "engine": "europepmc",
+   "title": "Application Usability, Engagement, and Postpartum Weight Retention: Secondary Analysis of the INTER-ACT Randomized Controlled Trial.",
+   "text": "Objective To examine whether perceived usability of the INTER-ACT application influences postpartum weight loss and whether this effect is mediated by application use, motivational power, and implementation of lifestyle recommendations. Patients and methods Dutch-speaking women aged 18 years or older who had delivered a singleton infant and exceeded the recommended guidelines of the Institute of Medicine for gestational weight gain got recruited from May 2017 to April 2019, Across 6 Flemish hospitals. This secondary analysis included 138 participants of the INTER-ACT intervention arm. At 6 months postpartum participants completed a process evaluation survey, assessing application usability using the system usability scale, perceived motivational power, and perceived implementation of lifestyle recommendations. Weight loss was calculated between 6 weeks and 6 months postpartum. Pearson correlations and parallel mediation analyses were conducted, adjusting for maternal age, parity, and prepregnancy body mass index. Results Application usability was moderate (mean system usability scale=60.6) and positively associated with perceived application use frequency (B=.05, P P P =.036), but not with weight loss. Usability showed no total, direct, or indirect effect on weight loss. Gestational weight gain (GWG) was the only significant predictor (B=0.24, P =.003). Higher usability was also associated with more positive and fewer negative emotional responses ( P Conclusion Application usability was associated with engagement and positive emotional experience, but not with reduced PPWR. The GWG remained the main determinant of postpartum weight outcomes. Preventing excessive GWG and complementing this with emotionally supportive postpartum mHealth tools may improve outcomes. Trial registration clinicaltrials.gov Identifier: NCT02989142.",
+   "url": "https://europepmc.org/article/MED/42441015",
+   "year": "2026",
+   "journal": "Mayo Clinic proceedings. Digital health",
+   "pmid": "42441015",
+   "doi": "10.1016/j.mcpdig.2026.100381",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41535084",
+   "engine": "europepmc",
+   "title": "Protocol for the development of the WHO gestational weight gain charts.",
+   "text": "Introduction Gestational weight gain (GWG) is an important indicator of maternal nutrition to be monitored during pregnancy. However, there is no evidence-based tool that can be used to monitor it across all geographic locations and pre-pregnancy body mass index (BMI) categories. The WHO is undertaking a project to develop GWG charts by pre-pregnancy BMI category, and to identify GWG ranges associated with the lowest risks of adverse maternal and infant outcomes. This protocol describes all the steps that will be used to accomplish the development of these GWG charts. Methods and analysis This project will involve the analysis of individual participant data (researcher-collected or administrative). To identify eligible datasets with GWG data, a literature review will be conducted and a global call for data will be launched by the WHO. Eligible individual datasets obtained from multiple sources will be harmonised into a pooled database. The database will undergo steps of cleaning, data quality assessment and application of individual-level inclusion criteria. Heterogeneity of maternal weight and GWG will be assessed to verify the possibility of combining datasets from multiple sources and regions into a single database. Generalized Additive Models for Location, Scale and Shape will be applied for the construction of the centile curves. Diagnostic measures, internal and external validation procedures will also be performed. Ethics and dissemination This project will include an analysis of existing study de-identified data. To be included in the pooled database, each included study should have received ethics approvals from relevant committees. Manuscripts will be submitted to open-access journals and a WHO document will be published, including the GWG charts and cut-offs for application in antenatal care.",
+   "url": "https://europepmc.org/article/MED/41535084",
+   "year": "2026",
+   "journal": "BMJ open",
+   "pmid": "41535084",
+   "doi": "10.1136/bmjopen-2025-101973",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42739000",
+   "engine": "europepmc",
+   "title": "Maternal Adiposity in Eastern Libya: Prevalence and Associations with Socioeconomic Characteristics, Unhealthy Eating Behaviours, Physical Inactivity, and Sedentary Behaviour Among Pregnant Women.",
+   "text": "Background/Objectives: Maternal overweight and obesity are increasing in Libya, yet multicity evidence among pregnant women remains limited, particularly regarding central adiposity and associations with socioeconomic characteristics, unhealthy eating behaviours (UEBs), physical inactivity, and sedentary behaviour. This study estimated the prevalence of women meeting standard WHO BMI cut-offs for overweight/obesity at antenatal assessment and examined associated socioeconomic, dietary, and lifestyle characteristics among women attending participating public antenatal clinics in six Eastern Libyan cities. Methods: This cross-sectional study included 3000 pregnant women attending participating public antenatal clinics in six Eastern Libyan cities. A multistage, city-stratified sampling strategy was used. Participants completed a structured Arabic questionnaire assessing socioeconomic characteristics, dietary intake, physical inactivity, and sedentary behaviour. Trained female nurses obtained standardised anthropometric measurements during antenatal assessment using the TANITA RD-545HR Smart Segmental Body Composition Analyser. Body mass index (BMI) was evaluated as an indicator of general pregnancy-period adiposity, while WC and BIA-derived visceral fat rating (VFR) were treated as complementary epidemiological indicators rather than precise or diagnostic measures of visceral adiposity. For each participant, BMI, WC, and VFR were obtained during the same antenatal assessment; however, participants were recruited across different gestational stages. Multivariable linear regression examined associations between the specified exposures and continuous adiposity measures, while modified Poisson regression with robust variance estimated adjusted prevalence ratios (aPRs) for overweight/obesity after adjustment for age, parity, gestational stage, and relevant covariates. Results: Among the recruited antenatal clinic sample, 60.6% had BMI-defined overweight/obesity (95% CI: 58.9-62.3); using prespecified descriptive thresholds, 58.9% had WC ≥ 88 cm (95% CI: 57.1-60.7) and 52.1% had BIA-derived VFR ≥ 10 (95% CI: 50.3-53.9). Lower educational attainment (aPR = 1.24, 95% CI: 1.15-1.35, p p = 0.004) were independently associated with a higher prevalence of overweight/obesity. In the primary scale-level analyses, higher physical inactivity sedentary lifestyle scores (aPR = 1.04, 95% CI: 1.03-1.05, p p p p = 0.003). The full adjusted models accounted for 6.4-17.6% of variance in the continuous adiposity measures, indicating limited-to-modest explanatory power. Conclusions: BMI-defined weight status and elevated pregnancy-period adiposity indicators were common among women attending participating public antenatal services across six Eastern Libyan cities and were associated with socioeconomic disadvantage, sedentary behaviour, and poorer diet quality. The BMI-based classification reflects weight status at antenatal assessment and should not be interpreted as pre-pregnancy overweight/obesity prevalence.",
+   "url": "https://europepmc.org/article/MED/42739000",
+   "year": "2026",
+   "journal": "Nutrients",
+   "pmid": "42739000",
+   "doi": "10.3390/nu18172828",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42755653",
+   "engine": "europepmc",
+   "title": "Dietary quality is associated with lower postpartum weight retention among women with prior gestational diabetes in a sub-high altitude region of China.",
+   "text": "Background Women with a history of gestational diabetes mellitus (GDM) are at high risk of long-term metabolic disorders, and postpartum weight retention (PPWR) may further accelerate this progression. However, evidence regarding the independent roles of dietary quality and physical activity in sub-high altitude regions remains limited. This study aimed to evaluate the associations between lifestyle behaviors and PPWR among women with prior GDM living in southwestern China. Methods This cross-sectional study included 141 women with a history of GDM who were 1-3 years postpartum and residing in Dali, a sub-high altitude region of China. Dietary quality was assessed using a localized semi-quantitative food frequency questionnaire, and physical activity was evaluated using the International Physical Activity Questionnaire-Short Form. Multivariable linear regression models were used to identify independent correlates of continuous PPWR after adjustment for demographic, obstetric, and lifestyle covariates. Sensitivity analysis was performed using binary logistic regression with clinically significant PPWR (≥5 kg) as the outcome. Results Higher dietary quality was independently associated with lower PPWR in the fully adjusted model ( B = -0.099, 95% CI: -0.175 to -0.023, p = 0.011). Each one-point increase in dietary quality score was associated with an approximately 0.1 kg lower PPWR; equivalently, a 10-point increase in dietary quality score was associated with an approximately 1.0 kg reduction in PPWR. This association remained stable in sensitivity analysis (OR = 0.937, 95% CI: 0.885-0.991, p = 0.022). Although physical activity showed an inverse association with PPWR in univariate analysis, it was no longer statistically significant after multivariable adjustment. Lower pre-pregnancy body mass index and higher neonatal birth weight were also independently associated with greater PPWR. Conclusion Among women with prior GDM living in a sub-high altitude region, better dietary quality was independently associated with lower long-term PPWR, whereas self-reported physical activity was not. These findings support region-specific dietary counseling as a potentially important strategy for postpartum metabolic risk reduction in high-risk women.",
+   "url": "https://europepmc.org/article/MED/42755653",
+   "year": "2026",
+   "journal": "Frontiers in nutrition",
+   "pmid": "42755653",
+   "doi": "10.3389/fnut.2026.1870999",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41946424",
+   "engine": "europepmc",
+   "title": "The Impact of the 2021 Child Tax Credit on Perinatal Health: Evidence From the Expansion and Postexpiration Periods.",
+   "text": "Introduction The perinatal period is a pivotal life stage that profoundly influences lifelong health and well-being. In 2021, the U.S. temporarily expanded the Child Tax Credit, providing monthly payments during July-December 2021 and the remaining lump-sum payment during the 2022 tax season. This study examines the impact of the 2021 expansion on perinatal health among low-income families. Methods Data were drawn from national birth certificate data (January 2021-December 2022) and were restricted to women covered by Medicaid, who are likely to be low income. A quasi-experimental event-study design was used to compare perinatal outcomes over time between women with and without previous live births, who had different exposure patterns to the 2021 expansion (N=2,485,813). Analyses were conducted in January-May 2025. Results The Child Tax Credit expansion was associated with increased appropriate-for-gestational-age births and decreased small-for-gestational-age and large-for-gestational-age births. Effects were most pronounced immediately after expiration of monthly payments (1.17 percentage points; 95% CI=0.45, 1.88)-potentially reflecting the cumulative impact of 6 months of income support-and several months after the lump-sum distributions, waning by the end of 2022. For maternal outcomes, an increased likelihood of hypertensive disorders of pregnancy and a decreased likelihood of no/late prenatal care were observed during the monthly payments period and persisting through the end of 2022. Sensitivity analyses supported the robustness of the findings. Conclusions These results suggest that the expanded Child Tax Credit had positive effects on certain perinatal outcomes among low-income families, highlighting the potential of income support policies to reduce health inequities during a critical life stage and informing policymaking.",
+   "url": "https://europepmc.org/article/MED/41946424",
+   "year": "2026",
+   "journal": "American journal of preventive medicine",
+   "pmid": "41946424",
+   "doi": "10.1016/j.amepre.2026.108360",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42307622",
+   "engine": "europepmc",
+   "title": "Comparison of two methods for assessing weight gain in Brazilian pregnant women.",
+   "text": "Objective To compare two methods for assessing gestational weight gain (GWG) among overweight adult pregnant women receiving care in Primary Health Care. Methods This is a secondary analysis of a randomized controlled clinical trial conducted between 2018 and 2021 involving 260 overweight pregnant women receiving prenatal care at primary health care centers in the municipality of Ribeirão Preto, São Paulo. Participants were assigned to two groups: intervention (received individualized nutritional counseling- GI) or control (received only standard prenatal nutritional guidance-GC). Prenatal weight gain (PWG) was classified according to the U.S. guidelines of the National Academy of Medicine (NAM) and in accordance with Brazilian growth curve recommendations. To assess agreement between the methods, the kappa coefficient was used, and for the classification of weight gain (adequate, insufficient, or excessive), the criteria adopted by each method were used. Logistic regression models were employed to analyze the association between the groups (IG and GC) and the two methods used in the assessment of PWG. Results Moderate agreement was observed between the methods, with a pattern of disagreement indicating possible underestimation of GPG by the NAM guidelines. Pregnant women in the GI had a higher likelihood of insufficient GPG according to the Brazilian method (OR = 2.87; 95%CI 0.88-9.25) and a lower likelihood of excessive weight gain according to the US method (OR = 0.63; 95%CI 0.34-1.17), compared to women in the GC, although neither finding was statistically significant. Conclusion The Brazilian curves proved to be more appropriate for classifying GPG in overweight Brazilian pregnant women, better reflecting weight monitoring during prenatal care. Their adoption may facilitate the early identification of GPG inadequacies and, consequently, contribute to improving the quality of prenatal care.",
+   "url": "https://europepmc.org/article/MED/42307622",
+   "year": "2026",
+   "journal": "Revista de saude publica",
+   "pmid": "42307622",
+   "doi": "10.11606/s1518-8787.2026060007244",
+   "pub_types": [
+    "Comparative Study",
+    "research-article",
+    "Randomized Controlled Trial",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42780370",
+   "engine": "europepmc",
+   "title": "Factors associated with birth satisfaction in Chinese women: a prospective cohort study.",
+   "text": "Background This study aimed to evaluate birth satisfaction and identify its key influencing factors among Chinese women, acknowledging the increasing significance of a positive birth experience in perinatal care. Methods Between February and August 2023, 635 women were assessed during the third trimester and again at 6 weeks postpartum. Prenatal psychological and psychosocial factors were measured using validated scales, and birth satisfaction was assessed using the Chinese Birth Satisfaction Scale-Revised Indicator. Stepwise multiple linear regression was retained as an exploratory analysis, and a theory-driven hierarchical regression model was performed as a sensitivity analysis, entering mode of delivery and physical discomfort in Block 1 and prenatal psychological and psychosocial variables in Block 2. Results Mean birth satisfaction was 8.54 (SD = 2.16). Feeding pattern and gestational weight gain were not significantly associated with birth satisfaction in the univariate analyses. The final hierarchical model explained 21.3% of the variance in birth satisfaction ( R 2 = 0.213, adjusted R 2 = 0.204; F = 24.215, p β = -0.242, p β = 0.220, p β = 0.147, p = 0.002), and physical discomfort ( β = -0.090, p = 0.013) remained independently associated with birth satisfaction. In this cohort, caesarean delivery was associated with a higher birth satisfaction score than vaginal delivery; however, elective and emergency caesarean deliveries and several relevant intrapartum characteristics were not distinguished. Conclusion Birth satisfaction among Chinese women was associated with mode of delivery, pregnancy pressure, resilience, and physical discomfort. These findings support continuous, individualized care across pregnancy, childbirth, and early postpartum recovery.",
+   "url": "https://europepmc.org/article/MED/42780370",
+   "year": "2026",
+   "journal": "Frontiers in public health",
+   "pmid": "42780370",
+   "doi": "10.3389/fpubh.2026.1916038",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42911590",
+   "engine": "europepmc",
+   "title": "Weight Gain During Pregnancy and Severe Maternal Morbidity.",
+   "text": "Importance Severe maternal morbidity (SMM) carries serious consequences for pregnant individuals, yet the association between gestational weight gain (GWG) and SMM remains poorly understood. Objective To examine the association between GWG and SMM across prepregnancy body mass index (BMI) categories. Design, setting, and participants This retrospective cohort study used linked birth registry data from Better Outcomes Registry & Network Ontario and hospitalization data from the Canadian Institute for Health Information for singleton pregnancies with a hospital delivery at a gestational age of 20 weeks or greater in Ontario, Canada, from April 1, 2012, to March 31, 2022. Data were analyzed from May 1 to November 1, 2025. Exposures Continuous GWG as mean weekly gain in the second and third trimesters and categorical GWG (inadequate, adequate, or excessive) according to the 2009 Institute of Medicine recommendations based on prepregnancy BMI. Main outcomes and measures SMM, defined as a composite of 13 indicators per the Canadian Perinatal Surveillance System, occurring during delivery hospitalization. Results Among 1 035 927 pregnancies, 192 731 (18.6%) had inadequate, 296 448 (28.6%) had adequate, and 546 748 (52.8%) had excessive GWG; 15 119 (14.59 per 1000 births) experienced SMM. Compared with adequate GWG, excessive GWG was associated with increased SMM across all BMI categories: underweight (adjusted rate ratio [ARR], 1.33 [95% CI, 1.15-1.53]), normal weight (ARR, 1.24 [95% CI, 1.17-1.31]), overweight (ARR, 1.16 [95% CI, 1.06-1.27]), obesity class I (ARR, 1.21 [95% CI, 1.08-1.35]), obesity class II (ARR, 1.28 [95% CI, 1.07-1.54]), and obesity class III (ARR, 1.24 [95% CI, 1.03-1.48]). Inadequate GWG was associated with increased SMM predominantly among individuals with normal weight (ARR, 1.13 [95% CI, 1.06-1.21]) and overweight (ARR, 1.19 [95% CI, 1.05-1.35]). GWG showed nonlinear associations with SMM across all BMI categories, with risk elevated at both low and high GWG in individuals with underweight, normal weight, and overweight, while in those with obesity classes I to III, risk was concentrated at high GWG values. Estimated SMM rates were lowest at 0.4 kg/wk GWG for underweight through overweight BMI categories and declined across obesity classes to 0.1 kg/wk GWG for the obesity class III category. Conclusions and relevance In this cohort study of 1 035 927 pregnancies, GWG outside Institute of Medicine-recommended ranges was associated with increased SMM risk, with patterns varying by BMI category. These findings may complement existing evidence informing GWG guidance.",
+   "url": "https://europepmc.org/article/MED/42911590",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42911590",
+   "doi": "10.1001/jamanetworkopen.2026.40027",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

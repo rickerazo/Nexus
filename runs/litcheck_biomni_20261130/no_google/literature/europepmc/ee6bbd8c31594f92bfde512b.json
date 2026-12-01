@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"preterm birth\"[tiab] OR \"premature\"[tiab] OR \"gestational age\"[tiab]) AND (\"sudden infant death syndrome\"[tiab] OR \"SIDS\"[tiab] OR \"SUID\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[pt])",
+ "retrieved_at": "2026-12-01T01:47:26.778896Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

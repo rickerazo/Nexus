@@ -1,0 +1,272 @@
+{
+ "engine": "pubmed",
+ "query": "(\"chronic hypertension\"[tiab] OR \"maternal hypertension\"[tiab] OR \"hypertensive disorders of pregnancy\"[tiab]) AND (\"infant mortality\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab]) AND (\"birth certificate\"[tiab] OR \"linked birth\"[tiab] OR cohort[tiab] OR \"case-control\"[tiab] OR population-based[tiab])",
+ "retrieved_at": "2026-12-01T01:40:19.045433Z",
+ "total": 18,
+ "results": [
+  {
+   "id": "pmid:33110577",
+   "engine": "pubmed",
+   "title": "The association of malaria infection and gestational hypertension in Africa: Systematic review and meta-analysis.",
+   "text": "The World Health Organisation (WHO) estimates that hypertensive disorders of pregnancy (HDP) contribute 14% to global maternal mortality. HDP encompasses several subcategories, including gestational hypertension (GH) and pre-eclampsia. These two conditions are both characterised by a rise in blood pressure, with an onset from 20 weeks of gestation. They also share some common risk factors. The current definition of pre-eclampsia includes raised blood pressure in the absence of proteinuria, thus presenting the two conditions as a spectrum. In this article, we refer to both conditions as gestational hypertension, which is our outcome of interest. The aetiology of GH is not yet clearly understood. Observational studies have suggested that malaria may be associated with GH. However, the evidence from these small studies has been inconclusive. Having a better understanding of the association between malaria and GH may help inform prevention strategies to reduce maternal and infant mortality and morbidity. In assessing the association between malaria infection and GH we explored open access articles published in the English language on Medline, Embase, WHO GIM and Google scholar. The subject related articles were retrieved and processed according to preferred reporting items in systematic reviews and meta-analyses (PRISMA) guidelines. Search date was 9th week of 2018. Inverse variance weighting method in Revman 5 software (Cochrane Collaboration, London, United Kingdom) was used to aggregate evidence by computing the pooled odds ratio to show the nature and strength of the relationship between malaria and GH. Using critical appraisal skills program (CASP) checklist tool we identified four good quality case-control studies. The total sample size was 1281 women out of which 518 were cases. These studies together show malaria is associated with GH with an overall odds ratio of 2.67, 95% confidence interval (CI) = 1.58-4.53. Heterogeneity of the individual studies supported fixed effect modelling assumptions (I2 = 0%). Malaria infection may have a constant effect on GH across different African populations. The funnel plot did not suggest publication bias however, the four studies involved in the meta-analysis were insufficient to rule it out. Our findings provide evidence of an association between malaria infection and gestational hypertension; this underscores the need to control malaria especially during pregnancy.",
+   "url": "",
+   "year": "2020",
+   "journal": "Journal of global health",
+   "pmid": "33110577",
+   "doi": "10.1046/j.0960-7692.2001.00545.x",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:36732494",
+   "engine": "pubmed",
+   "title": "Preterm prelabor rupture of membranes in singletons: maternal and neonatal outcomes.",
+   "text": "To determine the effect of gestational age at delivery on maternal and neonatal outcomes in preterm prelabor rupture of membranes (PPROM) and assess various predictors of neonatal and infant mortality in these pregnancies. United States birth data from CDC-National Center for Health Statistics natality database for years 2004-2008 was used to identify singleton pregnancies with PPROM and delivery from 32 0/7 to 36 6/7 weeks. Controls were singletons at 37-40 weeks, without PPROM. Maternal and neonatal complications reported by all states were analyzed along with neonatal outcomes such as chorioamnionitis and hyaline membrane disease, reported by a subgroup of states. OR (95% CI) were calculated after adjusting for preeclampsia, diabetes, chronic hypertension, maternal race, and infant sex. There were 134,502 PPROM cases and similar number of controls. There was a significant decrease in need for prolonged ventilation, hyaline membrane disease, 5 min Apgar score <7, and NICU admission with advancing gestational age. Placental abruption decreased and chorioamnionitis and cord prolapse were not different between 34 and 37 weeks. We found reductions in early death, neonatal death, and infant mortality with advancing gestational age (p<0.001 for each). Gestational age at delivery was the strongest predictor for early death, neonatal death, and infant mortality in PPROM. These differences persisted after adjusting for antenatal steroid use. We provide population-based evidence showing a decrease in neonatal complications and death with advancing gestational age in PPROM. Gestational age at delivery in pregnancies with PPROM is the strongest predictor of mortality risk.",
+   "url": "",
+   "year": "2023",
+   "journal": "Journal of perinatal medicine",
+   "pmid": "36732494",
+   "doi": "10.5468/ogs.2020.63.3.286",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27734747",
+   "engine": "pubmed",
+   "title": "Maternal and obstetrical predictors of sudden infant death syndrome (SIDS).",
+   "text": "Public Health initiatives, such as the \"Safe to Sleep\" campaign, have traditionally targeted infants' risk factors for the prevention of Sudden Infant Death Syndrome (SIDS). However, controversy remains regarding maternal and obstetrical risk factors for SIDS. In our study, we sought out to determine both modifiable and non-modifiable obstetrical and maternal risk factors associated with SIDS. We conducted a population-based cohort study using the CDC's Linked Birth-Infant Death data from the United States for the year 2010. The impact of several obstetrical and maternal risk factors on the risk of overall infant mortality and SIDS was estimated using unconditional regression analysis, adjusting for relevant confounders. Our cohort consisted of 4,007,105 deliveries and 24,174 infant deaths during the first year of life, of which 1991 (8.2%) were due to SIDS. Prominent risk factors for SIDS included (OR [95% CI]): black race, 1.89 [1.68-2.13]; maternal smoking, 3.56 [3.18-3.99]; maternal chronic hypertension, 1.73 [1.21-2.48]; gestational hypertension, 1.51 [1.23-1.87]; premature birth <37 weeks, 2.16 [1.82-2.55]; IUGR, 2.46 [2.14-2.82]; and being a twin, 1.81 [1.43-2.29], p < 0.0001. Relative to a cohort of infants who died of other causes, risk factors with a predilection for SIDS were maternal smoking, 2.48 [2.16-2.83] and being a twin, 1.52 [1.21-1.91], p < 0.0001. Conclusions for practice: While certain socio-demographic and gestational characteristics are important risk factors, maternal smoking remains the strongest prenatal modifiable risk factor for SIDS. We recommend the continuation of Public Health initiatives that promote safe infant sleeping practices and smoking cessation during and after pregnancy.",
+   "url": "",
+   "year": "2017",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "27734747",
+   "doi": "10.1080/14767058.2016.1247265",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33345923",
+   "engine": "pubmed",
+   "title": "Adverse neonatal outcomes associated with pregestational diabetes mellitus in infants born preterm.",
+   "text": "Pregestational diabetes mellitus is associated with a higher risk of adverse pregnancy outcomes. Based on the available data, it is unclear whether infants born preterm to mothers with pregestational diabetes mellitus are at a higher risk of adverse outcomes than other preterm infants. This study aimed to quantify the neonatal complications associated with pregestational diabetes mellitus in infants born preterm. This was a retrospective cohort study of all nonanomalous singleton neonates born in Texas from 2006 to 2014. Analysis was limited to births between 24 and 36 weeks' gestation and excluded multiple births, stillbirths, fetal congenital anomalies, neonates born to mothers with gestational diabetes mellitus, and neonates born to mothers with chronic hypertension. Results were stratified by pregestational diabetes mellitus status. Neonatal outcomes of interest included infant death, neonatal intensive care unit admission, low 5-minute Apgar scores, assisted ventilation of >6 hours, surfactant administration, and seizures. Multivariate logistic regression analysis was performed to estimate the association between pregestational diabetes mellitus and neonatal outcomes controlling for potential confounding variables. After predefined exclusions, 277,210 births were analyzed, 4164 of which were to mothers with pregestational diabetes mellitus. The comparison group consisted of mothers without pregestational diabetes mellitus. The preterm infant mortality rates between the pregestational diabetic and nondiabetic groups were similar. However, after adjusting for confounding variables, there was an increased risk of infant mortality for preterm neonates born to mothers with pregestational diabetes mellitus. In infants born preterm, pregestational diabetes mellitus was associated with an increased risk of infant death, low 5-minute Apgar score, prolonged assisted ventilation, surfactant requirement, and neonatal intensive care unit admission. Neonates born before 34 weeks' gestation had an increased risk of assisted ventilation of >6 hours, neonatal intensive care unit admission, and seizure. Neonates born to mothers with pregestational diabetes mellitus in the late preterm period between 34 and 36 weeks' gestation had an increased risk of low Apgar score at 5 minutes, assisted ventilation of >6 hours, surfactant use, and neonatal intensive care unit admission. Pregestational diabetes mellitus is associated with a higher risk of adverse neonatal outcomes in infants born preterm.",
+   "url": "",
+   "year": "2020",
+   "journal": "American journal of obstetrics & gynecology MFM",
+   "pmid": "33345923",
+   "doi": "10.1016/j.ajogmf.2020.100213",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38470708",
+   "engine": "pubmed",
+   "title": "The Association of Hypertensive Disorders of Pregnancy with Infant Mortality, Preterm Delivery, and Small for Gestational Age.",
+   "text": "Gestational hypertension, preeclampsia, eclampsia, and chronic hypertension (CHTN) are associated with adverse infant outcomes and disproportionately affect minoritized race/ethnicity groups. We evaluated the relationships between hypertensive disorders of pregnancy (HDP) and/or CHTN with infant mortality, preterm delivery (PTD), and small for gestational age (SGA) in a statewide cohort with a diverse racial/ethnic population. All live, singleton deliveries in South Carolina (2004-2016) to mothers aged 12-49 were evaluated for adverse outcomes: infant mortality, PTD (20 to less than <37 weeks) and SGA (<10th birthweight-for-gestational-age percentile). Logistic regression models adjusted for sociodemographic, behavioral, and clinical characteristics. In 666,905 deliveries, mothers had superimposed preeclampsia (HDP + CHTN; 1.0%), HDP alone (8.0%), CHTN alone (1.8%), or no hypertension (89.1%). Infant mortality risk was significantly higher in deliveries to women with superimposed preeclampsia, HDP, and CHTN compared with no hypertension (relative risk [RR] = 1.79, 1.39, and 1.48, respectively). After accounting for differing risk by race/ethnicity, deliveries to women with HDP and/or CHTN were more likely to result in PTD (RRs ranged from 3.14 to 5.25) or SGA (RRs ranged from 1.67 to 3.64). As CHTN, HDP and superimposed preeclampsia confer higher risk of adverse outcomes, prevention efforts should involve encouraging and supporting mothers in mitigating modifiable cardiovascular risk factors.",
+   "url": "",
+   "year": "2024",
+   "journal": "Healthcare (Basel, Switzerland)",
+   "pmid": "38470708",
+   "doi": "10.1002/uog.15884",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:9567600",
+   "engine": "pubmed",
+   "title": "Hypertensive disorders of pregnancy and maternal and foetal outcome: a case controlled study.",
+   "text": "A case controlled prospective study of 250 cases of hypertension complicating pregnancy (study group) and 400 normal pregnant women (control group) was carried out to determine the effect of hypertension on maternal and foetal outcome. Pregnancy induced hypertension was present in 96% cases and chronic hypertension in 4% cases. Preterm delivery (28.8% versus 3%), labour induction rate (52.8% versus 3.25%), caesarean section rate (14.8% versus 3.5%), stillbirth rate (4.8% versus 0.25%) and overall perinatal mortality rate (14.8% versus 1%) were higher in study group compared to controls. In study group (40%) babies required special nursery care compared to controls (6.75%). From these results it can be concluded that maternal hypertension is associated with adverse pregnancy outcome.",
+   "url": "",
+   "year": "1997",
+   "journal": "Journal of the Indian Medical Association",
+   "pmid": "9567600",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:32087720",
+   "engine": "pubmed",
+   "title": "Household fuel use and adverse pregnancy outcomes in a Ghanaian cohort study.",
+   "text": "Accruing epidemiological evidence suggests that prenatal exposure to emissions from cooking fuel is associated with increased risks of adverse maternal and perinatal outcomes including hypertensive disorders of pregnancy, low birth weight, stillbirth and infant mortality. We aimed to investigate the relationship between cooking fuel use and various pregnancy related outcomes in a cohort of urban women from the Accra region of Ghana. Self-reported cooking fuel use was divided into \"polluting\" (wood, charcoal, crop residue and kerosene) and \"clean\" fuels (liquid petroleum gas and electricity) to examine 12 obstetric outcomes in a prospective cohort of pregnant women (N = 1010) recruited at < 17 weeks of gestation from Accra, Ghana. Logistic and multivariate linear regression analyses adjusted for BMI, maternal age, maternal education and socio-economic status asset index was conducted. 34% (n = 279) of 819 women with outcome data available for analysis used polluting fuel as their main cooking fuel. Using polluting cooking fuels was associated with perinatal mortality (aOR: 7.6, 95%CI: 1.67-36.0) and an adverse Apgar score (< 7) at 5 min (aOR:3.83, 95%CI: (1.44-10.11). The other outcomes (miscarriage, post-partum hemorrhage, pre-term birth, low birthweight, caesarian section, hypertensive disorders of pregnancy, small for gestational age, and Apgar score at 1 min) had non-statistically significant findings. We report an increased likelihood of perinatal mortality, and adverse 5-min Apgar scores in association with polluting fuel use. Further research including details on extent of household fuel use exposure is recommended to better quantify the consequences of household fuel use. Ghana Service Ethical Review Committee (GHS-ERC #: 07-9-11).",
+   "url": "",
+   "year": "2020",
+   "journal": "Reproductive health",
+   "pmid": "32087720",
+   "doi": "10.1056/NEJMsa0805646",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36203670",
+   "engine": "pubmed",
+   "title": "Determinants of neonatal near-miss among neonates delivered in public hospitals of Ilu Abba Bor Zone, Southwest Ethiopia: An unmatched case-control study during the COVID-19 pandemic.",
+   "text": "The neonatal period is the time with the highest risk of neonatal and infant mortality. The COVID-19 pandemic diverted resources from routine maternal health services, which raises the possibility of neonatal near misses (NNMs). To implement prompt treatments that could improve the standard of infant care and lower neonatal mortality, it has been theorized that pinpointing the determinants of NNM during this outbreak is crucial. In light of this, the current study identified the determinants of NNM in neonates delivered in public hospitals of Ilu Abba Bor Zone, South West Ethiopia. An institution-based unmatched case-control study was conducted among randomly selected 303 (101 cases and 202 controls) neonates admitted to Mettu Karl Comprehensive Specialized Hospital (MKCSH) and Darimu Primary Hospital (DPH) from 1 November to 28 December 2020. Data were collected using interviewer-administered structured questionnaire and checklist. The collected data were coded and entered into Epi-Data version 4.6 and then exported to SPSS version 20 for analysis. Adjusted odds ratios (AOR) along with a 95% confidence interval was used to assess the strength of the association, and a p-value < 0.05 was considered to declare the statistical significance in the multivariable logistic regression analysis. A total of 303 (101 cases and 202 controls) neonates admitted to MKCSH and DPH were included in the study making a 97.4% response rate. In the multivariable logistic regression analysis, no formal maternal education [AOR = 3.534, 95% CI: (1.194-10.455)], Breech presentation during birth [AOR = 3.088, 95% CI: (1.029-9.268)], < 4 antenatal care (ANC) visits [AOR = 1.920, 95% CI: (1.065-3.461], cesarean section delivery [AOR = 4.347, 95% CI: (1.718-10.996)], antepartum hemorrhage (APH) [AOR = 3.37, 95% CI: (1.23-9.24)], and hypertensive disorders of pregnancy (HDP) [AOR = 4.05, 95% CI: (2.36-11.05)] were independent determinants of NNM. The study's result revealed that factors such as education level, birth presentation, ANC visit, mode of delivery, APH, and HDP continued to be important determinants of the NNM in Ethiopia during this pandemic. Therefore, much work is needed to improve neonatal health by providing adequate ANC services and other identified potential determinant factors that predispose the newborn to life-threatening (near-miss) conditions especially during this pandemic.",
+   "url": "",
+   "year": "2022",
+   "journal": "Frontiers in public health",
+   "pmid": "36203670",
+   "doi": "10.1016/j.bpobgyn.2015.05.004",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:36553237",
+   "engine": "pubmed",
+   "title": "Reducing Birth Defects by Decreasing the Prevalence of Maternal Chronic Diseases-Evaluated by Linked National Registration Dataset.",
+   "text": "Birth defects (BDs) are an important cause of abortion, stillbirth, and infant mortality that may cause lifelong disability. The defects can be caused by genetics, environmental exposure, or maternal chronic diseases. We conducted a study to analyze the association between maternal chronic diseases and BDs and to evaluate the effect of decreasing the prevalence of maternal chronic diseases on reducing BDs. The data of newborns and their mothers were concatenated and analyzed from three national population databases: the National Health Insurance Research Database, the Birth Certificate Application, and the Birth Registration Database in Taiwan during the period of 2005 to 2014. Codes 740-759 of the International Classification of Diseases 9th Revision—Clinical Modification (ICD-9-CM) were used as the diagnosis of BDs. The prevalence of BDs was 2.72%. Mothers with cardiovascular diseases, hypertension, anemia, genitourinary tract infections, renal diseases, neurotic or psychotic disorders, gestational diabetes mellitus (DM), and pregestational type 1 or type 2 DM had a significantly higher prevalence of BDs. The population attributable risk percent (PAR%) of BDs was 1.63%, 0.55%, 0.18%, 1.06%, 0.45%, 0.22%, 0.48%, and 0.24% for maternal hypertension, cardiovascular disease, renal disease, genitourinary infection, anemia, neurotic and psychotic disorders, gestational DM, and pregestational type 1 or type 2 DM, respectively. The percentage change (−1%, −5%, and −10% of prevalence in 2034 compared with the prevalence in 2005−2014) of maternal disease and the predicted number of live births was used to estimate the decrease in the number of newly diagnosed BDs in 2034. By using the middle-estimated number of live births in 2034, we predicted that the number of BDs would decrease by 302, 102, 33, 196, 83, 41, 89, and 44 with a −5% prevalence of maternal hypertension, cardiovascular disease, renal disease, genitourinary infection, anemia, neurotic and psychotic disorders, gestational DM, and pregestational type 1 or type 2 DM, respectively. We conclude that mothers with chronic diseases, including cardiovascular diseases, hypertension, anemia, genitourinary tract infections, renal diseases, neurotic or psychotic disorders, gestational DM, and pregestational type 1 or type 2 DM, have a significantly higher (p < 0.01) prevalence of having offspring with BDs. Mothers with chronic diseases are associated with BDs. It is very important to set up a policy to decrease the prevalence of these maternal chronic diseases; then, we can reduce the incidence of BDs.",
+   "url": "",
+   "year": "2022",
+   "journal": "Children (Basel, Switzerland)",
+   "pmid": "36553237",
+   "doi": "10.1002/bdra.23461",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39613859",
+   "engine": "pubmed",
+   "title": "Advanced maternal age elevates the prevalence of hypertensive disorders in women of Japanese, independent of blood pressure: a study from the Japan Environment and Children's study.",
+   "text": "Hypertensive disorders of pregnancy (HDP) are leading causes of maternal and infant mortality, and maternal age is a known factor influencing maternal and pediatric outcomes during childbirth. This study aimed to clarify the impact of maternal age-specific blood pressure (BP) and its patterns on the risk of HDP using data from a large nationwide study in Japan. This cohort study (N = 100,949) used data from the Japan Environment and Children's Study. The outcome variables in this study were HDP at each trimester of pregnancy. We stratified the participants into groups according to their age. The risk of HDP tended to be higher in women aged ≥35 years than in those aged <35 years, even at the same BP level. The BP patterns in the first and second trimesters of pregnancy showed a significantly increased risk of developing HDP at a higher BP in the first trimester, even when the BP in the second trimester was the same. The risk of HDP was equivalent in women aged <35 years and those aged≥ 35 years with an approximately 10 mmHg lower BP. In contrast, in women aged ≥35 years, a low diastolic BP in early pregnancy and pulse pressure (PP) > 60 mmHg significantly increased the risk of HDP. This large national cohort study indicates that the risk of HDP is associated with maternal age and PP in Japan. Early diagnosis of HDP can be achieved by focusing on the BP in the first trimester of pregnancy and PP.",
+   "url": "",
+   "year": "2025",
+   "journal": "Hypertension research : official journal of the Japanese Society of Hypertension",
+   "pmid": "39613859",
+   "doi": "10.1038/s41440-024-02019-5",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:27647492",
+   "engine": "pubmed",
+   "title": "Suboptimal breastfeeding in the United States: Maternal and pediatric health outcomes and costs.",
+   "text": "The aim of this study was to quantify the excess cases of pediatric and maternal disease, death, and costs attributable to suboptimal breastfeeding rates in the United States. Using the current literature on the associations between breastfeeding and health outcomes for nine pediatric and five maternal diseases, we created Monte Carlo simulations modeling a hypothetical cohort of U.S. women followed from age 15 to age 70 years and their children from birth to age 20 years. We examined disease outcomes using (a) 2012 breastfeeding rates and (b) assuming that 90% of infants were breastfed according to medical recommendations. We measured annual excess cases, deaths, and associated costs, in 2014 dollars, using a 2% discount rate. Annual excess deaths attributable to suboptimal breastfeeding total 3,340 (95% confidence interval [1,886 to 4,785]), 78% of which are maternal due to myocardial infarction (n = 986), breast cancer (n = 838), and diabetes (n = 473). Excess pediatric deaths total 721, mostly due to Sudden Infant Death Syndrome (n = 492) and necrotizing enterocolitis (n = 190). Medical costs total $3.0 billion, 79% of which are maternal. Costs of premature death total $14.2 billion. The number of women needed to breastfeed as medically recommended to prevent an infant gastrointestinal infection is 0.8; acute otitis media, 3; hospitalization for lower respiratory tract infection, 95; maternal hypertension, 55; diabetes, 162; and myocardial infarction, 235. For every 597 women who optimally breastfeed, one maternal or child death is prevented. Policies to increase optimal breastfeeding could result in substantial public health gains. Breastfeeding has a larger impact on women's health than previously appreciated.",
+   "url": "",
+   "year": "2017",
+   "journal": "Maternal & child nutrition",
+   "pmid": "27647492",
+   "doi": "10.1111/mcn.12366",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:32817396",
+   "engine": "pubmed",
+   "title": "Severe Maternal Morbidity and Infant Mortality in Canada.",
+   "text": "Severe maternal morbidity (SMM) comprises an array of conditions and procedures denoting an acutely life-threatening pregnancy-related condition. SMM may further compromise fetal well-being. Empirical data are lacking about the relation between SMM and infant mortality. This population-based cohort study included 1 892 857 singleton births between 2002 and 2017 in Ontario, Canada, within a universal health care system. The exposure was SMM as an overall construct arising from 23 weeks' gestation up to 42 days after the index delivery. The primary outcome was infant mortality from birth to 365 days. Multivariable modified Poisson regression generated relative risks and 95% confidence intervals (CIs), adjusted for maternal age, income, rurality, world region of origin, diabetes mellitus, and chronic hypertension. Infant mortality occurred among 174 of 19 587 live births with SMM (8.9 per 1000) vs 5289 of 1 865 791 live births without SMM (2.8 per 1000) (an adjusted relative risk of 2.93 [95% CI 2.51-3.41]). Of 19 587 pregnancies with SMM, 4523 (23.1%) had sepsis. Relative to births without SMM, the adjusted odds ratio for infant death from sepsis was 1.95 (95% CI 1.10-3.45) if SMM occurred without maternal sepsis and 6.36 (95% CI 3.50-11.55) if SMM included sepsis. SMM confers a higher risk of infant death. There is also coupling tendency (concurrent event of interest) between SMM with sepsis and infant death from sepsis. Identification of preventable SMM indicators, as well as the development of strategies to limit their onset or progression, may reduce infant mortality.",
+   "url": "",
+   "year": "2020",
+   "journal": "Pediatrics",
+   "pmid": "32817396",
+   "doi": "10.1542/peds.2019-3870",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:41918518",
+   "engine": "pubmed",
+   "title": "Self-reported experiences of interpersonal racial discrimination and maternal and neonatal health: a systematic review and meta-analysis.",
+   "text": "Racial discrimination contributes to maternal and neonatal health inequities. We synthesized evidence on associations between self-reported interpersonal racial discrimination and maternal and neonatal outcomes. We searched six major bibliographic databases from inception to September 2024, updated October 2025. We included observational epidemiological studies with comparison groups among pregnant or previously pregnant women. Outcomes included hypertensive disorders of pregnancy (HDP), gestational diabetes mellitus (GDM), mode of delivery, postpartum depression (PPD), fetal growth and gestational outcomes, infant mortality, and neonatal intensive care unit (NICU) admission. Two independent reviewers screened studies and assessed risk of bias using the Newcastle-Ottawa Scales and the Appraisal Tool for Cross-Sectional Studies. Random-effects meta-analyses generated pooled adjusted odds ratios (aOR) with 95% confidence intervals (CI). From 20,361 records, 61 publications of 63 studies including 1,473,417 participants were included. No associations were reported for HDP or GDM. Evidence was strongest for PPD, with higher odds in cohort (pooled aOR 1·37, 95% CI 1·16-1·63) and cross-sectional studies (pooled aOR 1·82, 95% CI 1·35-2·47). Cohort studies showed no association with PTB, whereas cross-sectional studies indicated increased odds (pooled aOR 1·19, 95% CI 1·03-1·38). Higher odds were observed for low birth weight (LBW) (pooled aOR 2·21, 95% CI 1·46-3·35), and very LBW (pooled aOR 2·70, 95% CI 1·40-5·20). Evidence for other outcomes was inconsistent. No studies examined infant mortality or NICU admission. Most included studies were at moderate risk of bias. Interpersonal racial discrimination is associated with PPD and LBW. Racial discrimination should be considered a modifiable determinant of maternal and neonatal health and integrated into perinatal research and care to reduce inequities. https://www.crd.york.ac.uk/PROSPERO/view/CRD42022312529, identifier CRD42022312529.",
+   "url": "",
+   "year": "2026",
+   "journal": "Frontiers in reproductive health",
+   "pmid": "41918518",
+   "doi": "10.2147/JMDH.S104807",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:17553020",
+   "engine": "pubmed",
+   "title": "Association of maternal chronic disease and negative birth outcomes in a non-Hispanic Black-White Mississippi birth cohort.",
+   "text": "To investigate the impact of selected maternal chronic medical conditions, race, and age on preterm birth (PTB), low birth weight (LBW), and infant mortality among Mississippi mothers from 1999 to 2003. A retrospective cohort analysis of linked birth and death certificates. The 1999-2003 Mississippi birth cohort comprising 202,931 singleton infants born to African American and White women. The relationship between maternal chronic conditions and the dependent variables of PTB, LBW, and infant mortality were investigated using logistic regression analysis. PTB, LBW, and infant mortality were more prevalent among African American women, very young women (< or =15 years), and women with certain chronic medical conditions. Among White mothers, maternal chronic hypertension was significantly associated with PTB and LBW, and maternal diabetes with PTB and infant mortality. Among African American mothers, maternal cardiac disease was significantly associated with PTB and LBW; maternal chronic hypertension was significantly associated with LBW and infant mortality; and maternal diabetes with PTB. Maternal chronic hypertension and diabetes were significantly associated with negative birth outcomes regardless of maternal race. Maternal cardiac disease was only significantly associated with PTB and LBW among African Americans.",
+   "url": "",
+   "year": "2007",
+   "journal": "Public health nursing (Boston, Mass.)",
+   "pmid": "17553020",
+   "doi": "10.1111/j.1525-1446.2007.00639.x",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41188792",
+   "engine": "pubmed",
+   "title": "Factors influencing pregnant women's use of antenatal and emergency care services covered by social security: findings from the maternal eCohort in Mexico.",
+   "text": "Evidence on antenatal care (ANC) and emergency service utilization during pregnancy in Latin America remains limited. Understanding these patterns is critical given the substantial benefits of ANC and emergency services in improving maternal and neonatal outcomes, preventing and managing pregnancy complications, and reducing maternal and infant mortality. This study examined ANC and emergency service utilization among pregnant women affiliated with the Mexican Institute of Social Security (IMSS) and identified factors associated with their use. We conducted an observational eCohort study through telephone interviews with 1,390 pregnant women aged 18-49 who initiated ANC at IMSS. Outcomes included the number of ANC visits, emergency room use, perceived quality of ANC, and provider competence assessed through 12 recommended ANC activities: blood pressure and weight measurement, blood and urine tests, ultrasound, and counseling on nutrition, warning signs, birth preparedness, newborn care, psychological health, and folic acid and iron supplementation. Multivariable negative binomial regression models were used to identify factors associated with ANC attendance and emergency service use. Of the full cohort, 3.7% exited due to miscarriage, 12.4% dropped out after baseline, and 11.8% dropped out during follow-up. One-third of women who left rated the quality of their first ANC visit as poor or fair. In addition, 30% of women who remained in the cohort reported poor or fair ANC quality. On average, participants reported six ANC visits, with 64.8% receiving at least 80% of the 12 recommended ANC activities. Nearly 30% sought emergency services during pregnancy. Higher ANC attendance was associated with hypertension, urinary infections, anemia, early ANC initiation, consultations with obstetricians, and hospital-based ANC follow-ups. Use of emergency services was more common among women with chronic diseases, hypertensive disorders of pregnancy, urinary tract infections, risk of miscarriage, or risk of depression. Substantial improvements in ANC are needed to strengthen women's care experiences and promote consistent utilization of ANC services.",
+   "url": "",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41188792",
+   "doi": "10.9745/GHSP-D-23-00506",
+   "pub_types": [
+    "Journal Article",
+    "Observational Study"
+   ]
+  },
+  {
+   "id": "pmid:23056380",
+   "engine": "pubmed",
+   "title": "Background rates of adverse pregnancy outcomes for assessing the safety of maternal vaccine trials in sub-Saharan Africa.",
+   "text": "Maternal immunization has gained traction as a strategy to diminish maternal and young infant mortality attributable to infectious diseases. Background rates of adverse pregnancy outcomes are crucial to interpret results of clinical trials in Sub-Saharan Africa. We developed a mathematical model that calculates a clinical trial's expected number of neonatal and maternal deaths at an interim safety assessment based on the person-time observed during different risk windows. This model was compared to crude multiplication of the maternal mortality ratio and neonatal mortality rate by the number of live births. Systematic reviews of severe acute maternal morbidity (SAMM), low birth weight (LBW), prematurity, and major congenital malformations (MCM) in Sub-Saharan African countries were also performed. Accounting for the person-time observed during different risk periods yields lower, more conservative estimates of expected maternal and neonatal deaths, particularly at an interim safety evaluation soon after a large number of deliveries. Median incidence of SAMM in 16 reports was 40.7 (IQR: 10.6-73.3) per 1,000 total births, and the most common causes were hemorrhage (34%), dystocia (22%), and severe hypertensive disorders of pregnancy (22%). Proportions of liveborn infants who were LBW (median 13.3%, IQR: 9.9-16.4) or premature (median 15.4%, IQR: 10.6-19.1) were similar across geographic region, study design, and institutional setting. The median incidence of MCM per 1,000 live births was 14.4 (IQR: 5.5-17.6), with the musculoskeletal system comprising 30%. Some clinical trials assessing whether maternal immunization can improve pregnancy and young infant outcomes in the developing world have made ethics-based decisions not to use a pure placebo control. Consequently, reliable background rates of adverse pregnancy outcomes are necessary to distinguish between vaccine benefits and safety concerns. Local studies that quantify population-based background rates of adverse pregnancy outcomes will improve safety assessment of interventions during pregnancy.",
+   "url": "",
+   "year": "2012",
+   "journal": "PloS one",
+   "pmid": "23056380",
+   "doi": "10.1371/journal.pone.0046638",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:42419738",
+   "engine": "pubmed",
+   "title": "Impacts of Paid Family Leave on Perinatal Health: A Nationwide Quasi-Experimental Study.",
+   "text": "The United States remains the only high-income nation without a national paid family leave (PFL) policy. It also has persistently high maternal and infant mortality rates. Understanding PFL impacts on perinatal health is critical. We determined the impact of state PFL policies on perinatal health, with additional focus on socioeconomic disparities. We analyzed live singleton births using 2016 to 2022 birth certificate data (N = 11 452 411). We conducted a quasi-experimental analysis using heterogeneity-robust differences in differences, comparing pre-post trends in a comprehensive set of perinatal outcomes in jurisdictions with (Connecticut; Washington, DC; Massachusetts; New York; and Washington) and non-South states without PFL. Analyses were additionally stratified by maternal race and ethnicity, education, insurance, and Special Supplemental Nutrition Program for Women, Infants, and Children participation and adjusted for individual- and state-level time-varying covariates. Hypertensive disorders of pregnancy risk decreased by 13% following PFL implementation, as did excess gestational weight gain. PFL implementation was associated with modest increases in small for gestational age (0.290 percentage points [pp]; 95% CI, -0.300 to -0.102), preterm birth (0.590 pp; 95% CI, 0.465-0.715), and lower mean birthweight (-5.205 g; 95% CI, -7.096 to -3.314). Socioeconomically disadvantaged subgroups saw higher risks of adverse birth outcomes but improved maternal outcomes. This study adds to prior research that found that PFL is associated with improvements in parental health and breastfeeding in the United States. Our findings suggest that state PFL policies had mixed impacts on perinatal health; further investigation of policy parameters and mechanisms is warranted.",
+   "url": "",
+   "year": "2026",
+   "journal": "Pediatrics",
+   "pmid": "42419738",
+   "doi": "10.3386/w33279",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41344632",
+   "engine": "pubmed",
+   "title": "Racial and ethnic disparities in environmental chemical exposures and hypertensive disorders of pregnancy: The ECHO-wide cohort study.",
+   "text": "Hypertensive disorders of pregnancy (HDP) are a leading cause of maternal and infant mortality and morbidity worldwide. This prospective cohort study investigated the association of racial and ethnic disparities in HDP and explored the potential mediation effect of environmental chemical exposures on excess HDP risk among non-Hispanic Black pregnant people. A total of 3,279 pregnant people were included from 11 cohorts across the United States in the Environmental influences on Child Health Outcomes (ECHO) Program. We analyzed 20 environmental chemicals detected in over 70 % of biospecimens collected during pregnancy. Among Hispanic, non-Hispanic White, and non-Hispanic Black participants, 11.8 %, 10.8 %, and 16.6 % were diagnosed with HDP, respectively. Compared with non-Hispanic White participants, non-Hispanic Black participants had a higher risk of HDP (aRR = 1.48; 95 % CI 1.13-1.94) and higher levels of traditional phthalate metabolites, but lower levels of phthalate alternative metabolites and perfluorooctanoic acid. Hispanic participants had a lower risk of gestational hypertension (aRR = 0.62; 95 % CI 0.40-0.98) and lower levels of perfluoroalkyl substances than non-Hispanic White participants. Critically, despite these race/ethnicity-specific exposure patterns, individual chemical exposures did not mediate the association between racial/ethnic group and HDP. These findings highlight the need to investigate cumulative chemical mixtures and non-chemical environmental and social determinants as potential drivers of HDP disparities.",
+   "url": "",
+   "year": "2026",
+   "journal": "Environmental pollution (Barking, Essex : 1987)",
+   "pmid": "41344632",
+   "doi": "10.1016/j.envpol.2025.127452",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

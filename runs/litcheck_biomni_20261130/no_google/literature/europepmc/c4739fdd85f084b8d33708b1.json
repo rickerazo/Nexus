@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab] OR \"maternal weight gain\"[tiab] OR \"Gestational Weight Gain\"[Mesh]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death syndrome\"[tiab] OR SIDS[tiab] OR \"sudden infant death\"[tiab] OR \"Sudden Infant Death\"[Mesh])",
+ "retrieved_at": "2026-12-01T01:58:24.933595Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

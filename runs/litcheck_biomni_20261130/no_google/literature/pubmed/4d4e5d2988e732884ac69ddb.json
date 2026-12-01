@@ -1,0 +1,285 @@
+{
+ "engine": "pubmed",
+ "query": "(\"self-reported\"[tiab] OR \"birth certificate\"[tiab]) AND (\"gestational weight gain\"[tiab] OR \"pregnancy weight gain\"[tiab]) AND (validity[tiab] OR accuracy[tiab] OR agreement[tiab])",
+ "retrieved_at": "2026-12-01T01:56:27.082464Z",
+ "total": 25,
+ "results": [
+  {
+   "id": "pmid:28170169",
+   "engine": "pubmed",
+   "title": "The accuracy of self-reported pregnancy-related weight: a systematic review.",
+   "text": "Self-reported maternal weight is error-prone, and the context of pregnancy may impact error distributions. This systematic review summarizes error in self-reported weight across pregnancy and assesses implications for bias in associations between pregnancy-related weight and birth outcomes. We searched PubMed and Google Scholar through November 2015 for peer-reviewed articles reporting accuracy of self-reported, pregnancy-related weight at four time points: prepregnancy, delivery, over gestation and postpartum. Included studies compared maternal self-report to anthropometric measurement or medical report of weights. Sixty-two studies met inclusion criteria. We extracted data on magnitude of error and misclassification. We assessed impact of reporting error on bias in associations between pregnancy-related weight and birth outcomes. Women underreported prepregnancy (PPW: -2.94 to -0.29 kg) and delivery weight (DW: -1.28 to 0.07 kg), and over-reported gestational weight gain (GWG: 0.33 to 3 kg). Magnitude of error was small, ranged widely, and varied by prepregnancy weight class and race/ethnicity. Misclassification was moderate (PPW: 0-48.3%; DW: 39.0-49.0%; GWG: 16.7-59.1%), and overestimated some estimates of population prevalence. However, reporting error did not largely bias associations between pregnancy-related weight and birth outcomes. Although measured weight is preferable, self-report is a cost-effective and practical measurement approach. Future researchers should develop bias correction techniques for self-reported pregnancy-related weight.",
+   "url": "",
+   "year": "2017",
+   "journal": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+   "pmid": "28170169",
+   "doi": "10.1111/obr.12486",
+   "pub_types": [
+    "Journal Article",
+    "Systematic Review"
+   ]
+  },
+  {
+   "id": "pmid:33243188",
+   "engine": "pubmed",
+   "title": "Agreement between self-reported pre-pregnancy weight and measured first-trimester weight in Brazilian women.",
+   "text": "Self-reported pre-pregnancy weight and weight measured in the first trimester are both used to estimate pre-pregnancy body mass index (BMI) and gestational weight gain (GWG) but there is limited information on how they compare, especially in low- and middle-income countries, where access to a weight scale can be limited. Thus, the main goal of this study was to evaluate the agreement between self-reported pre-pregnancy weight and weight measured during the first trimester of pregnancy among Brazilian women so as to assess whether self-reported pre-pregnancy weight is reliable and can be used for calculation of BMI and GWG. Data from the Brazilian Maternal and Child Nutrition Consortium (BMCNC, n = 5563) and the National Food and Nutritional Surveillance System (SISVAN, n = 393,095) were used to evaluate the agreement between self-reported pre-pregnancy weight and weights measured in three overlapping intervals (30-94, 30-60 and 30-45 days of pregnancy) and their impact in BMI classification. We calculated intraclass correlation and Lin's concordance coefficients, constructed Bland and Altman plots, and determined Kappa coefficient for the categories of BMI. The mean of the differences between self-reported and measured weights was < 2 kg during the three intervals examined for BMCNC (1.42, 1.39 and 1.56 kg) and about 1 kg for SISVAN (1.0, 1.1 and 1.2 kg). Intraclass correlation and Lin's coefficient were > 0.90 for both datasets in all time intervals. Bland and Altman plots showed that the majority of the difference laid in the ±2 kg interval and that the differences did not vary according to measured first-trimester BMI. Kappa coefficient values were > 0.80 for both datasets at all intervals. Using self-reported pre-pregnancy or measured weight would change, in total, the classification of BMI in 15.9, 13.5, and 12.2% of women in the BMCNC and 12.1, 10.7, and 10.2% in the SISVAN, at 30-94, 30-60 and 30-45 days, respectively. In Brazil, self-reported pre-pregnancy weight can be used for calculation of BMI and GWG when an early measurement of weight during pregnancy is not available. These results are especially important in a country where the majority of woman do not initiate prenatal care early in pregnancy.",
+   "url": "",
+   "year": "2020",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "33243188",
+   "doi": "10.1186/s12884-016-1159-6",
+   "pub_types": [
+    "Evaluation Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33929655",
+   "engine": "pubmed",
+   "title": "Bias in Self-reported Prepregnancy Weight Across Maternal and Clinical Characteristics.",
+   "text": "Prepregnancy body mass index (BMI) and gestational weight gain (GWG) are known determinants of maternal and child health; calculating both requires an accurate measure of prepregnancy weight. We compared self-reported prepregnancy weight to measured weights to assess reporting bias by maternal and clinical characteristics. We conducted a retrospective cohort study among pregnant women using electronic health records (EHR) data from Kaiser Permanente Northwest, a non-profit integrated health care system in Oregon and southwest Washington State. We identified women age ≥ 18 years who were pregnant between 2000 and 2010 with self-reported prepregnancy weight, ≥ 2 measured weights between ≤ 365-days-prior-to and ≤ 42-days-after conception, and measured height in their EHR. We compared absolute and relative difference between self-reported weight and two \"gold-standards\": (1) weight measured closest to conception, and (2) usual weight (mean of weights measured 6-months-prior-to and ≤ 42-days-after conception). Generalized-estimating equations were used to assess predictors of misreport controlling for covariates, which were obtained from the EHR or linkage to birth certificate. Among the 16,227 included pregnancies, close agreement (± 1 kg or ≤ 2%) between self-reported and closest-measured weight was 44% and 59%, respectively. Overall, self-reported weight averaged 1.3 kg (SD 3.8) less than measured weight. Underreporting was higher among women with elevated BMI category, late prenatal care entry, and pregnancy outcome other than live/stillbirth (p < .05). Using self-reported weight, BMI was correctly classified for 91% of pregnancies, but ranged from 70 to 98% among those with underweight or obesity, respectively. Results were similar using usual weight as gold standard. CONCLUSIONS FOR PRACTICE: Accurate measure of prepregnancy weight is essential for clinical guidance and surveillance efforts that monitor maternal health and evaluate public-health programs. Identification of characteristics associated with misreport of self-reported weight can inform understanding of bias when assessing the influence of prepregnancy BMI or GWG on health outcomes.",
+   "url": "",
+   "year": "2021",
+   "journal": "Maternal and child health journal",
+   "pmid": "33929655",
+   "doi": "10.1007/s10995-015-1719-9",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27161802",
+   "engine": "pubmed",
+   "title": "Maternal pre-pregnancy obesity and gestational weight gain influence neonatal neurobehaviour.",
+   "text": "Maternal weight before and during pregnancy is associated with offspring neurobehaviour in childhood. We investigated maternal weight prior to and during pregnancy in relation to neonatal neurobehaviour. We hypothesized that maternal obesity and excessive gestational weight gain would be associated with poor neonatal attention and affective functioning. Participants (n = 261) were recruited, weighed and interviewed during their third trimester of pregnancy. Pre-pregnancy weight was self-reported and validated for 210 participants, with robust agreement with medical chart review (r = 0.99). Neurobehaviour was measured with the NICU Network Neurobehavioural Scale (NNNS) administered on Days 2 and 32 postpartum. Maternal exclusion criteria included severe or persistent physical or mental health conditions (e.g. chronic disease or diagnoses of Bipolar Disorder or Psychotic Spectrum Disorders), excessive substance use, and social service/foster care involvement or difficulty understanding English. Infants were from singleton, full-term (37-42 weeks gestation) births with no major medical concerns. Outcome variables were summary scores on the NNNS (n = 75-86). For women obese prior to pregnancy, those gaining in excess of Institute of Medicine guidelines had infants with poorer regulation, lower arousal and higher lethargy. There were no main effects of maternal pre-pregnancy body mass index on neurobehaviour. Women gaining above Institute of Medicine recommendations had neonates with better quality of movement. Additional studies to replicate and extend results past the neonatal period are needed. Results could support underlying mechanisms explaining associations between maternal perinatal weight and offspring outcomes. These mechanisms may inform future prevention/intervention strategies. © 2016 Blackwell Publishing Ltd.",
+   "url": "",
+   "year": "2017",
+   "journal": "Maternal & child nutrition",
+   "pmid": "27161802",
+   "doi": "10.3945/jn.115.215525",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:31243627",
+   "engine": "pubmed",
+   "title": "High Altitude Continues to Reduce Birth Weights in Colorado.",
+   "text": "Objectives Colorado's relatively high altitudes have been reported to lower birth weight but the most recent studies were conducted 20 years ago. Since then, the accuracy for assigning altitude of residence has been improved with the use of geocoding, and recommendations for pregnancy weight gain have changed. We therefore sought to determine whether currently, residence at high altitude (≥ 2500 m, 8250 ft) lowers birth weight in Colorado. Methods Birth certificate data for all live births (n = 670,017) to Colorado residents from 2007 to 2016 were obtained from the Colorado Department of Public Health and Environment. Geocoded altitude of maternal residence for the current birth was assigned to each birth record. Linear and logistic regression models were used to examine the effects of altitude on birth weight or low birth weight (< 2500 g) while controlling for other factors affecting birth weight, including pregnancy weight gain. Results Compared to low altitude, infants born at high altitude weighed 118 g less and were more often low birth weight (8.8% vs. 11.7%, p < 0.05). After accounting for other factors influencing birth weight, high altitude reduced birth weight by 101 g and increased the risk of low birth weight by 27%. The only factors with larger impacts on birth weight were hypertensive disorders of pregnancy and cigarette use during pregnancy. Conclusions for Practice High altitude remains an important determinant of elevated LBW rates in Colorado, and likely contributes to Colorado's comparative resistance towards meeting the Healthy People 2010/2020 nationwide goal to reduce the low birth weight rate to 7.2% by 2020.",
+   "url": "",
+   "year": "2019",
+   "journal": "Maternal and child health journal",
+   "pmid": "31243627",
+   "doi": "10.1371/journal.pone.0093493",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:28167151",
+   "engine": "pubmed",
+   "title": "Validation of the intuitive Eating Scale for pregnant women.",
+   "text": "Pre-pregnancy maladaptive eating behaviors have predicted inadequate or excess gestational weight gain and poor dietary intake during pregnancy, but little is known about effects of pre-pregnancy adaptive eating behaviors on pregnancy outcomes. The purpose of this study was to produce a valid and reliable measure of adaptive pre-pregnancy eating behaviors for pregnant women using the Intuitive Eating Scale. Data were collected from 266 pregnant women, aged 18 and older who were attending a private prenatal clinic at Texas Children's Hospital Pavilion for Women in Houston, TX using self-administered questionnaires. Confirmatory factor analysis was performed to validate the factor structure of the Intuitive Easting Scale (IES). Concurrent validity was determined using correlations between the three subscale scores [unconditional permission to eat (UPE), eating for physical not emotional reasons (EPR), and relying on hunger/satiety cues (RIH)], perinatal depression status (Edinburgh Postnatal Depression Scale), and pre-pregnancy body mass index (BMI) calculated from self-reported height and weight. After discarding 6 items, the second order model did not fit the data, however, the first order model with three latent factors had reasonable fit (RMSEA = 0.097, CFI = 0.961, TLI = 0.951 and WRMR = 1.21). The internal consistency of the scale was confirmed by Cronbach's alphas (UPE = 0.781, EPR = 0.878 and RIH = 0.786). All subscale scores were inversely related to perinatal depression status. EPR and RIH subscale scores were inversely related to pre-pregnancy BMI, supporting the measure's validity. Among pregnant women, the revised 15 item pre-pregnancy IES (IES-PreP) should be used to evaluate pre-pregnancy adaptive eating behaviors.",
+   "url": "",
+   "year": "2017",
+   "journal": "Appetite",
+   "pmid": "28167151",
+   "doi": "10.1016/j.appet.2017.02.001",
+   "pub_types": [
+    "Journal Article",
+    "Validation Study"
+   ]
+  },
+  {
+   "id": "pmid:25522306",
+   "engine": "pubmed",
+   "title": "Validity of birth certificate-derived maternal weight data in twin pregnancies.",
+   "text": "Birth certificates are an important source of pre-pregnancy body mass index (BMI) and gestational weight gain (GWG) data for surveillance and aetiologic studies, but little is known about their validity in twin pregnancies. Twins experience high rates of adverse perinatal outcomes that have been associated with BMI and GWG in singletons. Our objective was to evaluate the accuracy of birth certificate-derived pre-pregnancy BMI and GWG compared with medical record-derived data in a sample of 186 twin pregnancies at a teaching hospital in Pennsylvania (2003-2010). Twelve strata were created by simultaneous stratification on pre-pregnancy BMI (underweight, normal weight/overweight, obese class 1, obese classes 2 and 3) and GWG (<20th, 20-80th, >80th percentile). The agreement of birth certificate-derived pre-pregnancy BMI category with medical record BMI category was lowest among underweight mothers [75% (95% confidence interval 51-91%) ] and highest among normal/overweight [97% (90-99%) ] and obese classes 2 and 3 mothers [97% (85-99%) ]. Agreement for GWG category from the birth certificate varied from 57% (41-70%) for GWG >80th percentile to 80% (65-91%) and 82% (72-89%) for GWG <20th and 20th-80th percentiles, respectively. The misclassification of BMI and GWG was primarily due to error in pre-pregnancy weight rather than weight at delivery or height. Agreement proportions for twins were not meaningfully different from the proportions in a comparable sample of singleton pregnancies. These data suggest that birth certificate-based BMI and GWG data are prone to error in twin pregnancies. Those who use these data should conduct internal validation studies and adjust their results using bias analyses.",
+   "url": "",
+   "year": "2016",
+   "journal": "Maternal & child nutrition",
+   "pmid": "25522306",
+   "doi": "10.1111/mcn.12160",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:28155023",
+   "engine": "pubmed",
+   "title": "Comparison of Self-reported and Measured Pre-pregnancy Weight: Implications for Gestational Weight Gain Counseling.",
+   "text": "Objectives To examine clinical and demographic characteristics associated with availability of self-reported and measured pre-pregnancy weight, differences in these parameters, and characteristics associated with self-report accuracy. Methods Retrospective cohort of 7483 women who delivered at a large academic medical center between 2011 and 2014. Measured pre-pregnancy weights recorded within a year of conception and self-reported pre-pregnancy weights reported anytime during pregnancy were abstracted from electronic medical records. Difference in weights was calculated as self-reported minus measured pre-pregnancy weight. Logistic and linear regression models estimated associations between demographic and clinical characteristics, and presence of self-reported and measured weights, and weight differences. Results 42.2% of women had both self-reported and measured pre-pregnancy weight, 49.7% had only self-reported, and 2.8% had only measured. Compared to white women, black women and women of other races/ethnicities were less likely to have self-reported weight, and black, Asian, and Hispanic women, and women of other races/ethnicities were less likely to have measured weights. For 85%, pre-pregnancy BMI categorized by self-reported and measured weights were concordant. Primiparas and multiparas were more likely to underreport their weight compared to nulliparas (b = -1.32 lbs, 95% CI -2.24 to -0.41 lbs and b = -2.74 lbs, 95% CI -3.82 to -1.67 lbs, respectively). Discussion Utilization of self-reported or measured pre-pregnancy weight for pre-pregnancy BMI classification results in identical categorization for the majority of women. Providers may wish to account for underreporting for patients with a BMI close to category cutoff by recommending a range of gestational weight gain that falls within recommendations for both categories where feasible.",
+   "url": "",
+   "year": "2017",
+   "journal": "Maternal and child health journal",
+   "pmid": "28155023",
+   "doi": "10.1007/s10995-017-2266-3",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:26961120",
+   "engine": "pubmed",
+   "title": "Validity of Self-Reported Pre-Pregnancy Weight and Body Mass Index Classification in an Integrated Health Care Delivery System.",
+   "text": "Self-reported weight prior to pregnancy is prone to error. We utilised a measured pre-conceptional weight from the electronic health record (EHR) to investigate error in recalled pre-pregnancy body mass index (BMI) category and compared how associations between pre-pregnancy BMI and pregnancy outcomes varied by using the two measures. We assessed differences in means, correlations, and categorisation of pre-pregnancy BMI for 5092 singleton pregnancies delivered between 2007 and 2013 in Kaiser Permanente Northern California. Associations between measured and self-reported BMI category and gestational diabetes, infant size for gestational age, and exceeding the Institute of Medicine gestational weight gain recommendations were assessed. Overall, the two measures assigned the same BMI category for 86.7% of women with higher risks of misclassification for overweight (Relative Risk (RR) 3.38, 95% Confidence Interval (CI) 2.79, 4.10), obese class I (RR 3.81, 95% CI 3.07, 4.75), and obese class II (RR 1.80, 95% CI 1.28, 2.55) women compared to normal weight women. However, associations between self-reported or measured BMI category and several pregnancy outcomes were similar. Despite misclassification, self-reported and measured pre-pregnancy weights were similarly associated with perinatal outcomes in this study population. Our results illustrate the value of the EHR for recording measured pre-pregnancy weight for use in research.",
+   "url": "",
+   "year": "2016",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "26961120",
+   "doi": "10.1111/ppe.12286",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Validation Study"
+   ]
+  },
+  {
+   "id": "pmid:41209042",
+   "engine": "pubmed",
+   "title": "The 11-Item Weight-Related Behaviours Questionnaire-Short Form (WRB-Q-SF): New Psychometric Evidence for the Arabic Version in Pregnant Women.",
+   "text": "The 11-item short form of the Weight-Related Behaviours Questionnaire (WRB-Q-SF), is a psychosocial assessment instrument for the identification of women susceptible to excessive gestational weight gain. The present study proposes to examine the psychometric properties of an Arabic-language version of the WRB-Q-SF in a sample of Arabic-speaking pregnant women. This cross-sectional study was conducted between October and December 2023, with six hundred eighty Lebanese pregnant women filling the survey. Data collected consisted of self-reported responses to standardized questionnaires. The data analysis model included confirmatory factor analysis (CFA) to test the factor structure, along with reliability analysis and correlations with external constructs to establish concurrent validity. Our study demonstrated good internal reliability values: self-efficacy (ω =0.83; α = 82), attitudes towards weight gain (ω =0.90; α = 90), and body image (α =0.76 and.59 respectively). Higher financial burden was suggested to be associated with higher self-efficacy and higher body image scores; lower emotional eating was correlated with higher attitudes towards weight gain and higher body image scores; whereas, increased social support and higher orthorexia were associated with higher attitudes towards weight gain. Here, we go into further depth about these results. Overall, these results suggest that the Arabic WRB-Q-SF is a psychometrically valid tool for the assessment of excessive gestational weight gain. The availability of the Arabic translation and the eventual integration into actual maternity care practice may help pregnant women healthily gain weight.",
+   "url": "",
+   "year": "2025",
+   "journal": "International journal of women's health",
+   "pmid": "41209042",
+   "doi": "10.1080/10640266.2024.2328461",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24337814",
+   "engine": "pubmed",
+   "title": "Validity of prepregnancy weight status estimated from self-reported height and weight.",
+   "text": "The Institute of Medicine's gestational weight gain guidelines are intended to reduce pregnancy complications, poor birth outcomes and excessive postpartum weight retention. The specific weight gain guidelines vary by prepregnancy weight status. We evaluated the validity of prepregnancy weight status (underweight, normal weight, overweight and obesity) classified from self-reported prepregnancy height and weight in reference to those from measured data during the first trimester of pregnancy and imputed data for both pregnant and age-matched non-pregnant women included in the National Health and Nutrition Examination Survey 2003-2006. Self-reported prepregnancy weight status was validated by two ideal references: imputed data with the number of imputations as 10 (n = 5,040) using the data of age-matched non-pregnant women who had both self-reported and measured data, and weight status based on height and weight measured during the first trimester (n = 95). Mean differences, Pearson's correlations (r), and Kappa statistics (κ) were used to examine the strength of agreement between self-reported data and the two reference measures. Mean (standard error of the mean) differences between self-reported versus imputed prepregnancy weight was -1.7 (0.1) kg with an r = 0.98 (p < 0.001), and κ = 0.78 which indicate substantial agreement for the 504 pregnant women. Mean (SEM) differences between self-reported prepregnancy weight versus measured weight in the first trimester was -2.3 (0.7) kg with r = 0.98 (p < 0.001), and κ = 0.76, which also showed substantial agreements in 95 pregnant women. Prepregnancy weight status classified based on self-reported prepregnancy height and weight was valid.",
+   "url": "",
+   "year": "2014",
+   "journal": "Maternal and child health journal",
+   "pmid": "24337814",
+   "doi": "10.1007/s10995-013-1407-6",
+   "pub_types": [
+    "Journal Article",
+    "Validation Study"
+   ]
+  },
+  {
+   "id": "pmid:38567930",
+   "engine": "pubmed",
+   "title": "Validation of Long-term Recall of Pregnancy-related Weight in the Life-course Experiences And Pregnancy Study.",
+   "text": "Prepregnancy body mass index (BMI) and gestational weight gain (GWG) are determinants of maternal and child health. However, many studies of these factors rely on error-prone self-reported measures. Using data from Life-course Experiences And Pregnancy (LEAP), a US-based cohort, we assessed the validity of prepregnancy BMI and GWG recalled on average 8 years postpartum against medical record data treated as alloyed gold standard (\"true\") values. We calculated probabilities of being classified into a self-reported prepregnancy BMI or GWG category conditional on one's true category (analogous to sensitivities and specificities) and probabilities of truly being in each prepregnancy BMI or GWG category conditional on one's self-reported category (analogous to positive and negative predictive values). There was a tendency toward under-reporting prepregnancy BMI. Self-report misclassified 32% (95% confidence interval [CI] = 19%, 48%) of those in LEAP with truly overweight and 13% (5%, 27%) with obesity into a lower BMI category. Self-report correctly predicted the truth for 72% (55%, 84%) with self-reported overweight to 100% (90%, 100%) with self-reported obesity. For GWG, both under- and over-reporting were common; self-report misclassified 32% (15%, 55%) with truly low GWG as having moderate GWG and 50% (28%, 72%) with truly high GWG as moderate or low GWG. Self-report correctly predicted the truth for 45% (25%, 67%) with self-reported high GWG to 85% (76%, 91%) with self-reported moderate GWG. Misclassification of BMI and GWG varied across maternal characteristics. Findings can be used in quantitative bias analyses to estimate bias-adjusted associations with prepregnancy BMI and GWG.",
+   "url": "",
+   "year": "2024",
+   "journal": "Epidemiology (Cambridge, Mass.)",
+   "pmid": "38567930",
+   "doi": "10.1007/s10995-013-1407-6",
+   "pub_types": [
+    "Journal Article",
+    "Validation Study"
+   ]
+  },
+  {
+   "id": "pmid:31946813",
+   "engine": "pubmed",
+   "title": "PREgDICT : Early prediction of gestational weight gain for pregnancy care.",
+   "text": "Excessive or inadequate Gestational Weight Gain (GWG) is considered to not only put the mothers, but also the infants at increased risks with a number of adverse outcomes. In this paper, we use self-reported weight measurements from the early days of pregnancy to predict and classify the end-of-pregnancy weight gain into an underweight, normal or obese category in accordance with the Institute of Medicine recommended guidelines. Self-reported weight measurements suffer from issues such as lack of enough data and non-uniformity. We propose and compare two novel parametric and non-parametric approaches that utilise self-training data along with population data to tackle limited data availability. We, dynamically find the subset of closest time series from the population weight-gain data to a given subject. Then, a non-parametric Gaussian Process (GP) regression model, learnt on the selected subset is used to forecast the self-reported weight measurements of given subject. Our novel approach produces mean absolute error (MAE) of 2.572 kgs in forecasting end-of-pregnancy weight gain and achieves weight-category-classification accuracy of 63.75% mid-way through the pregnancy, whereas a state-of-the-art approach is only 53.75% accurate and produces high MAE of 16.22 kgs. Our method ensures reliable prediction of the end-of-pregnancy weight gain using few data points and can assist in early intervention that can prevent gaining or losing excessive weight during pregnancy.",
+   "url": "",
+   "year": "2019",
+   "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+   "pmid": "31946813",
+   "doi": "10.1109/EMBC.2019.8857306",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:30006732",
+   "engine": "pubmed",
+   "title": "Gestational Weight Loss: Comparison Between the Birth Certificate and the Medical Record, Florida, 2012.",
+   "text": "Objective Examine agreement with the medical record (MR) when gestational weight loss (GWL) on the Florida birth certificate (BC) is ≥ 0 pounds (lbs). Methods In 2012, 3923 Florida-resident women had a live, singleton birth where BC indicated GWL ≥ 0 lbs. Of these, we selected a stratified random sample of 2141 and abstracted from the MR prepregnancy and delivery weight data used to compute four estimates of GWL (delivery minus prepregnancy weight) from different sources found within the MR (first prenatal visit record, nursing admission record, labor/delivery records, BC worksheet). We assessed agreement between the BC and MR estimates for GWL categorized as 0, 1-10, 11-19, and ≥ 20 lbs. Results Prepregnancy or delivery weight was missing or source not in the MR for 23-81% of records. Overall agreement on GWL between the BC and the four MR estimates ranged from 39.1 to 57.2%. Agreement by GWL category ranged from 10.6 to 38.0% for 0 lbs, 47.6 to 64.3% for 1-10 lbs, 49.5 to 60.0% for 11-19 lbs, and 47.8 to 67.7% for ≥ 20 lbs. Conclusions Prepregnancy and delivery weight were frequently missing from the MR or inconsistently documented across the different sources. When the BC indicated GWL ≥ 0 lbs, agreement with different sources of the MR was moderate to poor revealing the need to reduce missing data and better understand the quality of weight data in the MR.",
+   "url": "",
+   "year": "2019",
+   "journal": "Maternal and child health journal",
+   "pmid": "30006732",
+   "doi": "10.1007/s10995-018-2604-0",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35205525",
+   "engine": "pubmed",
+   "title": "Associations between Longitudinal Gestational Weight Gain and Scalar Infant Birth Weight: A Bayesian Joint Modeling Approach.",
+   "text": "Despite the importance of maternal gestational weight gain, it is not yet conclusively understood how weight gain during different stages of pregnancy influences health outcomes for either mother or child. We partially attribute this to differences in and the validity of statistical methods for the analysis of longitudinal and scalar outcome data. In this paper, we propose a Bayesian joint regression model that estimates and uses trajectory parameters as predictors of a scalar response. Our model remedies notable issues with traditional linear regression approaches found in the clinical literature. In particular, our methodology accommodates nonprospective designs by correcting for bias in self-reported prestudy measures; truly accommodates sparse longitudinal observations and short-term variation without data aggregation or precomputation; and is more robust to the choice of model changepoints. We demonstrate these advantages through a real-world application to the Alberta Pregnancy Outcomes and Nutrition (APrON) dataset and a comparison to a linear regression approach from the clinical literature. Our methods extend naturally to other maternal and infant outcomes as well as to areas of research that employ similarly structured data.",
+   "url": "",
+   "year": "2022",
+   "journal": "Entropy (Basel, Switzerland)",
+   "pmid": "35205525",
+   "doi": "10.18637/jss.v042.i12",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:10547140",
+   "engine": "pubmed",
+   "title": "Validity of self-reported pregnancy delivery weight: an analysis of the 1988 National Maternal and Infant Health Survey. NMIHS Collaborative Working Group.",
+   "text": "This study examined the validity of self-reported delivery weight among 3,518 respondents to the 1988 National Maternal and Infant Health Survey. Self-reported delivery weight was ascertained from a mail survey administered during the postpartum period. Measured delivery weight was obtained by abstraction of medical records from the hospital of delivery. On average, a woman's reported delivery weight was 2.82 pounds (1 pound = 0.45 kg) less than her measured delivery weight (p < 0.001). The level of underreporting increased significantly with increases in prepregnancy body mass index, current body mass index, pregnancy weight gain, and weight change from delivery to recall. Reporting error also increased among women who were non-White, less educated, and unmarried; whose pregnancy was unintended; and who initiated prenatal care late, responded late to the survey questionnaire, became pregnant again before responding, and reported a delivery weight ending in zero. When reported delivery weight was used to calculate weight gain and was categorized into typical weight gain categories, 30-40% of women were classified incorrectly. An empirical evaluation of how this misclassification might impact epidemiologic analyses indicated that associations between weight gain and birth weight were attenuated when weight gain was based on reported delivery weight rather than on measured delivery weight.",
+   "url": "",
+   "year": "1999",
+   "journal": "American journal of epidemiology",
+   "pmid": "10547140",
+   "doi": "10.1093/oxfordjournals.aje.a010103",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24099445",
+   "engine": "pubmed",
+   "title": "Assessing the accuracy of pregnant women in recalling pre-pregnancy weight and gestational weight gain.",
+   "text": "Maternity care providers can use pre-pregnancy weight (PPW) and gestational weight gain (GWG) as markers for difficult delivery, and frequently obtain this information directly from the patient. The goal of this study was to determine whether women report their PPW and GWG correctly at the end of pregnancy. We performed a prospective cohort study of 189 women delivering between June 1, 2011, and July 31, 2011, at the Saint John Regional Hospital or the Moncton Hospital in New Brunswick. Self- reported PPW and GWG were compared with measured weights obtained from the antenatal chart and upon presentation for delivery. Patient characteristics, BMI classification, and accuracy and degree of error in recall were assessed. The majority of respondents were under 30 years of age (63.4%) and were delivering at term (96.3%). Ninety women (47.6%) were having their first baby. A record of weight measured in the first trimester was available for 98 respondents (51.9%); using this information, 44 women (44.9%) were determined to be overweight or obese at delivery. Approximately one third of women with a normal BMI were not able to recall their PPW or GWG accurately (± 1 kg). Among all BMI classes, there was a consistent pattern of under-reporting of PPW (by a mean of 1.52 kg) and over-reporting of GWG (by a mean of 1.61 kg), but several extreme outliers were identified. At the time of delivery, under-reporting of PPW and over-reporting of GWG are common and difficult to predict. Maternity care providers should be aware of this discrepant reporting of PPW and GWG and recognize the implications for intrapartum management and postpartum weight loss.",
+   "url": "",
+   "year": "2013",
+   "journal": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
+   "pmid": "24099445",
+   "doi": "10.1016/S1701-2163(15)30836-7",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29686861",
+   "engine": "pubmed",
+   "title": "Pre-pregnancy BMI, gestational weight gain and body image are associated with dietary under-reporting in pregnant Japanese women.",
+   "text": "Dietary under-reporting is a common problem when using self-reported dietary assessment tools. However, there are few studies regarding under-reporting during pregnancy. This study aimed to explore the demographic and psychosocial characteristics related to dietary under-reporting in pregnant Japanese women. A cross-sectional study was conducted between 2010 and 2011 at a university hospital in Tokyo, Japan. Nutrient intake was assessed using a self-administered Diet History Questionnaire (DHQ), which had questions about the consumption frequency and portion size of selected food items. The 24-h urinary excretion levels of urea N and K were used as the dietary protein and K intake reference values, respectively. Under-reporting of protein and K was defined as the bottom 25 % of the reporting accuracy (the ratio of reported intake on the DHQ to the estimated intake based on urinary excretion). Under-reporters were defined as participants who under-reported both protein and K intake. Multiple logistic regression analysis was performed to examine the factors associated with under-reporters. Of 271 healthy women at 19-23 weeks of gestation, thirty-five participants (12·9 %) were identified as under-reporters. Under-reporters had a lower pre-pregnancy BMI (adjusted OR (AOR) = 0·81) and lower gestational weight gain (AOR = 0·82); they also reported managing their gestational weight gain with the aim to return to their pre-pregnancy weight soon after childbirth (AOR = 2·99). Healthcare professionals should consider the potential for dietary under-reporting and the possible related factors when assessing the dietary intakes of pregnant Japanese women using self-administered questionnaires.",
+   "url": "",
+   "year": "2018",
+   "journal": "Journal of nutritional science",
+   "pmid": "29686861",
+   "doi": "10.1017/jns.2018.3",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35317778",
+   "engine": "pubmed",
+   "title": "Validation of birth certificate and maternal recall of events in labor and delivery with medical records in the Iowa health in pregnancy study.",
+   "text": "Epidemiological research of events related to labor and delivery frequently uses maternal interview or birth certificates as a primary method of data collection; however, the validity of these data are rarely confirmed. This study aimed to examine the validity of birth certificate data and maternal interview of maternal demographics and events related to labor and delivery with data abstracted from medical records in a US setting. Birth certificate and maternal recall data from the Iowa Health in Pregnancy Study (IHIPS), a population-based case-control study of risk factors for preterm and small-for-gestational age births, were linked to medical record data to assess the validity of events that occurred during labor and delivery along with reported maternal demographics. Sensitivity, specificity, positive and negative predictive values, and kappa scores were calculated. Postpartum maternal recall and birth certificate data were excellent for infant characteristics (birth weight, gestational age, infant sex) and variables related to labor and delivery (mode of delivery) when compared with medical records. Birth certificate data for labor induction had low sensitivity (46.3%) and positive predictive value (18.3%) compared to medical records. Compared to maternal interview, birth certificate data also had poor agreement for smoking and alcohol use during pregnancy. Agreement between all three methods of data collection was very low for pregnancy weight gain (kappa = 0.07-0.08). Maternal interview and birth certificate data can be a valid source for collecting data on infant characteristics and events that occurred during labor and delivery. However, caution should be used if solely using birth certificate data to gather data on maternal demographic and/or lifestyle factors.",
+   "url": "",
+   "year": "2022",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "35317778",
+   "doi": "10.1177/0310057X0803600313",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

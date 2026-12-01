@@ -1,0 +1,23 @@
+{
+ "exposure_terms": [
+  "maternal smoking",
+  "smoking during pregnancy",
+  "prenatal tobacco exposure",
+  "cigarette smoking"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "sudden unexpected infant death",
+  "SIDS",
+  "sudden infant death"
+ ],
+ "pubmed": [
+  "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal tobacco exposure\"[tiab] OR \"Tobacco Smoking\"[Mesh] OR \"cigarette smoking\"[tiab]) AND (\"Sudden Infant Death\"[Mesh] OR SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab])",
+  "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal tobacco exposure\"[tiab]) AND (SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR \"systematic review\"[tiab] OR \"meta-analysis\"[tiab])",
+  "(\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"cigarette smoking\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (\"dose-response\"[tiab] OR \"cigarettes per day\"[tiab] OR trimester[tiab] OR cessation[tiab] OR \"population attributable\"[tiab])"
+ ],
+ "web": [
+  "does maternal smoking during pregnancy increase risk of SIDS",
+  "smoking during pregnancy and sudden unexpected infant death SUID risk study"
+ ]
+}

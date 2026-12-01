@@ -1,0 +1,316 @@
+{
+ "engine": "europepmc",
+ "query": "(socioeconomic OR poverty) AND (\"sudden unexpected infant death\" OR SIDS) AND (\"safe sleep\" OR bed-sharing OR \"prenatal smoking\" OR mediat*)",
+ "retrieved_at": "2026-12-01T02:04:05.453554Z",
+ "total": 753,
+ "results": [
+  {
+   "id": "pmid:42850656",
+   "engine": "europepmc",
+   "title": "Layered risk factors for sudden unexpected infant death.",
+   "text": "Background Sudden Unexpected Infant Death occurs about once a week in Cook County, Illinois, the second largest county in the United States, where SUID disproportionately affects families from high hardship communities. The Cook County SUID Case Registry was established in 2019 to collect, analyze, and disseminate data to advance SUID prevention. Methods Cook County SUID Case Registry data from 2019 to 2023 were analyzed for descriptive characteristics including infant age, race, ethnicity, gestational age, birth weight, maternal age, prenatal/household smoke exposure, and sleep environment hazards. Case reviews (including narrative review) identified patterns of risk which were quantified to provide proportions of SUID that occurred among families with histories of domestic violence, substance use, and among families whose infant died when they were away from their usual home (\"temporary stays\"). SUID that occurred among preterm infants during temporary stays were further analyzed to detail risk among this population. Results From 2019 to 2023, 208 sleep-related infant deaths occurred in Cook County, Illinois. These deaths peaked at 1-2 months of age. The rate among non-Hispanic Black and Hispanic infants was 14 and 2.3 times that of white infants respectively. Most sleep-related infant deaths involved unsafe sleep situations including a sleep surface other than a crib/bassinet [175/208 (84%)], surface sharing [135/206 (66%)], and soft bedding in the sleep environment [190/205 (93%)]. Families whose infants died experienced social challenges including histories of domestic violence [32/182 (18%)], maternal substance use [53/185 (29%)] and temporary stays outside of the usual home [34/208 (16%)]. Preterm infants who died during temporary stays [12/34 (35%)] had multiple sleep environment hazards [non-supine sleep (4/12, 33%), non-approved sleep surface (12/12,100%), surface sharing (10/11, 91%), soft bedding (12/12,100%)] and social challenges [histories of domestic violence (3/12, 25%), maternal substance use (5/12, 42%) and child welfare involvement (9/12, 75%)]. Conclusion SUID in Cook County is closely tied to complex social issues and high hardship resulting in layered risk for vulnerable infants. Future work is needed to better understand how these challenges translate into unsafe sleep situations. Preventing SUID connected to these issues necessitates approaches that engage and equip families alongside trusted partners within communities most impacted by sleep-related infant death.",
+   "url": "https://europepmc.org/article/MED/42850656",
+   "year": "2026",
+   "journal": "Injury epidemiology",
+   "pmid": "42850656",
+   "doi": "10.1186/s40621-026-00726-w",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42874418",
+   "engine": "europepmc",
+   "title": "Exploring infant safe sleep practices and sleep arrangement motivations in a South African sample.",
+   "text": "Sudden unexpected infant death remains a significant public health concern, with South Africa reporting among the highest incidence globally. However, little is known about infant sleep practices, motivations for sleep arrangements, or adherence to safe sleep recommendations within this context. This study explored caregiver and child characteristics associated with potential sleep-related risk, and caregiver motivations underlying infant sleep arrangements, among South African caregivers. A cross-sectional online survey was completed by 201 caregivers of infants. Prevalence of adherence to American Academy of Pediatrics guidelines was determined. A safe sleep composite score, derived from items of the Brief Infant Sleep Questionnaire-Revised, classified caregivers into low-, moderate-, and high-adherence groups. Bivariate associations between demographic characteristics and low-adherence group membership were examined using chi-square tests, with hierarchical multiple regression to identify predictors of adherence to guidelines. Prevalence of motivations for sleep arrangements were determined and compared across demographic characteristics. Bed-sharing and non-supine sleeping was common. Unemployed caregivers were more than twice as likely to fall into the low-adherence group (45.9% vs. 20.5%), and caregiver characteristics explained significant variance beyond child characteristics (ΔR 2 = 0.20, p = .022), with unemployment the only significant independent predictor. No child characteristics were associated with adherence. Feeding, bonding, and safety were the primary motivations for bed and room-sharing, while separate-room sleeping motivations centered on caregiver sleep quality. Adherence to guidelines is complex. Caregiver characteristics were associated with potential sleep-related risk. Findings support safe sleep interventions tailored to caregivers' practical and socioeconomic circumstances, particularly for unemployed and single caregivers.",
+   "url": "https://europepmc.org/article/MED/42874418",
+   "year": "2026",
+   "journal": "Sleep medicine",
+   "pmid": "42874418",
+   "doi": "10.1016/j.sleep.2026.109319",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42606723",
+   "engine": "europepmc",
+   "title": "A narrative review of sudden infant death syndrome: pathophysiology, risk factors, and prevention.",
+   "text": "Despite increasing public awareness and clinical advances, sudden infant death syndrome (SIDS) continues to account for a substantial proportion of these deaths, largely due to limited mechanistic understanding. This knowledge gap underscores the need for in-depth investigation and population-specific prevention strategies. In this review, we synthesize current knowledge and recent advances in SIDS epidemiology, key demographic and clinical characteristics, and underlying pathophysiology. We discuss intrinsic and extrinsic risk factors within the triple-risk model, including brainstem and autonomic dysfunction, disordered arousal and cardiorespiratory control, susceptibility to lethal arrhythmias, and the contribution of infectious and inflammatory pathways. Finally, we provide an overview of evidence-based preventive measures and highlight future research directions for SIDS. Conclusion Although substantial investigation is still required to elucidate the mechanisms underlying SIDS, the incidence may be reduced through the mitigation of both extrinsic and intrinsic risk factors. What is known • SIDS accounts for a substantial proportion of postneonatal mortality. • A triple-risk model of SIDS. What is new • New evidence of extrinsic and intrinsic risk factors associated with SIDS. • We propose preventive strategies for SIDS.",
+   "url": "https://europepmc.org/article/MED/42606723",
+   "year": "2026",
+   "journal": "European journal of pediatrics",
+   "pmid": "42606723",
+   "doi": "10.1007/s00431-026-07301-x",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42110082",
+   "engine": "europepmc",
+   "title": "Racial and Socioeconomic Disparities in Sudden Unexpected Infant Death in the United States: A Population-Based Analysis Using Linked Birth-Infant Death Data.",
+   "text": "Background Sudden unexpected infant death (SUID) remains an important contributor to infant mortality in the United States. Previous national surveillance reports have documented differences in mortality across racial, socioeconomic, and birth-related characteristics. Continued examination of these patterns using national vital statistics data is important for understanding population-level disparities and informing prevention strategies. Objective To quantify disparities in SUID in the United States through 2023 by examining social determinants, including race, ethnicity, and maternal education, alongside clinical characteristics such as birth weight and gestational age. Methods A descriptive cross-sectional study was conducted using the Linked Birth Infant Death dataset accessed through the CDC Wide-Ranging Online Data for Epidemiologic Research system. The study included aggregated national data from 2007 to 2023, representing 66,381,536 live births and 61,594 SUIDs. Maternal age, maternal education, maternal race and ethnicity, birth weight, and gestational age were examined. Mortality rates were calculated as deaths per 1,000 live births within each category. Results: Higher mortality rates were observed among infants born to younger mothers and mothers with lower educational attainment. Mortality also varied across racial and ethnic groups, with higher rates among infants born to non-Hispanic Black mothers. Birth-related characteristics showed similar patterns, with higher rates among infants with low birth weight and earlier gestational age. Conclusion This study highlights persistent disparities in SUID across maternal demographic and birth-related characteristics in the United States. Continued public health efforts focused on safe sleep education, maternal health, and targeted prevention strategies may help address these disparities.",
+   "url": "https://europepmc.org/article/MED/42110082",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42110082",
+   "doi": "10.7759/cureus.106686",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42952128",
+   "engine": "europepmc",
+   "title": "Intimate Partner Violence Around the Time of Pregnancy and Infant Safe Sleep Practices.",
+   "text": "Does intimate partner violence (IPV) before or during pregnancy increase the likelihood of unsafe infant sleep practices (surface sharing and non-supine positioning) among women with a recent live birth? The sample included 213,556 women with a recent live birth participating in the 2016 to 2022 Pregnancy Risk Assessment Monitoring System (PRAMS) from 41 U.S. jurisdictions. We analyzed PRAMS data to estimate the prevalence of physical IPV 12 months before or during pregnancy and infant sleep practices (i.e., surface sharing and supine positioning) by demographic characteristics. We calculated adjusted odds ratios (aORs) to examine associations between physical IPV and infant sleep practices. Overall, 3.2% (95% confidence interval [CI] [3.1, 3.3]) of women reported physical IPV in the 12 months before or during pregnancy. Experiences of physical IPV in the 12 months before or during pregnancy were significantly associated with an increased likelihood of reporting surface sharing in the 2 weeks before survey administration and those who had experienced physical IPV had 20% higher odds of putting their infant in a non-supine sleep position compared to those who had not experienced IPV (aOR = 1.2, 95% CI [1.1, 1.4]). Physical IPV before or during pregnancy may be an important risk factor for unsafe infant sleep practices. Attention to IPV as a potential barrier to safe infant sleep practices may be an important consideration for perinatal care and support.",
+   "url": "https://europepmc.org/article/MED/42952128",
+   "year": "2026",
+   "journal": "Journal of interpersonal violence",
+   "pmid": "42952128",
+   "doi": "10.1177/08862605261494596",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42473973",
+   "engine": "europepmc",
+   "title": "Sudden Unexpected Death in Infancy in New Zealand: A Review of Coronial Recommendations.",
+   "text": "Aims Sudden Unexpected Death in Infancy (SUDI) remains a leading cause of post-neonatal mortality in Aotearoa New Zealand. We analysed New Zealand coronial findings and recommendations to identify recurring modifiable risks, social determinants of health, and system-level failures that might inform prevention strategies. Methods A structured thematic synthesis was conducted on 127 New Zealand coronial findings and recommendations released between 2012 and 2025. Data were abstracted on infant demographics, sleep environments, caregiver factors, socioeconomic determinants, and the nature of specific coronial recommendations. Results Bed sharing was present in 81% (n = 103) of cases. Maternal smoking was documented in 34 cases. Deaths clustered in early infancy, with 50% occurring before 3 months of age. Social complexities, including overcrowding, damp housing, and financial hardship, contributed to the sleep environment in 60% of cases (n = 76). Coroners issued 22 distinct types of recommendations targeting systems-level rather than just individual change. Conclusions Findings show that sudden infant deaths are complex, with contributing factors operating at many levels and not simply due to parent's failure to follow prevention advice. SUDI prevention must shift from parental messaging to include multi-level interventions that address structural poverty, prioritised provision of in-bed sleepers, agency accountability, and mandatory workforce training.",
+   "url": "https://europepmc.org/article/MED/42473973",
+   "year": "2026",
+   "journal": "Acta paediatrica (Oslo, Norway : 1992)",
+   "pmid": "42473973",
+   "doi": "10.1111/apa.70682",
+   "pub_types": [
+    "research-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42490082",
+   "engine": "europepmc",
+   "title": "Safe Sleep Video Intervention via Text Messaging to Low-Income Families: The SMARTER Randomized Clinical Trial.",
+   "text": "Importance Although safe sleep practices reduce the risk of sudden unexpected infant death, US rates of adherence remain low, particularly among low-income families. Objective To evaluate the effectiveness of prenatal and postnatal text-delivered video safe sleep interventions for Special Supplemental Nutrition Program for Women, Infants, and Children (WIC) participants. Design, setting, and participants Unblinded 4-group randomized clinical trial of pregnant mothers recruited May 2022 through December 2024 at WIC and Federally Qualified Health Centers in 18 states, with 2 stages of randomization (at 34 weeks' gestation and at delivery) to safe sleep or control interventions. Interventions Short educational videos promoting safe sleep (intervention) or breastfeeding (control) were delivered via text messages in the prenatal period from 34 weeks' gestation, the postnatal period until 60 days after birth, or both. Main outcomes and measures Primary outcomes were maternal report of 4 infant sleep practices (usual supine sleep position, usual room sharing without bed-sharing, soft bedding nonuse, any pacifier use) at 60 or more days after birth. Secondary outcomes included exclusive supine position and room sharing without bed-sharing (collected at ≥60 days), prenatal planned exclusive supine position and room sharing without bed-sharing (reported at 36 weeks' gestation), and time-to-initial-report of nonexclusive supine, nonexclusive room sharing without bedsharing, and soft bedding use (collected through weekly text queries). Results Of 1790 participants (86%) randomized, 1383 (77%) completed the 60+-day survey and were included in the analysis. Of these, 818 (59.1%) were aged 24 to 34 years; 323 (23.4%) were Black, 325 (23.5%) Hispanic, and 598 (43.2%) White. Participants were assigned to prenatal and postnatal intervention (n = 337), prenatal intervention alone (n = 344), postnatal intervention alone (n = 334), or control (n = 348); 12% of all participants received the intervention in Spanish. Among the primary outcomes, depending on the group, 87.6% to 92.2% of mothers reported usual supine position, 83.8% to 89.5% of mothers reported usual room sharing without bed-sharing, 75.6% to 84.5% reported no soft bedding use, and 72.5% to 76.0% reported pacifier use. There were no significant differences among groups for the primary outcomes. Among the 7 secondary outcomes, reported exclusive supine positioning at 60 days was higher among participants receiving the prenatal intervention than among controls (240/343 [70.6%] vs 212/348 [60.9%]; adjusted risk difference, 9.7% [95% CI, 3.8%-15.0%]). Conclusions and relevance A text-delivered video intervention to promote safe sleep practices among low-income families in the prenatal and postnatal periods did not have significant effects on the primary outcomes. Trial registration ClinicalTrials.gov Identifier: NCT04387552.",
+   "url": "https://europepmc.org/article/MED/42490082",
+   "year": "2026",
+   "journal": "JAMA",
+   "pmid": "42490082",
+   "doi": "10.1001/jama.2026.9119",
+   "pub_types": [
+    "research-article",
+    "Multicenter Study",
+    "Randomized Controlled Trial",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42639689",
+   "engine": "europepmc",
+   "title": "Understanding Parental Behaviours Related to Infant Sleep Environment: A Qualitative Study.",
+   "text": "Introduction Sudden unexplained death in infants is responsible for a significant proportion of infant deaths. Despite broad dissemination of Canadian Paediatric Society and American Academy of Paediatrics safe sleep recommendations, studies demonstrate significant caregiver nonadherence. Few studies have examined caregiver reasons for low uptake of recommendations. Objectives Our study aimed to explore parental perceptions, beliefs and influences regarding safe infant sleep environment and factors contributing to parental behaviour related to sleep environment. Methods A qualitative study utilizing grounded theory methodology was conducted with in-depth individual interviews of parents of infants less than 6 months admitted to a large paediatric hospital in Toronto, Canada. Data collection occurred from November 2017 to January 2018 until saturation of themes. Interview transcripts were analysed for recurrent and emergent themes and a coding structure was developed. Results Interviews with 14 caregivers were completed. Caregivers described a range of sleep locations and environments. Decisional conflict was a dominant theme that emerged, as caregivers reported multiple factors simultaneously affecting decision-making about sleep location and often acting in opposition with one another. Factors influencing decision-making were categorized into the following themes: (1) safety, (2) feasibility and family logistics and (3) perception of infant preference and developmental needs. Information sources regarding sleep choices typically included family, friends, healthcare providers and media. Conclusion These results can inform healthcare providers counselling about safe sleep recommendations and public health interventions aimed at increasing adherence to safe sleep recommendations and reducing preventable infant deaths.",
+   "url": "https://europepmc.org/article/MED/42639689",
+   "year": "2026",
+   "journal": "Child: care, health and development",
+   "pmid": "42639689",
+   "doi": "10.1111/cch.70337",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42118540",
+   "engine": "europepmc",
+   "title": "Sleep-Related Infant Deaths in Japan.",
+   "text": "",
+   "url": "https://europepmc.org/article/MED/42118540",
+   "year": "2026",
+   "journal": "JAMA network open",
+   "pmid": "42118540",
+   "doi": "10.1001/jamanetworkopen.2026.12038",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41330602",
+   "engine": "europepmc",
+   "title": "Improving compliance with safe sleep practices among Black/African American infants discharged from a level III NICU: a quality improvement initiative.",
+   "text": "Introduction Sudden unexpected infant death (SUID) remains a leading cause of infant mortality in the USA, disproportionately affecting Black/African American infants. In Cook County, Illinois, Black/African American infants had SUID rates 14 times higher than non-Hispanic white infants between 2020 and 2021. Despite widespread safe sleep education, racial disparities persist. Our Specific, Measurable, Acheivable, Relevant, and Time-Bound (SMART) aim was to increase safe sleep compliance among mothers of Black/African American infants discharged from our neonatal intensive care unit (NICU) by 5% over 12 months by providing targeted, equitable and culturally sensitive education, measured using an adapted validated safe sleep survey. Methods This project, conducted in a level III NICU at the University of Illinois Hospital in Chicago began planning in May 2023. Baseline data were collected (November 2023-February 2024) via caregiver surveys and chart reviews. Plan-Do-Study-Act (PDSA) cycles (March-November 2024) introduced interventions like the 'Alone-Back-Crib' (ABC) Safe Sleep handouts on SUID disparities, staff education, and short videos. Compliance was assessed postdischarge through surveys and clinic questionnaires, with preintervention and postintervention data analysed using χ² and t-tests. A control chart (p-chart) tracked process changes. Results Among 248 infants (70 baseline, 178 intervention), mean safe sleep compliance increased from 96% to 97% (p=0.26). Reports of infants 'never' sleeping alone in a crib declined from 11.4% to 3.9% (p=0.01). Caregivers valued enhanced messaging on SUID disparities. Conclusions Despite high baseline compliance, culturally tailored education reinforced safe sleep practices. While overall adherence changed minimally, increased awareness and behavioural shifts highlight the need for sustained interventions, community engagement, implicit bias training and systemic strategies to reduce racial disparities in SUID.",
+   "url": "https://europepmc.org/article/MED/41330602",
+   "year": "2025",
+   "journal": "BMJ open quality",
+   "pmid": "41330602",
+   "doi": "10.1136/bmjoq-2025-003592",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41819564",
+   "engine": "europepmc",
+   "title": "Maternal adherence to safe infant sleep recommendations in the USA: trends and disparities from PRAMS 2016-2022.",
+   "text": "Purpose Sleep-related infant deaths in the USA have plateaued despite long-standing evidence-based recommendations for safe sleep. Understanding maternal patterns of adherence and associated disparities is critical to improving infant safety. Using nationally representative Pregnancy Risk Assessment Monitoring System (PRAMS) Phase 8 surveillance data (2016-2022), we estimated adherence to four safe sleep recommendations, examined temporal trends and assessed sociodemographic and behavioural correlates of non-adherence. Methods We analysed 125 931 weighted maternal responses (weighted count: 6 372 445) on infant sleep position, location, surface and bedding. Temporal trends were assessed using log-linear regression and expressed as the average annual percentage change (APC). Disparities were examined using multiple logistic regression, reporting adjusted ORs (AORs) and 95% CIs. Results Adherence was highest for supine sleep position (79.8%; 95% CI 79.4 to 80.2) and lowest for safe bedding (32.8%; 95% CI 32.4 to 33.2). Significant improvements were observed in adherence to safe bedding (APC=11.5%) and safe sleep surfaces (APC=2.8%). Compared with non-Hispanic white mothers, non-Hispanic black mothers had substantially higher odds of unsafe practices, including non-supine position (AOR 3.4; 95% CI 3.2 to 3.7), infant bed-sharing (AOR 2.4; 95% CI 2.3 to 2.6), unsafe sleep surfaces (AOR 1.5; 95% CI 1.4 to 1.6) and loose bedding (AOR 3.6; 95% CI 3.3 to 3.9). Elevated risks were also seen among Hispanic mothers, Medicaid or uninsured, unmarried, smokers and those not receiving healthcare worker advice. Conclusion Maternal adherence to safe sleep recommendations remains low, with persistent sociodemographic disparities. These findings highlight the need for stronger integration of safe sleep counselling within antenatal and postpartum care.",
+   "url": "https://europepmc.org/article/MED/41819564",
+   "year": "2026",
+   "journal": "BMJ paediatrics open",
+   "pmid": "41819564",
+   "doi": "10.1136/bmjpo-2025-004382",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40976581",
+   "engine": "europepmc",
+   "title": "Patterns of Infant Sleep and Care Practices: 2016-2020.",
+   "text": "Objective The American Academy of Pediatrics (AAP) publishes evidence-based infant sleep recommendations to prevent sudden unexpected infant death (SUID). We defined common patterns of infant sleep and care practices in Illinois and assessed variation in patterns across demographic characteristics. Methods We measured maternal report of AAP recommended practices in the 2016-2020 Illinois Pregnancy Risk Assessment Monitoring System, including breastfeeding greater than or equal to 8 weeks; no maternal smoking; and 4 aspects of the sleep environment for infant sleeping on back, on an approved surface, without items in sleep area, and without bed sharing. We applied nonhierarchical cluster analysis, coupled with knowledge of AAP recommendations, to define 6 mutually exclusive patterns of infant sleep and care practices. We produced weighted prevalence estimates for each individual practice and pattern and examined differences by maternal race and ethnicity, age, parity, education, and socioeconomic status using χ2 tests. Results Prevalence estimates for individual practices ranged from 49.6% for infants sleeping without items in sleep area to 90.8% for not smoking. When examining patterns, only 19.3% of new mothers reported all 6 recommended practices; this pattern varied significantly across all demographics examined. The prevalence of the other 5 patterns were as follows: 8.1% following all 4 sleep environment practices, 28.1% bed sharing and breastfeeding, 11.7% bed sharing and no breastfeeding, 25.1% no bed sharing and back sleep positioning, and 7.8% no bed sharing and no back sleep positioning. Conclusion Examining common patterns of infant sleep and care practices provides improved understanding of how infant sleep recommendations are followed and may inform intervention strategies.",
+   "url": "https://europepmc.org/article/MED/40976581",
+   "year": "2025",
+   "journal": "Pediatrics",
+   "pmid": "40976581",
+   "doi": "10.1542/peds.2024-068557",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42565431",
+   "engine": "europepmc",
+   "title": "Present or absent: risks and protective factors of sudden infant death syndrome (SIDS) in the Zambian context.",
+   "text": "Background Despite a reduction in sudden unexplained infant death (SUID) in high-income countries, the incidence of SUID and the prevalence of its risk and protective factors remain poorly understood in Zambia due to limited research. We aimed to describe the infant sleep positions and sleep environments in an urban Zambian population to gain a better understanding of modifiable risk factors for SUID. Methods We used antenatal, birth, and postnatal data from the Zambian Infant Cohort Study, a prospective birth cohort, to describe infant sleep practices in Chawama, a densely populated peri-urban community in Lusaka, Zambia. In addition to the longitudinal cohort data, we collected cross-sectional data on infant sleep practices and environmental risk factors associated with SUID during the 20-week study visit using a structured questionnaire. Results We collected data from 596 caregivers and 605 infants. Overall, sudden infant death syndrome accounted for 8.3% (n/N = 3/36) of deceased infants. However, given the limited number of cases, this estimate should be interpreted with caution. Only 6.4% of caregivers attained an education beyond secondary school, and a significant proportion of infants (20.2%) had low birth weights, with 10.7% of infants confirmed by ultrasound as preterm. Furthermore, 96.5% of infants were placed to sleep on their side or in a prone position, and 98.2% of infants shared a sleep surface with their caregiver. Breastfeeding, a protective factor, reduced from 99.2% on day six to 43.1 at the 24-week visit. Conclusions Both modifiable (bed-sharing and prone sleep position) and non-modifiable risk factors (low birthweight and prematurity) of SUID are prevalent in this low socioeconomic setting in Zambia. Public health strategies to prevent SUID need to be innovative and culturally congruent in addressing modifiable risks in settings where there is a lack of space.",
+   "url": "https://europepmc.org/article/MED/42565431",
+   "year": "2026",
+   "journal": "Journal of global health",
+   "pmid": "42565431",
+   "doi": "10.7189/jogh.16.04273",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42304324",
+   "engine": "europepmc",
+   "title": "Exploring infant safe sleeping practice in a multicultural setting: findings from the maternal and infant health monitoring system in Abu Dhabi.",
+   "text": "Background Safe infant sleep recommendations are well established in many high-income countries, several of which are multicultural countries. However, less is known about infant sleep practices in non-Western, highly multicultural settings, where, the majority of residents are expatriates from diverse world regions. The United Arab Emirates (UAE) represents a unique pediatric context, with more than 80% of residents being expatriates from over 200 nationalities, and limited national guidance on infant sleep. Methods Using cross-sectional data collected between 2023 and 2024 data from the Abu Dhabi Maternal and Infant Health Monitoring System, we determined the prevalence of five infant sleep practices: (1) back sleep position, (2) separate approved sleep surface, (3) room sharing with an adult without bed sharing, (4) room sharing with bed sharing and (5) no soft objects or loose bedding. We used multivariable logistic regression to estimate the associations between sociodemographic and behavioral factors and each of the infant sleep practices. Results The least prevalent safe sleep practices were using a separate approved sleep surface (8.4%) and avoiding soft bedding (11.5%). Region of origin was associated with all sleep practices. Reported receipt of healthcare-provider advice was infrequent and was not associated with adherence to any sleep practice. Conclusion In a multicultural, high-income setting in the Middle East, adherence to infant safe sleep recommendations is selective and is associated with cultural background. These findings highlight the need for culturally responsive pediatric guidance and suggest that US-derived safe sleep recommendations may require contextual adaptation to improve effectiveness in diverse populations.",
+   "url": "https://europepmc.org/article/MED/42304324",
+   "year": "2026",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "42304324",
+   "doi": "10.1186/s12884-026-09395-5",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42639536",
+   "engine": "europepmc",
+   "title": "Prevalence and Determinants of Bed-Sharing Among Infants and Toddlers in Jeddah, Saudi Arabia: A Cross-Sectional Study.",
+   "text": "Background Bed-sharing is a prevalent but contested sleep practice with important child safety implications. Population-specific data from Saudi Arabia remain limited among children aged up to four years. Objective To determine the prevalence of bed-sharing among infants and toddlers in Jeddah, identify associated factors, and examine its relationship with sleep outcome. Methods This cross-sectional study used consecutive sampling to enrol 437 children aged one month to four years at primary healthcare centres and paediatric clinics affiliated with King Abdulaziz University Hospital, Jeddah, between September 2025 and January 2026. Sleep data, collected using the Brief Infant Sleep Questionnaire-Revised Short Form (BISQ-R-SF), were analysed using the Mann-Whitney U -test, chi-square test, and logistic regression. Results Bed-sharing prevalence was 87.2%. Exclusive breastfeeding was independently associated with lower bed-sharing odds ratios (multivariate OR: 0.44; 95% CI: 0.25-0.80; p = 0.007). The receipt of safe sleep counselling was paradoxically associated with higher odds of bed-sharing (OR: 1.89; 95% CI: 1.03-3.47; p = 0.042). Most sleep parameters were similar between groups; however, the sleep problem score was higher among non-bed-sharing children [median 3 (IQR 2) vs 2 (IQR 2); p = 0.039]. Sleep consolidation improved progressively with age. Conclusion Bed-sharing was highly prevalent among young Saudi children but was not associated with worse sleep outcomes in this cohort; sleep consolidation instead improved with age in both bed-sharing and non-bed-sharing children. Because the cross-sectional design precludes causal inference, counselling should be culturally sensitive, behaviorally grounded, and focused on modifiable risk practices rather than bed-sharing status alone.",
+   "url": "https://europepmc.org/article/MED/42639536",
+   "year": "2026",
+   "journal": "Nature and science of sleep",
+   "pmid": "42639536",
+   "doi": "10.2147/nss.s619514",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42582613",
+   "engine": "europepmc",
+   "title": "Reimagining Safe Sleep: Using Participant-Generated Photography and Community Insight to Address Infant Mortality Inequities in New York City.",
+   "text": "Background Sleep-related infant deaths disproportionately affect Black non-Hispanic families in New York City, representing a critical perinatal health equity issue. Traditional safe sleep messaging can fail to reflect the lived realities of structurally marginalized communities, creating disconnects between clinical recommendations and caregiving practices. Objective To demonstrate how participant-generated photography can reimagine perinatal care by centering Black maternal knowledge in infant safety interventions. Methods We conducted photo-elicitation interviews with 30 Black non-Hispanic mothers of infants aged n = 86 images), which were then used to elicit in-depth interviews exploring decision-making processes and lived experiences. Selected photographs and quotes were incorporated as role-playing scenarios in training sessions with infant home-visiting staff. Results Nearly all photographs depicted sleep environments with multiple risk factors according to traditional guidelines; however, participants demonstrated sophisticated reasoning rooted in love, survival, and contextual safety. Key themes included: (1) multiple caregivers and sleep locations reflecting housing instability and extended family networks; (2) daytime and unplanned sleep driven by work schedules and practical constraints; and (3) knowledge-practice disconnects, where mothers understood clinical recommendations but adapted them to structural realities. When used in staff training, 97% of 165 home visitors and health care staff found these authentic images to be helpful for identifying real-world risks. Conclusions Participant-generated visual methods can transform perinatal care by revealing wisdom embedded in marginalized communities' caregiving practices. Rather than viewing deviations as \"non-compliance,\" this approach illuminates how structural inequities shape infant care and points toward more equitable, community-informed interventions.",
+   "url": "https://europepmc.org/article/MED/42582613",
+   "year": "2026",
+   "journal": "Health equity",
+   "pmid": "42582613",
+   "doi": "10.1177/24731242261475105",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42549357",
+   "engine": "europepmc",
+   "title": "Reconsidering the Complex Role of Inflammation in Sudden Infant Death Syndrome.",
+   "text": "Within sudden infant death syndrome (SIDS) reside several primary phenomena. These include a state of immune immaturity, susceptibility to infection, and an inflammatory state. Most SIDS risk factors increase the risk of infection (prematurity, lack of breastfeeding, low or absent transplacental antibody, ethnicity, genetics, specific gene polymorphisms associated with susceptibility to infection, poverty, etc.). Most SIDS cases display evidence of an inflammatory state (raised inflammatory markers and inflammatory cytokines). The pattern of inflammation is very similar to that observed following vaccination. The complex relationship between reactogenicity and immunogenicity is examined. Under certain circumstances, reactogenicity can cause immune paralysis and may leave a vulnerable infant open to infection and systemic inflammatory response syndrome, leading to shock. This mechanism is explored in this rapid review in the context of the aetiopathogenesis of SIDS.",
+   "url": "https://europepmc.org/article/MED/42549357",
+   "year": "2026",
+   "journal": "Cureus",
+   "pmid": "42549357",
+   "doi": "10.7759/cureus.112019",
+   "pub_types": [
+    "review-article",
+    "Review",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41814244",
+   "engine": "europepmc",
+   "title": "Get Social Media and Risk-Reduction Training (GET SMART) to improve infant safe sleep practices through a mobile text message-delivered video safe sleep intervention for new parents: study protocol for a type 3 hybrid implementation-effectiveness cluster randomized trial in 20 US birth hospitals.",
+   "text": "BACKGROUND: Annually, more than 3500 US infants die suddenly and unexpectedly. Many sudden unexpected infant deaths (SUID) are preventable with greater adherence to safe infant sleep guidelines. There are racial and socioeconomic disparities, both in adherence to these guidelines and in SUID rates. In the original Social Media and Risk-Reduction Training for Infant Care Practices (SMART) study in which 1600 mothers were randomized to receive short educational videos, focused on safe sleep vs. control, those receiving the safe sleep intervention had ~ 10% point higher rates of following safe sleep practices, with elimination of racial and socioeconomic disparities in safe sleep practices. GET SMART (Get Social Media and Risk-Reduction Training), a type 3 hybrid implementation-effectiveness cluster randomized trial, aims to determine optimal strategies to implement this safe sleep intervention in real-world conditions. METHODS: We have recruited 19 US birth hospitals in counties with high SUID rates. After a control phase, hospitals will complete, in a randomized, crossover design, both the “high touch” (HT) implementation strategy used in SMART (hospital staff introduced the program, obtained informed consent, and watched 2 videos with them) and a “low touch” (LT) strategy that uses a direct-to-consumer approach in which mothers use QR codes to sign up for the safe sleep video intervention. Implementation strategies and outcomes are grounded in the Proctor Conceptual Model of Implementation Research. We will compare the impact of the hospital-based HT and LT strategies with regards to differences in penetration (proportion of eligible mothers who sign up), equity of penetration according to income, race and ethnicity, and program cost per mother sign up. Effectiveness outcomes are adherence to 4 safe sleep practices (supine sleep position, sleep location [roomsharing without bedsharing], nonuse of soft bedding, pacifier use) after the 2-month intervention. DISCUSSION: Findings from this implementation-effectiveness study will inform strategies to broadly scale an easily replicated mobile-delivered video safe sleep intervention among groups with historically high rates of SUID. TRIAL REGISTRATION: This trial is registered on ClinicalTrials.gov (NCT06618586), registration date 2024-08-27.",
+   "url": "https://europepmc.org/article/MED/41814244",
+   "year": "2026",
+   "journal": "BMC pediatrics",
+   "pmid": "41814244",
+   "doi": "10.1186/s12887-026-06715-8",
+   "pub_types": [
+    "Clinical Trial Protocol",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41632766",
+   "engine": "europepmc",
+   "title": "Maternal knowledge and practice of safe infant sleep position in South Ethiopia: Implications for preventing sleep-related infant deaths.",
+   "text": "Background Safe infant sleep position practice is crucial for infants from birth to 12 months of age. One of the most important interventions in infancy is choosing the right sleeping position for the baby. The unsafe position of the child while sleeping is associated with sudden infant death Syndrome. However, little is known about the safe infant sleep position practice in Ethiopia. Therefore, this study aimed to assess safe infant sleep position practices among mothers attending child health care services in the Wolaita Zone public hospitals, South Ethiopia, 2024. Methods The study included 569 mothers with infants attending child health care services in public hospitals in the Wolaita Zone. Participants were selected using a systematic sampling method, and data was collected through structured questionnaires administered via interviews. The collected data was checked for completeness, coded, and entered into EpiData version 4.6. Analysis was conducted using the social science statistical package. Descriptive statistics were used to summarize the data, and results were presented through narratives, tables, and figures. Binary logistic regression analysis was employed to identify explanatory variables associated with safe infant sleep position practices. A p-value of ≤0.05 was considered statistically significant. Results A total of 569 study participants were included in this study with a response rate of 99.1%. The safe infant sleeping position practice (back to sleep) in this study was 42.7% [95% CI (38.6%, 46.8)]. Maternal occupation, parity, source information about sleep position, and good knowledge of safe sleep position practice were significantly associated by (AOR = 3.49; 95% CI (1.81, 6.76)), (AOR = 0.39; 95% CI (0.21, 0.74)), (AOR = 4.64; 95% CI (1.77, 12.18)), and (AOR = 2.04; 95% CI (1.22, 3.40)) respectively. Conclusion The study found that over half of participants did not practice safe infant sleeping positions. Factors such as maternal occupation, parity, information sources, and knowledge significantly influenced safe sleep practices. Targeted health education-particularly through antenatal and postnatal care services, as well as community-based awareness campaigns-is recommended to improve maternal knowledge and reduce sleep-related infant deaths.",
+   "url": "https://europepmc.org/article/MED/41632766",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41632766",
+   "doi": "10.1371/journal.pone.0339408",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

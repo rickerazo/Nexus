@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal age\"[tiab] OR \"advanced maternal age\"[tiab] OR \"teenage mother\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (\"Infant Mortality\"[MeSH Terms] OR incidence[tiab] OR trends[tiab] OR \"birth cohort\"[tiab] OR \"linked birth\"[tiab])",
+ "retrieved_at": "2026-12-01T02:01:59.032158Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

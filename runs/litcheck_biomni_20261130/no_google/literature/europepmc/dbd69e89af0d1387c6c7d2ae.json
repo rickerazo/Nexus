@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal education\"[tiab] OR \"educational attainment\"[tiab]) AND (SIDS[tiab] OR SUID[tiab] OR \"sudden unexpected infant death\"[tiab]) AND (\"safe sleep\"[tiab] OR \"bed sharing\"[tiab] OR \"prenatal care\"[tiab] OR disparities[tiab])",
+ "retrieved_at": "2026-12-01T01:48:46.610158Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

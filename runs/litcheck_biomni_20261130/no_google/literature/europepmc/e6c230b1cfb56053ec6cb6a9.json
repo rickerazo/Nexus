@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(alcohol[tiab] OR drinking[tiab]) AND (\"sudden infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (\"systematic review\"[pt] OR \"meta-analysis\"[pt] OR review[tiab] OR meta-analysis[tiab])",
+ "retrieved_at": "2026-12-01T01:42:32.303218Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

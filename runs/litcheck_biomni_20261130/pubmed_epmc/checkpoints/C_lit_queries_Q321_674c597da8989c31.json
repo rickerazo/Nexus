@@ -1,0 +1,25 @@
+{
+ "exposure_terms": [
+  "prematurity",
+  "preterm birth",
+  "preterm",
+  "gestational age",
+  "low birth weight"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "SIDS",
+  "sudden infant death",
+  "sudden unexpected infant death"
+ ],
+ "pubmed": [
+  "(\"Infant, Premature\"[Mesh] OR \"Premature Birth\"[Mesh] OR prematurity[tiab] OR \"preterm birth\"[tiab] OR preterm[tiab] OR \"gestational age\"[tiab]) AND (\"Sudden Infant Death\"[Mesh] OR SIDS[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab])",
+  "(prematurity[tiab] OR \"preterm birth\"[tiab] OR preterm[tiab]) AND (SIDS[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (systematic review[pt] OR meta-analysis[pt] OR review[tiab])",
+  "(\"gestational age\"[tiab] OR \"preterm birth\"[tiab] OR \"low birth weight\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab]) AND (cohort[tiab] OR \"linked birth\"[tiab] OR population-based[tiab])",
+  "(preterm[tiab] OR prematurity[tiab]) AND (SIDS[tiab] OR \"sudden infant death\"[tiab]) AND (\"sleep position\"[tiab] OR prone[tiab] OR \"safe sleep\"[tiab] OR NICU[tiab])"
+ ],
+ "web": [
+  "does preterm birth increase the risk of SIDS",
+  "prematurity and sudden unexpected infant death risk"
+ ]
+}

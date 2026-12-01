@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:30858347",
+   "quote": "SUID risk more than doubled (adjusted odds ratio [aOR] = 2.44; 95% confidence interval [CI] 2.31-2.57) with any maternal smoking during pregnancy",
+   "bears_on": "Directly answers the question for SUID in a US cohort of about 20.7 million births, with dose-response"
+  },
+  {
+   "record_id": "pmid:38684567",
+   "quote": "prenatal maternal smoking [2.25 (95% CI = 1.95-2.60), CE = hi",
+   "bears_on": "Umbrella review of meta-analyses grading prenatal smoking as a SIDS risk factor with high credibility"
+  },
+  {
+   "record_id": "pmid:23219585",
+   "quote": "OR=2.25, 95% CI=2.03-2.50 for prenatal maternal smoking analysis",
+   "bears_on": "Meta-analysis of 35 case-control studies of prenatal smoking and SIDS"
+  },
+  {
+   "record_id": "pmid:41911268",
+   "quote": "Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94)",
+   "bears_on": "Recent US cohort (2017-2021) confirming the association with SUID by timing and intensity"
+  },
+  {
+   "record_id": "pmid:36271297",
+   "quote": "Prenatal smoking increases the risk of Sudden Unexpected Infant Death (SUID).",
+   "bears_on": "Confirms the association with SUID by race and smoking duration"
+  },
+  {
+   "record_id": "pmid:16898673",
+   "quote": "Over 60 studies have examined the relation between maternal smoking during pregnancy and risk of SIDS.",
+   "bears_on": "Meta-analytic review of the large body of consistent evidence"
+  }
+ ],
+ "what_is_known": "Several meta-analyses and an umbrella review find that smoking during pregnancy roughly doubles the risk of SIDS, and the umbrella review grades the evidence as highly suggestive. Very large US birth-cohort studies (2007–2011 and 2017–2021) find about 2.4 times the odds of SUID, with risk rising with the amount smoked and falling when mothers quit.",
+ "what_remains_open": ""
+}

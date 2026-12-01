@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:15082732",
+   "quote": "An increased risk of sudden unexpected death in infancy was reported in 51 studies and 32 of 33 studies reporting graded measures of socioeconomic status showed a dose-response relation",
+   "bears_on": "Systematic review of 52 studies showing that low SES is linked to SUDI, with a dose-response pattern"
+  },
+  {
+   "record_id": "pmid:23823880",
+   "quote": "the poorest neighbourhood income quintile had a higher hazard of neonatal death (adjusted HR 1.24, 95% CI 1.15-1.34), postneonatal death (adjusted HR 1.58, 95% CI 1.41-1.76) and SIDS (adjusted HR 1.83",
+   "bears_on": "Large population-based study (Canada) linking neighbourhood income to SIDS incidence"
+  },
+  {
+   "record_id": "pmid:35385121",
+   "quote": "Higher SDI and income level was associated with lower burden of SIDS",
+   "bears_on": "Global Burden of Disease analysis showing the SES gradient at country level"
+  },
+  {
+   "record_id": "pmid:36511387",
+   "quote": "there is marked variation in SUDI risk by DHB, but this is explained by socio-economic and demographic variation within DHBs",
+   "bears_on": "Population cohort (New Zealand) showing that deprivation explains regional differences in SUDI"
+  },
+  {
+   "record_id": "pmid:34787305",
+   "quote": "The SUID rate increased among those born to women without a bachelor's degree across racial and ethnic groups",
+   "bears_on": "US differences in SUID rates by maternal education"
+  },
+  {
+   "record_id": "pmid:24387772",
+   "quote": "Chi-square and logistic regression analyses confirmed that race and poverty have significant relationships with infant sleep-related deaths",
+   "bears_on": "US case-control study linking poverty to sleep-related infant death"
+  }
+ ],
+ "what_is_known": "Socioeconomic status has a well-established association with SUID/SIDS. A 2004 systematic review of 52 studies found higher risk with lower SES in 51 of them, with a dose-response pattern, and the effect largely held after accounting for maternal smoking and birth weight. Later studies agree: population studies in Canada and New Zealand, a Global Burden of Disease analysis, and US studies all tie lower income, education and area deprivation to higher SUID incidence.",
+ "what_remains_open": ""
+}

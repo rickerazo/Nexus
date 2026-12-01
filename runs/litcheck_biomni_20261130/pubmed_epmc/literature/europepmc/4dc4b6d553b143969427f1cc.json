@@ -1,0 +1,318 @@
+{
+ "engine": "europepmc",
+ "query": "(\"maternal smoking\" OR \"pre-pregnancy\" OR \"maternal obesity\") AND (\"sudden unexpected infant death\" OR SUID OR SIDS) AND (\"population attributable\" OR \"birth cohort\" OR \"linked birth/infant death\" OR \"PRAMS\" OR \"Pregnancy Risk Assessment Monitoring System\")",
+ "retrieved_at": "2026-12-01T02:07:40.089918Z",
+ "total": 470,
+ "results": [
+  {
+   "id": "pmid:41911268",
+   "engine": "europepmc",
+   "title": "Maternal smoking behaviour during pregnancy and the association of Sudden Unexpected Infant Death (SUID): A retrospective cohort study of births in the United States from 2017-2021.",
+   "text": "Background Maternal smoking during pregnancy is a significant risk factor for sudden unexpected infant death (SUID). However, the impact of variations in smoking behaviours, including timing, intensity, and cessation, remains understudied. This study examines the association between maternal smoking and SUID, incorporating detailed categorizations of smoking behaviours. Methods We conducted a population-based, retrospective cohort study of live births in the United States from 2017 to 2021 using the Centre for Disease Control Linked Birth-Infant Death files. Maternal smoking was categorized as non-smoking, pre-pregnancy smoking only, trimester-specific smoking, continuous or discontinuous smoking, and cessation before the third trimester, with stratification by smoking intensity. SUID was defined using ICD-10 codes. Multivariable logistic regression was used to estimate unadjusted (OR) and adjusted odds ratios (aOR) for SUID. Sensitivity analyses examined mediation by gestational age and infant birth weight. Results Heavy continuous smokers had the highest aOR for SUID (372.8 per 100,000 births; aOR 2.81, 95% CI 2.67-2.94), followed by light continuous smokers (395.6 per 100,000 births; aOR 2.47, 95% CI 2.19-2.78) and discontinuous heavy smokers (292.5 per 100,000 births; aOR 2.29, 95% CI 1.72-3.00) compared with non-smokers. Pre-pregnancy-only smokers had the lowest odds of SUID among all smoking categories (light: 188.2 per 100,000 births; aOR 1.77, 95% CI 1.48-2.10; heavy: 152.8 per 100,000 births; aOR 1.61, 95% CI 1.44-1.78). In the sensitivity analysis, the natural indirect effect (NIE) of continuous smoking throughout pregnancy on SUID through gestational age and infant birth weight were insignificant (gestational age: β = 1.01, 95% CI 0.99-1.03, p = 0.28, infant birth weight: β = 1.04, 95% CI 0.99-1.08, p = 0.10). Conclusions Maternal smoking significantly influences SUID, with earlier cessation exhibiting weaker associations. These findings emphasize the importance of early smoking cessation interventions to improve SUID outcomes.",
+   "url": "https://europepmc.org/article/MED/41911268",
+   "year": "2026",
+   "journal": "PloS one",
+   "pmid": "41911268",
+   "doi": "10.1371/journal.pone.0344554",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40976581",
+   "engine": "europepmc",
+   "title": "Patterns of Infant Sleep and Care Practices: 2016-2020.",
+   "text": "Objective The American Academy of Pediatrics (AAP) publishes evidence-based infant sleep recommendations to prevent sudden unexpected infant death (SUID). We defined common patterns of infant sleep and care practices in Illinois and assessed variation in patterns across demographic characteristics. Methods We measured maternal report of AAP recommended practices in the 2016-2020 Illinois Pregnancy Risk Assessment Monitoring System, including breastfeeding greater than or equal to 8 weeks; no maternal smoking; and 4 aspects of the sleep environment for infant sleeping on back, on an approved surface, without items in sleep area, and without bed sharing. We applied nonhierarchical cluster analysis, coupled with knowledge of AAP recommendations, to define 6 mutually exclusive patterns of infant sleep and care practices. We produced weighted prevalence estimates for each individual practice and pattern and examined differences by maternal race and ethnicity, age, parity, education, and socioeconomic status using χ2 tests. Results Prevalence estimates for individual practices ranged from 49.6% for infants sleeping without items in sleep area to 90.8% for not smoking. When examining patterns, only 19.3% of new mothers reported all 6 recommended practices; this pattern varied significantly across all demographics examined. The prevalence of the other 5 patterns were as follows: 8.1% following all 4 sleep environment practices, 28.1% bed sharing and breastfeeding, 11.7% bed sharing and no breastfeeding, 25.1% no bed sharing and back sleep positioning, and 7.8% no bed sharing and no back sleep positioning. Conclusion Examining common patterns of infant sleep and care practices provides improved understanding of how infant sleep recommendations are followed and may inform intervention strategies.",
+   "url": "https://europepmc.org/article/MED/40976581",
+   "year": "2025",
+   "journal": "Pediatrics",
+   "pmid": "40976581",
+   "doi": "10.1542/peds.2024-068557",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41819564",
+   "engine": "europepmc",
+   "title": "Maternal adherence to safe infant sleep recommendations in the USA: trends and disparities from PRAMS 2016-2022.",
+   "text": "Purpose Sleep-related infant deaths in the USA have plateaued despite long-standing evidence-based recommendations for safe sleep. Understanding maternal patterns of adherence and associated disparities is critical to improving infant safety. Using nationally representative Pregnancy Risk Assessment Monitoring System (PRAMS) Phase 8 surveillance data (2016-2022), we estimated adherence to four safe sleep recommendations, examined temporal trends and assessed sociodemographic and behavioural correlates of non-adherence. Methods We analysed 125 931 weighted maternal responses (weighted count: 6 372 445) on infant sleep position, location, surface and bedding. Temporal trends were assessed using log-linear regression and expressed as the average annual percentage change (APC). Disparities were examined using multiple logistic regression, reporting adjusted ORs (AORs) and 95% CIs. Results Adherence was highest for supine sleep position (79.8%; 95% CI 79.4 to 80.2) and lowest for safe bedding (32.8%; 95% CI 32.4 to 33.2). Significant improvements were observed in adherence to safe bedding (APC=11.5%) and safe sleep surfaces (APC=2.8%). Compared with non-Hispanic white mothers, non-Hispanic black mothers had substantially higher odds of unsafe practices, including non-supine position (AOR 3.4; 95% CI 3.2 to 3.7), infant bed-sharing (AOR 2.4; 95% CI 2.3 to 2.6), unsafe sleep surfaces (AOR 1.5; 95% CI 1.4 to 1.6) and loose bedding (AOR 3.6; 95% CI 3.3 to 3.9). Elevated risks were also seen among Hispanic mothers, Medicaid or uninsured, unmarried, smokers and those not receiving healthcare worker advice. Conclusion Maternal adherence to safe sleep recommendations remains low, with persistent sociodemographic disparities. These findings highlight the need for stronger integration of safe sleep counselling within antenatal and postpartum care.",
+   "url": "https://europepmc.org/article/MED/41819564",
+   "year": "2026",
+   "journal": "BMJ paediatrics open",
+   "pmid": "41819564",
+   "doi": "10.1136/bmjpo-2025-004382",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40522659",
+   "engine": "europepmc",
+   "title": "Sudden Unexpected Infant Death Rates and Social Determinants of Health Among Hispanic Infants.",
+   "text": "Importance Sudden unexpected infant death (SUID) is the leading cause of postneonatal mortality, with disparities attributed to social determinants of health (SDOH). SUID in the Hispanic population has received limited attention, despite the fact that one-fourth of US children are Hispanic. Objective To compare SUID rates and risk factors among Hispanic and non-Hispanic infants, and associated interactions among SUID, SDOH, and acculturation. Design, setting, and participants This US nationwide retrospective cohort study used US National Center for Health Statistics (NCHS) linked birth and infant death data, and Pregnancy Risk Assessment Monitoring System (PRAMS) data from 1996 to 2017. All live births (NCHS) or participants (PRAMS) with documented maternal ethnicity were included. Data were analyzed from February to October 2024. Exposure Maternal Hispanic ethnicity. Main outcomes and measures The primary outcome was postneonatal SUID occurring at age 28 to 364 days, as designated by International Classification of Diseases, Ninth Revision codes 798, 799, and 913 (1996-1999), and International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes R95, R99, and W75 (2000-2017). Odds ratios (ORs) were calculated by exposure, and adjusted ORs controlled for risk factors in a multivariable model. Maternal nativity variables associated with race, poverty, local SUID rates, and region of origin were investigated. Subgroup analysis explored the relative association of Hispanic ethnicity with SUID risk factors. Maternally reported risk factors were compared according to Hispanic ethnicity. Results Among 88 067 608 live births (median [IQR] maternal age, 27 [22-32] years; median [IQR] gestational age, 39 [38-40] weeks) and 54 828 SUID deaths, there were 7173 SUID deaths among 19 887 156 Hispanic infants. The SUID rate was lower for Hispanic infants (0.36 deaths per 1000 live births) than for non-Hispanic infants (0.70 deaths per 1000 live births), across essentially all factors analyzed. Overall, Hispanic infants had 33% lower odds of SUID than non-Hispanic infants (adjusted OR, 0.67; 95% CI, 0.65-0.69). Infants of non-US-born Hispanic mothers had lower SUID rates, regardless of race, county-level poverty, local SUID rates, or Hispanic region of origin, except Puerto Rican infants. Altered associations with detrimental and protective factors were found, despite a mixed picture of risk. Conclusions and relevance In this cohort study of SUID in infants born from 1996 to 2017, Hispanic infants had lower SUID rates than non-Hispanic infants, despite adverse SDOH. Risk factors operated differently in Hispanic infants, challenging current conceptualizations of risk. Understanding how risk operates in Hispanic populations can help to better address the mortality burden of SUID.",
+   "url": "https://europepmc.org/article/MED/40522659",
+   "year": "2025",
+   "journal": "JAMA network open",
+   "pmid": "40522659",
+   "doi": "10.1001/jamanetworkopen.2025.15986",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42565431",
+   "engine": "europepmc",
+   "title": "Present or absent: risks and protective factors of sudden infant death syndrome (SIDS) in the Zambian context.",
+   "text": "Background Despite a reduction in sudden unexplained infant death (SUID) in high-income countries, the incidence of SUID and the prevalence of its risk and protective factors remain poorly understood in Zambia due to limited research. We aimed to describe the infant sleep positions and sleep environments in an urban Zambian population to gain a better understanding of modifiable risk factors for SUID. Methods We used antenatal, birth, and postnatal data from the Zambian Infant Cohort Study, a prospective birth cohort, to describe infant sleep practices in Chawama, a densely populated peri-urban community in Lusaka, Zambia. In addition to the longitudinal cohort data, we collected cross-sectional data on infant sleep practices and environmental risk factors associated with SUID during the 20-week study visit using a structured questionnaire. Results We collected data from 596 caregivers and 605 infants. Overall, sudden infant death syndrome accounted for 8.3% (n/N = 3/36) of deceased infants. However, given the limited number of cases, this estimate should be interpreted with caution. Only 6.4% of caregivers attained an education beyond secondary school, and a significant proportion of infants (20.2%) had low birth weights, with 10.7% of infants confirmed by ultrasound as preterm. Furthermore, 96.5% of infants were placed to sleep on their side or in a prone position, and 98.2% of infants shared a sleep surface with their caregiver. Breastfeeding, a protective factor, reduced from 99.2% on day six to 43.1 at the 24-week visit. Conclusions Both modifiable (bed-sharing and prone sleep position) and non-modifiable risk factors (low birthweight and prematurity) of SUID are prevalent in this low socioeconomic setting in Zambia. Public health strategies to prevent SUID need to be innovative and culturally congruent in addressing modifiable risks in settings where there is a lack of space.",
+   "url": "https://europepmc.org/article/MED/42565431",
+   "year": "2026",
+   "journal": "Journal of global health",
+   "pmid": "42565431",
+   "doi": "10.7189/jogh.16.04273",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39073792",
+   "engine": "europepmc",
+   "title": "Maternal Obesity and Risk of Sudden Unexpected Infant Death.",
+   "text": "Importance Rates of maternal obesity are increasing in the US. Although obesity is a well-documented risk factor for numerous poor pregnancy outcomes, it is not currently a recognized risk factor for sudden unexpected infant death (SUID). Objective To determine whether maternal obesity is a risk factor for SUID and the proportion of SUID cases attributable to maternal obesity. Design, setting, and participants This was a US nationwide cohort study using Centers for Disease Control and Prevention National Center for Health Statistics linked birth-infant death records for birth cohorts in 2015 through 2019. All US live births for the study years occurring at 28 weeks' gestation or later from complete reporting areas were eligible; SUID cases were deaths occurring at 7 to 364 days after birth with International Statistical Classification of Diseases, Tenth Revision cause of death code R95 (sudden infant death syndrome), R99 (ill-defined and unknown causes), or W75 (accidental suffocation and strangulation in bed). Data were analyzed from October 1 through November 15, 2023. Exposure Maternal prepregnancy body mass index (BMI; calculated as weight in kilograms divided by height in meters squared). Main outcome and measure SUID. Results Of 18 857 694 live births eligible for analysis (median [IQR] age: maternal, 29 [9] years; paternal, 31 [9] years; gestational, 39 [2] weeks), 16 545 died of SUID (SUID rate, 0.88/1000 live births). After confounder adjustment, compared with mothers with normal BMI (BMI 18.5-24.9), infants born to mothers with obesity had a higher SUID risk that increased with increasing obesity severity. Infants of mothers with class I obesity (BMI 30.0-34.9) were at increased SUID risk (adjusted odds ratio [aOR], 1.10; 95% CI, 1.05-1.16); with class II obesity (BMI 35.0-39.9), a higher risk (aOR, 1.20; 95% CI, 1.13-1.27); and class III obesity (BMI ≥40.0), an even higher risk (aOR, 1.39; 95% CI, 1.31-1.47). A generalized additive model showed that increased BMI was monotonically associated with increased SUID risk, with an acceleration of risk for BMIs greater than approximately 25 to 30. Approximately 5.4% of SUID cases were attributable to maternal obesity. Conclusions and relevance The findings suggest that infants born to mothers with obesity are at increased risk of SUID, with a dose-dependent association between increasing maternal BMI and SUID risk. Maternal obesity should be added to the list of known risk factors for SUID. With maternal obesity rates increasing, research should identify potential causal mechanisms for this association.",
+   "url": "https://europepmc.org/article/MED/39073792",
+   "year": "2024",
+   "journal": "JAMA pediatrics",
+   "pmid": "39073792",
+   "doi": "10.1001/jamapediatrics.2024.2455",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:42458502",
+   "engine": "europepmc",
+   "title": "The impact of postpartum smoking on breastfeeding initiation and duration: racial and ethnic analysis using PRAMS data in a nationally representative sample.",
+   "text": "Objectives To examine the associations between postpartum smoking and breastfeeding initiation and duration by race/ethnicity among U.S. women. Methods Cross-sectional survey weighted data from the 2016-2022 Pregnancy Risk Assessment Monitoring System (PRAMS) were analyzed. Breastfeeding initiation and duration were defined by self-report of ever breastfeeding and breastfeeding duration (weeks), postpartum smoking was any cigarette use in the prior three months. Multivariable logistic regression estimated the adjusted odds of breastfeeding initiation by smoking status. Cox proportional hazards regression quantified the median time to and adjusted hazard of breastfeeding cessation by smoking status. Significant interaction between smoking and race/ethnicity led to stratified analyses. Results Among 203,802 women, 87.9% initiated breastfeeding; 11.0% reported postpartum smoking with highest among American Indian/Alaska Native (AI/AN) women (28.8%) and lowest among Asian women (1.3%). Smoking was associated lower odds of initiation across all groups except Native Hawaiian/Pacific Islanders (NH/PI), with the strongest association among Hispanic women (aOR 0.39; 95% CI, 0.33-0.45) and Asian women (aOR 0.40; 0.25-0.63). In Cox models, smoking was associated with higher hazards of breastfeeding cessation for all groups except NH/PI; the greatest hazards were seen in non-Hispanic White women (aHR 1.90; 95% CI, 1.81-2.00), and AI/AN women (HR 1.82; 1.55-2.13). Median time to cessation was shorter for smokers. Conclusions for practice Postpartum smoking was associated with lower breastfeeding initiation and duration, with persistent racial/ethnic disparities. Culturally tailored interventions integrating smoking cessation support and breastfeeding promotion-including harm reduction strategies for continuing smokers-are essential to advance maternal and infant health equity.",
+   "url": "https://europepmc.org/article/MED/42458502",
+   "year": "2026",
+   "journal": "International breastfeeding journal",
+   "pmid": "42458502",
+   "doi": "10.1186/s13006-026-00871-4",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36464994",
+   "engine": "europepmc",
+   "title": "Risk Factors for Suffocation and Unexplained Causes of Infant Deaths.",
+   "text": "Background Observational studies have improved our understanding of the risk factors for sudden infant death syndrome, but separate examination of risk for sleep-related suffocation and unexplained infant deaths has been limited. We examined the association between unsafe infant sleep practices and sudden infant deaths (sleep-related suffocation and unexplained causes including sudden infant death syndrome). Methods We conducted a population-based case-control study using 2016 to 2017 Centers for Disease Control and Prevention data. Controls were liveborn infants from the Pregnancy Risk Assessment Monitoring System; cases were from the Sudden Unexpected Infant Death Case Registry. We calculated risk factor prevalence among cases and controls and crude and adjusted odds ratios. Results We included 112 sleep-related suffocation cases with 448 age-matched controls and 300 unexplained infant death cases with 1200 age-matched controls. Adjusted odds for sleep-related suffocation ranged from 18.7 (95% confidence interval [CI]: 6.8-51.3) among infants not sharing a room with their mother or caregiver to 1.9 (95% CI: 0.9-4.1) among infants with nonsupine sleep positioning. Adjusted odds for unexplained death ranged from 7.6 (95% CI: 4.7-12.2) among infants not sharing a room with their mother or caregiver to 1.6 (95% CI: 1.1-2.4) among nonsupine positioned infants. Coclusions We confirmed previously identified risk factors for unexplained infant death and independently estimated risk factors for sleep-related suffocation. Significance of associations for suffocation followed similar patterns but was of larger magnitude. This information can be used to improve messaging about safe infant sleep.",
+   "url": "https://europepmc.org/article/MED/36464994",
+   "year": "2023",
+   "journal": "Pediatrics",
+   "pmid": "36464994",
+   "doi": "10.1542/peds.2022-057771",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41774852",
+   "engine": "europepmc",
+   "title": "Neonatal intensive care unit admission among infants born full-term to CDC's COVID-19 Vaccine Pregnancy Registry participants: A matched cohort study.",
+   "text": "To estimate incidence of neonatal intensive care unit (NICU) admission among infants born to women receiving COVID-19 vaccines during pregnancy versus among infants born to unvaccinated women. We matched full-term infants from the United States Centers for Disease Control and Prevention's (CDC) COVID-19 Vaccine Pregnancy Registry (C19VPR) to full-term infants from CDC's Pregnancy Risk Assessment Monitoring System (PRAMS) with participant report of NICU admission available. We used 1:1 convenience sampling to match by maternal age, race, and ethnicity (n = 5,487 pairs). Adjusted incidence ratios (aIR) for NICU admission were calculated using Poisson regression; sensitivity analyses included a state-based match. NICU admission incidence was lower among C19VPR infants than PRAMS infants (7.7% vs 11.3%, aIR: 0.81, 95% CI: 0.65, 0.99). The highest aIR estimate generated through sensitivity analyses was 0.86 (95% CI: 0.67, 1.11). No evidence for an increased risk of NICU admission was found among infants born to vaccinated versus unvaccinated women.",
+   "url": "https://europepmc.org/article/MED/41774852",
+   "year": "2026",
+   "journal": "Human vaccines & immunotherapeutics",
+   "pmid": "41774852",
+   "doi": "10.1080/21645515.2026.2636365",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41372833",
+   "engine": "europepmc",
+   "title": "Mental health and tobacco use as predictors of breastfeeding duration among Virginia mothers.",
+   "text": "Background Breastfeeding offers substantial positive health outcomes for both the mother and infant and has been identified as one of the most effective strategies for promoting infant health; however, the United States falls short in sustained breastfeeding rates. Additionally, with mental health conditions and substance use during pregnancy and the postpartum period affect nearly 1 in every 5 women in the U.S., more research is needed to better understand how these behavioral health factors, along with the co-occurrence of these factors, impact breastfeeding trends. Methods Cross-sectional data from the Virginia Pregnancy Risk Assessment Monitoring System (PRAMS) from 2016 to 2022 were analyzed to assess how maternal mental health and tobacco use before, during, and after pregnancy was associated with breastfeeding duration in Virginia mothers (n = 5,704). Results The simultaneous presence of depression and anxiety symptoms was negatively associated with breastfeeding duration; those who reported both depression and anxiety breastfed their infants nearly three weeks less (M = 10.45, SD = 7.82) than those who reported neither (M = 13.34, SD = 7.76, p Conclusion Enhanced smoking cessation, lactation support, and behavioral health services may be important for promoting breastfeeding among new mothers.",
+   "url": "https://europepmc.org/article/MED/41372833",
+   "year": "2025",
+   "journal": "BMC pregnancy and childbirth",
+   "pmid": "41372833",
+   "doi": "10.1186/s12884-025-08464-5",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41633278",
+   "engine": "europepmc",
+   "title": "COVID-19 vaccination during or just prior to pregnancy and hypertensive disorders of pregnancy.",
+   "text": "Hypertensive disorders of pregnancy (HDP) are leading causes of maternal and fetal morbidity/mortality. To identify potential safety concerns, we evaluated whether COVID-19 vaccination during pregnancy or within 30 days of last menstrual period was associated with self-reported HDP. We also evaluated HDP risk associated with COVID-19 illness during pregnancy. We conducted a matched cohort study using data from the Centers for Disease Control and Prevention's COVID-19 Vaccine Pregnancy Registry (C19VPR; vaccinated) and Pregnancy Risk Assessment Monitoring System (PRAMS; unvaccinated). Participants included nulliparous women with singleton pregnancies ending in livebirth (C19VPR, December 2020-March 2022; PRAMS, 2019-2021). Participants were matched by age group, race/ethnicity, and gestational age at delivery. We estimated relative risk (RR) for self-reported HDP by vaccination status using Poisson regression, adjusting for confounders. We tested for effect modification by vaccine manufacturer and vaccination timing (<20 or ≥ 20 weeks' gestation). Among matched pairs with data on self-reported COVID-19 illness in pregnancy, we estimated risk of HDP by illness status. Of 8030 eligible C19VPR participants, 8024 (99.9%) were matched to a PRAMS participant. Most C19VPR participants delivered in 2021 (98.9%); PRAMS participants delivered predominantly in 2020 (54.5%) and 2019 (17.4%). Adjusted RR for HDP was 1.24 (95% confidence interval [CI]: 1.08, 1.43) among C19VPR versus PRAMS participants. We observed no effect modification. Results of an analysis restricted to matched pairs who delivered in 2021 (n = 2231) were similar. Among matched pairs (n = 4039) with data on COVID-19 illness in pregnancy, adjusted RR for HDP was 1.28 (95%CI: 1.02, 1.60) for those reporting illness compared with no illness. Risk of HDP was higher among COVID-19 vaccinated compared to unvaccinated women; however, the two groups were sampled from different cohorts. Risk was similar to those who reported COVID-19 illness. Given cohort differences, the associations observed cannot be considered causal; updated assessments of HDP risks after illness and vaccination would be useful.",
+   "url": "https://europepmc.org/article/MED/41633278",
+   "year": "2026",
+   "journal": "Vaccine",
+   "pmid": "41633278",
+   "doi": "10.1016/j.vaccine.2026.128268",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36271297",
+   "engine": "europepmc",
+   "title": "Racial differences in the impact of maternal smoking on sudden unexpected infant death.",
+   "text": "Background Prenatal smoking increases the risk of Sudden Unexpected Infant Death (SUID). Whether exposure patterns and associations differ by race requires further study. Objectives Determine if patterns of exposure and associations between SUID and maternal smoking before and during pregnancy differ by race. Methods Using U.S. National Center for Health Statistics linked birth/infant death files 2012-2013, we documented SUID by smoking duration and race. Maternal smoking history: never, pre-pregnancy only, and pre-pregnancy plus first, first, second, or all trimesters. Results Smoking was more common in non-Hispanic White (NHW) than non-Hispanic Black (NHB) mothers and more evident for both in SUID cases. The most common exposure duration is from before and throughout pregnancy (SUID: 78.3% NHW, 66.9% NHB; Survivors: 60.22% and 53.96%, respectively). NHB vs. NHW SUID rates per 1000 live births were 1.07 vs. 0.34 for non-smokers and 3.06 and 1.79 for smokers, ORs trended upward for both with increasing smoking duration. Conclusion Fewer NHB mothers smoked, but both NHB and NHW groups exhibited a dose-response relationship between smoking duration and SUID. The most common duration was from before to the end of pregnancy, suggesting difficulty in quitting and a need for effective interventions.",
+   "url": "https://europepmc.org/article/MED/36271297",
+   "year": "2023",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "36271297",
+   "doi": "10.1038/s41372-022-01516-0",
+   "pub_types": [
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:39932108",
+   "engine": "europepmc",
+   "title": "The Cost of Untreated Perinatal Mood and Anxiety Disorders (PMADs) in Montana: An Economic Analysis of Perinatal Mental Health in a Rural State.",
+   "text": "Background Although extremely common, and with a broad range of associated negative outcomes for both parents and infants, the full impact and cost of perinatal mood and anxiety disorders (PMADs) is under-researched. Rural states, such as Montana, in particular experience gaps in access to mental healthcare and high rates of PMADs, emphasizing a need for an economic analysis of untreated PMADs. To address this gap, a cost analysis of the impact of untreated PMADs in Montana was conducted using 2021 birth data. Methods A cost-of-illness analysis was conducted to estimate the incremental costs of untreated PMADs in Montana. Secondary data sources and peer-reviewed literature were utilized to provide baseline estimates of the prevalence of maternal and birth outcomes in Montana and to estimate the impact of PMADs on these outcomes from the perinatal period through the first year postpartum. Results Using 15% as the PMAD prevalence rate in Montana, the total estimated incremental cost of untreated perinatal mood and anxiety disorders for births in 2021 is about $21.7 million. This is about $12,897 per impacted mother-child pair. Discussion This study provides needed insight into the economic impact of untreated PMADs and highlights the broad range of negative impacts PMADs have on the well-being of parents and infants. This study highlights the importance of providing effective treatment to people experiencing PMADs to improve the health of both parents and their infants and has important policy implications for increased funding and workforce development for the detection and treatment of PMADs.",
+   "url": "https://europepmc.org/article/MED/39932108",
+   "year": "2025",
+   "journal": "Birth (Berkeley, Calif.)",
+   "pmid": "39932108",
+   "doi": "10.1111/birt.12901",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37083949",
+   "engine": "europepmc",
+   "title": "Maternal infections in pregnancy and the risk of sudden unexpected infant death in the offspring in the U.S., 2011-2015.",
+   "text": "Background Infection is thought to play a part in some infant deaths. Maternal infection in pregnancy has focused on chlamydia with some reports suggesting an association with sudden unexpected infant death (SUID). Objectives We hypothesized that maternal infections in pregnancy are associated with subsequent SUID in their offspring. Setting All births in the United States, 2011-2015. Data source Centers for Disease Control and Prevention (CDC) Birth Cohort Linked Birth-Infant Death Data Files. Study design Cohort study, although the data were analysed as a case control study. Cases were infants that died from SUID. Controls were randomly sampled infants that survived their first year of life; approximately 10 controls per SUID case. Exposures Chlamydia, gonorrhea and hepatitis C. Results There were 19,849,690 live births in the U.S. for the period 2011-2015. There were 37,143 infant deaths of which 17,398 were classified as SUID cases (a rate of 0.86/1000 live births). The proportion of the control mothers with chlamydia was 1.7%, gonorrhea 0.2% and hepatitis C was 0.3%. Chlamydia was present in 3.8% of mothers whose infants subsequently died of SUID compared with 1.7% of controls (unadjusted OR = 2.35, 95% CI = 2.15, 2.56; adjusted OR = 1.08, 95% CI = 0.98, 1.19). Gonorrhea was present in 0.7% of mothers of SUID cases compared with 0.2% of mothers of controls (OR = 3.09, (2.50, 3.79); aOR = 1.20(0.95, 1.49)) and hepatitis C was present in 1.3% of mothers of SUID cases compared with 0.3% of mothers of controls (OR = 4.69 (3.97, 5.52): aOR = 1.80 (1.50, 2.15)). Conclusions The marked attenuation of SUID risk after adjustment for a wide variety of socioeconomic and demographic factors suggests the small increase in the risk of SUID of the offspring of mothers with infection with hepatitis C in pregnancy is due to residual confounding.",
+   "url": "https://europepmc.org/article/MED/37083949",
+   "year": "2023",
+   "journal": "PloS one",
+   "pmid": "37083949",
+   "doi": "10.1371/journal.pone.0284614",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:40566322",
+   "engine": "europepmc",
+   "title": "Rural-Urban Disparities in Perinatal Smoking in the United States: Trends and Determinants.",
+   "text": "Objective To examine trends in perinatal smoking across rural and urban areas and investigate whether structural and intermediary health factors explain rural-urban disparities. Methods This cross-sectional study used data from the Pregnancy Risk Assessment Monitoring System (PRAMS) collected between 2009 and 2021 in the United States. Perinatal smoking patterns were based on self-reported smoking before, during, and after pregnancy. Weighted prevalence estimates with 95% confidence intervals (CIs) were calculated for persistent smoking and cessation, stratified by rural-urban residence. Temporal trends were analyzed using logistic regression. Multivariable weighted logistic regression was performed on Phase 8 data (2016-2021) to examine associations between rural-urban status and perinatal smoking patterns, adjusting for maternal age, year of delivery, region, and structural (e.g., education, Tobacco 21 policy) and intermediary (e.g., perinatal stressors) health determinants. All analyses accounted for the complex survey design. Results Although perinatal smoking declined over time, prevalence remained consistently higher among rural mothers. From 2009 to 2021, persistent smoking decreased significantly in both rural and urban areas ( p p = 0.087), with no significant difference by rural-urban status ( p = 0.475). After adjustment, rural women were 45% more likely to smoke persistently than urban women (OR = 1.45, 95% CI: 1.35-1.56) and 26% less likely to quit smoking. Conclusions While perinatal smoking declined overall, rural mothers remained more likely to smoke throughout pregnancy. Structural and intermediary determinants partially explained this persistent rural-urban disparity.",
+   "url": "https://europepmc.org/article/MED/40566322",
+   "year": "2025",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "40566322",
+   "doi": "10.3390/ijerph22060895",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36879656",
+   "engine": "europepmc",
+   "title": "Dose-response association between maternal smoking during pregnancy and the risk of infant death: a nationwide, population-based, retrospective cohort study.",
+   "text": "Background Association of timing and intensity of maternal smoking during pregnancy with all-cause and cause-specific infant death remains inconclusive. We aimed to examine the dose-response association of maternal smoking during each of the three trimesters of pregnancy with all-cause and cause-specific infant death. Methods In this nationwide, population-based, retrospective cohort study, data were extracted from the U.S. National Vital Statistics System, 2015-2019. We included mother-infant pairs after excluding twin or multiple births, newborns with gestation age Findings A total of 13,524,204 mother-infant pairs were included in our analyses. Maternal smoking during the entire pregnancy was associated with infant all-cause death (relative risk [RR] 1.88, 95% confidence interval [95% CI] 1.79-1.97), cause-specific death due to preterm birth (1.57, 1.25-1.98), perinatal conditions excluding preterm birth (1.35, 1.10-1.65), sudden unexpected infant death (2.56, 2.40-2.73), and infection (1.51, 1.20-1.88). The risk of infant all-cause death (RR values from 1.80 to 2.15) and cause-specific infant death by preterm birth (RR values from 1.42 to 1.74), perinatal conditions excluding preterm birth (RR values from 1.46 to 1.53), sudden unexpected infant death (RR values from 2.37 to 3.04), and infection (RR values from 1.48 to 2.69) increased with the intensity of maternal cigarette use during the entire pregnancy from 1-5 to ≥11 cigarettes. Compared with mothers who smoked during their entire pregnancy, those who smoked in the first trimester and then quit smoking in the second or third trimesters of pregnancy had a reduced risk of infant all-cause death (0.71, 0.65-0.78) and sudden unexpected infant death (0.64, 0.57-0.72). Interpretation There was a dose-response association of maternal cigarette use during each of the three trimesters of pregnancy with all-cause and cause-specific infant death. In addition, mothers who are smokers in the first trimester and then quit smoking in the subsequent two trimesters are at decreased risk of infant all-cause mortality and sudden unexpected infant death compared with those who smoked during the entire pregnancy. These findings suggest that there is no safe level of maternal smoking in any trimester of pregnancy and maternal smokers should stop smoking during pregnancy to improve the survival of infants. Funding Youth Team of Humanistic and Social Science and the Innovation Team of the \"Climbing\" Program of Shandong University (20820IFYT1902).",
+   "url": "https://europepmc.org/article/MED/36879656",
+   "year": "2023",
+   "journal": "EClinicalMedicine",
+   "pmid": "36879656",
+   "doi": "10.1016/j.eclinm.2023.101858",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:39595681",
+   "engine": "europepmc",
+   "title": "A Case for a Maternal Culturally Tailored Smoking Cessation Research Agenda.",
+   "text": "Background/objectives Despite national efforts, smoking rates during pregnancy remain high among certain demographics, particularly American Indian/Alaska Native and younger women. This study examines the causal link between maternal smoking, maternal and fetal mortality, and social determinants of health, highlighting disparities faced by Black, Indigenous, and People of Color (BIPOC) and American Indian/Alaskan Native (AIAN) pregnant persons. Methods Data from various sources, including national reports and committee findings, were analyzed to assess trends in maternal smoking, mortality rates, and associated factors. While smoking rates among all groups have declined, disparities persist. Young women, BIPOC, and American Indian/Alaska Native women, and those with lower educational attainment, have higher smoking rates. Black women exhibit significantly higher maternal mortality rates, often linked to cardiac/coronary conditions. Stress, exacerbated by social determinants of health like poverty and housing insecurity, emerges as a key factor driving smoking behavior, particularly among African Americans. The leading causes of pregnancy-related deaths vary by race and ethnicity, with preventability noted in 80% of cases. Perinatal exposure to cigarette smoking is also identified as a leading cause of poor infant health outcomes, emphasizing the importance of addressing smoking behavior during and after pregnancy. Results This report advocates for a comprehensive approach to reducing maternal and fetal mortality rates, with a focus on adapting existing smoking cessation programs to adopt culturally tailored agendas in order to address social and political determinants of health as well as behavioral drivers of tobacco use among pregnant persons.",
+   "url": "https://europepmc.org/article/MED/39595681",
+   "year": "2024",
+   "journal": "International journal of environmental research and public health",
+   "pmid": "39595681",
+   "doi": "10.3390/ijerph21111414",
+   "pub_types": [
+    "brief-report",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38696343",
+   "engine": "europepmc",
+   "title": "Cigarette Smoking Among Pregnant Women During the Perinatal Period: Prevalence and Health Care Provider Inquiries - Pregnancy Risk Assessment Monitoring System, United States, 2021.",
+   "text": "Cigarette smoking during pregnancy increases the risk for pregnancy complications and adverse infant outcomes such as preterm delivery, restricted fetal growth, and infant death. Health care provider counseling can support smoking cessation. Data from the 2021 Pregnancy Risk Assessment Monitoring System were analyzed to estimate the prevalence of smoking before, during, and after pregnancy; quitting smoking during pregnancy; and whether health care providers asked about cigarette smoking before, during, and after pregnancy among women with a recent live birth. In 2021, the prevalence of cigarette smoking was 12.1% before pregnancy, 5.4% during pregnancy, and 7.2% during the postpartum period; 56.1% of women who smoked before pregnancy quit smoking while pregnant. Jurisdiction-specific prevalences of smoking ranged from 3.5% to 20.2% before pregnancy, 0.4% to 11.0% during pregnancy, and 1.0% to 15.1% during the postpartum period. Among women with a health care visit during the associated period, the percentage of women who reported that a health care provider asked about smoking was 73.7% at any health care visit before pregnancy, 93.7% at any prenatal care visit, and 57.3% at a postpartum checkup. Routine assessment of smoking behaviors among pregnant and postpartum women can guide the development and implementation of evidence-based tobacco control measures at the jurisdiction and health care-system level to reduce smoking among pregnant and postpartum women.",
+   "url": "https://europepmc.org/article/MED/38696343",
+   "year": "2024",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "38696343",
+   "doi": "10.15585/mmwr.mm7317a2",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:35620144",
+   "engine": "europepmc",
+   "title": "Maternal Smoking, Alcohol and Recreational Drug Use and the Risk of SIDS Among a US Urban Black Population.",
+   "text": "Background Rates of sudden infant death syndrome (SIDS) are twice as high among Black infants compared to white infants in the US. While the contribution of sleep environment factors to this disparity is known, little is known about the risk of SIDS among Black infants in relation to maternal prenatal smoking, alcohol and drug use as well as infant smoke exposure. Objective To assess the contribution of maternal substance use during pregnancy and the potential interactions with infant bedsharing in a high-risk, urban Black population. Methods The Chicago Infant Mortality Study (CIMS) collected data on 195 Black infants who died of SIDS and 195 controls matched on race, age and birthweight. Risk of SIDS was calculated for maternal smoking, alcohol and drug use, adjusting for potential confounding variables and other risk factors for SIDS. Interactions between these substance use variables and bedsharing were also calculated. Results Infants were more likely to die from SIDS if the mother smoked during pregnancy (aOR 3.90, 95% CI 1.37-3.30) and post-pregnancy (aOR 2.49, 95% CI 1.49-4.19). There was a dose response seen between amount smoked during pregnancy and risk of SIDS. Use of alcohol (aOR 2.89, 95% CI 1.29-6.99), cocaine (aOR 4.78, 95% CI 2.45-9.82) and marijuana (aOR 2.76, 95% CI 1.28-5.93) were associated with increased risk of SIDS. In the final, multivariable model controlling for sociodemographic factors and covariates, maternal smoking (aOR 3.03, 95% CI 1.03-8.88) and cocaine use (aOR 4.65, 95% CI 1.02-21.3) during pregnancy remained significant. There were significant, positive interactions between bedsharing and maternal smoking during pregnancy and post-pregnancy, alcohol use and cocaine use. Conclusion Maternal use of tobacco, alcohol and cocaine during pregnancy is associated with significantly increased risk of SIDS in a Black, urban population. Reducing substance use and eliminating disparities in SIDS, sudden unexpected infant death (SUID) (also known as sudden unexpected death in infancy or SUDI) and infant mortality need to involve more than individual level education, but instead will require a comprehensive examination of the role of social determinants of health as well as a multi-pronged approach to address both maternal and infant health and wellbeing.",
+   "url": "https://europepmc.org/article/MED/35620144",
+   "year": "2022",
+   "journal": "Frontiers in pediatrics",
+   "pmid": "35620144",
+   "doi": "10.3389/fped.2022.809966",
+   "pub_types": [
+    "research-article",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41217753",
+   "engine": "europepmc",
+   "title": "Maternity Care Access and Infant Mortality.",
+   "text": "Importance Infant mortality, ie, death within the first year of life, serves as a critical health indicator. Objective To evaluate the association of maternal residence in counties with no or limited access to maternity care with infant mortality overall and by maternal race and ethnicity and timing of death. Design, setting, and participants This cross-sectional study used cohort-linked birth/infant death records for live births to US residents from 2017 to 2021, collected from the National Center for Health Statistics. Statistical analyses were conducted from July 2024 to June 2025. Exposures Maternity care access by maternal county residence. Care access was categorized as none, low, moderate, or full based on availability of obstetric hospitals and birth centers, ratio of obstetric clinicians to births, and proportion of uninsured women aged 19 to 54 years. Main outcome and measures The association between infant mortality and access to maternity care was assessed using multivariable log-binomial regression. Stratified analyses were conducted by timing of death (neonatal and postneonatal) and maternal race and ethnicity to assess for differences by subgroups. Results A total of 18 682 916 live births were included (maternal age: 5 458 056 [29.2%] aged 30-34 years; maternal race and ethnicity: 4 426 077 [23.7%] Hispanic, 2 711 614 [14.5%] non-Hispanic Black, and 9 600 056 [51.4%] non-Hispanic White). Infant mortality rates (deaths per 1000 live births) increased as access decreased, with the highest rates in no-access counties (6.5 deaths per 10 000 live births) and the lowest in full-access counties (5.2 deaths per 1000 live births). The adjusted model found that infants in no-access counties had higher mortality risk compared with those in full-access counties (adjusted risk ratio, 1.14; 95% CI, 1.10-1.17; P Conclusions and relevance In this population-based cross-sectional study, infants in no-access counties had higher mortality risk than those with full access, persisting regardless of time of death. When examined by race and ethnicity, differences in mortality risk between living in a full access and no access county were observed among White infants only, indicating that unmeasured barriers may limit the protective effect of access for some racial and ethnic groups.",
+   "url": "https://europepmc.org/article/MED/41217753",
+   "year": "2025",
+   "journal": "JAMA network open",
+   "pmid": "41217753",
+   "doi": "10.1001/jamanetworkopen.2025.42831",
+   "pub_types": [
+    "Research Support, Non-U.S. Gov't",
+    "research-article",
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

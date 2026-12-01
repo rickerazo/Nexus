@@ -1,0 +1,20 @@
+{
+  "stage": "C_lit_queries_Q605",
+  "prompt": "c_lit_queries",
+  "system": "You are a research librarian. Before a proposed research question reaches the investigators, you search the literature to find out whether it is already answered. Write the searches a careful reviewer would run to find the studies, reviews and public health guidance that would answer it.\nRules:\n- `exposure_terms`: 1-6 words or short phrases that name the exposure, risk factor or comparison of the question (synonyms included). `outcome_terms`: 1-6 that name its outcome (synonyms and abbreviations included).\n- `pubmed`: 2-4 PubMed queries. Use the field's standard vocabulary, synonyms joined by OR, AND between concepts, quotes for phrases. One query must target the core association alone (exposure AND outcome), without the question's specific angle: if that association is established, the reviews that say so must be found. Others may add the angle (subgroup, time axis, data source, design).\n- `web`: 2 plain-language searches a curious non-specialist would type into a web search engine.\n- Every query must contain at least one of the exposure terms and at least one of the outcome terms, written the same way.\n- Do not search for variable codes or dataset names unless the question is about the dataset itself.",
+  "transcript": [
+    {
+      "attempt": 1,
+      "user": "Proposed research question:\nDoes infant feeding method impact SUID incidence?\n\nContext (how it was proposed):\n- Rationale: Infant feeding methods can influence nutrition and health outcomes.\n- Design: -",
+      "response": "{\"exposure_terms\": [\"breastfeeding\", \"breast feeding\", \"formula feeding\", \"infant feeding\", \"bottle feeding\"], \"outcome_terms\": [\"SUID\", \"sudden infant death\", \"SIDS\", \"sudden unexpected infant death\"], \"pubmed\": [\"(breastfeeding OR \\\"breast feeding\\\"[tiab] OR \\\"Breast Feeding\\\"[Mesh]) AND (SIDS OR \\\"sudden infant death\\\"[tiab] OR \\\"Sudden Infant Death\\\"[Mesh])\", \"(breastfeeding OR \\\"breast feeding\\\"[tiab] OR \\\"formula feeding\\\"[tiab] OR \\\"bottle feeding\\\"[tiab]) AND (SIDS OR \\\"sudden infant death\\\"[tiab]) AND (meta-analysis[pt] OR systematic review[tiab])\", \"(\\\"infant feeding\\\"[tiab] OR breastfeeding OR \\\"formula feeding\\\"[tiab]) AND (SUID OR \\\"sudden unexpected infant death\\\"[tiab]) AND (duration OR exclusive OR dose-response)\", \"(breastfeeding OR \\\"breast feeding\\\"[tiab]) AND (SUID OR SIDS) AND (\\\"bed sharing\\\"[tiab] OR \\\"safe sleep\\\"[tiab] OR recommendations[tiab])\"], \"web\": [\"does breastfeeding reduce risk of SIDS\", \"formula feeding vs breastfeeding sudden infant death SUID risk\"]}",
+      "usage": {
+        "prompt_tokens": 2191,
+        "completion_tokens": 609,
+        "duration_ms": 5621,
+        "served_model": "claude-opus-5-5",
+        "cost_usd_list_price": 0.020931299999999996
+      },
+      "problems": []
+    }
+  ]
+}

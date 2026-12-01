@@ -1,0 +1,302 @@
+{
+ "engine": "pubmed",
+ "query": "(PRAMS[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab] OR SIDS[tiab])",
+ "retrieved_at": "2026-12-01T01:58:44.200455Z",
+ "total": 26,
+ "results": [
+  {
+   "id": "pmid:36464994",
+   "engine": "pubmed",
+   "title": "Risk Factors for Suffocation and Unexplained Causes of Infant Deaths.",
+   "text": "Observational studies have improved our understanding of the risk factors for sudden infant death syndrome, but separate examination of risk for sleep-related suffocation and unexplained infant deaths has been limited. We examined the association between unsafe infant sleep practices and sudden infant deaths (sleep-related suffocation and unexplained causes including sudden infant death syndrome). We conducted a population-based case-control study using 2016 to 2017 Centers for Disease Control and Prevention data. Controls were liveborn infants from the Pregnancy Risk Assessment Monitoring System; cases were from the Sudden Unexpected Infant Death Case Registry. We calculated risk factor prevalence among cases and controls and crude and adjusted odds ratios. We included 112 sleep-related suffocation cases with 448 age-matched controls and 300 unexplained infant death cases with 1200 age-matched controls. Adjusted odds for sleep-related suffocation ranged from 18.7 (95% confidence interval [CI]: 6.8-51.3) among infants not sharing a room with their mother or caregiver to 1.9 (95% CI: 0.9-4.1) among infants with nonsupine sleep positioning. Adjusted odds for unexplained death ranged from 7.6 (95% CI: 4.7-12.2) among infants not sharing a room with their mother or caregiver to 1.6 (95% CI: 1.1-2.4) among nonsupine positioned infants. We confirmed previously identified risk factors for unexplained infant death and independently estimated risk factors for sleep-related suffocation. Significance of associations for suffocation followed similar patterns but was of larger magnitude. This information can be used to improve messaging about safe infant sleep.",
+   "url": "",
+   "year": "2023",
+   "journal": "Pediatrics",
+   "pmid": "36464994",
+   "doi": "10.1542/peds.2022-057771",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38430791",
+   "engine": "pubmed",
+   "title": "Community infant safe sleep and breastfeeding promotion and population level-outcomes: A mixed methods study.",
+   "text": "In the U.S., sudden unexpected infant deaths due to accidental suffocation and strangulation in bed are increasing. Though breastfeeding is a protective factor against sudden unexpected infant death, motivations to breastfeed often couple with unsafe infant sleep practices. Racial/ethnic disparities are present in sudden unexpected infant death, accidental suffocation and strangulation in bed, and breastfeeding. Promoting infant safe sleep and breastfeeding through community-level initiatives could address disparities in related outcomes. Investigate the relationship between community-level strategies and associated state-level outcomes for infant safe sleep and breastfeeding. We employed an intervention mixed methods framework and exploratory sequential design. The qualitative component entailed a hermeneutical phenomenological framework to analyze key informant interview data from seven U.S. community-level providers participating in a practice improvement initiative. The quantitative component entailed descriptively analyzing infant safe sleep and breastfeeding indicators from the 2019 Pregnancy Risk Assessment Monitoring System and Ohio Pregnancy Assessment Survey. Qualitative and quantitative data were linked through embedded integration. We identified two mixed insights: gaps in promotion and outcomes, and persistent disparities between infant safe sleep and breastfeeding promotion and outcomes. Our findings indicate conversational approaches could improve infant safe sleep and breastfeeding promotion, outcomes, and relative disparities. We find that community collaboration is needed to address organizational capacity limitations in promoting infant safe sleep and breastfeeding. Community-level organizations and providers should consider tailoring program offerings and care delivery to include conversational approaches and community collaboration to promote infant safe sleep and breastfeeding and decrease relative disparities in outcomes.",
+   "url": "",
+   "year": "2024",
+   "journal": "Midwifery",
+   "pmid": "38430791",
+   "doi": "10.1016/j.midw.2024.103953",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:11927704",
+   "engine": "pubmed",
+   "title": "Infant sleep placement after the back to sleep campaign.",
+   "text": "The Back to Sleep campaign has been credited with recent declines in the incidence of sudden infant death syndrome. Using survey data for the 1996-1998 birth cohorts, this epidemiologic study examines infant sleep position in a large, population-based sample. Data concerning infant sleep position are drawn from the 1996-1998 Pregnancy Risk Assessment Monitoring System for 15 states. Weighted multiple logistic regression analysis is used to examine correlates of infant sleep position. The prevalence of prone infant sleeping significantly declined between 1996 and 1998 (adjusted odds ratio [AOR] = 0.70; 95% confidence interval [CI] = [0.63, 0.78]). African Americans were more likely than non-Hispanic whites to sleep prone, (AOR = 1.45; 95% CI = 1.33,1.59), and were less likely to sleep supine (AOR = 0.52; 95% CI = 0.48, 0.57). Hispanic/Latinos were less likely overall than non-Hispanic whites to sleep prone (AOR = 0.81; 95% CI = 0.69, 0.95), but were also less likely to sleep supine (AOR = 0.78; 95% CI = 0.69, 0.87). Adherence to sleep position recommended by the American Academy of Pediatrics increased sharply among Hispanic/Latino infants. Very low birth weight infants and infants in larger families were less likely to sleep in the recommended supine position. Infants born between 1001 and 1500 g (AOR = 0.67; 95% CI = 0.57, 0.79), and extremely low birth weight infants between 500 and 1000 g (AOR = 0.57; 95% CI = 0.45, 0.72) were especially unlikely to sleep supine. Infants in households with more than 3 other children (AOR = 1.72; 95% CI = 1.08, 2.74) were more likely to sleep prone. The prevalence of supine infant sleep increased between 1996 and 1998. Low adherence to sleep position recommendations of the American Academy of Pediatrics among African Americans, very low birth weight infants, and infants in large families remain public health concerns.",
+   "url": "",
+   "year": "2002",
+   "journal": "Pediatrics",
+   "pmid": "11927704",
+   "doi": "10.1542/peds.109.4.608",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:33097170",
+   "engine": "pubmed",
+   "title": "Screening and Support for Infant Safe Sleep: A Quality Improvement Project.",
+   "text": "Infant sleep is an anticipatory guidance topic that is discussed frequently at well child checks, starting with the newborn visit. It is challenging to cover a large amount of information in a short visit. This article describes a quality improvement project implemented at a pediatric primary care practice to improve screening for infant safe sleep. The screening form was updated to include questions from the Pregnancy Risk Assessment Monitoring System (PRAMS). This updated screening better captured actual sleeping practices, allowing for more targeted education.",
+   "url": "",
+   "year": "2020",
+   "journal": "Journal of pediatric health care : official publication of National Association of Pediatric Nurse Associates & Practitioners",
+   "pmid": "33097170",
+   "doi": "10.1016/j.pedhc.2020.07.002",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:10550038",
+   "engine": "pubmed",
+   "title": "Progress in reducing risky infant sleeping positions--13 states, 1996-1997.",
+   "text": "Sudden infant death syndrome (SIDS) is one of the leading causes of postneonatal mortality in the United States. To reduce the risk for SIDS, the American Academy of Pediatrics (AAP) recommends that all healthy babies be placed to sleep on their backs. In 1994, a national \"Back-to-Sleep\" education campaign was begun to encourage health-care providers and the public to adopt a back or side sleeping position for all infants. To assess the response to these recommendations, CDC analyzed population-based data on infant sleeping positions during 1996 and 1997 from 13 states participating in the Pregnancy Risk Assessment Monitoring System (PRAMS). This report summarizes the results of that analysis and indicates that from 1996 to 1997 placement of infants in the stomach sleeping position declined significantly in four states and placement of infants in the back sleeping position increased significantly in nine states. However, the percentage of infants placed on their stomachs continued to differ by state, maternal demographics, and type of insurance coverage.",
+   "url": "",
+   "year": "1999",
+   "journal": "MMWR. Morbidity and mortality weekly report",
+   "pmid": "10550038",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:29129035",
+   "engine": "pubmed",
+   "title": "Trends and Factors Associated with Breastfeeding and Infant Sleep Practices in Georgia.",
+   "text": "Breastfeeding benefits both infant and mother, including reducing the risk of Sudden Infant Death Syndrome (SIDS). To further reduce risk of SIDS, the American Academy of Pediatrics recommends infants sleep on their backs on a separate sleep surface. Our objective was to describe trends and factors associated with breastfeeding and infant sleep practices in Georgia. Pregnancy Risk Assessment Monitoring System 2004-2013 data were obtained from the Georgia Department of Public Health. Chi square tests for trends were utilized to determine whether there were significant linear trends in breastfeeding and infant sleep overtime and by survey phase. After exclusions, 4643 cases remained for analysis. From 2004 to 2013, there was a slight (insignificant) decrease in breastfeeding initiation, with the highest proportion in 2010 (79.9%) and the lowest in 2013 (66.9%). Rates of exclusive breastfeeding increased significantly from 2004 (31.3%) to 2013 (81.7%). During that time, the proportion of infants being placed back to sleep slightly decreased (though not significantly), from 59.7 to 48.9%. The proportion of mothers who reported never bed-sharing increased significantly from 26.7 to 45.1% over this period. The decreasing breastfeeding initiation rates in Georgia diverge from national upward trends, however, exclusive breastfeeding rates by survey phase were slightly higher than national trends. Our results suggest the need for targeted education and support for breastfeeding and safe sleep practices. State-level trends data on breastfeeding and infant sleep practices provide valuable information for state-level public health professionals and policy makers, health care providers, and breastfeeding and safe sleep advocates.",
+   "url": "",
+   "year": "2018",
+   "journal": "Journal of community health",
+   "pmid": "29129035",
+   "doi": "10.1007/s10900-017-0442-4",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:18794008",
+   "engine": "pubmed",
+   "title": "Economic antecedents of prone infant sleep placement among black mothers.",
+   "text": "Black infants die from sudden infant death syndrome at twice the incidence observed among non-Hispanic white infants. Explanations for this disparity include a two-fold greater prevalence of prone (i.e., stomach) infant sleep placement among black caregivers. I test the hypothesis that the contraction of state economies may contribute to this disparity by increasing the risk of prone infant sleep placement among black mothers. I retrieved data from the Bureau of Labor Statistics employment series and 33,518 black mothers in 26 states participating in the 1996-2002 Pregnancy Risk Assessment Monitoring System. I use weighted multivariable analyses to control for individual characteristics and state and time trends. Black mothers exhibit an elevated risk of reporting prone placement one month following statewide declines in employment (adjusted odds ratio for a one percent decline = 1.11, 95% CI 1.01 to 1.22). This risk remains elevated after control for individual variables. In contrast, I find no association between the economy and prone placement among white mothers. Statewide economic decline may reduce adherence to the recommended non-prone infant sleep position among black, but not white, mothers. Additional research among black caregivers should determine which mechanisms connect economic downturns to prone infant sleep placement.",
+   "url": "",
+   "year": "2008",
+   "journal": "Annals of epidemiology",
+   "pmid": "18794008",
+   "doi": "10.1016/j.annepidem.2008.07.001",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:19478726",
+   "engine": "pubmed",
+   "title": "Trends in smoking before, during, and after pregnancy - Pregnancy Risk Assessment Monitoring System (PRAMS), United States, 31 sites, 2000-2005.",
+   "text": "Smoking among nonpregnant women contributes to reduced fertility, and smoking during pregnancy is associated with delivery of preterm infants, low infant birthweight, and increased infant mortality. After delivery, exposure to secondhand smoke can increase an infant's risk for respiratory tract infections and for dying of sudden infant death syndrome. During 2000-2004, an estimated 174,000 women in the United States died annually from smoking-attributable causes, and an estimated 776 infants died annually from causes attributed to maternal smoking during pregnancy. 2000-2005. The Pregnancy Risk Assessment Monitoring System (PRAMS) was initiated in 1987 and is an ongoing state- and population-based surveillance system designed to monitor selected maternal behaviors and experiences that occur before, during, and after pregnancy among women who deliver live-born infants in the United States. Self-reported questionnaire data are linked to selected birth certificate data and are weighted to represent all women delivering live infants in the state. Self-reported smoking data were obtained from the PRAMS questionnaire and birth certificates. This report provides data on trends (aggregated and site-specific estimates) of smoking before, during, and after pregnancy and describes characteristics of female smokers during these periods. For the study period 2000-2005, data from 31 PRAMS sites (Alabama, Alaska, Arkansas, Colorado, Florida, Georgia, Hawaii, Illinois, Louisiana, Maine, Maryland, Michigan, Minnesota, Mississippi, Montana, Nebraska, New Jersey, New Mexico, New York, New York City, North Carolina, North Dakota, Ohio, Oklahoma, Oregon, Rhode Island, South Carolina, Utah, Vermont, Washington, and West Virginia) were included in this report. All 31 sites have met the Healthy People 2010 (HP 2010) objective of increasing the percentage of pregnant smokers who stop smoking during pregnancy to 30%; site-specific quit rates in 2005 ranged from 30.2% to 61.0%. However, none of the sites achieved the HP 2010 objective of reducing the prevalence of prenatal smoking to 1%; site-specific prevalence of smoking during pregnancy in 2005 ranged from 5.2% to 35.7%. During 2000--2005, two sites (New Mexico and Utah) experienced decreasing rates for smoking before, during, and after pregnancy, and two sites (Illinois and New Jersey) experienced decreasing rates during pregnancy only. Three sites (Louisiana, Ohio, and West Virginia) had increases in the rates for smoking before, during, and after pregnancy, and Arkansas had increases in rates before pregnancy only. For the majority of sites, smoking rates did not change over time before, during, or after pregnancy. For 16 sites (Alaska, Arkansas, Colorado, Florida, Hawaii, Illinois, Maine, Nebraska, New Mexico, New York [excluding New York City], North Carolina, Oklahoma, South Carolina, Utah, Washington, and West Virginia) for which data were available for the entire 6-year study period, the prevalence of smoking before pregnancy remained unchanged, with approximately one in five women (from 22.3% in 2000 to 21.5% in 2005) reporting smoking before pregnancy. The prevalence of smoking during pregnancy declined (p = 0.01) from 15.2% in 2000 to 13.8% in 2005, and the prevalence of smoking after delivery declined (p = 0.04) from 18.1% in 2000 to 16.4% in 2005. The results indicate that efforts to reduce smoking prevalence among female smokers before pregnancy have not been effective; however, efforts targeting pregnant women have met some success as rates have declined during pregnancy and after delivery. Current tobacco-control efforts and smoking-cessation efforts targeting pregnant women are not sufficient to reach the HP 2010 objective of reducing prevalence of smoking during pregnancy. The data provided in this report are important for developing, monitoring, and evaluating state tobacco-control policies and programs to reduce smoking among female and pregnant smokers. States can reduce smoking before, during, and after pregnancy through sustained and comprehensive tobacco-control efforts (e.g., smoke-free policies and tobacco excise taxes). Health-care providers should increase efforts to assess the smoking status of their patients and offer effective smoking-cessation interventions to every female or pregnant smoker to whom they provide health-care services.",
+   "url": "",
+   "year": "2009",
+   "journal": "Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 2002)",
+   "pmid": "19478726",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34116653",
+   "engine": "pubmed",
+   "title": "State-level trends in sudden unexpected infant death and immunization in the United States: an ecological study.",
+   "text": "Sudden unexpected infant death (SUID) continues to be a major contributor to infant mortality in the United States. The objective was to analyze time trends in SUID and their association with immunization coverage. The number of deaths and live births per year and per state (1992-2015) was obtained from the Centers for Disease Control and Prevention (CDC). We calculated infant mortality rates (i.e., deaths below one year of age) per 1000 live births for SUID. We obtained data on immunization in children aged 19-35 months with three doses or more of diphtheria-tetanus-pertussis (3+ DTP), polio (3+ Polio), and Haemophilus influenzae type b (3+ Hib) as well as four doses or more of DTP (4+ DTP) from the National Immunization Survey, and data on infant sleep position from the Pregnancy Risk Assessment Monitoring System (PRAMS) Study. Data on poverty and race were derived from the Current Population and American Community Surveys of the U.S. Census Bureau. We calculated mean SUID mortality rates with 95% confidence interval (CI) as well as the annual percentage change using breakpoint analysis. We used Poisson regression with random effects to examine the dependence of SUID rates on immunization coverage, adjusting for sleep position and poverty (1996-2015). In a second model, we additionally adjusted for race (2000-2015). Overall, SUID mortality decreased in the United States. The mean annual percent change was - 9.6 (95% CI = - 10.5, - 8.6) between 1992 and 1996, and - 0.3 (95% CI = - 0.4, - 0.1) from 1996 onwards. The adjusted rate ratios for SUID mortality were 0.91 (95% CI = 0.80, 1.03) per 10% increase for 3+ DTP, 0.88 (95% CI = 0.83, 0.95) for 4+ DTP, 1.00 (95% CI = 0.90, 1.10) for 3+ polio, and 0.95 (95% CI = 0.89, 1.02) for 3+ Hib. After additionally adjusting for race, the rate ratios were 0.76 (95% CI = 0.67, 0.85) for 3+ DTP, 0.83 (95% CI = 0.78, 0.89) for 4+ DTP, 0.81 (95% CI = 0.73, 0.90) for 3+ polio, and 0.94 (95% CI = 0.88, 1.00) for 3+ Hib. SUID mortality is decreasing, and inversely related to immunization coverage. However, since 1996, the decline has slowed down.",
+   "url": "",
+   "year": "2021",
+   "journal": "BMC pediatrics",
+   "pmid": "34116653",
+   "doi": "10.1097/PAF.0b013e3181fe33bd",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:27747680",
+   "engine": "pubmed",
+   "title": "Using surveillance data to inform a SUID reduction strategy in Massachusetts.",
+   "text": "Non-supine infant sleep positions put infants at risk for sudden unexpected infant death (SUID). Disparities in safe sleep practices are associated with maternal income and race/ethnicity. The Special Supplemental Nutrition Program for Women, Infants and Children (WIC) is a nutrition supplement program for low-income (≤185% Federal Poverty Level) pregnant and postpartum women. Currently in Massachusetts, approximately 40% of pregnant/postpartum women are WIC clients. To inform the development of a SUID intervention strategy, the Massachusetts Department of Public Health (MDPH) investigated the association between WIC status and infant safe sleep practices among postpartum Massachusetts mothers using data from the Pregnancy Risk Assessment Monitoring System (PRAMS) survey. PRAMS is an ongoing statewide health surveillance system of new mothers conducted by the MDPH in collaboration with the Centers for Disease Control and Prevention (CDC). PRAMS includes questions about infant sleep position and mothers' prenatal WIC status. Risk Ratio (RR) and 95 percent confidence intervals (CI) were calculated for infant supine sleep positioning by WIC enrollment, yearly and in aggregate (2007-2010). The aggregate (2007-2010) weighted sample included 276,252 women (weighted n ≈ 69,063 women/year; mean survey response rate 69%). Compared to non-WIC mothers, WIC mothers were less likely to usually or always place their infants in supine sleeping positions [RR = 0.81 (95% CI: 0.80, 0.81)]. Overall, significant differences were found for each year (2007, 2008, 2009, 2010), and in aggregate (2007-2010) by WIC status. Massachusetts WIC mothers more frequently placed their babies in non-supine positions than non-WIC mothers. While this relationship likely reflects the demographic factors associated with safe sleep practices (e.g., maternal income and race/ethnicity), the finding informed the deployment of an intervention strategy for SUID prevention. Given WIC's statewide infrastructure and the large proportion of pregnant/postpartum women in Massachusetts that are enrolled in WIC, a WIC-based safe sleep intervention may be an effective SUID reduction strategy with potential national application.",
+   "url": "",
+   "year": "2014",
+   "journal": "Injury epidemiology",
+   "pmid": "27747680",
+   "doi": "10.1001/jama.283.16.2135",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:40976581",
+   "engine": "pubmed",
+   "title": "Patterns of Infant Sleep and Care Practices: 2016-2020.",
+   "text": "The American Academy of Pediatrics (AAP) publishes evidence-based infant sleep recommendations to prevent sudden unexpected infant death (SUID). We defined common patterns of infant sleep and care practices in Illinois and assessed variation in patterns across demographic characteristics. We measured maternal report of AAP recommended practices in the 2016-2020 Illinois Pregnancy Risk Assessment Monitoring System, including breastfeeding greater than or equal to 8 weeks; no maternal smoking; and 4 aspects of the sleep environment for infant sleeping on back, on an approved surface, without items in sleep area, and without bed sharing. We applied nonhierarchical cluster analysis, coupled with knowledge of AAP recommendations, to define 6 mutually exclusive patterns of infant sleep and care practices. We produced weighted prevalence estimates for each individual practice and pattern and examined differences by maternal race and ethnicity, age, parity, education, and socioeconomic status using χ2 tests. Prevalence estimates for individual practices ranged from 49.6% for infants sleeping without items in sleep area to 90.8% for not smoking. When examining patterns, only 19.3% of new mothers reported all 6 recommended practices; this pattern varied significantly across all demographics examined. The prevalence of the other 5 patterns were as follows: 8.1% following all 4 sleep environment practices, 28.1% bed sharing and breastfeeding, 11.7% bed sharing and no breastfeeding, 25.1% no bed sharing and back sleep positioning, and 7.8% no bed sharing and no back sleep positioning. Examining common patterns of infant sleep and care practices provides improved understanding of how infant sleep recommendations are followed and may inform intervention strategies.",
+   "url": "",
+   "year": "2025",
+   "journal": "Pediatrics",
+   "pmid": "40976581",
+   "doi": "10.1016/j.jpeds.2017.06.069",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:24196750",
+   "engine": "pubmed",
+   "title": "Trends in smoking before, during, and after pregnancy--Pregnancy Risk Assessment Monitoring System, United States, 40 sites, 2000-2010.",
+   "text": "Smoking during pregnancy increases the risk for complications such as fetal growth restriction, preterm delivery, and infant death. In 2002, 5%-8% of preterm deliveries, 13%-19% of term infants with growth restriction, 5%-7% of preterm-related deaths, and 23%-34% of deaths from sudden infant death syndrome were attributable to prenatal smoking in the United States. 2000-2010. The Pregnancy Risk Assessment Monitoring System (PRAMS) was initiated in 1987 and is an ongoing state- and population-based surveillance system designed to monitor selected maternal behaviors and experiences that occur before, during, and after pregnancy among females who deliver live-born infants in the United States. Self-reported questionnaire data are linked to selected birth certificate data and are weighted to represent all women delivering live infants in the state. Self-reported smoking data were obtained from the PRAMS questionnaire and birth certificates. This report provides data on trends (aggregated and site-specific estimates) in smoking before, during, and after pregnancy from 40 PRAMS sites during 2000-2010. For the majority of sites, smoking prevalence before, during, or after pregnancy did not change over time. During 2000-2010, smoking prevalence decreased in three sites (Minnesota, New York state, and Utah) for all three measures and in eight sites (Colorado, Illinois, New Jersey, New Mexico, New York City, Washington, Wisconsin and Wyoming) for one or two of the measures. Smoking prevalence increased for all three measures in three sites (Louisiana, Mississippi, and West Virginia); an increase in prevalence before pregnancy (only) occurred in Oklahoma, and an increase during and after pregnancy occurred in Maine. For a subgroup of 10 sites for which data were available for the entire 11-year study period (Alaska, Arkansas, Colorado, Hawaii, Maine, Nebraska, Oklahoma, Utah, Washington, and West Virginia), the prevalence of smoking before pregnancy remained unchanged, with approximately one in five women reporting smoking before pregnancy (23.6% in 2000 to 24.7% in 2010). The prevalence of smoking during pregnancy decreased (p = 0.04; linear trend assessed with logistic regression) from 13.3% in 2000 to 12.3% in 2010, and the prevalence of smoking after delivery decreased (p<0.01) from 18.6% in 2000 to 17.2% in 2010. The results indicate that efforts to reduce smoking prevalence among female smokers before pregnancy have not been effective; however, tobacco-control efforts have been minimally effective in reducing smoking prevalence during and after pregnancy. Current tobacco-control efforts in most sites might be insufficient to reach national objectives related to reducing prevalence of smoking during pregnancy. States with no change in or increasing smoking prevalence before, during, and after pregnancy can help reduce prevalence through sustained and comprehensive tobacco-control efforts (e.g., mass media campaigns, coverage of tobacco cessation, 100% smoke-free policies, and tobacco excise taxes).",
+   "url": "",
+   "year": "2013",
+   "journal": "Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 2002)",
+   "pmid": "24196750",
+   "doi": null,
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:27171759",
+   "engine": "pubmed",
+   "title": "Supine sleep positioning in preterm and term infants after hospital discharge from 2000 to 2011.",
+   "text": "Supine sleep positioning (SSP) has been shown to reduce the risk of sudden infant death syndrome (SIDS) and preterm infants are at higher risk for SIDS. Population-based estimates of SSP are lacking for the preterm population. The objectives of this study are: (1) compare the prevalence of SSP after hospital discharge for preterm and term infants in the United States; and (2) assess racial/ethnic disparities in SSP for preterm and term infants. We analyzed the 2000 to 2011 data from the Pregnancy Risk Assessment Monitoring System of Centers for Disease Control and Prevention from 35 states. We measured prevalence of SSP by preterm and term gestational age (GA) categories. We calculated adjusted prevalence ratios (APR) to evaluate the likelihood of SSP for each GA category compared with term infants and the likelihood of SSP for non-Hispanic black (NHB) and Hispanic infants compared with non-Hispanic white (NHW) infants. Prevalence of SSP varied by GA: ⩽27, 59.7%; 28 0/7 to 33 6/7, 63.7%; 34 0/7 to 36 6/7 (late preterm), 63.6%; and 37 0/7 to 42 6/7 (term) weeks, 66.8% (P<0.001). In the adjusted analyses, late preterm infants were slightly less likely to be placed in SSP compared with term infants (APR: 0.96, confidence interval: 0.95 to 0.98). There were racial/ethnic disparities in SSP for all GA categories when NHB and Hispanic infants were compared with NHW infants. All infants had suboptimal adherence to SSP indicating a continued need to better engage families about SSP. Parents of late preterm infants and families of NHB and Hispanic infants will also require greater attention given their decreased likelihood of SSP.",
+   "url": "",
+   "year": "2016",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "27171759",
+   "doi": "10.1038/jp.2016.80",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:41191224",
+   "engine": "pubmed",
+   "title": "Variability of Safe Sleep Practices Among Missouri PRAMS Participants 2016-2022.",
+   "text": "INTRODUCTION: Public health efforts have led to a decline in infant sleep-related deaths since 1990. Yet 3,700 infant sleep-related deaths occurred in the United States (U.S) in 2022, including sudden infant death syndrome (SIDS), accidental suffocation in bed, and other unknown causes. Understanding variances in maternal characteristics and the influence on infant sleep practices, may allow for the use of targeted interventions to assist in addressing preventable infant deaths. OBJECTIVE: This study aims to identify demographic groups among mothers in the 2016–2022 Missouri PRAMS cohort, self-reported information about infant safe sleep practices and their likelihood of adherence to safe sleep guidelines. METHODS: Mothers who answered the infant sleep questions in the phase 8 PRAMS questionnaire were included in the sample. A scoring system was created to assess adherence to the American Academy of Pediatrics recommendations for infant safe sleep. Associations with maternal demographic characteristics and healthcare provider advice for safe sleep practice were analyzed. Multiple linear regression models were computed using the continuous safe sleep variable, including and excluding back-to-sleep provider recommendation and breastfeeding status. RESULTS: Most mothers (49.2%) reported always/almost always practicing infant safe sleep recommendations. Those significantly less likely to adhere included those who reported not being married (36.3%), < 20 years of age (30.3%), never breastfed (43.8%), living in a rural area (42.5%), and attaining less than a high school diploma (33.3%). Provider advice for “back to sleep” was a significant predictor for safe sleep score across regression models, along with marital status, education, and regional residence. DISCUSSION: Understanding the demographic characteristics of mothers who reported less likely practicing safe sleep habits can allow providers and public health messaging to modify their messaging for an impactful change in reducing infant mortality. It is evident from this study that widespread messaging to all mothers is essential. Results show that most mothers of infants report receiving safe sleep education, yet a significant number report not following the guidelines. Future public health efforts to promote safe sleep need to focus on incorporating ways to encourage a change in behavior by understanding perceived barriers and social norms around infant sleep practices. LIMITATIONS: Declining response rate among PRAMS participants’ unwillingness or inability to respond to the survey is a limiting factor to this study. Self-reporting information may lead to answers based on what is socially acceptable rather than the truth.",
+   "url": "",
+   "year": "2026",
+   "journal": "Maternal and child health journal",
+   "pmid": "41191224",
+   "doi": "10.1007/s10995-025-04188-2",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:16199682",
+   "engine": "pubmed",
+   "title": "Bedsharing and maternal smoking in a population-based survey of new mothers.",
+   "text": "Sudden infant death syndrome (SIDS) remains the number 1 cause of postneonatal infant death. Prone infant sleep position and maternal smoking have been established as risk factors for SIDS mortality. Some studies have found that bedsharing is associated with SIDS, but, to date, there is only strong evidence for a risk among infants of smoking mothers and some evidence of a risk among young infants of nonsmoking mothers. Despite the lack of convincing scientific evidence, bedsharing with nonsmoking mothers remains controversial. In some states, nonsmoking mothers are currently being told that they should not bedshare with their infants, and mothers of infants who died of SIDS are told that they caused the death of their infant because they bedshared. The objective of this study was to explore the relationship between maternal smoking and bedsharing among Oregon mothers to explore whether smoking mothers, in contrast to nonsmoking mothers, are getting the message that they should not bedshare. Oregon Pregnancy Risk Assessment Monitoring System surveys a stratified random sample, drawn from birth certificates, of women after a live birth. Hispanic and non-Hispanic black, non-Hispanic Asian/Pacific Islander and non-Hispanic American Indian/Alaskan Native women, and non-Hispanic white women with low birth weight infants are oversampled to ensure sufficient numbers for stratified analysis. The sample then was weighted to reflect Oregon's population. In 1998-1999, 1867 women completed the survey (73.5% weighted response). The median time from birth to completion of the survey was 4 months. Women were asked whether they shared a bed with their infant \"always,\" \"almost always,\" \"sometimes,\" or \"never.\" Frequent bedsharing was defined as \"always\" or \"almost always\"; infrequent was defined as \"sometimes\" or \"never.\" Of all new mothers, 35.2% reported bedsharing frequently (always: 20.5%; almost always: 14.7%) and 64.8% infrequently (sometimes: 41.4%; never: 23.4%). Bedsharing among postpartum smoking mothers was 18.8% always, 12.6% almost always, 45.1% sometimes, and 23.6% never; this was not statistically different from among nonsmoking mothers. Results for prenatal smokers were similar. When stratified by race/ethnicity, there was no association between smoking and bedsharing in any racial or ethnic group. In univariable and multivariable logistic regression, there were no statistical differences in frequent or any bedsharing among either prenatal or postpartum smoking mothers compared with nonsmokers; the adjusted odds ratio for postpartum smokers who frequently bedshared was 0.73 (95% confidence interval [CI]: 0.42-1.25) and for any bedsharing was 1.05 (95% CI: 0.57-1.94). Results for prenatal smoking were similar. This is the first US population-based study to look at the prevalence of bedsharing among smoking and nonsmoking mothers. Bedsharing is common in Oregon, with 35.2% of mothers in Oregon reporting frequently bedsharing and an additional 41.4% sometimes bedsharing. There was no significant association between smoking and bedsharing for either prenatal or postpartum smokers among any racial or ethnic group. Smoking mothers were as likely to bedshare as nonsmoking mothers. The frequency of bedsharing in Oregon was similar to estimates from other sources. Our study has the advantage of being a population-based sample drawn from birth certificates, weighted for nonresponse. Although a number of case series have raised concerns about the safety of mother-infant bedsharing, even among nonsmoking mothers, this has not yet been confirmed by careful, controlled studies. There have been 9 large-scale case-control studies of the relationship between bedsharing and SIDS. Three case-control studies did not stratify by maternal smoking status, but found no increased risk for SIDS. Six case control studies reported results stratified by maternal smoking status: 1 study, while asserting an association, provided an unexplained range of univariable odds ratios without CIs; 3 found no increased risk for older infants of nonsmoking mothers; and 2 found a risk only for infants <8-11 weeks of age. Despite the preponderance of evidence that bedsharing by nonsmoking mothers does not increase the risk for SIDS among older infants, the recent specter of bedsharing as a cause of SIDS, based on uncontrolled case series and medical examiners' anecdotal experience, has led some medical examiners to label a death \"suffocation\" or \"overlay asphyxiation\" simply because the infant was bedsharing at the time of death. This \"diagnostic drift\" may greatly complicate future studies of the relationship between bedsharing and SIDS. Epidemiologic evidence shows that there is little or no increased risk for SIDS among infants of nonsmoking mothers but increased risk among infants of smoking mothers and younger infants of nonsmoking mothers. It seems prudent to discourage bedsharing among all infants <3 months old. Young infants brought to bed to be breastfed should be returned to a crib when finished. It would be worthwhile for other researchers to reanalyze their previous data to evaluate the consistency of the interaction of young infant age and bedsharing. Large controlled studies that include infants who are identified as dying from SIDS, asphyxia, suffocation, and sudden unexplained infant death, analyzed separately and in combination, are needed to resolve this and other issues involving bedsharing, including the problem of diagnostic drift. Recommendations must be based on solid scientific evidence, which, to date, does not support the rejection of all bedsharing between nonsmoking mothers and their infants. Cribs should be available for those who want to use them. Nonsmoking mothers should not be pressured to abstain from bedsharing with their older infants; they should be provided with accurate, up-to-date scientific information. Infants also should not co-sleep with nonparents. In Oregon, if not elsewhere, the message that smoking mothers should not bedshare is not being disseminated effectively. Because it is not known whether the risk caused by smoking is associated with prenatal smoking, postpartum smoking, or both, bedsharing among either prenatal or postpartum smokers should be strongly discouraged. Much more public and private effort must be made to inform smoking mothers, in culturally competent ways, of the very significant risks of mixing bedsharing and smoking. Public health practitioners need to find new ways to inform mothers and providers that smoking mothers should not bedshare and that putting an infant of a nonsmoking mother to sleep in an adult bed should be delayed until 3 months of age.",
+   "url": "",
+   "year": "2005",
+   "journal": "Pediatrics",
+   "pmid": "16199682",
+   "doi": "10.1542/peds.2005-0354",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:42952128",
+   "engine": "pubmed",
+   "title": "Intimate Partner Violence Around the Time of Pregnancy and Infant Safe Sleep Practices.",
+   "text": "Does intimate partner violence (IPV) before or during pregnancy increase the likelihood of unsafe infant sleep practices (surface sharing and non-supine positioning) among women with a recent live birth? The sample included 213,556 women with a recent live birth participating in the 2016 to 2022 Pregnancy Risk Assessment Monitoring System (PRAMS) from 41 U.S. jurisdictions. We analyzed PRAMS data to estimate the prevalence of physical IPV 12 months before or during pregnancy and infant sleep practices (i.e., surface sharing and supine positioning) by demographic characteristics. We calculated adjusted odds ratios (aORs) to examine associations between physical IPV and infant sleep practices. Overall, 3.2% (95% confidence interval [CI] [3.1, 3.3]) of women reported physical IPV in the 12 months before or during pregnancy. Experiences of physical IPV in the 12 months before or during pregnancy were significantly associated with an increased likelihood of reporting surface sharing in the 2 weeks before survey administration and those who had experienced physical IPV had 20% higher odds of putting their infant in a non-supine sleep position compared to those who had not experienced IPV (aOR = 1.2, 95% CI [1.1, 1.4]). Physical IPV before or during pregnancy may be an important risk factor for unsafe infant sleep practices. Attention to IPV as a potential barrier to safe infant sleep practices may be an important consideration for perinatal care and support.",
+   "url": "",
+   "year": "2026",
+   "journal": "Journal of interpersonal violence",
+   "pmid": "42952128",
+   "doi": "10.1177/0011128712466890",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:21416390",
+   "engine": "pubmed",
+   "title": "The Black and White of infant back sleeping and infant bed sharing in Florida, 2004-2005.",
+   "text": "Not using the infant back sleep position is an established risk factor for sudden unexpected infant death (SUID). Infant bed sharing may also increase SUID risk, particularly under certain circumstances. Both of these infant sleeping behaviors are disproportionately higher among Black mothers. We explored the relationship between not using the infant back sleeping and infant bed sharing, developed separate risk factor profiles for these behaviors, and identified maternal characteristics contributing to racial differences in their practice. Merged 2004-2005 birth certificate and Pregnancy Risk Assessment Monitoring System data for 2,791 non-Hispanic Black and White Florida women were evaluated using univariable and multivariable analyses to develop risk factor profiles for infrequent back sleeping and frequent bed sharing. Cross-product interaction terms were introduced to identify factors contributing to racial differences. Infrequent back sleeping and frequent bed sharing were reported by two-thirds of Black women and one-third of White women. There was no association between the infant sleeping behaviors when adjusted for race (adjusted odds ratio [aOR], 1.04; 95% CI, 0.83-1.31). The infant sleeping behaviors shared no common independent maternal characteristics. Father acknowledgement on the birth certificate was a strong contributor to racial differences in infrequent back sleeping while breastfeeding, trimester of entry to prenatal care, and maternal depression revealed notable racial differences for bed sharing. Behavior-specific and race-specific public health messages may be an important public health strategy for reducing risky infant sleeping behaviors and decreasing SUIDs.",
+   "url": "",
+   "year": "2012",
+   "journal": "Maternal and child health journal",
+   "pmid": "21416390",
+   "doi": "10.1007/s10995-011-0768-y",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:40522659",
+   "engine": "pubmed",
+   "title": "Sudden Unexpected Infant Death Rates and Social Determinants of Health Among Hispanic Infants.",
+   "text": "Sudden unexpected infant death (SUID) is the leading cause of postneonatal mortality, with disparities attributed to social determinants of health (SDOH). SUID in the Hispanic population has received limited attention, despite the fact that one-fourth of US children are Hispanic. To compare SUID rates and risk factors among Hispanic and non-Hispanic infants, and associated interactions among SUID, SDOH, and acculturation. This US nationwide retrospective cohort study used US National Center for Health Statistics (NCHS) linked birth and infant death data, and Pregnancy Risk Assessment Monitoring System (PRAMS) data from 1996 to 2017. All live births (NCHS) or participants (PRAMS) with documented maternal ethnicity were included. Data were analyzed from February to October 2024. Maternal Hispanic ethnicity. The primary outcome was postneonatal SUID occurring at age 28 to 364 days, as designated by International Classification of Diseases, Ninth Revision codes 798, 799, and 913 (1996-1999), and International Statistical Classification of Diseases and Related Health Problems, Tenth Revision codes R95, R99, and W75 (2000-2017). Odds ratios (ORs) were calculated by exposure, and adjusted ORs controlled for risk factors in a multivariable model. Maternal nativity variables associated with race, poverty, local SUID rates, and region of origin were investigated. Subgroup analysis explored the relative association of Hispanic ethnicity with SUID risk factors. Maternally reported risk factors were compared according to Hispanic ethnicity. Among 88 067 608 live births (median [IQR] maternal age, 27 [22-32] years; median [IQR] gestational age, 39 [38-40] weeks) and 54 828 SUID deaths, there were 7173 SUID deaths among 19 887 156 Hispanic infants. The SUID rate was lower for Hispanic infants (0.36 deaths per 1000 live births) than for non-Hispanic infants (0.70 deaths per 1000 live births), across essentially all factors analyzed. Overall, Hispanic infants had 33% lower odds of SUID than non-Hispanic infants (adjusted OR, 0.67; 95% CI, 0.65-0.69). Infants of non-US-born Hispanic mothers had lower SUID rates, regardless of race, county-level poverty, local SUID rates, or Hispanic region of origin, except Puerto Rican infants. Altered associations with detrimental and protective factors were found, despite a mixed picture of risk. In this cohort study of SUID in infants born from 1996 to 2017, Hispanic infants had lower SUID rates than non-Hispanic infants, despite adverse SDOH. Risk factors operated differently in Hispanic infants, challenging current conceptualizations of risk. Understanding how risk operates in Hispanic populations can help to better address the mortality burden of SUID.",
+   "url": "",
+   "year": "2025",
+   "journal": "JAMA network open",
+   "pmid": "40522659",
+   "doi": "10.1177/0033354917745503",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:42810612",
+   "engine": "pubmed",
+   "title": "Inconsistency in Maternal Report of Infant Sleep Characteristics: Results from a National Survey and Implications for Sudden Unexpected Infant Death.",
+   "text": "To evaluate infant sleep practices and risk factors for sudden unexpected infant death (SUID) and to explore the relationship of sleep practices with breastfeeding duration. Using national data from the Pregnancy Risk Assessment Monitoring System, 2016-2021, we evaluated infant sleep practices and tobacco use among 181 075 mothers of infants born at term. We compared how often mothers reported infants sleeping \"alone in their own crib,\" with their reports of \"usual\" sleep surface using descriptive statistics. Because of disparities in SUID by race and ethnicity, we used descriptive statistics to examine racial and ethnic differences in sleep practices, tobacco exposure, and exposure to safe sleep recommendations. We also performed a survival analysis examining breastfeeding cessation by alone/crib. Of mothers reporting \"often\" alone/crib, 39.4% reported usual infant sleep was on a bed. Among usual bed sleepers, 18.4% also usually slept on a sofa. Although a causal relationship cannot be inferred, descriptive statistics revealed that racial and ethnic differences in prone sleeping, sofa-sleeping, and smoking largely align with known differences in SUID rates, but differences in alone/crib and bed-sleeping do not. Having a health professional recommend supine sleep and separate sleep did not consistently correlate with how often these were practiced or with known racial and ethnic differences in SUID rates. Compared with those who \"never\" reported alone/crib, those who \"always\" reported alone/crib had a higher risk of breastfeeding cessation (adjusted hazard ratio, 1.74; 95% CI, 1.68-1.81). Mothers' reports of alone/crib are discordant with their reports of infants' sleeping in a bed, and the ascertainment of what mothers are doing is challenging. Mothers may not appreciate that sofa-sleeping is uniquely dangerous. Sleeping alone/crib is strongly associated with earlier breastfeeding cessation, which, if causal, has implications for the health of women and children.",
+   "url": "",
+   "year": "2026",
+   "journal": "The Journal of pediatrics",
+   "pmid": "42810612",
+   "doi": "10.1016/j.jpeds.2026.115354",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:18534224",
+   "engine": "pubmed",
+   "title": "Maternal and infant characteristics associated with prone and lateral infant sleep positioning in Washington state, 1996-2002.",
+   "text": "To identify factors predictive of either lateral or prone infant sleep positioning. We used data for 11340 mother-infant pairs from the Pregnancy Risk Assessment Monitoring System for infants born in Washington State, 1996 to 2002. We used predictive modeling to identify statistically significant (P < .05) predictors of lateral and prone sleep positioning. Factors associated with both high-risk sleep positions included infant's year of birth, maternal race and ethnicity, maternal county of residence, and maternal parity. Mother's being US-born (versus foreign-born) and male infant sex were predictive only of prone sleep positioning. Having Medicaid as primary insurance, receipt of government benefits, low infant gestational age, and low birth weight were predictive only of lateral sleep positioning. Factors predictive of either high-risk sleep position should be considered when devising public health intervention strategies for the prevention of SIDS.",
+   "url": "",
+   "year": "2008",
+   "journal": "The Journal of pediatrics",
+   "pmid": "18534224",
+   "doi": "10.1016/j.jpeds.2008.02.005",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  }
+ ],
+ "note": ""
+}

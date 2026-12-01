@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"geographic variation\"[tiab] OR region[tiab] OR state[tiab]) AND (\"sudden infant death syndrome\"[tiab] OR SIDS[tiab] OR \"infant mortality\"[tiab]) AND (review[pt] OR \"systematic review\"[tiab])",
+ "retrieved_at": "2026-12-01T01:52:35.285415Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

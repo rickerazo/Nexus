@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"PRAMS\"[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"weight gain\"[tiab]) AND (validity[tiab] OR agreement[tiab] OR \"data quality\"[tiab] OR missing[tiab] OR comparison[tiab])",
+ "retrieved_at": "2026-12-01T01:56:25.278109Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

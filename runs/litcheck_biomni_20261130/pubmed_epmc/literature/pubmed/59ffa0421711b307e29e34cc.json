@@ -1,0 +1,307 @@
+{
+ "engine": "pubmed",
+ "query": "(PRAMS[tiab] OR \"Pregnancy Risk Assessment Monitoring System\"[tiab]) AND (\"Medicaid coverage\"[tiab] OR \"insurance coverage\"[tiab] OR \"health insurance\"[tiab] OR uninsured[tiab] OR \"insurance churn\"[tiab])",
+ "retrieved_at": "2026-12-01T01:50:08.048834Z",
+ "total": 119,
+ "results": [
+  {
+   "id": "pmid:38011003",
+   "engine": "pubmed",
+   "title": "Social Determinants and Perinatal Hardships During the COVID-19 Pandemic.",
+   "text": "Background: This study examined perinatal experiences of pandemic-related hardships and disparities by race/ethnicity, income, insurance type at childbirth, and urban/rural residency. Materials and Methods: We used cross-sectional survey data from the 2020 Pregnancy Risk Assessment Monitoring System COVID-19 supplement in 26 states, the District of Columbia, and New York City to explore: (1) job loss or cut work hours/pay, (2) having to move/relocate or becoming homeless, (3) problems paying the rent, mortgage, or bills, or (4) worries that food would run out. We estimated the prevalence of outcomes overall and by race/ethnicity, income, insurance, and urban/rural residency. We used weighted multivariable logistic regression models to calculate adjusted predicted probabilities. Results: Due to the COVID-19 pandemic, 31.9% of respondents reported losing their job or having a cut in work hours or pay, 11.2% of respondents had to move/relocate or became homeless, 21.8% had problems paying the rent, mortgage, or bills, and 16.86% reported worries that food would run out. Compared to overall, rates of all hardships were higher among respondents who were non-Hispanic Black, Hispanic, uninsured, or Medicaid insured. The adjusted predicted probability of employment instability, financial hardships, and food insecurity was significantly higher among non-Hispanic Black respondents and respondents who were uninsured. The adjusted predicted probability of all hardships was significantly higher among respondents with Medicaid. Conclusions: Black, Medicaid-insured, and uninsured respondents were particularly vulnerable to perinatal hardships during COVID-19. Our results suggest a need to alleviate the overall and disparate consequences of hardships for individuals who gave birth during the COVID-19 pandemic.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "38011003",
+   "doi": "10.1136/bmjqs-2015-004521",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:41001595",
+   "engine": "pubmed",
+   "title": "Association of Insurance Changes With Postpartum Prescription Contraception Uptake.",
+   "text": "To assess the association between postpartum insurance churn and postpartum contraception, with specific attention to race, ethnicity, language, and Medicaid expansion status. We conducted a retrospective cohort study with Pregnancy Risk Assessment Monitoring System survey data (2012-2020) from 42 states. Insurance status, assessed more than 2 months after childbirth, was categorized as continuous insurance, insurance loss, discontinuous Medicaid-to-private, discontinuous private-to-Medicaid, continuous uninsurance, and gain of insurance. We used logistic regression to estimate odds ratios with 95% CIs for insurance status and use of prescription contraception methods, compared with nonprescription and no method, and adjusted for age, race and ethnicity, language, marital status, percent of federal poverty level, education, and birth year. We considered the interaction between state Medicaid expansion and insurance status and stratified analyses by race, ethnicity, and language. Of 223,430 respondents, 78.9% held continuous insurance from childbirth to more than 2 months postpartum and 10.2% lost insurance. Compared with continuous insurance, the adjusted odds ratio (95% CI) for prescription postpartum contraception was 0.74 (0.71-0.78) for insurance loss, 0.90 (0.84-0.97) for discontinuous private-to-Medicaid, and 1.04 (0.98-1.10) for discontinuous Medicaid-to-private. There was no evidence for an interaction between living in states with Medicaid expansion and insurance status. Of respondents without Medicaid expansion, 14.0% (95% CI, 13.6-14.3) experienced insurance loss compared with 6.8% (95% CI, 6.6-7.0) with Medicaid expansion. There was a significant interaction between insurance discontinuity and race, ethnicity, and language. Nearly half of the Hispanic Spanish-language respondents (47.5%) experienced insurance loss postpartum. Insurance loss more than 2 months postpartum was associated with decreased odds of prescription contraception. Populations that experience higher rates of insurance loss include respondents in states without Medicaid expansion and Hispanic Spanish-language respondents. Medicaid and insurance policies have important roles in enabling coverage for contraceptive access across racial and ethnic groups during the postpartum period.",
+   "url": "",
+   "year": "2024",
+   "journal": "O&G open",
+   "pmid": "41001595",
+   "doi": "10.1001/jamahealthforum.2021.4167",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:37406233",
+   "engine": "pubmed",
+   "title": "Late Postpartum Coverage Loss Before COVID-19: Implications For Medicaid Unwinding.",
+   "text": "Using unique Pregnancy Risk Assessment Monitoring System follow-up data from before the COVID-19 pandemic, we found that only 68 percent of prenatal Medicaid enrollees maintained continuous Medicaid coverage through nine or ten months postpartum. Of the prenatal Medicaid enrollees who lost coverage in the early postpartum period, two-thirds remained uninsured nine to ten months postpartum. State postpartum Medicaid extensions could prevent a return to prepandemic rates of postpartum coverage loss.",
+   "url": "",
+   "year": "2023",
+   "journal": "Health affairs (Project Hope)",
+   "pmid": "37406233",
+   "doi": "10.1377/forefront.20211022.658362/full/",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:37462705",
+   "engine": "pubmed",
+   "title": "State Public Insurance Coverage Policies and Postpartum Care Among Immigrants.",
+   "text": "Professional medical organizations recommend that adults receive routine postpartum care. Yet, some states restrict public insurance coverage for undocumented immigrants and recently documented immigrants (those who received legal documentation status within the past 5 years). To examine the association between public insurance coverage and postpartum care among low-income immigrants and the difference in receipt of postpartum care among immigrants relative to nonimmigrants. A pooled, cross-sectional analysis was conducted using data from the Pregnancy Risk Assessment Monitoring System for 19 states and New York City including low-income adults with a live birth between 2012 and 2019. Giving birth in a state that offered public insurance coverage for postpartum care to recently documented or undocumented immigrants. Self-reported receipt of postpartum care by the category of coverage offered (full coverage: states that offered publicly funded postpartum care regardless of immigration status; moderate coverage: states that offered publicly funded postpartum care to lawfully residing immigrants without a 5-year waiting period, but did not offer postpartum care to undocumented immigrants; no coverage: states that did not offer publicly funded postpartum care to lawfully present immigrants before 5 years of legal residence or to undocumented immigrants). The study included 72 981 low-income adults (20 971 immigrants [29%] and 52 010 nonimmigrants [71%]). Of the 19 included states and New York City, 6 offered full coverage, 9 offered moderate coverage, and 4 offered no coverage; 1 state (Oregon) switched from offering moderate coverage to offering full coverage. Compared with the states that offered full coverage, receipt of postpartum care among immigrants was 7.0-percentage-points lower (95% CI, -10.6 to -3.4 percentage points) in the states that offered moderate coverage and 11.3-percentage-points lower (95% CI, -13.9 to -8.8 percentage points) in the states that offered no coverage. The differences in the receipt of postpartum care among immigrants relative to nonimmigrants were also associated with the coverage categories. Compared with the states that offered full coverage, there was a 3.3-percentage-point larger difference (95% CI, -5.3 to -1.4 percentage points) in the states that offered moderate coverage and a 7.7-percentage-point larger difference (95% CI, -10.3 to -5.0 percentage points) in the states that offered no coverage. Compared with states without insurance restrictions, immigrants living in states with public insurance restrictions were less likely to receive postpartum care. Restricting public insurance coverage may be an important policy-driven barrier to receipt of recommended pregnancy care and improved maternal health among immigrants.",
+   "url": "",
+   "year": "2023",
+   "journal": "JAMA",
+   "pmid": "37462705",
+   "doi": "10.1377/forefront.20211022.658362/",
+   "pub_types": [
+    "Comparative Study",
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:38244182",
+   "engine": "pubmed",
+   "title": "Medicaid Expansion and Perinatal Health Outcomes: A Quasi-Experimental Study.",
+   "text": "There has been little evidence of the impact of preventive services during pregnancy covered under the Affordable Care Act (ACA) on birthing parent and infant outcomes. To address this gap, this study examines the association between Medicaid expansion under the ACA and birthing parent and infant outcomes of low-income pregnant people. This study used individual-level data from the 2004-2017 annual waves of the Pregnancy Risk Assessment Monitoring System (PRAMS). PRAMS is a surveillance project of the Centers for Disease Control and Prevention and health departments that annually includes a representative sample of 1,300 to 3,400 births per state, selected from birth certificates. Birthing parents' outcomes of interest included timing of prenatal care, gestational diabetes, hypertensive disorders of pregnancy, cigarette smoking during pregnancy, and postpartum care. Infant outcomes included initiation and duration of breastfeeding, preterm birth, and birth weight. The association between ACA Medicaid expansion and the birthing parent and infant outcomes were examined using difference-in-differences estimation. There was no association between Medicaid expansion and the outcomes examined after correcting for multiple testing. This finding was robust to several sensitivity analyses. Study findings suggest that expanded access to more complete insurance benefits with limited cost-sharing for pregnant people, a group that already had high rates of insurance coverage, did not impact the birthing parents' and infant health outcomes examined.",
+   "url": "",
+   "year": "2024",
+   "journal": "Maternal and child health journal",
+   "pmid": "38244182",
+   "doi": "10.1146/annurev-publhealth-040617-013507",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36697281",
+   "engine": "pubmed",
+   "title": "Associations of Adverse Childhood Experiences With Pregnancy and Infant Health.",
+   "text": "Adverse childhood experiences are associated with a host of negative outcomes; however, few have studied cumulative adverse childhood experiences in the context of pregnancy and infant health. This study examines state-level prevalence of adverse childhood experiences and associations with pregnancy- and infant health‒related indicators. The study used 2016-2018 Pregnancy Risk Assessment Monitoring System population-based data from 5 states. Analyses were conducted for individual states and grouped states using similar adverse childhood experience items. Thirteen adverse childhood experience measures were included across 3 domains: abuse, neglect, and household challenges. Adverse childhood experience scores were calculated for the number of adverse childhood experiences experienced (0, 1, 2, ≥3) on the basis of available state measures. Fourteen pregnancy- and infant health‒related indicators were examined, including unwanted pregnancy, adequate prenatal care, experiences during pregnancy (e.g., smoking, abuse, depression), gestational diabetes, hypertensive disorders of pregnancy, birth outcomes (e.g., preterm birth), and breastfeeding. Adjusting for demographics, parity, health insurance status, and educational attainment, prevalence ratios and 95% CIs were calculated to examine the associations between pregnancy- and infant health‒related indicators and adverse childhood experience scores. Over 50% of respondents reported at least 1 adverse childhood experience and 13%-31% reported ≥3 adverse childhood experiences, depending on the state. Significant associations were identified in all adjusted models between adverse childhood experiences and unwanted pregnancy, smoking, physical abuse, and depression during pregnancy. Adverse childhood experiences are associated with risk factors that impact pregnancy and infant health. Preventing and mitigating adverse childhood experiences is an important strategy to improve pregnancy- and infant health‒related indicators.",
+   "url": "",
+   "year": "2023",
+   "journal": "American journal of preventive medicine",
+   "pmid": "36697281",
+   "doi": "10.1037/ort0000405",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:37944112",
+   "engine": "pubmed",
+   "title": "Association of e-Cigarette Use and Postpartum Depression: Pregnancy Risk Assessment Monitoring System 2016-2019.",
+   "text": "Background: Postpartum depression (PPD) is a prevalent public health concern. Combustible cigarette use is associated with increased risk of PPD. While electronic cigarette (e-cigarette) use during pregnancy is linked to increased risk of depressive symptoms during pregnancy, the relationship between e-cigarette use and PPD is not well understood. We sought to examine the association of e-cigarette use with PPD. Materials and Methods: Using Pregnancy Risk Assessment Monitoring System 2016-2019 data, unadjusted and adjusted logistic regression analyses for PPD were conducted via three analyses where e-cigarette use (any vs. none) was retrospectively self-reported (1) in past 2-year, (2) prepregnancy (i.e., 3 months before pregnancy), and (3) during pregnancy (i.e., last 3 months of pregnancy). We conducted an additional past 2-year e-cigarette use analysis excluding those who used combustible cigarette and/or hookah. Covariates included age, race, ethnicity, combustible cigarette, and/or hookah use, prenatal care during the last trimester, health insurance coverage during pregnancy, physical abuse during pregnancy, income, and survey type. Results: Only unadjusted odds ratios from past 2-year e-cigarette use (1.63, 95% confidence interval [CI]: 1.42-1.87) and past 2-year e-cigarette use excluding individuals with cigarette and/or hookah use (1.78, 95% CI: 1.30-2.38) were statistically associated with PPD. No adjusted analyses were statistically significant. Conclusion: Any e-cigarette use, as compared to no use, does not appear to be an independent risk factor of PPD, though it may be a useful clinical marker of increased risk of PPD. Future studies are warranted to advance our knowledge of impact of e-cigarette use on PPD.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "37944112",
+   "doi": "10.1007/s40429-021-00380-w",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:19361307",
+   "engine": "pubmed",
+   "title": "Medicaid coverage before pregnancy: Pregnancy Risk Assessment and Monitoring System (PRAMS).",
+   "text": "Access to healthcare, especially for women of reproductive age, is important to preconception, pregnancy, and postpartum care and ultimately to the well-being of women and their families. In this issue, we highlight data from the Pregnancy Risk Assessment and Monitoring System (PRAMS) regarding low-income women's access to Medicaid before becoming pregnant. From 1997 through 2006, the data showed considerable variation across the United States in the prevalence of Medicaid coverage before pregnancy among women with recent live births. Overall, approximately 15% of U.S. women participating in PRAMS reported coverage with Medicaid before pregnancy during 2006. State and local percentages ranged from 5% in Utah to 28% in New York City. Research is needed to understand how health insurance coverage affects access to preconception, prenatal, and postnatal services for reproductive-age women, especially low-income women. Research also is needed to identify how PRAMS data can be used to guide programs and policies intended to reduce adverse outcomes for mothers and infants.",
+   "url": "",
+   "year": "2009",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "19361307",
+   "doi": "10.1089/jwh.2009.1358",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36735410",
+   "engine": "pubmed",
+   "title": "Rural and Urban Differences in Insurance Coverage at Prepregnancy, Birth, and Postpartum.",
+   "text": "To measure insurance coverage at prepregnancy, birth, and postpartum, and insurance coverage continuity across these periods among rural and urban U.S. residents. We performed a pooled, cross-sectional analysis of survey data from 154,992 postpartum individuals in 43 states and two jurisdictions that participated in the 2016-2019 PRAMS (Pregnancy Risk Assessment Monitoring System). We calculated unadjusted estimates of insurance coverage (Medicaid, commercial, or uninsured) during three periods (prepregnancy, birth, and postpartum), as well as insurance continuity across these periods among rural and urban U.S. residents. We conducted subgroup analyses to compare uninsurance rates among rural and urban residents by sociodemographic and clinical characteristics. We used logistic regression models to generate adjusted odds ratios (aORs) for each comparison. Rural residents experienced greater odds of uninsurance in each period and continuous uninsurance across all three periods, compared with their urban counterparts. Uninsurance was higher among rural residents compared with urban residents during prepregnancy (15.4% vs 12.1%; aOR 1.19, 95% CI 1.11-1.28], at birth (4.6% vs 2.8%; aOR 1.60, 95% CI 1.41-1.82), and postpartum (12.7% vs 9.8%, aOR 1.27, 95% CI 1.17-1.38]. In each period, rural residents who were non-Hispanic White, married, and with intended pregnancies experienced greater adjusted odds of uninsurance compared with their urban counterparts. Rural-urban differences in uninsurance persisted across both Medicaid expansion and non-expansion states, and among those with varying levels of education and income. Rural inequities in perinatal coverage were experienced by Hispanic, English-speaking, and Indigenous individuals during prepregnancy and at birth. Perinatal uninsurance disproportionately affects rural residents, compared with urban residents, in the 43 states examined. Differential insurance coverage may have important implications for addressing rural-urban inequities in maternity care access and maternal health.",
+   "url": "",
+   "year": "2023",
+   "journal": "Obstetrics and gynecology",
+   "pmid": "36735410",
+   "doi": "10.1097/AOG.0000000000003647",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:34323108",
+   "engine": "pubmed",
+   "title": "Dental Visits during Pregnancy: Pregnancy Risk Assessment Monitoring System Analysis 2012-2015.",
+   "text": "This study aimed to update dental service utilization during pregnancy and to evaluate whether there are persistent disparities in dental care during pregnancy by race/ethnicity and Medicaid status. This retrospective secondary data analysis examined dental service utilization during and prior to pregnancy and met dental or oral health needs using the Pregnancy Risk Assessment Monitoring System (PRAMS) data sets on 75,876 women between 2012 and 2015. Only about half of the women (51.7%) reported that they had at least 1 dental visit for cleaning during their most recent pregnancy. One of 5 women (19.7%) experienced dental problems during pregnancy, and 34.4% of these women did not visit dentists to address the problems. Non-Hispanic Black women had 14% lower odds of visiting dentists for cleaning during pregnancy compared to non-Hispanic White women (odds ratio [OR], 0.86; 95% CI confidence interval [CI], 0.80-0.92). There was no difference in dental visits prior to pregnancy between non-Hispanic Black and White women. Women enrolled in Medicaid showed significantly lower odds of visiting dentists for cleaning during pregnancy compared to women covered by private health insurance (OR, 0.55; 95% CI, 0.52-0.58). Oral health, as an integral part of primary care, needs to be included in the standard prenatal care through oral health education and timely dental care during pregnancy. With mounting evidence of persisting disparities in dental service utilization during pregnancy, both public and private prenatal programs and policies should address specific barriers in accessing and using dental care during pregnancy, especially for women from socially disadvantaged backgrounds. The current study updated the previous findings with more recent multiyear PRAMS data (2012-2015) and found the Black-White disparity and disparity among Medicaid-enrolled women in visiting dentists during pregnancy persist. The results of this study can be used by policymakers and practitioners to integrate oral health into prenatal care for pregnant women from marginalized backgrounds to achieve oral health parity.",
+   "url": "",
+   "year": "2022",
+   "journal": "JDR clinical and translational research",
+   "pmid": "34323108",
+   "doi": "10.1177/23800844211028541",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:33905119",
+   "engine": "pubmed",
+   "title": "Medicaid expansions, preconception insurance, and unintended pregnancy among new parents.",
+   "text": "To assess the relationship between recent changes in Medicaid eligibility and preconception insurance coverage, pregnancy intention, health care use, and risk factors for poor birth outcomes among first-time parents. This study used individual-level data from the national Pregnancy Risk Assessment Monitoring System (2006-2017), which surveys individuals who recently gave birth in the United States on their experiences before, during, and after pregnancy. Outcomes included preconception insurance status, pregnancy intention, stress from bills, early prenatal care, and diagnoses of high blood pressure and diabetes. Outcomes were regressed on an index measuring Medicaid generosity, which captures the fraction of female-identifying individuals who would be eligible for Medicaid based on state income eligibility thresholds, in each state and year. The sample included all individuals aged 20-44 with a first live birth in 2009-2017. Among all first-time parents, a 10-percentage point (ppt) increase in Medicaid generosity was associated with a 0.7 ppt increase (P = 0.017) in any insurance coverage and a 1.5 ppt increase (P < 0.001) in Medicaid coverage in the month before pregnancy. We also observed significant increases in insurance coverage and early prenatal care and declines in stress from bills and unintended pregnancies among individuals with a high-school degree or less. Increasing Medicaid generosity for childless adults has the potential to improve insurance coverage in the critical period before pregnancy and help improve maternal outcomes among first-time parents.",
+   "url": "",
+   "year": "2021",
+   "journal": "Health services research",
+   "pmid": "33905119",
+   "doi": "10.1177/003335491312800612",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:37680171",
+   "engine": "pubmed",
+   "title": "State-Level Abortion Policy Hostility and Unplanned Births in the Pre-Dobbs Era.",
+   "text": "An increasingly hostile policy climate has reshaped abortion access in the United States. Recent literature has studied the effects of restrictive abortion policies on reproductive health outcomes. This study is the first to investigate the association between state-level abortion policy hostility and the pregnancy intentions of women with a pregnancy resulting in live birth. Data are from the Pregnancy Risk Assessment Monitoring System survey, merged with a state-level legislative database from 2012-2018 and other state-level controls. Cross-sectional results reveal that a one-unit increase in abortion policy hostility is associated with a relative risk (odds) of having a live birth resulting from an unintended versus intended pregnancy that is 1.02 times as high (RRR = 1.02, 95% confidence interval = 1.01, 1.03). This result corresponds to a 13% increase in the predicted probability of having a live birth resulting from an unintended pregnancy between a zero-hostility and a maximum-hostility state. Models stratified by demographic and socioeconomic characteristics reveal that the association between abortion policy hostility and live birth resulting from an unintended pregnancy is particularly robust among women in younger, less educated, Medicaid, uninsured, and rural populations.",
+   "url": "",
+   "year": "2023",
+   "journal": "Demography",
+   "pmid": "37680171",
+   "doi": "10.1215/00703370-10952575",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:34811699",
+   "engine": "pubmed",
+   "title": "Utilization of Maternal Health Care Among Immigrant Mothers in New York City, 2016-2018.",
+   "text": "Immigrant women represent half of New York City (NYC) births, and some immigrant groups have elevated risk for poor maternal health outcomes. Disparities in health care utilization across the maternity care spectrum may contribute to differential maternal health outcomes. Data on immigrant maternal health utilization are under-explored in the literature. We conducted a cross-sectional analysis of the population-based NYC Pregnancy Risk Assessment Monitoring System survey, using 2016-2018 data linked to birth certificate variables, to explore self-reported utilization of preconception, prenatal, and postpartum health care and potential explanatory pathways. We stratified results by maternal nativity and, for immigrants, by years living in the US; geographic region of origin; and country of origin income grouping. Among immigrant women, 43% did not visit a health care provider in the year before pregnancy, compared to 27% of US-born women (risk difference [RD] = 0.16, 95% CI [0.13, 0.20]), 64% had no dental cleaning during pregnancy compared to 49% of US-born women (RD = 0.15, 95% CI [0.11, 0.18]), and 11% lost health insurance postpartum compared to 1% of US-born women (RD = 0.10, 95% CI [0.08, 0.11]). The largest disparities were among recent arrivals to the US and immigrants from countries in Central America, South America, South Asia, and sub-Saharan Africa. Utilization differences were partially explained by insurance type, paternal nativity, maternal education, and race and ethnicity. Disparities may be reduced by collaborating with community-based organizations in immigrant communities on strategies to improve utilization and by expanding health care access and eligibility for public health insurance coverage before and after pregnancy.",
+   "url": "",
+   "year": "2021",
+   "journal": "Journal of urban health : bulletin of the New York Academy of Medicine",
+   "pmid": "34811699",
+   "doi": "10.1111/1475-6773.13558",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:39584212",
+   "engine": "pubmed",
+   "title": "Infants' Non-Enrollment in Medicaid after Medicaid-Financed Birth: an Analysis of Pregnancy Risk Assessment Monitoring System (PRAMS) Data.",
+   "text": "To characterize the proportion of Medicaid-eligible infants experiencing gaps in Medicaid coverage during early infancy and to determine whether infants without Medicaid coverage were covered by other plans or not at all. Infants with Medicaid-financed births from three states participating in the 2016-2020 Pregnancy Risk Assessment Monitoring System (PRAMS) were included (N=3,658). Infant insurance coverage (Medicaid, non-Medicaid, none) was assessed at the time of the PRAMS survey, typically around four months of age. Fifteen percent of infants had non-Medicaid insurance coverage, two percent were uninsured, and 83% had Medicaid coverage after Medicaid-financed birth. The strongest predictor of infant uninsurance was maternal uninsurance or non-Medicaid coverage before pregnancy. Some presumably eligible infants are not enrolled in Medicaid or experience lapses in Medicaid coverage. Informing families about infants' coverage eligibility and supporting families during the enrollment process would especially benefit families with no pre-pregnancy experience with Medicaid.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of health care for the poor and underserved",
+   "pmid": "39584212",
+   "doi": "10.1353/hpu.2024.a943989",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:38563909",
+   "engine": "pubmed",
+   "title": "Racial and Socioeconomic Disparities in Preconception Health Risk Factors and Access to Care.",
+   "text": "Background: Black birthing people have significantly higher risks of maternal mortality and morbidity compared with White people. Preconception chronic conditions increase the risk of adverse pregnancy outcomes, yet little is known about disparities in preconception health. This study applies an intersectional framework to examine the simultaneous contributions of racial marginalization and economic deprivation in determining disparities in preconception risk factors and access to care. Methods: Using data from the Pregnancy Risk Assessment Monitoring System, 2016-2020 (N = 123,697), we evaluated disparities by race and income in self-reported preconception hypertension, diabetes, obesity, depression, and smoking, as well as preconception insurance coverage and utilization of health care. We estimated linear regression models and calculated predicted probabilities. Results: Black respondents experienced higher probabilities of preconception obesity and high blood pressure at every income level compared with White respondents. Higher income did not attenuate the probability of obesity for Black respondents (linear trend p = 0.21), as it did for White respondents (p < 0.001). Conversely, while White respondents with low income were at higher risk of preconception depression and smoking than their Black counterparts, higher income was strongly associated with reduced risk, with significantly steeper reductions for White compared with Black respondents (difference in trends p < 0.001 for both risk factors). White respondents had higher probabilities of utilizing preconception care across all income levels, despite similar probabilities of insurance coverage. Conclusions: Higher income does not protect against the risk of preconception obesity and other preconception risk factors for Black birthing people as it does for White birthing people. Results point to the need to consider multiple forms of intersecting structural factors in policy and intervention research to improve preconception and maternal health.",
+   "url": "",
+   "year": "2024",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "38563909",
+   "doi": "10.1016/j.semperi.2022.151661",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:38150253",
+   "engine": "pubmed",
+   "title": "Differences in Self-Reported and Billed Postpartum Visits Among Medicaid-Insured Individuals.",
+   "text": "State Medicaid programs have recently implemented several policies to improve access to health care during the postpartum period. Understanding whether these policies are succeeding will require accurate measurement of postpartum visit use over time and across states; however, current estimates of use vary substantially between data sources. To examine disagreement between postpartum visit use reported in the Pregnancy Risk Assessment Monitoring System (PRAMS) and Medicaid claims and assess whether insurance transitions from Medicaid at the time of childbirth to other insurance types after delivery are associated with the degree of disagreement. This cross-sectional study was conducted among individuals in South Carolina after delivery who had completed a PRAMS survey and for whom Medicaid was the payer of their delivery care. PRAMS responses from 2017 to 2020 were linked to inpatient, outpatient, and physician Medicaid claims; survey-weighted logistic regression models were then used to examine the association between postpartum insurance transitions and data source disagreement. Data were analyzed from February through October 2023. Insurance transition type: continuous Medicaid, Medicaid to private insurance, Medicaid to no insurance, and Emergency Medicaid to no insurance. Data source disagreement due to reporting a postpartum visit in PRAMS without a Medicaid claim for a visit or having a Medicaid claim for a visit without reporting a postpartum visit in PRAMS. Among 836 PRAMS respondents enrolled in Medicaid at delivery (663 aged 20-34 years [82.9%]), a mean of 85.7% (95% CI, 82.1%-88.7%) reported a postpartum visit in PRAMS and a mean of 61.6% (95% CI, 56.9%-66.0%) had a Medicaid claim for a postpartum visit. Overall, 253 respondents (30.3%; 95% CI, 26.1%-34.7%) had data source disagreement: 230 individuals (27.2%; 95% CI, 23.2%-31.5%) had a visit in PRAMS without a Medicaid claim, and 23 individuals (3.1%; 95% CI, 1.8%-5.2%) had a Medicaid claim without a visit in PRAMS. Compared with individuals continuously enrolled in Medicaid, those who transitioned to private insurance after delivery and those who were uninsured after delivery and had Emergency Medicaid at delivery had an increase in the probability of data source agreement of 15.8 percentage points (95% CI, 2.6-29.1 percentage points) and 37.2 percentage points (95% CI, 19.6-54.8 percentage points), respectively. This study's findings suggest that Medicaid claims may undercount postpartum visits among people who lose Medicaid or switch to private insurance after childbirth. Accounting for these insurance transitions may be associated with better claims-based estimates of postpartum care.",
+   "url": "",
+   "year": "2023",
+   "journal": "JAMA network open",
+   "pmid": "38150253",
+   "doi": "10.1007/s10995-014-1487-y",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:37487800",
+   "engine": "pubmed",
+   "title": "Infant Health Care Disruptions by Race and Ethnicity, Income, and Insurance During the COVID-19 Pandemic.",
+   "text": "Research has found disruptions in pediatric care during the COVID-19 pandemic, likely exacerbating existing disparities, which has not been explored among infants. This study evaluated how infant health care was disrupted during the COVID-19 pandemic overall and by race and ethnicity, income, and insurance type. This cross-sectional study used the Pregnancy Risk Assessment Monitoring System COVID-19 supplement with data from 29 jurisdictions to examine infant health care disruptions due to the pandemic: 1) well visits/checkups canceled or delayed, 2) well visits/checkups changed to virtual appointments, and 3) postponed immunizations. Unadjusted, weighted proportions of outcomes were calculated overall and by race and ethnicity, income, and insurance. We estimated multivariable odds ratios for the association between infant care disruptions and race and ethnicity, income, and insurance. Overall, among 12,053 parental respondents with infants born from April to December 2020, 7.25% reported cancelations or delays in infant well visits/checkups, 5.49% reported changes to virtual infant care appointments, and 5.33% reported postponing immunizations, with significant differences by race and ethnicity, income, and insurance type. In adjusted analyses, we found higher odds of canceling/delaying visits and postponing immunizations among non-Hispanic Black infants and infants whose parents were uninsured or had Medicaid-paid deliveries. The odds of switching to virtual appointments were significantly higher among Hispanic infants and infants whose parents had Medicaid-paid deliveries. Study findings suggest that the COVID-19 pandemic particularly affected infant health care for non-Hispanic Black infants and infants whose parents were uninsured or had Medicaid, with important implications for addressing infant health inequities and improving health outcomes in the United States.",
+   "url": "",
+   "year": "2024",
+   "journal": "Academic pediatrics",
+   "pmid": "37487800",
+   "doi": "10.1056/NEJMp2023616",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:29417361",
+   "engine": "pubmed",
+   "title": "Sexually Transmitted Diseases Among Pregnant Women: 5 States, United States, 2009-2011.",
+   "text": "Introduction Screening for specific sexually transmitted diseases (STDs) during pregnancy has been a longstanding public health recommendation. Prior studies have described associations between these infections and socioeconomic factors such as race/ethnicity and education. Objectives We evaluated the prevalence of STDs and the correlation socioeconomic factors have with the presence of these infections among pregnant women in the United States. Methods We conducted an analysis using self-reported data from 12,948 recently pregnant women from the Pregnancy Risk Assessment Monitoring System (PRAMS) in 5 states during 2009-2011. Responses to questions about curable STDs (chlamydia, gonorrhea, syphilis, trichomoniasis) diagnosed during pregnancy were utilized to calculate weighted STD prevalence estimates and 95% confidence intervals (CI). A logistic regression was also conducted to identify maternal socioeconomic characteristics significantly associated with STDs; results are displayed as adjusted prevalence ratios (aPR). The PRAMS protocol was approved at PRAMS participating sites and by CDC's Institutional Review Board. Results Overall, 3.3% (CI 2.9-3.7) reported ≥ 1 curable STD during her most recent pregnancy. The adjusted STD prevalence was higher among women with younger age (aPR, 2.4; CI 1.8-3.4), non-Hispanic black race/ethnicity (aPR, 3.3; CI 2.4-4.1), unmarried status (aPR, 2.1; CI 1.4-3.0), no college education (aPR, 1.4; CI 1.0-1.9), annual income < $25,000 (aPR, 2.0; CI 1.3-3.2), and no pre-pregnancy health insurance (aPR, 1.4; CI 1.1-1.8). Conclusions for Practice This is the largest study of prevalence of self-reported curable STDs among U.S. pregnant women. Differences in STD prevalence highlight the association between certain socioeconomic factors and the presence of STDs.",
+   "url": "",
+   "year": "2018",
+   "journal": "Maternal and child health journal",
+   "pmid": "29417361",
+   "doi": "10.1155/2012/430585",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:36040353",
+   "engine": "pubmed",
+   "title": "Racial/Ethnic Disparities in Postpartum Health Insurance Coverage Among Rural and Urban U.S. Residents.",
+   "text": "Objective: Half of maternal deaths occur during the postpartum year, with data suggesting greater risks among Black, Indigenous, and people of color (BIPOC) and rural residents. Being insured after childbirth improves postpartum health-related outcomes, and recent policy efforts focus on extending postpartum Medicaid coverage from 60 days to 1 year postpartum. The purpose of this study is to describe postpartum health insurance coverage for rural and urban U.S. residents who are BIPOC compared to those who are white. Materials and Methods: Using data from the 2016-2019 Pregnancy Risk Assessment Monitoring System (n = 150,273), we describe health insurance coverage categorized as Medicaid, commercial, or uninsured at the time of childbirth and postpartum. We measured continuity of insurance coverage across these periods, focusing on postpartum Medicaid disruptions. Analyses were conducted among white and BIPOC residents from rural and urban U.S. counties. Results: Three-quarters (75.3%) of rural white people and 85.3% of urban white people were continuously insured from childbirth to postpartum, compared to 60.5% of rural BIPOC people and 65.6% of urban BIPOC people. Postpartum insurance disruptions were frequent among people with Medicaid coverage at childbirth, particularly among BIPOC individuals, compared to those with private insurance; 17.0% of rural BIPOC residents had Medicaid at birth and became uninsured postpartum compared with 3.4% of urban white people. Conclusions: Health insurance coverage at childbirth, postpartum, and across these timepoints varies by race/ethnicity and rural compared with urban residents. Policy efforts to extend postpartum Medicaid coverage may reduce inequities at the intersection of racial/ethnic identity and rural geography.",
+   "url": "",
+   "year": "2022",
+   "journal": "Journal of women's health (2002)",
+   "pmid": "36040353",
+   "doi": "10.1016/j.whi.2021.12.001",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:38233252",
+   "engine": "pubmed",
+   "title": "Changes in postpartum insurance and care use by disability status during the COVID-19 pandemic.",
+   "text": "People with disabilities face unique health needs and barriers to perinatal care. The pandemic may have worsened health care access disparities, while pandemic-era Medicaid provisions potentially improved access via increased insurance coverage. We assessed changes in postpartum insurance, visits, and reproductive health care during the COVID-19 public health emergency (PHE) and PHE Medicaid provisions among individuals with disabilities versus individuals without disabilities. We used the 2019-2020 Pregnancy Risk Assessment Monitoring System survey and Disability Supplement to compare changes in postpartum outcomes by disability status during COVID-19. Adjusted regression models included an interaction term between disability status and postpartum exposure to the PHE. Comparative differences were examined overall, among low-income respondents, and among respondents with Medicaid-paid deliveries. During the PHE, there was a significant increase in postpartum Medicaid by 7.1% points (95 % CI: 0.6, 13.6) and a decrease in uninsurance by 5.2% points (95 % CI: -9.0, -1.4) among respondents with disabilities relative to those without. There was a significant increase in postpartum contraception during the PHE among respondents with disabilities relative to those without by 6.3% points (95 % CI: -0.1, 12.5). The PHE was associated with larger increases in postpartum Medicaid and larger decreases in postpartum uninsurance among low-income respondents, with similar estimates among respondents with Medicaid-insured deliveries. During the COVID-19 PHE, individuals with disabilities saw increased postpartum insurance and improved contraceptive use. As PHE Medicaid provisions are rolled back, these differential improvements should be factored into decisions about postpartum Medicaid eligibility.",
+   "url": "",
+   "year": "2024",
+   "journal": "Disability and health journal",
+   "pmid": "38233252",
+   "doi": "10.1016/j.whi.2020.10.001",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

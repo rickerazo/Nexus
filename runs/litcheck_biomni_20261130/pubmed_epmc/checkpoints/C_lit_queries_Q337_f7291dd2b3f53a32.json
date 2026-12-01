@@ -1,0 +1,26 @@
+{
+ "exposure_terms": [
+  "maternal smoking",
+  "smoking",
+  "tobacco",
+  "cigarette",
+  "nicotine"
+ ],
+ "outcome_terms": [
+  "SUID",
+  "SIDS",
+  "sudden infant death",
+  "sudden unexpected infant death",
+  "cot death",
+  "crib death"
+ ],
+ "pubmed": [
+  "(\"Sudden Infant Death\"[Mesh] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR SUDI[tiab] OR \"cot death\"[tiab] OR \"crib death\"[tiab]) AND (\"Tobacco Smoking\"[Mesh] OR \"Smoking\"[Mesh] OR smoking[tiab] OR tobacco[tiab] OR cigarette*[tiab] OR nicotine[tiab])",
+  "(\"Sudden Infant Death\"[Mesh] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab]) AND (\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR \"prenatal smoking\"[tiab] OR \"prenatal tobacco\"[tiab] OR (\"Smoking\"[Mesh] AND \"Pregnancy\"[Mesh])) AND (meta-analysis[pt] OR systematic[sb] OR review[pt])",
+  "(\"sudden unexpected infant death\"[tiab] OR SUID[tiab] OR \"sudden infant death\"[tiab]) AND (\"maternal smoking\"[tiab] OR \"smoking during pregnancy\"[tiab] OR cigarette*[tiab]) AND (\"dose-response\"[tiab] OR \"birth certificate\"[tiab] OR cohort[tiab] OR \"population attributable\"[tiab] OR quit*[tiab] OR cessation[tiab])"
+ ],
+ "web": [
+  "does smoking during pregnancy increase risk of sudden infant death SIDS",
+  "maternal smoking in pregnancy and SUID risk CDC AAP safe sleep guidance"
+ ]
+}

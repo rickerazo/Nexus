@@ -1,0 +1,37 @@
+{
+ "verdict": "answered",
+ "evidence": [
+  {
+   "record_id": "pmid:32140668",
+   "quote": "Infants prenatally exposed to both alcohol and cigarettes continuing beyond the first trime",
+   "bears_on": "Large prospective cohort (Safe Passage, ~12,000 fetuses) built to test prenatal alcohol and SIDS. Joint drinking and smoking beyond the first trimester gave adjusted RR 11.79; drinking alone gave RR 3.95, which was not significant."
+  },
+  {
+   "record_id": "pmid:23439895",
+   "quote": "The highest risk of SIDS occurred when a maternal alcohol diagnosis was recorded during pregnancy (aHR 6.92, 95% CI 4.02-11.90)",
+   "bears_on": "Population-based linked cohort (Western Australia): maternal alcohol-use disorder during pregnancy and risk of SIDS and of other infant deaths."
+  },
+  {
+   "record_id": "pmid:12460095",
+   "quote": "periconceptional maternal alcohol use (aOR, 6.2; 95% CI, 1.6-23.3), and maternal first-trimester binge drinking (aOR, 8.2; 95% CI, 1.9-35.3)",
+   "bears_on": "Population-based case-control study in Northern Plains American Indians: drinking during pregnancy and SIDS."
+  },
+  {
+   "record_id": "pmid:22708221",
+   "quote": "The adjusted odds ratio for those consuming alcohol in all three trimesters was 3.59 (CI:1.40-9.20)",
+   "bears_on": "Irish population-based case-control study showing a dose-response between drinking in pregnancy and SIDS."
+  },
+  {
+   "record_id": "pmid:36172920",
+   "quote": "Risk of SIDS was 130-280% higher in infants with parental SA compared to infants with no parental SA",
+   "bears_on": "Swedish national register (4.2 million births): parental alcohol/drug abuse and SIDS."
+  },
+  {
+   "record_id": "pmid:35726558",
+   "quote": "Additional recommendations for SIDS risk reduction include human milk feeding; avoidance of exposure to nicotine, alcohol, marijuana, opioids, and illicit drugs",
+   "bears_on": "2022 AAP guidance counts alcohol exposure as a risk factor for SIDS and sleep-related infant death."
+  }
+ ],
+ "what_is_known": "Several studies agree that drinking during pregnancy raises the risk of SIDS/SUID, often with a dose-response: population-based case-control studies in the Northern Plains and Ireland, a Western Australian linked cohort, a Swedish register and the prospective Safe Passage cohort. AAP and French midwifery guidelines treat prenatal alcohol as a risk factor.",
+ "what_remains_open": ""
+}

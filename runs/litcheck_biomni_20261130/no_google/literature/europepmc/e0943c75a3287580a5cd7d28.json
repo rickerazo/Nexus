@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"bed sharing\"[tiab] OR \"bed-sharing\"[tiab] OR \"co-sleeping\"[tiab] OR cosleeping[tiab]) AND (SUID[tiab] OR SIDS[tiab] OR \"sudden unexpected infant death\"[tiab] OR \"sudden infant death\"[tiab]) AND (\"postconceptional age\"[tiab] OR \"postmenstrual age\"[tiab] OR \"gestational age\"[tiab] OR preterm[tiab] OR \"infant age\"[tiab] OR \"age-specific\"[tiab])",
+ "retrieved_at": "2026-12-01T01:54:18.559197Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}

@@ -1,0 +1,312 @@
+{
+ "engine": "pubmed",
+ "query": "(\"Sudden Infant Death\"[Mesh] OR \"sudden infant death\"[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR SUID[tiab] OR SUDI[tiab] OR \"cot death\"[tiab] OR \"crib death\"[tiab]) AND (\"Tobacco Smoking\"[Mesh] OR \"Smoking\"[Mesh] OR smoking[tiab] OR tobacco[tiab] OR cigarette*[tiab] OR nicotine[tiab])",
+ "retrieved_at": "2026-12-01T01:41:25.265989Z",
+ "total": 1127,
+ "results": [
+  {
+   "id": "pmid:34496779",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome prevention.",
+   "text": "We looked at existing recommendations and supporting evidence for successful strategies to prevent the sudden infant death syndrome (SIDS).We conducted a literature search up to the 14th of December 2020 by using key terms and manual search in selected sources. We summarized the recommendations and the strength of the recommendation when and as reported by the authors. We summarized the main findings of systematic reviews with the certainty of the evidence as reported.Current evidence supports statistical associations between risk factors and SIDS, but there is globally limited evidence by controlled studies assessing the effect of the social promotion strategies to prevent SIDS through knowledge, attitude and practices, due to obvious ethical reasons. A dramatic decline in SIDS incidence has been observed in many countries after the introduction of \"Back to Sleep\" campaigns for prevention of SIDS. All infants should be placed to sleep in a safe environment including supine position, a firm surface, no soft objects and loose bedding, no head covering, no overheating, and room-sharing without bed-sharing. Breastfeeding on demand and the use of pacifier during sleep time protect against SIDS and should be recommended. Parents should be advised against the use of tobacco, alcohol and illicit drugs during gestation and after birth.",
+   "url": "",
+   "year": "2021",
+   "journal": "BMC pediatrics",
+   "pmid": "34496779",
+   "doi": "10.3389/fped.2018.00006",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:9018729",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and parental smoking--a literature review.",
+   "text": "There are a variety of methodological problems with published studies of parental smoking and sudden infant death syndrome (SIDS), with over-control the most consistent and problematic. Nevertheless, even though this is likely to minimise the true magnitude of relationships, the results are consistent. There are five cohort studies with prospectively collected information on maternal smoking in pregnancy: all show strong and statistically significant relationships that were dose dependent-the more cigarettes the mother had smoked, the more at risk was the baby of SIDS. Similar results have been shown from the case-control studies in which information has been collected retrospectively from parents or birth certificates. There are data from several studies indicating that environmental tobacco smoke (ETS) is also important. Since it has not yet been possible to determine conclusively whether associations are with smoking (or ETS) during pregnancy or postnatally, it is concluded that both should be discouraged.",
+   "url": "",
+   "year": "1997",
+   "journal": "Paediatric and perinatal epidemiology",
+   "pmid": "9018729",
+   "doi": "10.1046/j.1365-3016.1997.d01-12.x",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:23219585",
+   "engine": "pubmed",
+   "title": "Maternal smoking and increased risk of sudden infant death syndrome: a meta-analysis.",
+   "text": "Maternal smoking is detrimental to the development of fetuses and neonates. This meta-analysis was performed to measure the accumulated association of sudden infant death syndrome (SIDS) risk with both prenatal and postnatal maternal smoking. The odds ratio (OR) corresponding to the 95% confidence interval (CI) was used to assess the associations between maternal smoking and SIDS risk. The statistical heterogeneity among studies was assessed with the Q-test and I(2) statistics. The data for this meta-analysis were available from 35 case-control studies. The prenatal and postnatal maternal smoking was associated with a significantly increased risk of SIDS (OR=2.25, 95% CI=2.03-2.50 for prenatal maternal smoking analysis, and OR=1.97, 95% CI=1.77-2.19 for postnatal maternal smoking analysis, respectively) by random effects model. After stratified analyses, regardless of prenatal or postnatal smoking, heavy cigarette consumption increased the risk of SIDS and significantly elevated SIDS risk was found to be associated with co-sleeping with postnatal smoking mothers. Our results suggested that maternal smoking were associated with elevated SIDS risk, the effects were dose-dependent. In addition, SIDS risk was significantly increased in infants co-sleeping with postnatal smoking mothers.",
+   "url": "",
+   "year": "2013",
+   "journal": "Legal medicine (Tokyo, Japan)",
+   "pmid": "23219585",
+   "doi": "10.1016/j.legalmed.2012.10.007",
+   "pub_types": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:16496293",
+   "engine": "pubmed",
+   "title": "Environmental tobacco smoke and sudden infant death syndrome: a review.",
+   "text": "Environmental tobacco smoke (ETS), containing the developmental neurotoxicant, nicotine, is a prevalent component of indoor air pollution. Despite a strong association with active maternal smoking and sudden infant death syndrome (SIDS), information on the risk of SIDS due to prenatal and postnatal ETS exposure is relatively inconsistent. This literature review begins with a discussion and critique of existing epidemiologic data pertaining to ETS and SIDS. It then explores the biologic plausibility of this association, with comparison of the known association between active maternal smoking and SIDS, by examining metabolic and placental transfer issues associated with nicotine, and the biologic responses and mechanisms that may follow exposure to nicotine. Evidence indicates that prenatal and postnatal exposures to nicotine do occur from ETS exposure, but that the level of exposure is often substantially less than levels induced by active maternal smoking. Nicotine also has the capacity to concentrate in the fetus, regardless of exposure source. Experimental animal studies show that various doses of nicotine are capable of affecting a neonate's response to hypoxic conditions, a process thought to be related to SIDS outcomes. Mechanisms contributing to deficient hypoxia response include the ability of nicotine to act as a cholinergic stimulant through nicotinic acetylcholine receptor (nAChR) binding. The need for future research to investigate nicotine exposure and effects from non-maternal tobacco smoke sources in mid to late gestation is emphasized, along with a need to discourage smoking around both pregnant women and infants.",
+   "url": "",
+   "year": "2006",
+   "journal": "Birth defects research. Part B, Developmental and reproductive toxicology",
+   "pmid": "16496293",
+   "doi": "10.1002/bdrb.20068",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S.",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:15043979",
+   "engine": "pubmed",
+   "title": "Bedsharing and sudden infant death syndrome (SIDS) in Scotland, UK.",
+   "text": "",
+   "url": "",
+   "year": "2004",
+   "journal": "Lancet (London, England)",
+   "pmid": "15043979",
+   "doi": "10.1016/S0140-6736(04)15806-6",
+   "pub_types": [
+    "Comment",
+    "Letter"
+   ]
+  },
+  {
+   "id": "pmid:2046641",
+   "engine": "pubmed",
+   "title": "Maternal substance use and subsequent sudden infant death syndrome (SIDS) in offspring.",
+   "text": "Over 400,000 babies may be born annually following intrauterine exposure to opiates, stimulants and other illicit drugs. In addition, fetal exposure to alcohol and nicotine is common: of the 56 million women in the childbearing age range, 34 million are drinkers and 18 million are smokers. Published epidemiologic data suggest a strong association between Sudden Infant Death Syndrome (SIDS) and maternal smoking, a weaker association between SIDS and maternal opiate use, a still weaker association between SIDS and maternal cocaine use, and no association of SIDS and maternal alcohol use. Direct scientific links, however, between SIDS and exposure to any of these substances are still lacking. Because of reports in the medical literature and lay press linking maternal substance use to subsequent SIDS, specific drug-related counseling issues must be recognized by health professionals to provide effective intervention in the event of a SIDS death.",
+   "url": "",
+   "year": "1991",
+   "journal": "Neurotoxicology and teratology",
+   "pmid": "2046641",
+   "doi": "10.1016/0892-0362(91)90016-p",
+   "pub_types": [
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:17008569",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and reported maternal smoking during pregnancy.",
+   "text": "We investigated the effect of maternal smoking during pregnancy on the relative risk of sudden infant death syndrome (SIDS) by linking data from Georgia birth and death certificates from 1997 to 2000. We estimated the effect of misclassifying smokers as non-smokers and the effect of being misclassified on SIDS rates, and we calculated the fraction of cases caused by exposure. Of all SIDS cases, 21% were attributable to maternal smoking; among smokers, 61% of SIDS cases were attributable to maternal smoking. Maternal smoking during pregnancy is associated with a significantly increased risk of SIDS.",
+   "url": "",
+   "year": "2006",
+   "journal": "American journal of public health",
+   "pmid": "17008569",
+   "doi": "10.2105/AJPH.2005.073213",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36271297",
+   "engine": "pubmed",
+   "title": "Racial differences in the impact of maternal smoking on sudden unexpected infant death.",
+   "text": "Prenatal smoking increases the risk of Sudden Unexpected Infant Death (SUID). Whether exposure patterns and associations differ by race requires further study. Determine if patterns of exposure and associations between SUID and maternal smoking before and during pregnancy differ by race. Using U.S. National Center for Health Statistics linked birth/infant death files 2012-2013, we documented SUID by smoking duration and race. Maternal smoking history: never, pre-pregnancy only, and pre-pregnancy plus first, first, second, or all trimesters. Smoking was more common in non-Hispanic White (NHW) than non-Hispanic Black (NHB) mothers and more evident for both in SUID cases. The most common exposure duration is from before and throughout pregnancy (SUID: 78.3% NHW, 66.9% NHB; Survivors: 60.22% and 53.96%, respectively). NHB vs. NHW SUID rates per 1000 live births were 1.07 vs. 0.34 for non-smokers and 3.06 and 1.79 for smokers, ORs trended upward for both with increasing smoking duration. Fewer NHB mothers smoked, but both NHB and NHW groups exhibited a dose-response relationship between smoking duration and SUID. The most common duration was from before to the end of pregnancy, suggesting difficulty in quitting and a need for effective interventions.",
+   "url": "",
+   "year": "2023",
+   "journal": "Journal of perinatology : official journal of the California Perinatal Association",
+   "pmid": "36271297",
+   "doi": "10.1093/jnen/nlz062",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, P.H.S.",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, N.I.H., Extramural"
+   ]
+  },
+  {
+   "id": "pmid:33495512",
+   "engine": "pubmed",
+   "title": "Altitude and risk of sudden unexpected infant death in the United States.",
+   "text": "The effect of altitude on the risk of sudden infant death syndrome (SIDS) has been reported previously, but with conflicting findings. We aimed to examine whether the risk of sudden unexpected infant death (SUID) varies with altitude in the United States. Data from the Centers for Disease Control and Prevention (CDC)'s Cohort Linked Birth/Infant Death Data Set for births between 2005 and 2010 were examined. County of birth was used to estimate altitude. Logistic regression and Generalized Additive Model (GAM) were used, adjusting for year, mother's race, Hispanic origin, marital status, age, education and smoking, father's age and race, number of prenatal visits, plurality, live birth order, and infant's sex, birthweight and gestation. There were 25,305,778 live births over the 6-year study period. The total number of deaths from SUID in this period were 23,673 (rate = 0.94/1000 live births). In the logistic regression model there was a small, but statistically significant, increased risk of SUID associated with birth at > 8000 feet compared with < 6000 feet (aOR = 1.93; 95% CI 1.00-3.71). The GAM showed a similar increased risk over 8000 feet, but this was not statistically significant. Only 9245 (0.037%) of mothers gave birth at > 8000 feet during the study period and 10 deaths (0.042%) were attributed to SUID. The number of SUID deaths at this altitude in the United States is very small (10 deaths in 6 years).",
+   "url": "",
+   "year": "2021",
+   "journal": "Scientific reports",
+   "pmid": "33495512",
+   "doi": "10.1016/j.bcmd.2011.12.004",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:8312792",
+   "engine": "pubmed",
+   "title": "Bed sharing and smoking in the sudden infant death syndrome.",
+   "text": "",
+   "url": "",
+   "year": "1994",
+   "journal": "BMJ (Clinical research ed.)",
+   "pmid": "8312792",
+   "doi": "10.1136/bmj.308.6922.204b",
+   "pub_types": [
+    "Comment",
+    "Letter"
+   ]
+  },
+  {
+   "id": "pmid:8363018",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome and maternal smoking conclusions questioned.",
+   "text": "",
+   "url": "",
+   "year": "1993",
+   "journal": "American journal of public health",
+   "pmid": "8363018",
+   "doi": "10.2105/ajph.83.9.1346-a",
+   "pub_types": [
+    "Letter",
+    "Comment"
+   ]
+  },
+  {
+   "id": "pmid:33934228",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome: deletions of glutathione-S-transferase genes M1 and T1 and tobacco smoke exposure.",
+   "text": "In developed countries, sudden infant death syndrome (SIDS) is the leading cause of death in infants in their first year of life. The risk of SIDS is increased if parents smoked during pregnancy and in presence of the child. Glutathione S-transferases (GSTs) catalyse the conjugation of glutathione with electrophilic compounds and toxins, making them less reactive and easier to excrete. As a gene dose effect was observed for GSTM1 and GSTT1, the aim of this study was to investigate whether there is a connection between homozygous or heterozygous gene deletions of GSTM1 or GSTT1 and the occurrence of SIDS. We found that heterozygous deletion of GSTM1 occurred significantly more frequently in the SIDS case group compared to the control group. A homozygous deletion of GSMT1 was slightly more frequently in the control group. A homozygous gene deletion of GSTT1 showed no significant difference between the SIDS group and the control group. We also found that in the SIDS group, the number of victims that were exposed to cigarette smoke was significantly higher than the number of victims without cigarette smoke exposure and that the mean lifetime of children whose mothers smoked was shorter in comparison with non-smoking mothers. In SIDS cases with homozygous gene deletions of GSTM1, the median life span of children with tobacco smoke exposure was 60 days shorter than without smoke exposure. In conclusion, the absence of these two genes is not the only trigger for SIDS but could be a critical aspect of SIDS aetiology, particularly in SIDS cases with smoking parents.",
+   "url": "",
+   "year": "2021",
+   "journal": "International journal of legal medicine",
+   "pmid": "33934228",
+   "doi": "10.1038/srep02704",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:25044665",
+   "engine": "pubmed",
+   "title": "Tobacco Control Policies and Sudden Infant Death Syndrome in Developed Nations.",
+   "text": "This paper estimates the effects of higher cigarette prices and smoke-free policies on the prevalence of Sudden Infant Death Syndrome (SIDS). Using a panel of developed countries over a 20 year period, we find that higher cigarette prices are associated with reductions in the prevalence of SIDS. However, we find no evidence that smoke-free policies are associated with declines in SIDS.",
+   "url": "",
+   "year": "2015",
+   "journal": "Health economics",
+   "pmid": "25044665",
+   "doi": "10.1002/hec.3090",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:7800187",
+   "engine": "pubmed",
+   "title": "[Sudden infant death syndrome (SIDS): risk conditions and intervention strategies].",
+   "text": "The term SIDS describes the unexpected and unexplained death of an apparently well infant. After congenital anomalies, SIDS is the most common cause of infant death in the industrial countries and it is the leading cause of death among infants older than 1 month. Descriptive epidemiological studies have shown a winter excess of cases and a peak of age distribution at about 3 months of age. Although many theories have been proposed to explain the etiology (i.e. fatal toxaemia, autonomic dysfunction, abnormalities of respiratory or cardiovascular control), an underlying cause for SIDS has not been identified. There are, however, a number of factors consistently associated with an elevated risk, the strongest of which are maternal smoking or exposure to substances of abuse during pregnancy, overheating and overinsulation, artificial feeding and prone sleeping position. A fall in the rate of the SIDS can be reasonably expected from changes in these risk factors, from home monitoring of infants suffering a near-SIDS episode and of siblings of SIDS victims, and from parental education programmes.",
+   "url": "",
+   "year": "1994",
+   "journal": "Minerva anestesiologica",
+   "pmid": "7800187",
+   "doi": null,
+   "pub_types": [
+    "English Abstract",
+    "Journal Article",
+    "Review"
+   ]
+  },
+  {
+   "id": "pmid:37813167",
+   "engine": "pubmed",
+   "title": "Choline-acetyltransferase (ChAT) and acetylcholinesterase (AChE) in the human infant dorsal motor nucleus of the Vagus (DMNV), and alterations according to sudden infant death syndrome (SIDS) category.",
+   "text": "Amongst other molecules, the cholinergic system consists of choline-acetyltransferase (ChAT, - synthesis enzyme), acetylcholinesterase (AChE - primary hydrolysis enzyme), and butyrylcholinesterase (BuChE - secondary hydrolysis enzyme). In the brainstem, the Dorsal Motor Nucleus of The Vagus (DMNV) has high cholinergic expression and is a region of interest in the neuropathology of sudden infant death syndrome (SIDS). SIDS is the unexpected death of a seemingly healthy infant, but postmortem brainstem abnormalities suggesting altered cholinergic regulation have been found. This study aimed to determine the percentage of positive ChAT and AChE neurons within the infant DMNV through immunohistochemistry at the three levels of the brainstem medulla (caudal, intermediate, and rostral), to investigate whether the proportion of neurons positive for these enzymes differs amongst the diagnostic subgroups of SIDS compared to those with an explained cause of Sudden unexpected death in infancy (eSUDI), and whether there were any associations with SIDS risk factors (male gender, cigarette smoke exposure, co-sleeping/bed sharing, and prone sleeping). Results showed that ChAT-positive neurons were lower in the rostral DMNV in the SIDS II cohort, and within the caudal and intermediate DMNV of infants who were exposed to cigarette smoke. These findings suggest altered cholinergic regulation in the brainstem of SIDS infants, with potential contribution of cigarette smoke exposure, presumably via the nicotinic acetylcholinergic receptor system.",
+   "url": "",
+   "year": "2023",
+   "journal": "Neurobiology of disease",
+   "pmid": "37813167",
+   "doi": "10.1016/j.nbd.2023.106319",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:31324686",
+   "engine": "pubmed",
+   "title": "Sudden infant death syndrome (SIDS) and the routine otoacoustic emission infant hearing screening test: an epidemiological retrospective case-control study.",
+   "text": "To investigate whether decreased otoacoustic emission (OAE) signal recordings in the right ear are associated with an increased risk of sudden infant death syndrome (SIDS) and to monitor any temporal changes in risk factors. Retrospective case-control study. Telephone interviews with families recruited in England between July 2016 and October 2017 who experienced the unexpected death of a child <4 years old since 2008 and control families recruited from maternity wards in Bristol and Birmingham. We recruited 91 (89%) of the 102 bereaved families who made initial contact, 64 deaths were under 1 year (sudden unexpected death in infancy) of which 60 remained unexplained (SIDS). Of the 220 control families, 194 (88%) follow-up interviews were conducted. We had analysable hearing data for 24 SIDS infants (40%) and 98 controls (51%). OAE signals were marginally increased rather than decreased among SIDS infants for the right ear, especially at lower frequencies, but not significantly so. The strongest predictors of SIDS were bed-sharing in hazardous (infant sleeping next to a carer who smoked, drank alcohol or slept on a sofa) circumstances (35% vs 3% controls, p<0.0001), infants found prone (33% vs 3% controls, p<0.0001) and infants whose health in the final week was 'not good' (53% vs 9% controls, p<0.0001). The prevalence of maternal smoking during pregnancy among both SIDS mothers (20%) and controls (10%) was much lower than previous studies. Hearing data were difficult to obtain; larger numbers would be needed to determine if asymmetrical differences between the right and left ear were a marker for SIDS. A national prospective registry for monitoring and a renewed campaign to a new generation of parents needs to be considered underlining the initial message to place infants on their backs for sleep and the more recent message to avoid bed-sharing in hazardous circumstances.",
+   "url": "",
+   "year": "2019",
+   "journal": "BMJ open",
+   "pmid": "31324686",
+   "doi": "10.1542/peds.104.4.e43",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:27734747",
+   "engine": "pubmed",
+   "title": "Maternal and obstetrical predictors of sudden infant death syndrome (SIDS).",
+   "text": "Public Health initiatives, such as the \"Safe to Sleep\" campaign, have traditionally targeted infants' risk factors for the prevention of Sudden Infant Death Syndrome (SIDS). However, controversy remains regarding maternal and obstetrical risk factors for SIDS. In our study, we sought out to determine both modifiable and non-modifiable obstetrical and maternal risk factors associated with SIDS. We conducted a population-based cohort study using the CDC's Linked Birth-Infant Death data from the United States for the year 2010. The impact of several obstetrical and maternal risk factors on the risk of overall infant mortality and SIDS was estimated using unconditional regression analysis, adjusting for relevant confounders. Our cohort consisted of 4,007,105 deliveries and 24,174 infant deaths during the first year of life, of which 1991 (8.2%) were due to SIDS. Prominent risk factors for SIDS included (OR [95% CI]): black race, 1.89 [1.68-2.13]; maternal smoking, 3.56 [3.18-3.99]; maternal chronic hypertension, 1.73 [1.21-2.48]; gestational hypertension, 1.51 [1.23-1.87]; premature birth <37 weeks, 2.16 [1.82-2.55]; IUGR, 2.46 [2.14-2.82]; and being a twin, 1.81 [1.43-2.29], p < 0.0001. Relative to a cohort of infants who died of other causes, risk factors with a predilection for SIDS were maternal smoking, 2.48 [2.16-2.83] and being a twin, 1.52 [1.21-1.91], p < 0.0001. Conclusions for practice: While certain socio-demographic and gestational characteristics are important risk factors, maternal smoking remains the strongest prenatal modifiable risk factor for SIDS. We recommend the continuation of Public Health initiatives that promote safe infant sleeping practices and smoking cessation during and after pregnancy.",
+   "url": "",
+   "year": "2017",
+   "journal": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+   "pmid": "27734747",
+   "doi": "10.1080/14767058.2016.1247265",
+   "pub_types": [
+    "Journal Article"
+   ]
+  },
+  {
+   "id": "pmid:36755185",
+   "engine": "pubmed",
+   "title": "Association of maternal snuff use and smoking with Sudden Infant Death Syndrome: a national register study.",
+   "text": "The aim was to study whether non-combustible nicotine (Swedish snuff) use in pregnancy is associated with elevated risk of post neonatal mortality, Sudden Infant Death Syndrome (SIDS), and Sudden Unexpected Infant Death (SUID) and to study how cessation before the antenatal booking influenced these risks. This was a population-based register study of all infants with information on tobacco exposure in early pregnancy born in Sweden 1999-2019, n = 2,061,514. Self-reported tobacco use in early pregnancy was categorized as nonuse, snuff use, and moderate and heavy smoking. Multiple logistic regression models were used to estimate crude and adjusted odds ratios (aORs) with 95% confidence intervals (CIs). Maternal snuff use was associated with increased risks of post neonatal mortality, SIDS, and SUID. The risks of snuff use and moderate smoking were of similar magnitude. Heavy smoking was associated with the highest risks. Cessation of smoking and snuff use before the antenatal booking was associated with lower risks of SIDS and SUID compared to that of continuous usage. Maternal snuff use was associated with increased risks of post neonatal mortality, SIDS, and SUID. Nicotine is the common substance in cigarette smoke and snuff. These findings support the hypothesis that nicotine contributes to an elevated risk of SIDS. Maternal snuff use and smoking in early pregnancy were associated with increased risks of post neonatal mortality, SIDS, and SUID. Cessation of smoking and snuff use before the first antenatal visit was associated with reduced risks of SIDS and SUID. The common substance in cigarette smoke and snuff is nicotine. Our findings suggest that nicotine contributes to an elevated risk of SIDS and SUID. The implication of our findings is that all forms of nicotine should be avoided in pregnancy.",
+   "url": "",
+   "year": "2023",
+   "journal": "Pediatric research",
+   "pmid": "36755185",
+   "doi": "10.1016/j.neubiorev.2016.11.013",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ]
+  },
+  {
+   "id": "pmid:32818512",
+   "engine": "pubmed",
+   "title": "Decreasing smoking during pregnancy: Potential economic benefit of reducing sudden unexpected infant death.",
+   "text": "Sudden Unexpected Infant Death (SUID) remains the leading cause of death among U.S. infants age 1-12 months. Extensive epidemiological evidence documents maternal prenatal cigarette smoking as a major risk factor for SUID, but leaves unclear whether quitting reduces risk. This Commentary draws attention to a report by Anderson et al. (Pediatrics. 2019, 143[4]) that represents a breakthrough on this question and uses their data on SUID risk reduction to delineate potential economic benefits. Using a five-year (2007-11) U.S. CDC Birth Cohort Linked Birth/Infant Death dataset, Anderson et al. demonstrated that compared to those who continued smoking, women who quit or reduced smoking by third trimester decreased the adjusted odds of SUID risk by 23% (95% CI, 13%-33%) and 12% (95% CI, 2%-21%), respectively. We applied these reductions to the U.S. Department of Health and Human Services' recommended value of a statistical life in 2020 ($10.1 million). Compared to continued smoking during pregnancy, the economic benefits per woman of quitting or reducing smoking are $4700 (95% CI $2700-$6800) and $2500 (95% CI, $400-$4300), respectively. While the U.S. obtained aggregate annual economic benefits of $0.58 (95% CI, 0.35-0.82) billion from pregnant women who quit or reduced smoking, it missed an additional $1.16 (95%CI 0.71-1.60) billion from the women who continued smoking. Delineating the health and economic impacts of decreasing smoking during pregnancy using large epidemiological studies like Anderson et al. is critically important for conducting meaningful economic analyses of the benefits-costs of developing more effective interventions for decreasing smoking during pregnancy.",
+   "url": "",
+   "year": "2020",
+   "journal": "Preventive medicine",
+   "pmid": "32818512",
+   "doi": "10.1093/aje/154.4.322",
+   "pub_types": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, U.S. Gov't, P.H.S."
+   ]
+  },
+  {
+   "id": "pmid:37041306",
+   "engine": "pubmed",
+   "title": "Cell death in the lateral geniculate nucleus, and its possible relationship with nicotinic receptors and sudden infant death syndrome (SIDS).",
+   "text": "The role of the lateral geniculate nucleus (LGN) in vision has been extensively studied, yet its extraretinal capacities are still being investigated, including its role in arousal from sleep. The β2 nicotinic acetylcholine receptor (nAChR) subunit is involved in the laminal organisation of the LGN with magnocellular (MC) and parvocellular (PC) neurons. Sudden infant death syndrome (SIDS) occurs during a sleep period and, neuropathologically, is associated with increased neuronal cell death and altered nAChRs. A recent qualitative pilot study from our group implicates the possibility of increased neuronal death/apoptosis in the SIDS LGN. The present study used quantitative analysis to report the baseline expression of apoptotic and nAChR subunits α7 and β2 in the PC and MC layers of the LGN, to determine correlations amongst these markers within layers and across layers, and to evaluate changes in the expression of these markers in the LGN of SIDS infants, along with associations with SIDS risk factors, such as age, sex, cigarette smoke exposure, bed-sharing, and presence of an upper respiratory tract infection (URTI). Tissue was immunohistochemically stained for cell death markers of active caspase-3 (Casp-3) and TUNEL, and for the α7 and β2 nAChR subunits. Amongst 43 cases of sudden and unexpected deaths in infancy (SUDI), classifications included explained deaths (eSUDI, n = 9), SIDS I (n = 5) and SIDS II (n = 29). Results indicated a strong correlation of the apoptotic markers and β2 nAChR subunit between the LGN layers, but not across the markers within the layers. Amongst the diagnostic groups, compared to eSUDI, the SIDS II cases had decreased Casp-3 expression while β2 nAChR expression was increased in both PC and MC layers. Amongst the SIDS risk factors, URTI and bed-sharing were associated with changes in neuronal death but not in the α7 and β2 markers. In conclusion, our findings do not support a role for the α7 and β2 nAChRs in apoptotic regulation of the LGN layers during infancy. However, for SIDS victims, an inverse correlation between the changes for markers of apoptosis and the β2 nAChR subunit expression suggests altered LGN function.",
+   "url": "",
+   "year": "2023",
+   "journal": "Molecular neurobiology",
+   "pmid": "37041306",
+   "doi": "10.1007/s00401-007-0216-7",
+   "pub_types": [
+    "Journal Article"
+   ]
+  }
+ ],
+ "note": ""
+}

@@ -1,0 +1,8 @@
+{
+ "engine": "europepmc",
+ "query": "(\"barriers to care\"[tiab] OR \"healthcare access\"[tiab] OR \"inadequate prenatal care\"[tiab] OR \"late prenatal care\"[tiab]) AND (SUID[tiab] OR \"sudden unexpected infant death\"[tiab] OR SIDS[tiab] OR \"infant mortality\"[tiab]) AND (\"PRAMS\"[tiab] OR \"case-control\"[tiab] OR cohort[tiab] OR \"risk factors\"[tiab])",
+ "retrieved_at": "2026-12-01T01:55:34.028155Z",
+ "total": 0,
+ "results": [],
+ "note": ""
+}
